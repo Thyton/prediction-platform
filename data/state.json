@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T12:16:08.294557+00:00",
+ "generatedAt": "2026-11-29T12:46:33.971333+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -937,17 +937,6 @@
    ]
   },
   {
-   "gameId": "esports:134416",
-   "match": "Nemiga vs 100 Thieves",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:134418",
    "match": "Liquid vs Natus Vincere",
    "league": "Esports",
@@ -981,14 +970,24 @@
    ]
   },
   {
+   "gameId": "esports:134422",
+   "match": "Astralis vs Fut CS2",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "superlig:401888367",
    "match": "Kocaelispor @ \u00c7orum FK",
    "league": "Turkish Super Lig",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 2.10 \u2192 1.18 (+78%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -998,7 +997,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.44 \u2192 1.53 (+60%) \u2014 market confirming"
+    "Steam: favourite shortened 2.44 \u2192 1.38 (+77%) \u2014 market confirming"
    ]
   },
   {
@@ -1008,7 +1007,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.27 \u2192 1.83 (+24%) \u2014 market confirming"
+    "Steam: favourite shortened 2.26 \u2192 1.59 (+42%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "epl:401879229",
+   "match": "Liverpool @ Everton",
+   "league": "EPL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.76 \u2192 1.95 (-10%) \u2014 money moving the other way"
    ]
   },
   {

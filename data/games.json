@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T12:16:08.106267+00:00",
+ "generatedAt": "2026-11-29T12:46:33.785130+00:00",
  "games": [
   {
    "id": "ncaaf:401858314",
@@ -2162,33 +2162,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:134416",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Nemiga vs 100 Thieves",
-   "home": "100 Thieves",
-   "away": "Nemiga",
-   "startsAt": "2026-11-29T06:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Nemiga",
-     "bestOdds": 1.15,
-     "otherOdds": 4.8,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "s",
-   "boType": 1,
-   "mapScore": [
-    0,
-    1
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:134417",
    "sport": "esports",
    "league": "Esports",
@@ -2342,6 +2315,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:134422",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Astralis vs Fut CS2",
+   "home": "Fut CS2",
+   "away": "Astralis",
+   "startsAt": "2026-11-29T10:25:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Fut CS2",
+     "bestOdds": 1.001,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "s",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "superlig:401888367",
    "sport": "superlig",
    "league": "Turkish Super Lig",
@@ -2355,21 +2355,20 @@
    "homeId": "132334",
    "awayId": "995",
    "startsAt": "2026-11-29T10:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/tur.1",
    "_eid": "401888367",
    "_cid": "401888367",
    "markets": {
     "h2h": {
-     "outcome": "Kocaelispor",
-     "bestOdds": 1.18,
-     "otherOdds": 51.0,
-     "bookCount": "4",
-     "favSide": "away",
-     "source": "oddsapi"
+     "outcome": "Çorum FK",
+     "bestOdds": 2.05,
+     "otherOdds": 3.65,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888367/kocaelispor-corum-fk",
    "drawPossible": true
   },
   {
@@ -2393,8 +2392,8 @@
    "markets": {
     "h2h": {
      "outcome": "FC Utrecht",
-     "bestOdds": 1.53,
-     "otherOdds": 8.0,
+     "bestOdds": 1.38,
+     "otherOdds": 13.0,
      "bookCount": "5",
      "favSide": "away",
      "source": "oddsapi"
@@ -2424,8 +2423,8 @@
    "markets": {
     "h2h": {
      "outcome": "Udinese",
-     "bestOdds": 1.83,
-     "otherOdds": 5.9,
+     "bestOdds": 1.59,
+     "otherOdds": 8.0,
      "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
@@ -2455,9 +2454,9 @@
    "markets": {
     "h2h": {
      "outcome": "Liverpool",
-     "bestOdds": 1.71,
-     "otherOdds": 10.0,
-     "bookCount": "8",
+     "bestOdds": 1.95,
+     "otherOdds": 5.3,
+     "bookCount": "7",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2486,8 +2485,8 @@
    "markets": {
     "h2h": {
      "outcome": "Valencia",
-     "bestOdds": 2.2,
-     "otherOdds": 3.65,
+     "bestOdds": 2.15,
+     "otherOdds": 3.75,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2516,8 +2515,8 @@
    "markets": {
     "h2h": {
      "outcome": "Istanbul Basaksehir",
-     "bestOdds": 1.345,
-     "otherOdds": 7.5,
+     "bestOdds": 1.323,
+     "otherOdds": 8.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2546,8 +2545,8 @@
    "markets": {
     "h2h": {
      "outcome": "Feyenoord Rotterdam",
-     "bestOdds": 2.2,
-     "otherOdds": 2.85,
+     "bestOdds": 2.1,
+     "otherOdds": 2.95,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2576,8 +2575,8 @@
    "markets": {
     "h2h": {
      "outcome": "Heerenveen",
-     "bestOdds": 1.93,
-     "otherOdds": 3.8,
+     "bestOdds": 1.91,
+     "otherOdds": 3.82,
      "bookCount": "9",
      "favSide": "away",
      "source": "oddsapi"
@@ -2607,7 +2606,7 @@
    "markets": {
     "h2h": {
      "outcome": "Napoli",
-     "bestOdds": 1.77,
+     "bestOdds": 1.75,
      "otherOdds": 4.7,
      "bookCount": "11",
      "favSide": "away",
@@ -2760,8 +2759,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tottenham Hotspur",
-     "bestOdds": 2.0,
-     "otherOdds": 4.22,
+     "bestOdds": 1.98,
+     "otherOdds": 4.2,
      "bookCount": "11",
      "favSide": "away",
      "source": "oddsapi"
@@ -2791,7 +2790,7 @@
    "markets": {
     "h2h": {
      "outcome": "RB Leipzig",
-     "bestOdds": 2.57,
+     "bestOdds": 2.6,
      "otherOdds": 2.62,
      "bookCount": "10",
      "favSide": "away",
@@ -2882,7 +2881,7 @@
    "markets": {
     "h2h": {
      "outcome": "Fenerbahce",
-     "bestOdds": 1.24,
+     "bestOdds": 1.25,
      "otherOdds": 12.0,
      "bookCount": "8",
      "favSide": "home",
@@ -3061,7 +3060,7 @@
     "h2h": {
      "outcome": "Celta Vigo",
      "bestOdds": 2.63,
-     "otherOdds": 2.8,
+     "otherOdds": 2.83,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -3184,8 +3183,8 @@
    "markets": {
     "h2h": {
      "outcome": "New York Jets",
-     "bestOdds": 1.4,
-     "otherOdds": 3.28,
+     "bestOdds": 1.38,
+     "otherOdds": 3.3,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -3277,8 +3276,8 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Texans",
-     "bestOdds": 1.33,
-     "otherOdds": 3.64,
+     "bestOdds": 1.34,
+     "otherOdds": 3.55,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -3308,7 +3307,7 @@
    "markets": {
     "h2h": {
      "outcome": "Gil Vicente",
-     "bestOdds": 1.76,
+     "bestOdds": 1.75,
      "otherOdds": 4.75,
      "bookCount": "9",
      "favSide": "home",
@@ -3524,8 +3523,8 @@
    "markets": {
     "h2h": {
      "outcome": "Lyon",
-     "bestOdds": 2.3,
-     "otherOdds": 3.11,
+     "bestOdds": 2.32,
+     "otherOdds": 3.12,
      "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
@@ -3556,7 +3555,7 @@
     "h2h": {
      "outcome": "Real Sociedad",
      "bestOdds": 2.15,
-     "otherOdds": 3.4,
+     "otherOdds": 3.5,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -3678,8 +3677,8 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Lakers",
-     "bestOdds": 1.64,
-     "otherOdds": 2.48,
+     "bestOdds": 1.61,
+     "otherOdds": 2.63,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -3834,7 +3833,7 @@
     "h2h": {
      "outcome": "Seattle Seahawks",
      "bestOdds": 1.87,
-     "otherOdds": 2.05,
+     "otherOdds": 2.07,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -4079,7 +4078,7 @@
     "h2h": {
      "outcome": "New York Knicks",
      "bestOdds": 1.5,
-     "otherOdds": 3.03,
+     "otherOdds": 3.0,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -6322,7 +6321,7 @@
      "outcome": "Nottingham Forest",
      "bestOdds": 1.95,
      "otherOdds": 4.15,
-     "bookCount": "10",
+     "bookCount": "11",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -6353,7 +6352,7 @@
      "outcome": "Liverpool",
      "bestOdds": 1.43,
      "otherOdds": 7.5,
-     "bookCount": "10",
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6384,7 +6383,7 @@
      "outcome": "Manchester City",
      "bestOdds": 1.67,
      "otherOdds": 5.3,
-     "bookCount": "10",
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6445,7 +6444,7 @@
      "outcome": "Aston Villa",
      "bestOdds": 2.0,
      "otherOdds": 3.65,
-     "bookCount": "10",
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6476,7 +6475,7 @@
      "outcome": "Arsenal",
      "bestOdds": 1.88,
      "otherOdds": 4.5,
-     "bookCount": "10",
+     "bookCount": "11",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -6507,7 +6506,7 @@
      "outcome": "Newcastle United",
      "bestOdds": 2.4,
      "otherOdds": 2.8,
-     "bookCount": "10",
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -7079,7 +7078,7 @@
      "outcome": "Tottenham Hotspur",
      "bestOdds": 1.88,
      "otherOdds": 4.2,
-     "bookCount": "9",
+     "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -8171,7 +8170,7 @@
    "markets": {
     "h2h": {
      "outcome": "Lille",
-     "bestOdds": 1.541,
+     "bestOdds": 1.571,
      "otherOdds": 5.5,
      "bookCount": "1",
      "favSide": "home"
