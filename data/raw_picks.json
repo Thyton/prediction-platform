@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T15:49:01.469127+00:00",
+ "generatedAt": "2026-11-29T16:19:25.019045+00:00",
  "picks": [
   {
    "gameId": "wta:186843",
@@ -13,7 +13,7 @@
    "edgePct": 0.4863,
    "tier": "PREMIUM",
    "bookCount": 0,
-   "startsAt": "2026-11-29T16:00Z",
+   "startsAt": "2026-11-29T16:10Z",
    "modelPriced": true,
    "why": "Guiomar Maristany Zuleta De Reales rated 75% to win; across 24 tracked games per side; a 49-point rating gap with no market price to lean on.",
    "edgeKind": "model",
@@ -991,11 +991,10 @@
    "gameId": "seriea:401874992",
    "match": "Napoli @ Sassuolo",
    "league": "Serie A",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 1.77 \u2192 10.00 (-82%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1005,18 +1004,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "epl:401879231",
    "match": "Newcastle United @ Brighton & Hove Albion",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.53 \u2192 5.25 (-71%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1026,8 +1024,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.97 \u2192 1.31 (+50%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1037,8 +1034,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 2.55 \u2192 1.18 (+116%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1048,8 +1044,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 2.00 \u2192 1.10 (+82%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1059,7 +1054,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.57 \u2192 1.56 (+65%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 2.60 \u2192 1.14 (+128%) \u2014 market confirming"
    ]
   },
   {
@@ -1077,10 +1073,11 @@
    "gameId": "eredivisie:401875532",
    "match": "AZ Alkmaar @ PEC Zwolle",
    "league": "Dutch Eredivisie",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.54 \u2192 1.69 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1181,7 +1178,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1213,6 +1210,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892824",
+   "match": "Vancouver Canucks @ Boston Bruins",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1505,6 +1512,26 @@
    "gameId": "ligapt:401885383",
    "match": "Gil Vicente @ Estrela",
    "league": "Portugal Primeira Liga",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ligapt:401885378",
+   "match": "Casa Pia @ Rio Ave",
+   "league": "Portugal Primeira Liga",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "superlig:401888366",
+   "match": "\u00c7orum FK @ Trabzonspor",
+   "league": "Turkish Super Lig",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
