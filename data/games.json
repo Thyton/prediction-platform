@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T22:24:30.984920+00:00",
+ "generatedAt": "2026-11-29T22:54:58.958937+00:00",
  "games": [
   {
    "id": "ncaaf:401858314",
@@ -2642,33 +2642,6 @@
    "drawPossible": true
   },
   {
-   "id": "esports:135044",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Honved vs Azuolas",
-   "home": "Azuolas",
-   "away": "Honved",
-   "startsAt": "2026-11-29T15:20:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Honved",
-     "bestOdds": 1.001,
-     "otherOdds": 12.0,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    1,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:134532",
    "sport": "esports",
    "league": "Esports",
@@ -3422,6 +3395,24 @@
    "drawPossible": true
   },
   {
+   "id": "esports:134658",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Revise vs Pcific Esport",
+   "home": "Pcific Esport",
+   "away": "Revise",
+   "startsAt": "2026-11-29T19:30:00.000+00:00",
+   "state": "finished",
+   "markets": {},
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    2,
+    1
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "seriea:401874994",
    "sport": "seriea",
    "league": "Serie A",
@@ -3525,7 +3516,7 @@
    "homeId": "17",
    "awayId": "10060",
    "startsAt": "2026-11-29T20:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/arg.1",
    "_eid": "401936373",
    "_cid": "401936373",
@@ -3538,7 +3529,7 @@
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401936373/barracas-central-rosario-central",
    "drawPossible": true
   },
   {
@@ -3561,11 +3552,11 @@
    "_cid": "401910054",
    "markets": {
     "h2h": {
-     "outcome": "Miami Heat",
-     "bestOdds": 1.19,
-     "otherOdds": 5.2,
+     "outcome": "Cleveland Cavaliers",
+     "bestOdds": 1.77,
+     "otherOdds": 3.3,
      "bookCount": "8",
-     "favSide": "away",
+     "favSide": "home",
      "source": "oddsapi"
     }
    },
@@ -3586,7 +3577,7 @@
    "homeId": "437",
    "awayId": "2250",
    "startsAt": "2026-11-29T20:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/por.1",
    "_eid": "401885387",
    "_cid": "401885387",
@@ -3594,12 +3585,12 @@
     "h2h": {
      "outcome": "FC Porto",
      "bestOdds": 1.909,
-     "otherOdds": 201.0,
-     "bookCount": "2",
+     "otherOdds": 4.1,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885387/sporting-cp-fc-porto",
    "drawPossible": true
   },
   {
@@ -3623,8 +3614,8 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Lakers",
-     "bestOdds": 1.09,
-     "otherOdds": 11.0,
+     "bestOdds": 1.05,
+     "otherOdds": 18.0,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -3654,8 +3645,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Antonio Spurs",
-     "bestOdds": 1.62,
-     "otherOdds": 2.4,
+     "bestOdds": 1.29,
+     "otherOdds": 6.0,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -3682,16 +3673,7 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401922232",
    "_cid": "401922232",
-   "markets": {
-    "h2h": {
-     "outcome": "Houston Cougars",
-     "bestOdds": 1.01,
-     "otherOdds": 34.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "oddsapi"
-    }
-   },
+   "markets": {},
    "espnUrl": null,
    "drawPossible": false
   },
@@ -3716,9 +3698,9 @@
    "markets": {
     "h2h": {
      "outcome": "New England Patriots",
-     "bestOdds": 1.09,
-     "otherOdds": 11.0,
-     "bookCount": "8",
+     "bestOdds": 1.04,
+     "otherOdds": 26.0,
+     "bookCount": "5",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -3747,8 +3729,8 @@
    "markets": {
     "h2h": {
      "outcome": "Washington Commanders",
-     "bestOdds": 1.36,
-     "otherOdds": 4.0,
+     "bestOdds": 1.37,
+     "otherOdds": 3.3,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -3778,8 +3760,8 @@
    "markets": {
     "h2h": {
      "outcome": "Seattle Seahawks",
-     "bestOdds": 1.4,
-     "otherOdds": 3.52,
+     "bestOdds": 1.08,
+     "otherOdds": 12.0,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -3809,9 +3791,9 @@
    "markets": {
     "h2h": {
      "outcome": "Corinthians",
-     "bestOdds": 1.03,
-     "otherOdds": 401.0,
-     "bookCount": "5",
+     "bestOdds": 1.01,
+     "otherOdds": 901.0,
+     "bookCount": "3",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3841,7 +3823,7 @@
     "h2h": {
      "outcome": "Internacional",
      "bestOdds": 2.05,
-     "otherOdds": 8.5,
+     "otherOdds": 11.0,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -3871,8 +3853,8 @@
     "h2h": {
      "outcome": "Mirassol",
      "bestOdds": 2.0,
-     "otherOdds": 36.0,
-     "bookCount": "2",
+     "otherOdds": 3.85,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
@@ -3900,9 +3882,9 @@
    "markets": {
     "h2h": {
      "outcome": "Phoenix Suns",
-     "bestOdds": 1.83,
-     "otherOdds": 2.56,
-     "bookCount": "12",
+     "bestOdds": 1.43,
+     "otherOdds": 3.5,
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -3931,9 +3913,9 @@
    "markets": {
     "h2h": {
      "outcome": "Boston Bruins",
-     "bestOdds": 1.33,
-     "otherOdds": 9.0,
-     "bookCount": "9",
+     "bestOdds": 1.06,
+     "otherOdds": 11.6,
+     "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3955,7 +3937,7 @@
    "homeId": "7632",
    "awayId": "3454",
    "startsAt": "2026-11-29T22:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/bra.1",
    "_eid": "401841328",
    "_cid": "401841328",
@@ -3963,12 +3945,12 @@
     "h2h": {
      "outcome": "Atlético-MG",
      "bestOdds": 2.35,
-     "otherOdds": 2.95,
-     "bookCount": "1",
+     "otherOdds": 3.3,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401841328/vasco-da-gama-atletico-mg",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -3992,8 +3974,8 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Pistons",
-     "bestOdds": 1.61,
-     "otherOdds": 2.5,
+     "bestOdds": 1.65,
+     "otherOdds": 2.48,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -4023,8 +4005,8 @@
    "markets": {
     "h2h": {
      "outcome": "New York Knicks",
-     "bestOdds": 1.48,
-     "otherOdds": 2.85,
+     "bestOdds": 1.51,
+     "otherOdds": 2.8,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -4085,7 +4067,7 @@
    "markets": {
     "h2h": {
      "outcome": "Portland Trail Blazers",
-     "bestOdds": 1.17,
+     "bestOdds": 1.18,
      "otherOdds": 5.8,
      "bookCount": "12",
      "favSide": "home",
@@ -4117,7 +4099,7 @@
     "h2h": {
      "outcome": "Boca Juniors",
      "bestOdds": 1.38,
-     "otherOdds": 8.75,
+     "otherOdds": 9.25,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -4148,7 +4130,7 @@
     "h2h": {
      "outcome": "Guadalajara",
      "bestOdds": 1.65,
-     "otherOdds": 5.4,
+     "otherOdds": 5.6,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -4179,7 +4161,7 @@
     "h2h": {
      "outcome": "Cleveland Browns",
      "bestOdds": 1.4,
-     "otherOdds": 3.3,
+     "otherOdds": 3.28,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -4209,7 +4191,7 @@
    "markets": {
     "h2h": {
      "outcome": "Golden State Warriors",
-     "bestOdds": 1.645,
+     "bestOdds": 1.649,
      "otherOdds": 2.3,
      "bookCount": "1",
      "favSide": "home"
@@ -4270,7 +4252,7 @@
    "markets": {
     "h2h": {
      "outcome": "Cruz Azul",
-     "bestOdds": 1.83,
+     "bestOdds": 1.85,
      "otherOdds": 4.25,
      "bookCount": "8",
      "favSide": "home",
@@ -4905,8 +4887,8 @@
    "markets": {
     "h2h": {
      "outcome": "Atalanta",
-     "bestOdds": 1.8,
-     "otherOdds": 3.85,
+     "bestOdds": 1.769,
+     "otherOdds": 3.95,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -5045,7 +5027,7 @@
     "h2h": {
      "outcome": "AC Milan",
      "bestOdds": 1.77,
-     "otherOdds": 5.0,
+     "otherOdds": 4.9,
      "bookCount": "11",
      "favSide": "away",
      "source": "oddsapi"
@@ -5381,8 +5363,8 @@
     "h2h": {
      "outcome": "Winnipeg Jets",
      "bestOdds": 1.39,
-     "otherOdds": 3.5,
-     "bookCount": "10",
+     "otherOdds": 3.4,
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -5485,11 +5467,11 @@
    "_cid": "401892830",
    "markets": {
     "h2h": {
-     "outcome": "Montreal Canadiens",
+     "outcome": "Utah Mammoth",
      "bestOdds": 1.94,
-     "otherOdds": 1.95,
+     "otherOdds": 1.94,
      "bookCount": "11",
-     "favSide": "away",
+     "favSide": "home",
      "source": "oddsapi"
     }
    },
@@ -6668,9 +6650,9 @@
    "markets": {
     "h2h": {
      "outcome": "Cruzeiro",
-     "bestOdds": 1.97,
-     "otherOdds": 4.3,
-     "bookCount": "2",
+     "bestOdds": 2.11,
+     "otherOdds": 4.0,
+     "bookCount": "4",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6699,9 +6681,9 @@
    "markets": {
     "h2h": {
      "outcome": "Flamengo",
-     "bestOdds": 1.06,
+     "bestOdds": 1.07,
      "otherOdds": 29.0,
-     "bookCount": "2",
+     "bookCount": "4",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6731,8 +6713,8 @@
     "h2h": {
      "outcome": "Grêmio",
      "bestOdds": 2.1,
-     "otherOdds": 3.4,
-     "bookCount": "1",
+     "otherOdds": 3.55,
+     "bookCount": "2",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6761,9 +6743,9 @@
    "markets": {
     "h2h": {
      "outcome": "Palmeiras",
-     "bestOdds": 2.13,
-     "otherOdds": 3.4,
-     "bookCount": "2",
+     "bestOdds": 2.05,
+     "otherOdds": 3.75,
+     "bookCount": "4",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6815,8 +6797,8 @@
     "h2h": {
      "outcome": "Corinthians",
      "bestOdds": 1.95,
-     "otherOdds": 4.2,
-     "bookCount": "2",
+     "otherOdds": 4.42,
+     "bookCount": "4",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -6845,9 +6827,9 @@
    "markets": {
     "h2h": {
      "outcome": "Santos",
-     "bestOdds": 2.0,
+     "bestOdds": 2.06,
      "otherOdds": 3.5,
-     "bookCount": "2",
+     "bookCount": "4",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6873,7 +6855,16 @@
    "_path": "soccer/bra.1",
    "_eid": "401841342",
    "_cid": "401841342",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Vasco da Gama",
+     "bestOdds": 1.45,
+     "otherOdds": 6.5,
+     "bookCount": "2",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401841342/vitoria-vasco-da-gama",
    "drawPossible": true
   },
@@ -7158,7 +7149,7 @@
     "h2h": {
      "outcome": "Tottenham Hotspur",
      "bestOdds": 1.79,
-     "otherOdds": 4.7,
+     "otherOdds": 4.8,
      "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
@@ -7984,8 +7975,8 @@
    "markets": {
     "h2h": {
      "outcome": "FC Augsburg",
-     "bestOdds": 2.1,
-     "otherOdds": 2.85,
+     "bestOdds": 2.05,
+     "otherOdds": 2.95,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -8075,7 +8066,7 @@
    "markets": {
     "h2h": {
      "outcome": "AFC Bournemouth",
-     "bestOdds": 1.43,
+     "bestOdds": 1.44,
      "otherOdds": 7.0,
      "bookCount": "3",
      "favSide": "home",
@@ -8137,8 +8128,8 @@
    "markets": {
     "h2h": {
      "outcome": "Leeds United",
-     "bestOdds": 1.53,
-     "otherOdds": 5.8,
+     "bestOdds": 1.56,
+     "otherOdds": 6.0,
      "bookCount": "3",
      "favSide": "home",
      "source": "oddsapi"
@@ -8703,8 +8694,8 @@
    "markets": {
     "h2h": {
      "outcome": "Manchester City",
-     "bestOdds": 2.1,
-     "otherOdds": 3.3,
+     "bestOdds": 2.05,
+     "otherOdds": 3.4,
      "bookCount": "3",
      "favSide": "away",
      "source": "oddsapi"
@@ -9158,7 +9149,7 @@
     "h2h": {
      "outcome": "Everton",
      "bestOdds": 2.25,
-     "otherOdds": 3.25,
+     "otherOdds": 3.1,
      "bookCount": "3",
      "favSide": "home",
      "source": "oddsapi"
@@ -9495,8 +9486,8 @@
    "markets": {
     "h2h": {
      "outcome": "Arsenal",
-     "bestOdds": 1.89,
-     "otherOdds": 4.0,
+     "bestOdds": 2.05,
+     "otherOdds": 3.5,
      "bookCount": "3",
      "favSide": "away",
      "source": "oddsapi"
@@ -9618,8 +9609,8 @@
    "markets": {
     "h2h": {
      "outcome": "Vitória de Guimaraes",
-     "bestOdds": 1.952,
-     "otherOdds": 3.5,
+     "bestOdds": 2.0,
+     "otherOdds": 3.35,
      "bookCount": "1",
      "favSide": "away"
     }
