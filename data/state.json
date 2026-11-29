@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T23:25:18.027805+00:00",
+ "generatedAt": "2026-11-29T23:55:45.928809+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -1376,8 +1376,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.54 \u2192 1.24 (+24%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1387,7 +1386,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1397,19 +1396,20 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.59 \u2192 1.01 (+57%) \u2014 market confirming"
+    "Steam: favourite shortened 1.61 \u2192 1.01 (+59%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "nfl:401873092",
    "match": "Washington Commanders @ Arizona Cardinals",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.33 \u2192 1.50 (-11%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.34 \u2192 1.03 (+30%) \u2014 market confirming"
    ]
   },
   {
@@ -1419,29 +1419,28 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.87 \u2192 1.05 (+78%) \u2014 market confirming"
+    "Steam: favourite shortened 1.87 \u2192 1.72 (+9%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "brasileirao:401841334",
    "match": "Gr\u00eamio @ Corinthians",
    "league": "Brazil Serie A",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "brasileirao:401841331",
    "match": "Red Bull Bragantino @ Internacional",
    "league": "Brazil Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.87 \u2192 2.05 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1461,7 +1460,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.54 \u2192 1.91 (-19%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.56 \u2192 2.05 (-24%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1471,7 +1470,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.35 \u2192 1.56 (-14%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.35 \u2192 1.59 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1482,7 +1481,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.60 \u2192 2.95 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.55 \u2192 2.95 (-14%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1492,27 +1491,18 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.56 \u2192 2.32 (-33%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.56 \u2192 2.00 (-22%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nba:401910056",
    "match": "Atlanta Hawks @ New York Knicks",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.48 \u2192 1.93 (-23%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "nba:401910057",
-   "match": "Denver Nuggets @ Toronto Raptors",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 1.62 \u2192 2.25 (-28%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.47 \u2192 1.30 (+13%) \u2014 market confirming"
    ]
   },
   {
@@ -1626,7 +1616,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.81 \u2192 2.11 (-14%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.81 \u2192 2.25 (-20%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1650,23 +1640,23 @@
    ]
   },
   {
+   "gameId": "brasileirao:401841343",
+   "match": "Coritiba @ Palmeiras",
+   "league": "Brazil Serie A",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 2.10 \u2192 2.30 (-9%) \u2014 money moving the other way"
+   ]
+  },
+  {
    "gameId": "brasileirao:401841345",
    "match": "Corinthians @ Remo",
    "league": "Brazil Serie A",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.15 \u2192 1.80 (+19%) \u2014 market confirming"
-   ]
-  },
-  {
-   "gameId": "brasileirao:401841342",
-   "match": "Vit\u00f3ria @ Vasco da Gama",
-   "league": "Brazil Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
+    "Steam: favourite shortened 2.15 \u2192 1.77 (+22%) \u2014 market confirming"
    ]
   },
   {
