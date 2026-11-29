@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T05:41:12.786339+00:00",
+ "generatedAt": "2026-11-29T06:11:33.983524+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -896,16 +896,6 @@
    ]
   },
   {
-   "gameId": "ncaaf:401856874",
-   "match": "Baylor Bears @ Houston Cougars",
-   "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 1.63 \u2192 1.87 (-13%) \u2014 money moving the other way"
-   ]
-  },
-  {
    "gameId": "ncaaf:401860928",
    "match": "Texas State Bobcats @ Utah State Aggies",
    "league": "NCAAF",
@@ -913,28 +903,40 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.38 \u2192 1.01 (+37%) \u2014 market confirming"
+    "Steam: favourite shortened 1.38 \u2192 1.06 (+30%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "ncaaf:401856874",
+   "match": "Baylor Bears @ Houston Cougars",
+   "league": "NCAAF",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.74 \u2192 1.29 (+35%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "ncaaf:401860927",
    "match": "Oregon State Beavers @ Fresno State Bulldogs",
    "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.89 \u2192 1.04 (+82%) \u2014 market confirming"
+    "Steam: favourite shortened 1.87 \u2192 1.01 (+85%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "nhl:401892822",
    "match": "Edmonton Oilers @ Seattle Kraken",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.64 \u2192 2.00 (-18%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -955,7 +957,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.17 \u2192 1.44 (-18%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.17 \u2192 1.62 (-28%) \u2014 money moving the other way"
    ]
   },
   {

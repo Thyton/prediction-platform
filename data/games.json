@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T05:41:12.565297+00:00",
+ "generatedAt": "2026-11-29T06:11:33.741184+00:00",
  "games": [
   {
    "id": "ncaaf:401858314",
@@ -1965,7 +1965,7 @@
    "homeId": "12",
    "awayId": "9",
    "startsAt": "2026-11-29T02:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "football/college-football",
    "_eid": "401856873",
    "_cid": "401856873",
@@ -1978,7 +1978,7 @@
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401856873/arizona-st-arizona",
    "drawPossible": false
   },
   {
@@ -2072,37 +2072,6 @@
    "drawPossible": false
   },
   {
-   "id": "ncaaf:401856874",
-   "sport": "ncaaf",
-   "league": "NCAAF",
-   "match": "Baylor Bears @ Houston Cougars",
-   "home": "Houston Cougars",
-   "away": "Baylor Bears",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
-   "homeAbbr": "HOU",
-   "awayAbbr": "BAY",
-   "homeId": "248",
-   "awayId": "239",
-   "startsAt": "2026-11-29T02:30Z",
-   "state": "in",
-   "_path": "football/college-football",
-   "_eid": "401856874",
-   "_cid": "401856874",
-   "markets": {
-    "h2h": {
-     "outcome": "Houston Cougars",
-     "bestOdds": 1.87,
-     "otherOdds": 3.05,
-     "bookCount": "6",
-     "favSide": "home",
-     "source": "oddsapi"
-    }
-   },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
    "id": "ncaaf:401860928",
    "sport": "ncaaf",
    "league": "NCAAF",
@@ -2123,14 +2092,45 @@
    "markets": {
     "h2h": {
      "outcome": "Utah State Aggies",
-     "bestOdds": 1.01,
-     "otherOdds": 31.0,
-     "bookCount": "4",
+     "bestOdds": 1.06,
+     "otherOdds": 26.0,
+     "bookCount": "6",
      "favSide": "home",
      "source": "oddsapi"
     }
    },
    "espnUrl": null,
+   "drawPossible": false
+  },
+  {
+   "id": "ncaaf:401856874",
+   "sport": "ncaaf",
+   "league": "NCAAF",
+   "match": "Baylor Bears @ Houston Cougars",
+   "home": "Houston Cougars",
+   "away": "Baylor Bears",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+   "homeAbbr": "HOU",
+   "awayAbbr": "BAY",
+   "homeId": "248",
+   "awayId": "239",
+   "startsAt": "2026-11-29T02:30Z",
+   "state": "post",
+   "_path": "football/college-football",
+   "_eid": "401856874",
+   "_cid": "401856874",
+   "markets": {
+    "h2h": {
+     "outcome": "Houston Cougars",
+     "bestOdds": 1.29,
+     "otherOdds": 3.8,
+     "bookCount": "5",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
+   "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401856874/baylor-houston",
    "drawPossible": false
   },
   {
@@ -2154,9 +2154,9 @@
    "markets": {
     "h2h": {
      "outcome": "Oregon State Beavers",
-     "bestOdds": 1.04,
-     "otherOdds": 17.0,
-     "bookCount": "6",
+     "bestOdds": 1.01,
+     "otherOdds": 36.0,
+     "bookCount": "1",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2178,21 +2178,20 @@
    "homeId": "124292",
    "awayId": "6",
    "startsAt": "2026-11-29T03:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "hockey/nhl",
    "_eid": "401892822",
    "_cid": "401892822",
    "markets": {
     "h2h": {
-     "outcome": "Seattle Kraken",
-     "bestOdds": 2.0,
-     "otherOdds": 8.5,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "outcome": "Edmonton Oilers",
+     "bestOdds": 1.645,
+     "otherOdds": 2.3,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892822/oilers-kraken",
    "drawPossible": false
   },
   {
@@ -2246,7 +2245,7 @@
    "markets": {
     "h2h": {
      "outcome": "Hawai'i Rainbow Warriors",
-     "bestOdds": 1.435,
+     "bestOdds": 1.621,
      "otherOdds": 5.4,
      "bookCount": "2",
      "favSide": "home"
@@ -2570,8 +2569,8 @@
    "markets": {
     "h2h": {
      "outcome": "Marseille",
-     "bestOdds": 2.0,
-     "otherOdds": 3.5,
+     "bestOdds": 1.952,
+     "otherOdds": 3.7,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2723,8 +2722,8 @@
    "markets": {
     "h2h": {
      "outcome": "RB Leipzig",
-     "bestOdds": 2.4,
-     "otherOdds": 2.77,
+     "bestOdds": 2.54,
+     "otherOdds": 2.65,
      "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
@@ -2755,7 +2754,7 @@
     "h2h": {
      "outcome": "Barcelona",
      "bestOdds": 1.211,
-     "otherOdds": 10.5,
+     "otherOdds": 11.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2930,7 +2929,7 @@
    "markets": {
     "h2h": {
      "outcome": "TSG Hoffenheim",
-     "bestOdds": 1.75,
+     "bestOdds": 1.78,
      "otherOdds": 4.1,
      "bookCount": "9",
      "favSide": "home",
@@ -3024,7 +3023,7 @@
     "h2h": {
      "outcome": "Memphis Tigers",
      "bestOdds": 1.38,
-     "otherOdds": 3.5,
+     "otherOdds": 3.45,
      "bookCount": "9",
      "favSide": "away",
      "source": "oddsapi"
@@ -3054,7 +3053,7 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bengals",
-     "bestOdds": 1.19,
+     "bestOdds": 1.2,
      "otherOdds": 5.4,
      "bookCount": "12",
      "favSide": "home",
@@ -3085,7 +3084,7 @@
    "markets": {
     "h2h": {
      "outcome": "New York Giants",
-     "bestOdds": 1.42,
+     "bestOdds": 1.44,
      "otherOdds": 3.19,
      "bookCount": "12",
      "favSide": "away",
@@ -3147,7 +3146,7 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Vikings",
-     "bestOdds": 1.33,
+     "bestOdds": 1.34,
      "otherOdds": 3.67,
      "bookCount": "12",
      "favSide": "home",
@@ -3333,8 +3332,8 @@
    "markets": {
     "h2h": {
      "outcome": "Flamengo",
-     "bestOdds": 1.69,
-     "otherOdds": 4.9,
+     "bestOdds": 1.65,
+     "otherOdds": 5.2,
      "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
@@ -3425,8 +3424,8 @@
    "markets": {
     "h2h": {
      "outcome": "Como",
-     "bestOdds": 2.0,
-     "otherOdds": 4.0,
+     "bestOdds": 1.97,
+     "otherOdds": 4.17,
      "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
@@ -3550,7 +3549,7 @@
     "h2h": {
      "outcome": "Miami Heat",
      "bestOdds": 1.95,
-     "otherOdds": 1.97,
+     "otherOdds": 2.01,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -5251,7 +5250,7 @@
    "markets": {
     "h2h": {
      "outcome": "Espanyol",
-     "bestOdds": 2.1,
+     "bestOdds": 2.06,
      "otherOdds": 4.4,
      "bookCount": "9",
      "favSide": "home",
@@ -5315,7 +5314,7 @@
      "outcome": "Braga",
      "bestOdds": 1.48,
      "otherOdds": 7.0,
-     "bookCount": "7",
+     "bookCount": "9",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -6388,7 +6387,7 @@
    "markets": {
     "h2h": {
      "outcome": "Arsenal",
-     "bestOdds": 1.87,
+     "bestOdds": 1.88,
      "otherOdds": 4.5,
      "bookCount": "10",
      "favSide": "away",
