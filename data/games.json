@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T19:22:00.147591+00:00",
+ "generatedAt": "2026-11-29T19:52:22.708925+00:00",
  "games": [
   {
    "id": "ncaaf:401858314",
@@ -2327,33 +2327,6 @@
    "drawPossible": true
   },
   {
-   "id": "esports:135039",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Sokerorg vs Drama Esports",
-   "home": "Drama Esports",
-   "away": "Sokerorg",
-   "startsAt": "2026-11-29T12:15:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Sokerorg",
-     "bestOdds": 1.003,
-     "otherOdds": 12.0,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    0,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "laliga:401882787",
    "sport": "laliga",
    "league": "La Liga",
@@ -3006,22 +2979,48 @@
    "homeId": "85",
    "awayId": "102",
    "startsAt": "2026-11-29T17:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/esp.1",
    "_eid": "401882795",
    "_cid": "401882795",
    "markets": {
     "h2h": {
-     "outcome": "Villarreal",
-     "bestOdds": 1.17,
-     "otherOdds": 151.0,
-     "bookCount": "5",
-     "favSide": "away",
-     "source": "oddsapi"
+     "outcome": "Celta Vigo",
+     "bestOdds": 2.5,
+     "otherOdds": 2.85,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882795/villarreal-celta-vigo",
    "drawPossible": true
+  },
+  {
+   "id": "esports:132996",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Bojong vs Prestige",
+   "home": "Prestige",
+   "away": "Bojong",
+   "startsAt": "2026-11-29T18:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Prestige",
+     "bestOdds": 1.001,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
   },
   {
    "id": "ncaab:401911189",
@@ -3043,11 +3042,11 @@
    "_cid": "401911189",
    "markets": {
     "h2h": {
-     "outcome": "Memphis Tigers",
-     "bestOdds": 1.25,
-     "otherOdds": 6.4,
+     "outcome": "Dayton Flyers",
+     "bestOdds": 1.57,
+     "otherOdds": 3.6,
      "bookCount": "7",
-     "favSide": "away",
+     "favSide": "home",
      "source": "oddsapi"
     }
    },
@@ -3075,8 +3074,8 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bengals",
-     "bestOdds": 1.12,
-     "otherOdds": 9.0,
+     "bestOdds": 1.11,
+     "otherOdds": 8.5,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -3105,11 +3104,11 @@
    "_cid": "401873088",
    "markets": {
     "h2h": {
-     "outcome": "New York Giants",
-     "bestOdds": 1.49,
-     "otherOdds": 4.9,
+     "outcome": "Indianapolis Colts",
+     "bestOdds": 1.95,
+     "otherOdds": 2.45,
      "bookCount": "8",
-     "favSide": "away",
+     "favSide": "home",
      "source": "oddsapi"
     }
    },
@@ -3137,9 +3136,9 @@
    "markets": {
     "h2h": {
      "outcome": "New York Jets",
-     "bestOdds": 1.29,
-     "otherOdds": 10.0,
-     "bookCount": "7",
+     "bestOdds": 1.04,
+     "otherOdds": 18.0,
+     "bookCount": "6",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -3168,8 +3167,8 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Vikings",
-     "bestOdds": 1.17,
-     "otherOdds": 9.0,
+     "bestOdds": 1.5,
+     "otherOdds": 5.0,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -3199,9 +3198,9 @@
    "markets": {
     "h2h": {
      "outcome": "Jacksonville Jaguars",
-     "bestOdds": 1.02,
-     "otherOdds": 36.0,
-     "bookCount": "5",
+     "bestOdds": 1.01,
+     "otherOdds": 15.0,
+     "bookCount": "1",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3230,8 +3229,8 @@
    "markets": {
     "h2h": {
      "outcome": "Baltimore Ravens",
-     "bestOdds": 1.83,
-     "otherOdds": 2.6,
+     "bestOdds": 1.5,
+     "otherOdds": 4.25,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -3254,21 +3253,20 @@
    "homeId": "3699",
    "awayId": "12216",
    "startsAt": "2026-11-29T18:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/por.1",
    "_eid": "401885390",
    "_cid": "401885390",
    "markets": {
     "h2h": {
      "outcome": "Gil Vicente",
-     "bestOdds": 1.31,
-     "otherOdds": 16.0,
-     "bookCount": "5",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.769,
+     "otherOdds": 4.4,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885390/estoril-gil-vicente",
    "drawPossible": true
   },
   {
@@ -3292,8 +3290,8 @@
    "markets": {
     "h2h": {
      "outcome": "Borussia Dortmund",
-     "bestOdds": 1.56,
-     "otherOdds": 7.0,
+     "bestOdds": 1.5,
+     "otherOdds": 10.0,
      "bookCount": "6",
      "favSide": "home",
      "source": "oddsapi"
@@ -3322,11 +3320,11 @@
    "_cid": "401892823",
    "markets": {
     "h2h": {
-     "outcome": "Minnesota Wild",
-     "bestOdds": 1.85,
-     "otherOdds": 3.04,
-     "bookCount": "10",
-     "favSide": "away",
+     "outcome": "Chicago Blackhawks",
+     "bestOdds": 1.87,
+     "otherOdds": 1.98,
+     "bookCount": "7",
+     "favSide": "home",
      "source": "oddsapi"
     }
    },
@@ -3355,8 +3353,8 @@
     "h2h": {
      "outcome": "Flamengo",
      "bestOdds": 1.95,
-     "otherOdds": 4.3,
-     "bookCount": "5",
+     "otherOdds": 5.25,
+     "bookCount": "6",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -3385,8 +3383,8 @@
    "markets": {
     "h2h": {
      "outcome": "Santos",
-     "bestOdds": 2.25,
-     "otherOdds": 3.6,
+     "bestOdds": 2.5,
+     "otherOdds": 4.0,
      "bookCount": "6",
      "favSide": "away",
      "source": "oddsapi"
@@ -3416,8 +3414,8 @@
    "markets": {
     "h2h": {
      "outcome": "FC Twente",
-     "bestOdds": 2.1,
-     "otherOdds": 3.4,
+     "bestOdds": 1.909,
+     "otherOdds": 8.5,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -3439,21 +3437,21 @@
    "homeId": "2572",
    "awayId": "111",
    "startsAt": "2026-11-29T19:45Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/ita.1",
    "_eid": "401874994",
    "_cid": "401874994",
    "markets": {
     "h2h": {
      "outcome": "Como",
-     "bestOdds": 1.98,
-     "otherOdds": 4.46,
-     "bookCount": "11",
+     "bestOdds": 1.95,
+     "otherOdds": 15.0,
+     "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401874994/juventus-como",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -3470,21 +3468,21 @@
    "homeId": "167",
    "awayId": "174",
    "startsAt": "2026-11-29T19:45Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/fra.1",
    "_eid": "401876389",
    "_cid": "401876389",
    "markets": {
     "h2h": {
      "outcome": "Lyon",
-     "bestOdds": 2.32,
-     "otherOdds": 3.2,
-     "bookCount": "10",
+     "bestOdds": 2.36,
+     "otherOdds": 3.18,
+     "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401876389/as-monaco-lyon",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -3509,7 +3507,7 @@
     "h2h": {
      "outcome": "Real Sociedad",
      "bestOdds": 2.15,
-     "otherOdds": 3.43,
+     "otherOdds": 3.45,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -3571,7 +3569,7 @@
     "h2h": {
      "outcome": "Cleveland Cavaliers",
      "bestOdds": 1.95,
-     "otherOdds": 2.0,
+     "otherOdds": 1.99,
      "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
@@ -3601,8 +3599,8 @@
    "markets": {
     "h2h": {
      "outcome": "FC Porto",
-     "bestOdds": 1.909,
-     "otherOdds": 4.1,
+     "bestOdds": 1.952,
+     "otherOdds": 4.2,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3631,7 +3629,7 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Lakers",
-     "bestOdds": 1.54,
+     "bestOdds": 1.53,
      "otherOdds": 2.71,
      "bookCount": "12",
      "favSide": "away",
@@ -3662,8 +3660,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Antonio Spurs",
-     "bestOdds": 1.57,
-     "otherOdds": 2.6,
+     "bestOdds": 1.61,
+     "otherOdds": 2.5,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -3694,7 +3692,7 @@
     "h2h": {
      "outcome": "Houston Cougars",
      "bestOdds": 1.01,
-     "otherOdds": 81.0,
+     "otherOdds": 91.0,
      "bookCount": "2",
      "favSide": "home",
      "source": "oddsapi"
@@ -3909,7 +3907,7 @@
     "h2h": {
      "outcome": "Phoenix Suns",
      "bestOdds": 1.56,
-     "otherOdds": 2.66,
+     "otherOdds": 2.6,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -4001,7 +3999,7 @@
     "h2h": {
      "outcome": "Detroit Pistons",
      "bestOdds": 1.56,
-     "otherOdds": 2.66,
+     "otherOdds": 2.65,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -4093,7 +4091,7 @@
    "markets": {
     "h2h": {
      "outcome": "Portland Trail Blazers",
-     "bestOdds": 1.24,
+     "bestOdds": 1.23,
      "otherOdds": 4.5,
      "bookCount": "12",
      "favSide": "home",
@@ -4247,8 +4245,8 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Timberwolves",
-     "bestOdds": 1.28,
-     "otherOdds": 4.05,
+     "bestOdds": 1.27,
+     "otherOdds": 4.2,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -4278,8 +4276,8 @@
    "markets": {
     "h2h": {
      "outcome": "Cruz Azul",
-     "bestOdds": 1.74,
-     "otherOdds": 4.5,
+     "bestOdds": 1.77,
+     "otherOdds": 4.45,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -4969,7 +4967,7 @@
      "outcome": "Ottawa Senators",
      "bestOdds": 1.78,
      "otherOdds": 2.19,
-     "bookCount": "9",
+     "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -5083,8 +5081,8 @@
    "markets": {
     "h2h": {
      "outcome": "Espanyol",
-     "bestOdds": 2.02,
-     "otherOdds": 4.5,
+     "bestOdds": 2.0,
+     "otherOdds": 4.55,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -5253,7 +5251,7 @@
      "outcome": "Carolina Hurricanes",
      "bestOdds": 1.49,
      "otherOdds": 2.87,
-     "bookCount": "9",
+     "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -5284,7 +5282,7 @@
      "outcome": "Pittsburgh Penguins",
      "bestOdds": 1.92,
      "otherOdds": 2.01,
-     "bookCount": "9",
+     "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -5359,7 +5357,7 @@
      "outcome": "Toronto Maple Leafs",
      "bestOdds": 1.78,
      "otherOdds": 2.25,
-     "bookCount": "9",
+     "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -5389,8 +5387,8 @@
     "h2h": {
      "outcome": "Winnipeg Jets",
      "bestOdds": 1.36,
-     "otherOdds": 3.4,
-     "bookCount": "5",
+     "otherOdds": 3.5,
+     "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -5495,8 +5493,8 @@
     "h2h": {
      "outcome": "Utah Mammoth",
      "bestOdds": 1.93,
-     "otherOdds": 1.98,
-     "bookCount": "8",
+     "otherOdds": 2.0,
+     "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6324,7 +6322,7 @@
     "h2h": {
      "outcome": "Chelsea",
      "bestOdds": 1.63,
-     "otherOdds": 5.15,
+     "otherOdds": 5.25,
      "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
@@ -6695,7 +6693,16 @@
    "_path": "soccer/bra.1",
    "_eid": "401841341",
    "_cid": "401841341",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Flamengo",
+     "bestOdds": 1.07,
+     "otherOdds": 23.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401841341/chapecoense-flamengo",
    "drawPossible": true
   },
@@ -6805,7 +6812,16 @@
    "_path": "soccer/bra.1",
    "_eid": "401841346",
    "_cid": "401841346",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Santos",
+     "bestOdds": 2.0,
+     "otherOdds": 3.5,
+     "bookCount": "2",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401841346/botafogo-santos",
    "drawPossible": true
   },
@@ -7989,7 +8005,7 @@
    "markets": {
     "h2h": {
      "outcome": "SC Freiburg",
-     "bestOdds": 2.02,
+     "bestOdds": 1.95,
      "otherOdds": 3.55,
      "bookCount": "6",
      "favSide": "home",
@@ -8349,8 +8365,8 @@
    "markets": {
     "h2h": {
      "outcome": "NEC Nijmegen",
-     "bestOdds": 2.45,
-     "otherOdds": 2.75,
+     "bestOdds": 2.35,
+     "otherOdds": 2.9,
      "bookCount": "4",
      "favSide": "away",
      "source": "oddsapi"
@@ -8412,7 +8428,7 @@
     "h2h": {
      "outcome": "PSV Eindhoven",
      "bestOdds": 2.23,
-     "otherOdds": 3.05,
+     "otherOdds": 3.0,
      "bookCount": "5",
      "favSide": "away",
      "source": "oddsapi"
@@ -8473,7 +8489,7 @@
    "markets": {
     "h2h": {
      "outcome": "AS Monaco",
-     "bestOdds": 1.32,
+     "bestOdds": 1.33,
      "otherOdds": 9.0,
      "bookCount": "6",
      "favSide": "home",
@@ -8799,7 +8815,7 @@
     "h2h": {
      "outcome": "Erzurum BB",
      "bestOdds": 2.55,
-     "otherOdds": 3.05,
+     "otherOdds": 3.1,
      "bookCount": "3",
      "favSide": "home",
      "source": "oddsapi"
@@ -9269,7 +9285,7 @@
     "h2h": {
      "outcome": "Trabzonspor",
      "bestOdds": 1.38,
-     "otherOdds": 6.1,
+     "otherOdds": 6.0,
      "bookCount": "1",
      "favSide": "home",
      "source": "oddsapi"
@@ -9465,10 +9481,11 @@
    "markets": {
     "h2h": {
      "outcome": "AC Milan",
-     "bestOdds": 1.211,
-     "otherOdds": 10.5,
-     "bookCount": "1",
-     "favSide": "home"
+     "bestOdds": 1.24,
+     "otherOdds": 12.0,
+     "bookCount": "7",
+     "favSide": "home",
+     "source": "oddsapi"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401874995/parma-ac-milan",
@@ -9495,10 +9512,11 @@
    "markets": {
     "h2h": {
      "outcome": "Marseille",
-     "bestOdds": 1.909,
-     "otherOdds": 3.55,
-     "bookCount": "1",
-     "favSide": "home"
+     "bestOdds": 1.95,
+     "otherOdds": 3.65,
+     "bookCount": "6",
+     "favSide": "home",
+     "source": "oddsapi"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401876383/nice-marseille",
@@ -9629,7 +9647,7 @@
    "markets": {
     "h2h": {
      "outcome": "Fiorentina",
-     "bestOdds": 1.588,
+     "bestOdds": 1.606,
      "otherOdds": 4.7,
      "bookCount": "1",
      "favSide": "home"
