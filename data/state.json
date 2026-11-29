@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T17:20:12.360626+00:00",
+ "generatedAt": "2026-11-29T17:50:39.885624+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -923,17 +923,6 @@
    ]
   },
   {
-   "gameId": "esports:134422",
-   "match": "Astralis vs Fut CS2",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "superlig:401888367",
    "match": "Kocaelispor @ \u00c7orum FK",
    "league": "Turkish Super Lig",
@@ -1130,6 +1119,17 @@
    ]
   },
   {
+   "gameId": "esports:135044",
+   "match": "Honved vs Azuolas",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:132995",
    "match": "Bojong vs Havu",
    "league": "Esports",
@@ -1143,20 +1143,20 @@
    "gameId": "eredivisie:401875532",
    "match": "AZ Alkmaar @ PEC Zwolle",
    "league": "Dutch Eredivisie",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.51 \u2192 5.25 (-71%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "superlig:401888238",
    "match": "Erzurum BB @ Fenerbahce",
    "league": "Turkish Super Lig",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1174,10 +1174,10 @@
    "gameId": "epl:401878753",
    "match": "Manchester City @ Arsenal",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 2.05 \u2192 3.50 (-41%) \u2014 money moving the other way"
+    "Steam: favourite shortened 2.05 \u2192 1.57 (+31%) \u2014 market confirming"
    ]
   },
   {
@@ -1188,7 +1188,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.83 \u2192 1.02 (+79%) \u2014 market confirming"
+    "Steam: favourite shortened 1.83 \u2192 1.01 (+81%) \u2014 market confirming"
    ]
   },
   {
@@ -1198,7 +1198,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.25 \u2192 1.01 (+24%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "laliga:401882795",
+   "match": "Villarreal @ Celta Vigo",
+   "league": "La Liga",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 2.63 \u2192 1.80 (+46%) \u2014 market confirming"
    ]
   },
   {
@@ -1249,16 +1260,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ligapt:401885390",
-   "match": "Estoril @ Gil Vicente",
-   "league": "Portugal Primeira Liga",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 1.69 \u2192 1.91 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1672,16 +1673,6 @@
    "gameId": "bundesliga:401884710",
    "match": "VfB Stuttgart @ SV Elversberg",
    "league": "Bundesliga",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "laliga:401882782",
-   "match": "Valencia @ Getafe",
-   "league": "La Liga",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
