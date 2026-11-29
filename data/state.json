@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T07:12:15.957048+00:00",
+ "generatedAt": "2026-11-29T07:42:41.521176+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -954,7 +954,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -978,6 +978,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "superlig:401888367",
+   "match": "Kocaelispor @ \u00c7orum FK",
+   "league": "Turkish Super Lig",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.91 \u2192 2.10 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1282,6 +1292,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "mls:401933719",
+   "match": "Philadelphia Union @ New England Revolution",
+   "league": "MLS",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
    ]
   },
   {
