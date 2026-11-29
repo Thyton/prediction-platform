@@ -1,6 +1,29 @@
 {
- "generatedAt": "2026-11-29T22:54:59.116639+00:00",
+ "generatedAt": "2026-11-29T23:25:18.016860+00:00",
  "picks": [
+  {
+   "gameId": "nhl:401892824",
+   "match": "Vancouver Canucks @ Boston Bruins",
+   "league": "NHL",
+   "sport": "nhl",
+   "side": "home",
+   "price": 1.56,
+   "modelProb": 0.7117,
+   "marketProb": 0.6616,
+   "edgePct": 0.0565,
+   "tier": "HIGH",
+   "bookCount": 7,
+   "startsAt": "2026-11-29T22:00Z",
+   "edgeKind": "market",
+   "why": "Boston Bruins rated 71% to win; across 27 tracked games per side; with 7 books quoting; a slim but real gap to the market price.",
+   "home": "Boston Bruins",
+   "away": "Vancouver Canucks",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+   "homeAbbr": "BOS",
+   "awayAbbr": "VAN",
+   "espnUrl": null
+  },
   {
    "gameId": "wta:186872",
    "match": "Oceane Dodin vs Alice Tubello",
@@ -1298,7 +1321,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.95 \u2192 1.77 (+10%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1319,7 +1342,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.54 \u2192 1.05 (+47%) \u2014 market confirming"
+    "Steam: favourite shortened 1.54 \u2192 1.24 (+24%) \u2014 market confirming"
    ]
   },
   {
@@ -1329,19 +1352,29 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.56 \u2192 1.29 (+21%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "nfl:401873093",
    "match": "New England Patriots @ Los Angeles Chargers",
    "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.60 \u2192 1.04 (+54%) \u2014 market confirming"
+    "Steam: favourite shortened 1.59 \u2192 1.01 (+57%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "nfl:401873092",
+   "match": "Washington Commanders @ Arizona Cardinals",
+   "league": "NFL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.33 \u2192 1.50 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1352,18 +1385,18 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.87 \u2192 1.08 (+73%) \u2014 market confirming"
+    "Steam: favourite shortened 1.87 \u2192 1.05 (+78%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "brasileirao:401841334",
    "match": "Gr\u00eamio @ Corinthians",
    "league": "Brazil Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.65 \u2192 1.01 (+63%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1387,25 +1420,64 @@
    ]
   },
   {
+   "gameId": "nba:401910053",
+   "match": "Phoenix Suns @ Utah Jazz",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.54 \u2192 1.91 (-19%) \u2014 money moving the other way"
+   ]
+  },
+  {
    "gameId": "nhl:401892824",
    "match": "Vancouver Canucks @ Boston Bruins",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.35 \u2192 1.06 (+27%) \u2014 market confirming"
+    "Drift against the favourite: 1.35 \u2192 1.56 (-14%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "brasileirao:401841328",
    "match": "Vasco da Gama @ Atl\u00e9tico-MG",
    "league": "Brazil Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 2.60 \u2192 2.35 (+11%) \u2014 market confirming"
+    "Drift against the favourite: 2.60 \u2192 2.95 (-12%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "nba:401910055",
+   "match": "Orlando Magic @ Detroit Pistons",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.56 \u2192 2.32 (-33%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "nba:401910056",
+   "match": "Atlanta Hawks @ New York Knicks",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.48 \u2192 1.93 (-23%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "nba:401910057",
+   "match": "Denver Nuggets @ Toronto Raptors",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.62 \u2192 2.25 (-28%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1539,7 +1611,6 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Steam: favourite shortened 2.40 \u2192 2.10 (+14%) \u2014 market confirming"
    ]
   },
@@ -1550,7 +1621,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.15 \u2192 1.95 (+10%) \u2014 market confirming"
+    "Steam: favourite shortened 2.15 \u2192 1.80 (+19%) \u2014 market confirming"
    ]
   },
   {
