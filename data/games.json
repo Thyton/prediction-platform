@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T13:16:58.040882+00:00",
+ "generatedAt": "2026-11-29T13:47:23.677589+00:00",
  "games": [
   {
    "id": "ncaaf:401858314",
@@ -2162,51 +2162,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:134417",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Flyquest vs The Mongolz",
-   "home": "The Mongolz",
-   "away": "Flyquest",
-   "startsAt": "2026-11-29T07:10:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "s",
-   "boType": 1,
-   "mapScore": [
-    1,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:134418",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Liquid vs Natus Vincere",
-   "home": "Natus Vincere",
-   "away": "Liquid",
-   "startsAt": "2026-11-29T07:15:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Natus Vincere",
-     "bestOdds": 1.001,
-     "otherOdds": 12.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "s",
-   "boType": 1,
-   "mapScore": [
-    1,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:134420",
    "sport": "esports",
    "league": "Esports",
@@ -2261,42 +2216,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:134863",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Mixlvlt vs Maybe Ukr",
-   "home": "Maybe Ukr",
-   "away": "Mixlvlt",
-   "startsAt": "2026-11-29T09:00:00.000+00:00",
-   "state": "defwin",
-   "markets": {},
-   "tier": "c",
-   "boType": 1,
-   "mapScore": [
-    1,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:134892",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Fire Flux vs Prodigies",
-   "home": "Prodigies",
-   "away": "Fire Flux",
-   "startsAt": "2026-11-29T09:00:00.000+00:00",
-   "state": "defwin",
-   "markets": {},
-   "tier": "c",
-   "boType": 1,
-   "mapScore": [
-    0,
-    1
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:135034",
    "sport": "esports",
    "league": "Esports",
@@ -2311,6 +2230,33 @@
    "mapScore": [
     2,
     1
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:134421",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Parivision vs Imperial",
+   "home": "Imperial",
+   "away": "Parivision",
+   "startsAt": "2026-11-29T10:05:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Parivision",
+     "bestOdds": 1.08,
+     "otherOdds": 6.3,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "s",
+   "boType": 3,
+   "mapScore": [
+    1,
+    2
    ],
    "drawPossible": false
   },
@@ -2392,15 +2338,59 @@
    "markets": {
     "h2h": {
      "outcome": "FC Utrecht",
-     "bestOdds": 1.1,
-     "otherOdds": 351.0,
-     "bookCount": "5",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 2.35,
+     "otherOdds": 2.75,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875538/fc-utrecht-ado-den-haag",
    "drawPossible": true
+  },
+  {
+   "id": "esports:134864",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Ryvex vs Glitch",
+   "home": "Glitch",
+   "away": "Ryvex",
+   "startsAt": "2026-11-29T11:30:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Glitch",
+     "bestOdds": 1.001,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:134893",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Fortress vs Esport Academy Copenhagen",
+   "home": "Esport Academy Copenhagen",
+   "away": "Fortress",
+   "startsAt": "2026-11-29T11:30:00.000+00:00",
+   "state": "finished",
+   "markets": {},
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
   },
   {
    "id": "seriea:401875031",
@@ -2416,21 +2406,20 @@
    "homeId": "118",
    "awayId": "109",
    "startsAt": "2026-11-29T11:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/ita.1",
    "_eid": "401875031",
    "_cid": "401875031",
    "markets": {
     "h2h": {
-     "outcome": "Udinese",
-     "bestOdds": 1.18,
-     "otherOdds": 51.0,
-     "bookCount": "6",
-     "favSide": "home",
-     "source": "oddsapi"
+     "outcome": "Fiorentina",
+     "bestOdds": 2.05,
+     "otherOdds": 3.45,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875031/fiorentina-udinese",
    "drawPossible": true
   },
   {
@@ -2454,8 +2443,8 @@
    "markets": {
     "h2h": {
      "outcome": "Liverpool",
-     "bestOdds": 2.15,
-     "otherOdds": 6.5,
+     "bestOdds": 8.0,
+     "otherOdds": 13.0,
      "bookCount": "7",
      "favSide": "away",
      "source": "oddsapi"
@@ -2463,6 +2452,33 @@
    },
    "espnUrl": null,
    "drawPossible": true
+  },
+  {
+   "id": "esports:135039",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Sokerorg vs Drama Esports",
+   "home": "Drama Esports",
+   "away": "Sokerorg",
+   "startsAt": "2026-11-29T12:15:00.000+00:00",
+   "state": "current",
+   "markets": {
+    "h2h": {
+     "outcome": "Sokerorg",
+     "bestOdds": 1.003,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
+   ],
+   "drawPossible": false
   },
   {
    "id": "laliga:401882787",
@@ -2485,8 +2501,8 @@
    "markets": {
     "h2h": {
      "outcome": "Valencia",
-     "bestOdds": 2.15,
-     "otherOdds": 4.0,
+     "bestOdds": 2.45,
+     "otherOdds": 4.2,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -2516,8 +2532,8 @@
     "h2h": {
      "outcome": "Istanbul Basaksehir",
      "bestOdds": 1.312,
-     "otherOdds": 8.5,
-     "bookCount": "1",
+     "otherOdds": 61.0,
+     "bookCount": "2",
      "favSide": "away"
     }
    },
@@ -2538,7 +2554,7 @@
    "homeId": "142",
    "awayId": "139",
    "startsAt": "2026-11-29T13:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/ned.1",
    "_eid": "401875535",
    "_cid": "401875535",
@@ -2551,7 +2567,7 @@
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875535/ajax-amsterdam-feyenoord-rotterdam",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -2568,21 +2584,21 @@
    "homeId": "143",
    "awayId": "146",
    "startsAt": "2026-11-29T13:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/ned.1",
    "_eid": "401875534",
    "_cid": "401875534",
    "markets": {
     "h2h": {
      "outcome": "Heerenveen",
-     "bestOdds": 1.91,
-     "otherOdds": 3.82,
-     "bookCount": "9",
+     "bestOdds": 1.94,
+     "otherOdds": 4.0,
+     "bookCount": "5",
      "favSide": "away",
      "source": "oddsapi"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875534/heerenveen-fortuna-sittard",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -2607,7 +2623,7 @@
     "h2h": {
      "outcome": "Napoli",
      "bestOdds": 1.74,
-     "otherOdds": 4.8,
+     "otherOdds": 4.7,
      "bookCount": "11",
      "favSide": "away",
      "source": "oddsapi"
@@ -2637,8 +2653,8 @@
    "markets": {
     "h2h": {
      "outcome": "Marseille",
-     "bestOdds": 1.909,
-     "otherOdds": 3.95,
+     "bestOdds": 1.833,
+     "otherOdds": 4.2,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2667,8 +2683,8 @@
    "markets": {
     "h2h": {
      "outcome": "Brighton & Hove Albion",
-     "bestOdds": 1.606,
-     "otherOdds": 5.0,
+     "bestOdds": 1.588,
+     "otherOdds": 5.25,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2697,8 +2713,8 @@
    "markets": {
     "h2h": {
      "outcome": "Crystal Palace",
-     "bestOdds": 1.95,
-     "otherOdds": 4.0,
+     "bestOdds": 1.97,
+     "otherOdds": 4.1,
      "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
@@ -2759,8 +2775,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tottenham Hotspur",
-     "bestOdds": 2.0,
-     "otherOdds": 4.2,
+     "bestOdds": 2.03,
+     "otherOdds": 4.1,
      "bookCount": "11",
      "favSide": "away",
      "source": "oddsapi"
@@ -2789,11 +2805,11 @@
    "_cid": "401884724",
    "markets": {
     "h2h": {
-     "outcome": "SC Freiburg",
-     "bestOdds": 2.62,
-     "otherOdds": 2.65,
+     "outcome": "RB Leipzig",
+     "bestOdds": 2.61,
+     "otherOdds": 2.7,
      "bookCount": "10",
-     "favSide": "home",
+     "favSide": "away",
      "source": "oddsapi"
     }
    },
@@ -3090,7 +3106,7 @@
    "markets": {
     "h2h": {
      "outcome": "Memphis Tigers",
-     "bestOdds": 1.36,
+     "bestOdds": 1.37,
      "otherOdds": 3.45,
      "bookCount": "10",
      "favSide": "away",
@@ -3121,8 +3137,8 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bengals",
-     "bestOdds": 1.19,
-     "otherOdds": 5.4,
+     "bestOdds": 1.2,
+     "otherOdds": 5.41,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -3246,7 +3262,7 @@
     "h2h": {
      "outcome": "Jacksonville Jaguars",
      "bestOdds": 1.11,
-     "otherOdds": 8.0,
+     "otherOdds": 8.53,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -3276,8 +3292,8 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Texans",
-     "bestOdds": 1.34,
-     "otherOdds": 3.53,
+     "bestOdds": 1.35,
+     "otherOdds": 3.52,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -3370,7 +3386,7 @@
     "h2h": {
      "outcome": "Minnesota Wild",
      "bestOdds": 1.42,
-     "otherOdds": 3.15,
+     "otherOdds": 3.16,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -3401,7 +3417,7 @@
     "h2h": {
      "outcome": "Flamengo",
      "bestOdds": 1.69,
-     "otherOdds": 5.0,
+     "otherOdds": 5.1,
      "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
@@ -3617,7 +3633,7 @@
     "h2h": {
      "outcome": "Miami Heat",
      "bestOdds": 1.93,
-     "otherOdds": 2.08,
+     "otherOdds": 2.01,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -3677,8 +3693,8 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Lakers",
-     "bestOdds": 1.58,
-     "otherOdds": 2.63,
+     "bestOdds": 1.55,
+     "otherOdds": 2.7,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -3740,7 +3756,7 @@
     "h2h": {
      "outcome": "Houston Cougars",
      "bestOdds": 1.0,
-     "otherOdds": 91.0,
+     "otherOdds": 101.0,
      "bookCount": "1",
      "favSide": "home",
      "source": "oddsapi"
@@ -3770,7 +3786,7 @@
    "markets": {
     "h2h": {
      "outcome": "New England Patriots",
-     "bestOdds": 1.59,
+     "bestOdds": 1.57,
      "otherOdds": 2.61,
      "bookCount": "12",
      "favSide": "away",
@@ -3833,7 +3849,7 @@
     "h2h": {
      "outcome": "Seattle Seahawks",
      "bestOdds": 1.87,
-     "otherOdds": 2.07,
+     "otherOdds": 2.06,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -4047,7 +4063,7 @@
     "h2h": {
      "outcome": "Detroit Pistons",
      "bestOdds": 1.54,
-     "otherOdds": 2.68,
+     "otherOdds": 2.7,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -4078,7 +4094,7 @@
     "h2h": {
      "outcome": "New York Knicks",
      "bestOdds": 1.5,
-     "otherOdds": 3.0,
+     "otherOdds": 2.94,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -4293,7 +4309,7 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Timberwolves",
-     "bestOdds": 1.31,
+     "bestOdds": 1.3,
      "otherOdds": 3.95,
      "bookCount": "12",
      "favSide": "away",
@@ -4325,7 +4341,7 @@
     "h2h": {
      "outcome": "Cruz Azul",
      "bestOdds": 1.74,
-     "otherOdds": 4.5,
+     "otherOdds": 4.45,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -7955,7 +7971,7 @@
     "h2h": {
      "outcome": "SC Freiburg",
      "bestOdds": 2.14,
-     "otherOdds": 3.3,
+     "otherOdds": 3.15,
      "bookCount": "6",
      "favSide": "home",
      "source": "oddsapi"
