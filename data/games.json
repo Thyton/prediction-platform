@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T13:06:49.387544+00:00",
+ "generatedAt": "2026-11-30T13:37:22.018691+00:00",
  "games": [
   {
    "id": "ncaab:401911189",
@@ -846,33 +846,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:134868",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Young Tigeres vs Kamui",
-   "home": "Kamui",
-   "away": "Young Tigeres",
-   "startsAt": "2026-11-30T09:20:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Young Tigeres",
-     "bestOdds": 1.001,
-     "otherOdds": 12.0,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    0,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:134591",
    "sport": "esports",
    "league": "Esports",
@@ -896,6 +869,24 @@
    "mapScore": [
     1,
     0
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:134888",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Natus Vincere Junior vs Bad Beavers",
+   "home": "Bad Beavers",
+   "away": "Natus Vincere Junior",
+   "startsAt": "2026-11-30T11:40:00.000+00:00",
+   "state": "finished",
+   "markets": {},
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
    ],
    "drawPossible": false
   },
@@ -930,8 +921,8 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-11-30T13:30Z",
-   "state": "pre",
+   "startsAt": "2026-11-30T13:15Z",
+   "state": "in",
    "_path": "tennis/wta",
    "_eid": "186853",
    "_cid": "186853",
@@ -1215,7 +1206,7 @@
    "markets": {
     "h2h": {
      "outcome": "Ottawa Senators",
-     "bestOdds": 1.78,
+     "bestOdds": 1.74,
      "otherOdds": 2.22,
      "bookCount": "12",
      "favSide": "away",
@@ -1375,7 +1366,7 @@
    "markets": {
     "h2h": {
      "outcome": "AC Milan",
-     "bestOdds": 1.85,
+     "bestOdds": 1.83,
      "otherOdds": 4.7,
      "bookCount": "11",
      "favSide": "away",
@@ -1437,8 +1428,8 @@
    "markets": {
     "h2h": {
      "outcome": "Benfica",
-     "bestOdds": 1.17,
-     "otherOdds": 19.0,
+     "bestOdds": 1.18,
+     "otherOdds": 14.0,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -1496,16 +1487,7 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401920687",
    "_cid": "401920687",
-   "markets": {
-    "h2h": {
-     "outcome": "UConn Huskies",
-     "bestOdds": 1.01,
-     "otherOdds": 34.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "oddsapi"
-    }
-   },
+   "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920687/rider-uconn",
    "drawPossible": false
   },
@@ -1530,8 +1512,8 @@
    "markets": {
     "h2h": {
      "outcome": "Charlotte Hornets",
-     "bestOdds": 1.71,
-     "otherOdds": 2.32,
+     "bestOdds": 1.67,
+     "otherOdds": 2.4,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1561,8 +1543,8 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Pistons",
-     "bestOdds": 1.72,
-     "otherOdds": 2.25,
+     "bestOdds": 1.83,
+     "otherOdds": 2.15,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1592,7 +1574,7 @@
    "markets": {
     "h2h": {
      "outcome": "Carolina Hurricanes",
-     "bestOdds": 1.51,
+     "bestOdds": 1.5,
      "otherOdds": 2.81,
      "bookCount": "12",
      "favSide": "away",
@@ -1624,7 +1606,7 @@
     "h2h": {
      "outcome": "Pittsburgh Penguins",
      "bestOdds": 1.89,
-     "otherOdds": 2.03,
+     "otherOdds": 2.02,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1717,7 +1699,7 @@
     "h2h": {
      "outcome": "Toronto Maple Leafs",
      "bestOdds": 1.76,
-     "otherOdds": 2.23,
+     "otherOdds": 2.2,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1747,7 +1729,7 @@
    "markets": {
     "h2h": {
      "outcome": "Winnipeg Jets",
-     "bestOdds": 1.39,
+     "bestOdds": 1.38,
      "otherOdds": 3.5,
      "bookCount": "12",
      "favSide": "home",
@@ -1779,7 +1761,7 @@
     "h2h": {
      "outcome": "Boston Celtics",
      "bestOdds": 1.72,
-     "otherOdds": 2.3,
+     "otherOdds": 2.35,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -3847,7 +3829,7 @@
    "markets": {
     "h2h": {
      "outcome": "Philadelphia Union",
-     "bestOdds": 2.36,
+     "bestOdds": 2.38,
      "otherOdds": 2.95,
      "bookCount": "11",
      "favSide": "away",
@@ -3938,8 +3920,8 @@
    "markets": {
     "h2h": {
      "outcome": "Cruzeiro",
-     "bestOdds": 2.48,
-     "otherOdds": 2.77,
+     "bestOdds": 2.55,
+     "otherOdds": 2.65,
      "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
@@ -4031,8 +4013,8 @@
    "markets": {
     "h2h": {
      "outcome": "Palmeiras",
-     "bestOdds": 2.25,
-     "otherOdds": 3.1,
+     "bestOdds": 2.4,
+     "otherOdds": 2.95,
      "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
@@ -4785,7 +4767,7 @@
    "markets": {
     "h2h": {
      "outcome": "Bayern Munich",
-     "bestOdds": 1.167,
+     "bestOdds": 1.174,
      "otherOdds": 9.5,
      "bookCount": "1",
      "favSide": "home"
@@ -6241,9 +6223,9 @@
    "markets": {
     "h2h": {
      "outcome": "Erzurum BB",
-     "bestOdds": 2.56,
+     "bestOdds": 2.63,
      "otherOdds": 3.1,
-     "bookCount": "5",
+     "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6272,9 +6254,9 @@
    "markets": {
     "h2h": {
      "outcome": "Heerenveen",
-     "bestOdds": 1.61,
+     "bestOdds": 1.62,
      "otherOdds": 5.1,
-     "bookCount": "6",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6722,9 +6704,9 @@
    "markets": {
     "h2h": {
      "outcome": "ADO Den Haag",
-     "bestOdds": 2.39,
+     "bestOdds": 2.41,
      "otherOdds": 2.9,
-     "bookCount": "5",
+     "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
     }
