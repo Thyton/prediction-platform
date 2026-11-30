@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T16:40:18.879400+00:00",
+ "generatedAt": "2026-11-30T17:10:48.766428+00:00",
  "picks": [
   {
    "gameId": "wta:186872",
@@ -368,13 +368,23 @@
    ]
   },
   {
+   "gameId": "esports:135052",
+   "match": "Honved vs Donstu Esports",
+   "league": "Esports",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "superlig:401888239",
    "match": "Trabzonspor @ Goztepe",
    "league": "Turkish Super Lig",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 2.00 \u2192 2.60 (-23%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.00 \u2192 2.50 (-20%) \u2014 money moving the other way"
    ]
   },
   {
@@ -391,11 +401,10 @@
    "gameId": "superlig:401888237",
    "match": "Galatasaray @ Besiktas",
    "league": "Turkish Super Lig",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.05 \u2192 2.30 (-11%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -439,6 +448,16 @@
    ]
   },
   {
+   "gameId": "nhl:401892834",
+   "match": "Vancouver Canucks @ Washington Capitals",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "epl:401879219",
    "match": "Sunderland @ Liverpool",
    "league": "EPL",
@@ -466,7 +485,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 2.15 \u2192 2.38 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.16 \u2192 2.36 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -516,7 +535,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 2.25 \u2192 2.50 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.25 \u2192 2.47 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -526,7 +545,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 2.10 \u2192 1.83 (+15%) \u2014 market confirming"
    ]
   },
   {
@@ -649,16 +669,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401879210",
-   "match": "Coventry City @ Manchester United",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Steam: favourite shortened 1.61 \u2192 1.49 (+8%) \u2014 market confirming"
    ]
   },
   {
