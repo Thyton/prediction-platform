@@ -68,7 +68,8 @@ function PickCard({ p, trackable, following, isNew, run }) {
         <div className="pick-choice">
           {pickedLogo && <img src={pickedLogo} alt="" />}
           <span>Pick: {picked}</span>
-          {trackable && <FollowButton gameId={p.gameId} following={following} />}
+          {/* signed out, the tap goes through signup and back with the pick tracked */}
+          {!graded && <FollowButton gameId={p.gameId} following={trackable && following} />}
           <ShareButton
             small
             path={`/p/${encodeURIComponent(p.gameId)}`}
@@ -190,6 +191,11 @@ export default async function Home() {
               ? <>Last pick graded <b>{sinceLast}m ago</b> · <Link href="/record">see it</Link></>
               : <>{picks.length} open picks right now · <Link href="/record">the full record</Link></>}
         </p>
+        {!user && picks.length > 0 && (
+          <p className="pulse-line">
+            New here? <Link href="/start">Track your first pick in a minute →</Link>
+          </p>
+        )}
         <Waitlist />
       </section>
 

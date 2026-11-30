@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getLive, getLedger, fmtTime, SPORT_LABEL } from "../../../lib/data";
+import { currentUser } from "../../../lib/session";
+import { isFollowing } from "../../../lib/userstats";
+import FollowButton from "../../follow-button";
 
 // A single pick, public — the landing page for a shared link. It has to stand
 // alone for a stranger: what was picked, at what price, when it locked, and
@@ -36,6 +39,10 @@ export default async function PickPage({ params }) {
   const picked = p.side === "home" ? p.home : p.away;
   const logo = p.side === "home" ? p.homeLogo : p.awayLogo;
   const graded = ["correct", "wrong", "push"].includes(p.result);
+  // trackable while the pick is open and the game hasn't started
+  const trackable = hit.open && !graded && new Date(p.startsAt).getTime() > Date.now();
+  const user = await currentUser();
+  const following = isFollowing(user, p.gameId);
 
   return (
     <section style={{ maxWidth: 640, margin: "0 auto" }}>
@@ -53,6 +60,7 @@ export default async function PickPage({ params }) {
           <div className="pick-choice" style={{ marginTop: 0 }}>
             {logo && <img src={logo} alt="" />}
             <span>Pick: {picked}</span>
+            {(trackable || following) && <FollowButton gameId={p.gameId} following={following} />}
           </div>
           {p.why && <div className="why">{p.why}</div>}
           <div className="pick-meta">
@@ -82,6 +90,12 @@ export default async function PickPage({ params }) {
         <Link href="/record">See the whole record →</Link>
       </p>
 
+      {following && (
+        <p className="ok" style={{ marginTop: 14 }}>
+          Tracking — it grades itself after the final and lands in <Link href="/dashboard">your record</Link>.
+        </p>
+      )}
+
       <p className="muted-note" style={{ marginTop: 18 }}>
         Tracking a pick puts it in your own record — your wins, your units, your
         strike rate, counted honestly against the same grades. It takes a free
@@ -89,7 +103,7 @@ export default async function PickPage({ params }) {
       </p>
 
       <p style={{ marginTop: 18, display: "flex", gap: 9, flexWrap: "wrap" }}>
-        <Link className="btn" href="/login?up=1">Track picks like this →</Link>
+        {!user && <Link className="btn" href="/start">Track picks like this →</Link>}
         {p.sport && <Link className="btn btn-ghost" href={`/sport/${p.sport}`}>More {(SPORT_LABEL[p.sport] || p.sport)} →</Link>}
       </p>
     </section>

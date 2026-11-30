@@ -318,3 +318,25 @@ footer { margin-top: 70px; padding: 26px 0 44px; border-top: 1px solid var(--lin
 .runflag.cold { color: #2a1010; background: var(--bad); }
 
 .follow-team.on { border-color: var(--accent); color: var(--accent); }
+
+/* onboarding (/start) */
+.start { max-width: 720px; margin: 0 auto; padding: 40px 0 10px; min-width: 0; }
+.start-steps { margin: 14px 0 6px; padding-left: 20px; color: var(--muted); font-size: 14.5px; line-height: 1.6; }
+.start-steps b { color: var(--ink); }
+.start-picks { display: grid; gap: 10px; margin-top: 18px; min-width: 0; }
+.start-pick { min-width: 0; }
+.start-pick .pick-main { min-width: 0; }
+.start-rank { font-weight: 800; color: var(--accent); margin-right: 6px; }
+.start-match { margin-top: 6px; font-weight: 650; overflow-wrap: anywhere; }
+.start-match a { color: var(--ink); text-decoration: none; }
+.start-match em { color: var(--dim); font-style: normal; font-weight: 400; }
+@media (max-width: 720px) {
+  .start { padding-top: 24px; }
+  .start-pick .pick-choice { flex-wrap: wrap; }
+}
+
+/* tables on phones: long tennis names (four-word surnames) must wrap inside
+   the cell instead of pushing the page sideways */
+@media (max-width: 720px) {
+  td { overflow-wrap: anywhere; word-break: break-word; }
+}

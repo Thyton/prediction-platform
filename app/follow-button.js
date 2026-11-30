@@ -2,7 +2,10 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 
-export default function FollowButton({ gameId, following, stake }) {
+// "+ Track" works signed in or out. Signed out, the tap carries the pick into
+// signup and back: /login?up=1&track=<id>&next=<pick page>, and the login page
+// tracks it the moment the account exists.
+export default function FollowButton({ gameId, following, stake, next }) {
   const [on, setOn] = useState(Boolean(following));
   const [busy, setBusy] = useState(false);
   const router = useRouter();
@@ -15,14 +18,15 @@ export default function FollowButton({ gameId, following, stake }) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ gameId, stake }),
-    });
+    }).catch(() => null);
     setBusy(false);
-    if (r.ok) {
+    if (r && r.ok) {
       const d = await r.json();
       setOn(d.following);
       router.refresh();
-    } else if (r.status === 401) {
-      router.push("/login");
+    } else if (r && r.status === 401) {
+      const back = next || `/p/${encodeURIComponent(gameId)}`;
+      router.push(`/login?up=1&track=${encodeURIComponent(gameId)}&next=${encodeURIComponent(back)}`);
     }
   }
 
@@ -33,7 +37,7 @@ export default function FollowButton({ gameId, following, stake }) {
       disabled={busy}
       title={on ? "Stop tracking this pick" : "Track this pick in your record"}
     >
-      {on ? "✓ Tracking" : "+ Track"}
+      {busy ? "…" : on ? "✓ Tracking" : "+ Track"}
     </button>
   );
 }

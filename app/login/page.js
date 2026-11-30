@@ -1,6 +1,7 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import { safeNext } from "../../lib/labels";
 
 export default function Login() {
   const [mode, setMode] = useState("in"); // in | up | forgot
@@ -9,7 +10,17 @@ export default function Login() {
   const [err, setErr] = useState("");
   const [note, setNote] = useState("");
   const [busy, setBusy] = useState(false);
+  const [carry, setCarry] = useState({ next: "", track: "" });
   const router = useRouter();
+
+  // ?up=1 opens on "create account"; ?track=<pick>&next=<path> carries a
+  // signed-out "+ Track" tap through signup and back to the same pick.
+  // Read from window, not useSearchParams, so the page stays static.
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    if (q.get("up") === "1") setMode("up");
+    setCarry({ next: safeNext(q.get("next")), track: (q.get("track") || "").slice(0, 80) });
+  }, []);
 
   function go(next) {
     setMode(next);
@@ -48,7 +59,16 @@ export default function Login() {
       if (d.code === "exists") setNote("Sign in instead, or reset the password.");
       return;
     }
-    router.push("/dashboard");
+    if (carry.track) {
+      // set, never toggle: an existing member who already tracks it stays tracked
+      await fetch("/api/follow", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ gameId: carry.track, on: true }),
+      }).catch(() => null);
+    }
+    router.push(carry.next || (carry.track ? `/p/${encodeURIComponent(carry.track)}` : "/dashboard"));
+    router.refresh();
   }
 
   const title = mode === "up" ? "Create your account" : mode === "forgot" ? "Reset password" : "Sign in";
@@ -58,7 +78,11 @@ export default function Login() {
       <p className="eyebrow">MEMBERS</p>
       <h1 style={{ fontSize: "2rem" }}>{title}</h1>
       <p className="lede">
-        {mode === "up"
+        {carry.track && mode !== "forgot"
+          ? mode === "up"
+            ? "One step: create a free account and that pick is tracked in your record straight away."
+            : "Sign in and that pick is tracked in your record straight away."
+          : mode === "up"
           ? "Picks are free during beta. Sign in to track them and keep your own record."
           : mode === "forgot"
             ? "Enter your address and we'll send a reset link."
