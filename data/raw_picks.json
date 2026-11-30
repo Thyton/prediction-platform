@@ -1,29 +1,6 @@
 {
- "generatedAt": "2026-11-30T00:26:13.629137+00:00",
+ "generatedAt": "2026-11-30T00:56:38.056802+00:00",
  "picks": [
-  {
-   "gameId": "nba:401910058",
-   "match": "New Orleans Pelicans @ Portland Trail Blazers",
-   "league": "NBA",
-   "sport": "nba",
-   "side": "home",
-   "price": 1.5,
-   "modelProb": 0.7038,
-   "marketProb": 0.6552,
-   "edgePct": 0.0551,
-   "tier": "HIGH",
-   "bookCount": 8,
-   "startsAt": "2026-11-29T23:00Z",
-   "edgeKind": "market",
-   "why": "Portland Trail Blazers rated 70% to win; across 20 tracked games per side; with 8 books quoting; a slim but real gap to the market price.",
-   "home": "Portland Trail Blazers",
-   "away": "New Orleans Pelicans",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-   "homeAbbr": "POR",
-   "awayAbbr": "NO",
-   "espnUrl": null
-  },
   {
    "gameId": "wta:186872",
    "match": "Oceane Dodin vs Alice Tubello",
@@ -293,17 +270,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.87 \u2192 1.48 (+26%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nba:401910053",
    "match": "Phoenix Suns @ Utah Jazz",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.56 \u2192 1.90 (-18%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -313,7 +290,18 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.35 \u2192 1.50 (-10%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.35 \u2192 1.71 (-21%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "nba:401910055",
+   "match": "Orlando Magic @ Detroit Pistons",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 1.59 \u2192 1.43 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -323,17 +311,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.49 \u2192 1.36 (+10%) \u2014 market confirming"
-   ]
-  },
-  {
-   "gameId": "nba:401910057",
-   "match": "Denver Nuggets @ Toronto Raptors",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 1.69 \u2192 1.85 (-9%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.50 \u2192 1.01 (+48%) \u2014 market confirming"
    ]
   },
   {
@@ -343,7 +322,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.24 \u2192 1.50 (-17%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.23 \u2192 1.95 (-37%) \u2014 money moving the other way"
    ]
   },
   {
@@ -408,17 +387,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401920687",
-   "match": "Rider Broncs @ UConn Huskies",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "epl:401879219",
    "match": "Sunderland @ Liverpool",
    "league": "EPL",
@@ -437,6 +405,26 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Steam: favourite shortened 2.45 \u2192 2.20 (+11%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "epl:401879217",
+   "match": "Manchester United @ Newcastle United",
+   "league": "EPL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 2.55 \u2192 2.35 (+8%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "mls:401933719",
+   "match": "Philadelphia Union @ New England Revolution",
+   "league": "MLS",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 2.15 \u2192 2.34 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -486,7 +474,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.15 \u2192 1.77 (+22%) \u2014 market confirming"
+    "Steam: favourite shortened 2.15 \u2192 1.91 (+13%) \u2014 market confirming"
    ]
   },
   {

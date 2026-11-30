@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T00:26:13.511224+00:00",
+ "generatedAt": "2026-11-30T00:56:37.939745+00:00",
  "games": [
   {
    "id": "esports:134532",
@@ -598,21 +598,20 @@
    "homeId": "25",
    "awayId": "26",
    "startsAt": "2026-11-29T21:25Z",
-   "state": "in",
+   "state": "post",
    "_path": "football/nfl",
    "_eid": "401873091",
    "_cid": "401873091",
    "markets": {
     "h2h": {
-     "outcome": "San Francisco 49ers",
-     "bestOdds": 1.48,
-     "otherOdds": 10.5,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "outcome": "Seattle Seahawks",
+     "bestOdds": 1.855,
+     "otherOdds": 1.99,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
    "drawPossible": false
   },
   {
@@ -635,12 +634,11 @@
    "_cid": "401910053",
    "markets": {
     "h2h": {
-     "outcome": "Utah Jazz",
-     "bestOdds": 1.9,
-     "otherOdds": 29.0,
-     "bookCount": "4",
-     "favSide": "home",
-     "source": "oddsapi"
+     "outcome": "Phoenix Suns",
+     "bestOdds": 1.524,
+     "otherOdds": 2.6,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910053/suns-jazz",
@@ -660,21 +658,20 @@
    "homeId": "1",
    "awayId": "22",
    "startsAt": "2026-11-29T22:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "hockey/nhl",
    "_eid": "401892824",
    "_cid": "401892824",
    "markets": {
     "h2h": {
      "outcome": "Boston Bruins",
-     "bestOdds": 1.5,
-     "otherOdds": 8.5,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.714,
+     "otherOdds": 3.5,
+     "bookCount": "2",
+     "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892824/canucks-bruins",
    "drawPossible": false
   },
   {
@@ -697,11 +694,11 @@
    "_cid": "401910055",
    "markets": {
     "h2h": {
-     "outcome": "Detroit Pistons",
-     "bestOdds": 1.69,
-     "otherOdds": 2.43,
+     "outcome": "Orlando Magic",
+     "bestOdds": 1.43,
+     "otherOdds": 3.4,
      "bookCount": "8",
-     "favSide": "home",
+     "favSide": "away",
      "source": "oddsapi"
     }
    },
@@ -729,9 +726,9 @@
    "markets": {
     "h2h": {
      "outcome": "Atlanta Hawks",
-     "bestOdds": 1.36,
-     "otherOdds": 4.7,
-     "bookCount": "8",
+     "bestOdds": 1.01,
+     "otherOdds": 46.0,
+     "bookCount": "3",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -760,8 +757,8 @@
    "markets": {
     "h2h": {
      "outcome": "Denver Nuggets",
-     "bestOdds": 1.85,
-     "otherOdds": 2.2,
+     "bestOdds": 1.74,
+     "otherOdds": 2.75,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -790,11 +787,11 @@
    "_cid": "401910058",
    "markets": {
     "h2h": {
-     "outcome": "Portland Trail Blazers",
-     "bestOdds": 1.5,
-     "otherOdds": 2.85,
+     "outcome": "New Orleans Pelicans",
+     "bestOdds": 1.95,
+     "otherOdds": 2.0,
      "bookCount": "8",
-     "favSide": "home",
+     "favSide": "away",
      "source": "oddsapi"
     }
    },
@@ -823,7 +820,7 @@
     "h2h": {
      "outcome": "Cleveland Browns",
      "bestOdds": 1.4,
-     "otherOdds": 3.38,
+     "otherOdds": 3.5,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -883,8 +880,8 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Timberwolves",
-     "bestOdds": 1.27,
-     "otherOdds": 4.1,
+     "bestOdds": 1.26,
+     "otherOdds": 4.38,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -1176,7 +1173,7 @@
     "h2h": {
      "outcome": "Trabzonspor",
      "bestOdds": 2.07,
-     "otherOdds": 3.4,
+     "otherOdds": 3.5,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -1586,16 +1583,7 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401920687",
    "_cid": "401920687",
-   "markets": {
-    "h2h": {
-     "outcome": "UConn Huskies",
-     "bestOdds": 1.0,
-     "otherOdds": 701.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "oddsapi"
-    }
-   },
+   "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920687/rider-uconn",
    "drawPossible": false
   },
@@ -1772,7 +1760,7 @@
      "outcome": "Toronto Maple Leafs",
      "bestOdds": 1.76,
      "otherOdds": 2.22,
-     "bookCount": "11",
+     "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -1803,7 +1791,7 @@
      "outcome": "Winnipeg Jets",
      "bestOdds": 1.39,
      "otherOdds": 3.4,
-     "bookCount": "11",
+     "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -1877,7 +1865,7 @@
     "h2h": {
      "outcome": "Tampa Bay Buccaneers",
      "bestOdds": 1.62,
-     "otherOdds": 2.5,
+     "otherOdds": 2.55,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -3813,7 +3801,7 @@
     "h2h": {
      "outcome": "Newcastle United",
      "bestOdds": 2.35,
-     "otherOdds": 2.9,
+     "otherOdds": 2.85,
      "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
@@ -3874,7 +3862,7 @@
    "markets": {
     "h2h": {
      "outcome": "Philadelphia Union",
-     "bestOdds": 2.19,
+     "bestOdds": 2.34,
      "otherOdds": 3.1,
      "bookCount": "8",
      "favSide": "away",
@@ -3950,7 +3938,7 @@
     "h2h": {
      "outcome": "Cruzeiro",
      "bestOdds": 2.42,
-     "otherOdds": 2.85,
+     "otherOdds": 2.75,
      "bookCount": "4",
      "favSide": "home",
      "source": "oddsapi"
@@ -4095,7 +4083,7 @@
    "markets": {
     "h2h": {
      "outcome": "Corinthians",
-     "bestOdds": 1.77,
+     "bestOdds": 1.91,
      "otherOdds": 5.2,
      "bookCount": "4",
      "favSide": "away",
@@ -4321,7 +4309,7 @@
     "h2h": {
      "outcome": "San Jose Earthquakes",
      "bestOdds": 2.18,
-     "otherOdds": 3.3,
+     "otherOdds": 3.35,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -5191,8 +5179,8 @@
     "h2h": {
      "outcome": "Como",
      "bestOdds": 1.45,
-     "otherOdds": 7.0,
-     "bookCount": "7",
+     "otherOdds": 8.0,
+     "bookCount": "9",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -5840,8 +5828,8 @@
     "h2h": {
      "outcome": "Napoli",
      "bestOdds": 1.36,
-     "otherOdds": 8.5,
-     "bookCount": "7",
+     "otherOdds": 8.85,
+     "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
     }
