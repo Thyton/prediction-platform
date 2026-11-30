@@ -57,6 +57,16 @@ jobs:
           if [ "$FULL" = "1" ]; then echo "live=" >> "$GITHUB_OUTPUT"
           else echo "live=--live" >> "$GITHUB_OUTPUT"; fi
 
+      - name: Digest auth check (sends nothing)
+        # Proves the runner's ALERT_SECRET matches the site's before any real
+        # send: 200 + {"ok":true,...} is good, 401 means the secrets differ.
+        env:
+          ALERT_SECRET: ${{ secrets.ALERT_SECRET }}
+        run: |
+          CODE=$(curl -s -o /tmp/dc.json -w "%{http_code}" -X POST -H "Authorization: Bearer $ALERT_SECRET" "https://tiplab.io/api/digest?check=1" || echo 000)
+          echo "digest check: $CODE $(head -c 200 /tmp/dc.json 2>/dev/null)"
+          echo "digest check: $CODE" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Run engine
         working-directory: engine
         env:
@@ -64,6 +74,11 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           # notify_alerts() posts to /api/alerts, which rejects a call without this
           ALERT_SECRET: ${{ secrets.ALERT_SECRET }}
+          # The ONE daily digest trigger (the laptop TipLabCycle task stays off).
+          # send_digest() posts here on the first full pass at/after 07:00 UTC;
+          # the endpoint itself sends at most once per member per UTC day and
+          # only to members with a recorded opt-in.
+          DIGEST_URL: https://tiplab.io/api/digest
           EMAIL_FROM: TipLab <updates@tiplab.io>
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

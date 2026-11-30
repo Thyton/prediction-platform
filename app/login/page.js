@@ -7,6 +7,7 @@ export default function Login() {
   const [mode, setMode] = useState("in"); // in | up | forgot
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [digest, setDigest] = useState(false); // unticked: opt-in only
   const [err, setErr] = useState("");
   const [note, setNote] = useState("");
   const [busy, setBusy] = useState(false);
@@ -38,7 +39,7 @@ export default function Login() {
     const r = await fetch(url, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(mode === "forgot" ? { email } : { email, password }),
+      body: JSON.stringify(mode === "forgot" ? { email } : mode === "up" ? { email, password, digest } : { email, password }),
     });
     const d = await r.json().catch(() => ({}));
     setBusy(false);
@@ -108,6 +109,12 @@ export default function Login() {
             placeholder={mode === "up" ? "Password (8+ chars)" : "Password"}
             value={password} onChange={(e) => setPassword(e.target.value)}
           />
+        )}
+        {mode === "up" && (
+          <label className="muted-note optin">
+            <input type="checkbox" checked={digest} onChange={(e) => setDigest(e.target.checked)} />
+            Email me the daily top 3
+          </label>
         )}
         {err && <p className="err">{err}</p>}
         {note && <p className="muted-note">{note}</p>}

@@ -345,3 +345,7 @@ footer { margin-top: 70px; padding: 26px 0 44px; border-top: 1px solid var(--lin
 .deskbar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 6px 0 14px; font-size: 13px; color: var(--muted); min-width: 0; }
 .deskbar span { min-width: 0; }
 .copydesk { white-space: normal; text-align: left; }
+
+/* signup opt-in */
+.optin { display: flex; gap: 8px; align-items: center; margin: 0; cursor: pointer; grid-column: 1 / -1; }
+.optin input { width: auto; margin: 0; }

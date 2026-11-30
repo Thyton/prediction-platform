@@ -1,8 +1,9 @@
-import { read } from "../../../lib/store";
-import { send, digestEmail, followedToday } from "../../../lib/email";
+import { read, write } from "../../../lib/store";
+import { send, digestEmail, followedToday, digestAudience } from "../../../lib/email";
+import { unsubUrl } from "../../../lib/unsub";
 import { getLive, getRecord, topPicks } from "../../../lib/data";
 
-// Morning digest to members who haven't opted out. Called by the runner with
+// Morning digest to members who explicitly opted in. Called by the runner with
 // the shared secret, so it can't be triggered by the public.
 // Mass send is OFF unless DIGEST_LIVE=1 is set on the project (Marco's call):
 // until then this answers with a dry run — who would get it and what it says.
@@ -13,13 +14,24 @@ export async function POST(req) {
   if (secret && req.headers.get("authorization") !== `Bearer ${secret}`) {
     return Response.json({ error: "unauthorised" }, { status: 401 });
   }
+  // without the secret the unsubscribe links can't be signed — never mail then
+  if (!secret) return Response.json({ sent: 0, reason: "no-secret" }, { status: 500 });
+  const check = new URL(req.url).searchParams.get("check") === "1";
   const picks = getLive().picks || [];
-  if (!picks.length) return Response.json({ sent: 0, reason: "empty-board" });
+  if (!check && !picks.length) return Response.json({ sent: 0, reason: "empty-board" });
 
   const record = getRecord().forward;
   const top = topPicks(3);
   const db = await read();
-  const to = db.users.filter((u) => u.verified && u.digest !== false).slice(0, 500);
+  // one per member per UTC day, whatever calls this and however often: the
+  // runner's own date stamp does not survive between CI runs
+  const today = new Date().toISOString().slice(0, 10);
+  const audience = digestAudience(db.users);
+  const to = audience.filter((u) => u.digestSentOn !== today).slice(0, 500);
+  if (check) {
+    // auth + audience check for the runner's log; sends nothing
+    return Response.json({ ok: true, live: process.env.DIGEST_LIVE === "1", optedIn: audience.length, dueToday: to.length });
+  }
   if (process.env.DIGEST_LIVE !== "1") {
     const m = digestEmail(top, record);
     return Response.json({ sent: 0, dryRun: true, wouldSend: to.length, subject: m.subject, text: m.text });
@@ -27,7 +39,9 @@ export async function POST(req) {
 
   let sent = 0;
   for (const u of to) {
-    const mail = digestEmail(top, record);
+    const link = unsubUrl(u.id);
+    const mail = digestEmail(top, record, link);
+    mail.headers = { "List-Unsubscribe": `<${link}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" };
     const mine = followedToday(picks, u.teams);
     if (mine.length) {
       // a member's own teams come first — this is the bookmark loop paying off
@@ -38,7 +52,12 @@ export async function POST(req) {
 ` + mail.text;
       mail.html = `<p style="font-family:system-ui,Arial,sans-serif;font-size:14px">You follow ${line.replace(/[&<>"]/g, "")}.</p>` + mail.html;
     }
-    if ((await send({ to: u.email, ...mail })).sent) sent++;
+    if ((await send({ to: u.email, ...mail })).sent) {
+      sent++;
+      u.digestSentOn = today;
+      if (sent % 10 === 0) await write(db);
+    }
   }
+  if (sent) await write(db);
   return Response.json({ sent, of: to.length });
 }

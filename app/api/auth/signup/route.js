@@ -11,7 +11,9 @@ function startSession(user) {
 }
 
 export async function POST(req) {
-  const { email, password } = await req.json().catch(() => ({}));
+  const { email, password, digest } = await req.json().catch(() => ({}));
+  // the unticked "Email me the daily top 3" box: only an explicit true opts in
+  const optIn = digest === true;
   if (!email || !password) {
     return NextResponse.json({ error: "Email and password required." }, { status: 400 });
   }
@@ -43,6 +45,7 @@ export async function POST(req) {
     user = {
       id: crypto.randomUUID(), email: clean, pw: `${salt}:${scryptHash(password, salt)}`, pro: false,
       created: new Date().toISOString(), verified: false, verifyToken: raw,
+      digestOptIn: optIn, ...(optIn ? { digestOptInAt: new Date().toISOString() } : {}),
     };
     db.users.push(user);
     const link = `${new URL(req.url).origin}/api/auth/verify?t=${raw}`;
@@ -53,6 +56,11 @@ export async function POST(req) {
     }
   }
 
+  if (existing && optIn && existing.digestOptIn !== true) {
+    existing.digestOptIn = true;
+    existing.digest = true;
+    existing.digestOptInAt = new Date().toISOString();
+  }
   const token = startSession(user);
   await write(db);
   const jar = await cookies();
