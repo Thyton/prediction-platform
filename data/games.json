@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T19:12:16.352504+00:00",
+ "generatedAt": "2026-11-30T19:42:38.585135+00:00",
  "games": [
   {
    "id": "ncaab:401911189",
@@ -810,24 +810,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:134592",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Betclic Apogee Esports vs Brute",
-   "home": "Brute",
-   "away": "Betclic Apogee Esports",
-   "startsAt": "2026-11-30T14:30:00.000+00:00",
-   "state": "defwin",
-   "markets": {},
-   "tier": "b",
-   "boType": 1,
-   "mapScore": [
-    0,
-    1
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:134593",
    "sport": "esports",
    "league": "Esports",
@@ -931,6 +913,24 @@
    "drawPossible": true
   },
   {
+   "id": "esports:135177",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Hermine Esports Club vs B8 Academy",
+   "home": "B8 Academy",
+   "away": "Hermine Esports Club",
+   "startsAt": "2026-11-30T17:10:00.000+00:00",
+   "state": "current",
+   "markets": {},
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    2,
+    1
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:135271",
    "sport": "esports",
    "league": "Esports",
@@ -962,7 +962,7 @@
    "homeId": "113",
    "awayId": "105",
    "startsAt": "2026-11-30T17:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/ita.1",
    "_eid": "401875095",
    "_cid": "401875095",
@@ -970,12 +970,12 @@
     "h2h": {
      "outcome": "Atalanta",
      "bestOdds": 1.714,
-     "otherOdds": 31.0,
-     "bookCount": "2",
+     "otherOdds": 4.2,
+     "bookCount": "1",
      "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875095/atalanta-lecce",
    "drawPossible": true
   },
   {
@@ -998,11 +998,11 @@
    "_cid": "401892825",
    "markets": {
     "h2h": {
-     "outcome": "Nashville Predators",
-     "bestOdds": 1.6,
-     "otherOdds": 2.9,
-     "bookCount": "7",
-     "favSide": "home",
+     "outcome": "Ottawa Senators",
+     "bestOdds": 1.7,
+     "otherOdds": 2.45,
+     "bookCount": "6",
+     "favSide": "away",
      "source": "oddsapi"
     }
    },
@@ -1030,8 +1030,8 @@
    "markets": {
     "h2h": {
      "outcome": "Besiktas",
-     "bestOdds": 2.65,
-     "otherOdds": 3.45,
+     "bestOdds": 4.4,
+     "otherOdds": 6.5,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -1079,8 +1079,8 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-11-30T19:20Z",
-   "state": "pre",
+   "startsAt": "2026-11-30T19:25Z",
+   "state": "in",
    "_path": "tennis/wta",
    "_eid": "186860",
    "_cid": "186860",
@@ -1088,54 +1088,6 @@
    "espnUrl": null,
    "drawPossible": false,
    "tournament": "Open Angers Loire Trélazé",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:186899",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Laura Pigossi vs Valentina Vargas",
-   "home": "Valentina Vargas",
-   "away": "Laura Pigossi",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-11-30T19:40Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "186899",
-   "_cid": "186899",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:186900",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Carolina Alves vs Aran Teixido Garcia",
-   "home": "Aran Teixido Garcia",
-   "away": "Carolina Alves",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-11-30T19:40Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "186900",
-   "_cid": "186900",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
    "noMarketOk": true
   },
   {
@@ -1160,7 +1112,7 @@
     "h2h": {
      "outcome": "AC Milan",
      "bestOdds": 1.76,
-     "otherOdds": 5.2,
+     "otherOdds": 5.6,
      "bookCount": "11",
      "favSide": "away",
      "source": "oddsapi"
@@ -1168,6 +1120,54 @@
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875019/ac-milan-cagliari",
    "drawPossible": true
+  },
+  {
+   "id": "wta:186899",
+   "sport": "wta",
+   "league": "Quito Open",
+   "match": "Laura Pigossi vs Valentina Vargas",
+   "home": "Valentina Vargas",
+   "away": "Laura Pigossi",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-11-30T19:50Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "186899",
+   "_cid": "186899",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Quito Open",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:186900",
+   "sport": "wta",
+   "league": "Quito Open",
+   "match": "Carolina Alves vs Aran Teixido Garcia",
+   "home": "Aran Teixido Garcia",
+   "away": "Carolina Alves",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-11-30T19:50Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "186900",
+   "_cid": "186900",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Quito Open",
+   "noMarketOk": true
   },
   {
    "id": "laliga:401882792",
@@ -1190,8 +1190,8 @@
    "markets": {
     "h2h": {
      "outcome": "Espanyol",
-     "bestOdds": 2.18,
-     "otherOdds": 4.25,
+     "bestOdds": 2.15,
+     "otherOdds": 4.23,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -1337,7 +1337,7 @@
     "h2h": {
      "outcome": "Detroit Pistons",
      "bestOdds": 1.75,
-     "otherOdds": 2.22,
+     "otherOdds": 2.2,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1369,7 +1369,7 @@
      "outcome": "Carolina Hurricanes",
      "bestOdds": 1.52,
      "otherOdds": 2.75,
-     "bookCount": "12",
+     "bookCount": "11",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -1400,7 +1400,7 @@
      "outcome": "Pittsburgh Penguins",
      "bestOdds": 1.89,
      "otherOdds": 2.05,
-     "bookCount": "12",
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -1460,7 +1460,7 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Rockets",
-     "bestOdds": 1.48,
+     "bestOdds": 1.5,
      "otherOdds": 2.95,
      "bookCount": "12",
      "favSide": "home",
@@ -1493,7 +1493,7 @@
      "outcome": "Toronto Maple Leafs",
      "bestOdds": 1.77,
      "otherOdds": 2.21,
-     "bookCount": "12",
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -1524,7 +1524,7 @@
      "outcome": "Winnipeg Jets",
      "bestOdds": 1.37,
      "otherOdds": 3.4,
-     "bookCount": "12",
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -1553,8 +1553,8 @@
    "markets": {
     "h2h": {
      "outcome": "Boston Celtics",
-     "bestOdds": 1.77,
-     "otherOdds": 2.23,
+     "bestOdds": 1.85,
+     "otherOdds": 2.12,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -1584,8 +1584,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Antonio Spurs",
-     "bestOdds": 1.15,
-     "otherOdds": 6.3,
+     "bestOdds": 1.29,
+     "otherOdds": 4.21,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -1648,7 +1648,7 @@
      "outcome": "Montreal Canadiens",
      "bestOdds": 1.88,
      "otherOdds": 2.02,
-     "bookCount": "12",
+     "bookCount": "11",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2283,8 +2283,8 @@
    "markets": {
     "h2h": {
      "outcome": "Missouri Tigers",
-     "bestOdds": 1.49,
-     "otherOdds": 2.8,
+     "bestOdds": 1.42,
+     "otherOdds": 2.95,
      "bookCount": "2",
      "favSide": "home",
      "source": "oddsapi"
@@ -2316,7 +2316,7 @@
      "outcome": "Detroit Red Wings",
      "bestOdds": 1.68,
      "otherOdds": 2.36,
-     "bookCount": "9",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2345,9 +2345,9 @@
    "markets": {
     "h2h": {
      "outcome": "Florida Panthers",
-     "bestOdds": 1.81,
+     "bestOdds": 1.8,
      "otherOdds": 2.14,
-     "bookCount": "9",
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2378,7 +2378,7 @@
      "outcome": "Washington Capitals",
      "bestOdds": 1.34,
      "otherOdds": 3.7,
-     "bookCount": "9",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2431,7 +2431,7 @@
      "outcome": "New Jersey Devils",
      "bestOdds": 1.39,
      "otherOdds": 3.25,
-     "bookCount": "9",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2501,7 +2501,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401921873",
    "_cid": "401921873",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Indiana Hoosiers",
+     "bestOdds": 1.15,
+     "otherOdds": 5.9,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921873/rutgers-indiana",
    "drawPossible": false
   },
@@ -2528,7 +2537,7 @@
      "outcome": "Colorado Avalanche",
      "bestOdds": 1.85,
      "otherOdds": 2.1,
-     "bookCount": "9",
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2559,7 +2568,7 @@
      "outcome": "Edmonton Oilers",
      "bestOdds": 1.7,
      "otherOdds": 2.28,
-     "bookCount": "9",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2632,9 +2641,9 @@
    "markets": {
     "h2h": {
      "outcome": "Louisville Cardinals",
-     "bestOdds": 1.52,
-     "otherOdds": 2.6,
-     "bookCount": "3",
+     "bestOdds": 1.53,
+     "otherOdds": 2.58,
+     "bookCount": "2",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2707,9 +2716,9 @@
    "markets": {
     "h2h": {
      "outcome": "Ole Miss Rebels",
-     "bestOdds": 1.89,
-     "otherOdds": 1.95,
-     "bookCount": "2",
+     "bestOdds": 1.91,
+     "otherOdds": 1.93,
+     "bookCount": "3",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2740,7 +2749,7 @@
      "outcome": "Florida Gators",
      "bestOdds": 1.57,
      "otherOdds": 2.63,
-     "bookCount": "4",
+     "bookCount": "3",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2769,9 +2778,9 @@
    "markets": {
     "h2h": {
      "outcome": "Dallas Stars",
-     "bestOdds": 1.67,
-     "otherOdds": 2.42,
-     "bookCount": "9",
+     "bestOdds": 1.61,
+     "otherOdds": 2.47,
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2819,7 +2828,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401921875",
    "_cid": "401921875",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "UCLA Bruins",
+     "bestOdds": 1.11,
+     "otherOdds": 7.1,
+     "bookCount": "2",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921875/oregon-ucla",
    "drawPossible": false
   },
@@ -2846,7 +2864,7 @@
      "outcome": "Minnesota Wild",
      "bestOdds": 1.65,
      "otherOdds": 2.4,
-     "bookCount": "9",
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2875,9 +2893,9 @@
    "markets": {
     "h2h": {
      "outcome": "Vegas Golden Knights",
-     "bestOdds": 1.8,
-     "otherOdds": 2.16,
-     "bookCount": "9",
+     "bestOdds": 1.83,
+     "otherOdds": 2.09,
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -3505,7 +3523,7 @@
    "markets": {
     "h2h": {
      "outcome": "Chelsea",
-     "bestOdds": 1.61,
+     "bestOdds": 1.62,
      "otherOdds": 5.25,
      "bookCount": "10",
      "favSide": "home",
@@ -3662,7 +3680,7 @@
      "outcome": "Toluca",
      "bestOdds": 2.04,
      "otherOdds": 3.39,
-     "bookCount": "6",
+     "bookCount": "5",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -4722,7 +4740,7 @@
     "h2h": {
      "outcome": "Galatasaray",
      "bestOdds": 1.31,
-     "otherOdds": 8.0,
+     "otherOdds": 7.5,
      "bookCount": "3",
      "favSide": "home",
      "source": "oddsapi"

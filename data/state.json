@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T19:12:16.494835+00:00",
+ "generatedAt": "2026-11-30T19:42:38.772482+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -405,17 +405,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
-   "gameId": "nhl:401892825",
-   "match": "Ottawa Senators @ Nashville Predators",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Steam: favourite shortened 1.74 \u2192 1.60 (+9%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -426,7 +416,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.20 \u2192 2.65 (-17%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.25 \u2192 4.40 (-49%) \u2014 money moving the other way"
    ]
   },
   {
@@ -463,10 +453,11 @@
    "gameId": "nba:401910066",
    "match": "San Antonio Spurs @ Milwaukee Bucks",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Drift against the favourite: 1.14 \u2192 1.29 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -490,13 +481,35 @@
    ]
   },
   {
-   "gameId": "ncaab:401920383",
-   "match": "Ole Miss Rebels @ Virginia Tech Hokies",
+   "gameId": "ncaab:401921873",
+   "match": "Rutgers Scarlet Knights @ Indiana Hoosiers",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401906870",
+   "match": "Texas Longhorns @ Louisville Cardinals",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 2 books quoting"
+   ]
+  },
+  {
+   "gameId": "ncaab:401921875",
+   "match": "Oregon Ducks @ UCLA Bruins",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
