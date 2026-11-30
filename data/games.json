@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T15:08:48.057185+00:00",
+ "generatedAt": "2026-11-30T15:39:14.087142+00:00",
  "games": [
   {
    "id": "ncaab:401911189",
@@ -738,24 +738,6 @@
    "noMarketOk": true
   },
   {
-   "id": "esports:135050",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Saw Youngsters vs Maybe Ukr",
-   "home": "Maybe Ukr",
-   "away": "Saw Youngsters",
-   "startsAt": "2026-11-30T09:00:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    1
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:134426",
    "sport": "esports",
    "league": "Esports",
@@ -891,6 +873,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:134427",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Natus Vincere vs Nip",
+   "home": "Nip",
+   "away": "Natus Vincere",
+   "startsAt": "2026-11-30T12:35:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Nip",
+     "bestOdds": 1.32,
+     "otherOdds": 3.1,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "s",
+   "boType": 3,
+   "mapScore": [
+    2,
+    1
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "wta:186853",
    "sport": "wta",
    "league": "Open Angers Loire Trélazé",
@@ -946,7 +955,7 @@
    "homeId": null,
    "awayId": null,
    "startsAt": "2026-11-30T15:05Z",
-   "state": "pre",
+   "state": "in",
    "_path": "tennis/wta",
    "_eid": "187620",
    "_cid": "187620",
@@ -970,7 +979,7 @@
    "homeId": null,
    "awayId": null,
    "startsAt": "2026-11-30T15:05Z",
-   "state": "pre",
+   "state": "in",
    "_path": "tennis/wta",
    "_eid": "187619",
    "_cid": "187619",
@@ -994,7 +1003,7 @@
    "homeId": null,
    "awayId": null,
    "startsAt": "2026-11-30T15:10Z",
-   "state": "pre",
+   "state": "in",
    "_path": "tennis/wta",
    "_eid": "187621",
    "_cid": "187621",
@@ -1002,30 +1011,6 @@
    "espnUrl": null,
    "drawPossible": false,
    "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:186862",
-   "sport": "wta",
-   "league": "Open Angers Loire Trélazé",
-   "match": "Jessika Ponchet vs Darya Khamutsianskaya",
-   "home": "Darya Khamutsianskaya",
-   "away": "Jessika Ponchet",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-11-30T15:15Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "186862",
-   "_cid": "186862",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open Angers Loire Trélazé",
    "noMarketOk": true
   },
   {
@@ -1049,8 +1034,8 @@
    "markets": {
     "h2h": {
      "outcome": "Trabzonspor",
-     "bestOdds": 2.05,
-     "otherOdds": 3.42,
+     "bestOdds": 2.1,
+     "otherOdds": 3.4,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -1058,6 +1043,30 @@
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888239/trabzonspor-goztepe",
    "drawPossible": true
+  },
+  {
+   "id": "wta:186862",
+   "sport": "wta",
+   "league": "Open Angers Loire Trélazé",
+   "match": "Jessika Ponchet vs Darya Khamutsianskaya",
+   "home": "Darya Khamutsianskaya",
+   "away": "Jessika Ponchet",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-11-30T16:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "186862",
+   "_cid": "186862",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open Angers Loire Trélazé",
+   "noMarketOk": true
   },
   {
    "id": "wta:187622",
@@ -1366,7 +1375,7 @@
    "markets": {
     "h2h": {
      "outcome": "AC Milan",
-     "bestOdds": 1.83,
+     "bestOdds": 1.8,
      "otherOdds": 4.75,
      "bookCount": "11",
      "favSide": "away",
@@ -1428,7 +1437,7 @@
    "markets": {
     "h2h": {
      "outcome": "Benfica",
-     "bestOdds": 1.19,
+     "bestOdds": 1.18,
      "otherOdds": 14.0,
      "bookCount": "9",
      "favSide": "home",
@@ -1459,7 +1468,7 @@
    "markets": {
     "h2h": {
      "outcome": "Braga",
-     "bestOdds": 1.48,
+     "bestOdds": 1.49,
      "otherOdds": 7.0,
      "bookCount": "9",
      "favSide": "away",
@@ -1605,7 +1614,7 @@
    "markets": {
     "h2h": {
      "outcome": "Pittsburgh Penguins",
-     "bestOdds": 1.93,
+     "bestOdds": 1.91,
      "otherOdds": 2.0,
      "bookCount": "12",
      "favSide": "home",
@@ -1667,8 +1676,8 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Rockets",
-     "bestOdds": 1.43,
-     "otherOdds": 3.15,
+     "bestOdds": 1.42,
+     "otherOdds": 3.25,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -3677,7 +3686,7 @@
      "outcome": "Monterrey",
      "bestOdds": 2.41,
      "otherOdds": 3.06,
-     "bookCount": "4",
+     "bookCount": "5",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -4075,7 +4084,7 @@
    "markets": {
     "h2h": {
      "outcome": "Palmeiras",
-     "bestOdds": 2.47,
+     "bestOdds": 2.5,
      "otherOdds": 2.66,
      "bookCount": "8",
      "favSide": "home",
@@ -4106,8 +4115,8 @@
    "markets": {
     "h2h": {
      "outcome": "Red Bull Bragantino",
-     "bestOdds": 2.1,
-     "otherOdds": 3.25,
+     "bestOdds": 1.952,
+     "otherOdds": 3.6,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -4496,7 +4505,7 @@
    "markets": {
     "h2h": {
      "outcome": "Tottenham Hotspur",
-     "bestOdds": 1.75,
+     "bestOdds": 1.74,
      "otherOdds": 4.8,
      "bookCount": "10",
      "favSide": "home",
@@ -4799,7 +4808,7 @@
     "h2h": {
      "outcome": "FC Groningen",
      "bestOdds": 2.26,
-     "otherOdds": 2.9,
+     "otherOdds": 2.95,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -5882,7 +5891,7 @@
     "h2h": {
      "outcome": "PSV Eindhoven",
      "bestOdds": 2.38,
-     "otherOdds": 2.75,
+     "otherOdds": 2.78,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -6750,7 +6759,7 @@
      "outcome": "Estrela",
      "bestOdds": 2.65,
      "otherOdds": 2.7,
-     "bookCount": "4",
+     "bookCount": "5",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6781,7 +6790,7 @@
      "outcome": "Rio Ave",
      "bestOdds": 2.08,
      "otherOdds": 3.5,
-     "bookCount": "4",
+     "bookCount": "6",
      "favSide": "home",
      "source": "oddsapi"
     }
