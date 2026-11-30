@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T15:39:14.087142+00:00",
+ "generatedAt": "2026-11-30T16:09:46.925740+00:00",
  "games": [
   {
    "id": "ncaab:401911189",
@@ -738,24 +738,6 @@
    "noMarketOk": true
   },
   {
-   "id": "esports:134426",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "The Mongolz vs Astralis",
-   "home": "Astralis",
-   "away": "The Mongolz",
-   "startsAt": "2026-11-30T09:15:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "s",
-   "boType": 3,
-   "mapScore": [
-    2,
-    1
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:134590",
    "sport": "esports",
    "league": "Esports",
@@ -900,6 +882,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135051",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Lunacy Team vs Spirit Academy",
+   "home": "Spirit Academy",
+   "away": "Lunacy Team",
+   "startsAt": "2026-11-30T13:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Lunacy Team",
+     "bestOdds": 1.02,
+     "otherOdds": 10.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    1,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "wta:186853",
    "sport": "wta",
    "league": "Open Angers Loire Trélazé",
@@ -942,78 +951,6 @@
    "drawPossible": false
   },
   {
-   "id": "wta:187620",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Tania Varela vs Marie Vogt",
-   "home": "Marie Vogt",
-   "away": "Tania Varela",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-11-30T15:05Z",
-   "state": "in",
-   "_path": "tennis/wta",
-   "_eid": "187620",
-   "_cid": "187620",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:187619",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Rafaella Bernal vs Fernanda Labrana",
-   "home": "Fernanda Labrana",
-   "away": "Rafaella Bernal",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-11-30T15:05Z",
-   "state": "in",
-   "_path": "tennis/wta",
-   "_eid": "187619",
-   "_cid": "187619",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:187621",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Ana Isabel Martin Morales vs Alexandra Osborne",
-   "home": "Alexandra Osborne",
-   "away": "Ana Isabel Martin Morales",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-11-30T15:10Z",
-   "state": "in",
-   "_path": "tennis/wta",
-   "_eid": "187621",
-   "_cid": "187621",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
    "id": "superlig:401888239",
    "sport": "superlig",
    "league": "Turkish Super Lig",
@@ -1027,22 +964,70 @@
    "homeId": "789",
    "awayId": "997",
    "startsAt": "2026-11-30T16:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/tur.1",
    "_eid": "401888239",
    "_cid": "401888239",
    "markets": {
     "h2h": {
      "outcome": "Trabzonspor",
-     "bestOdds": 2.1,
-     "otherOdds": 3.4,
-     "bookCount": "8",
+     "bestOdds": 2.2,
+     "otherOdds": 3.35,
+     "bookCount": "7",
      "favSide": "away",
      "source": "oddsapi"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888239/trabzonspor-goztepe",
+   "espnUrl": null,
    "drawPossible": true
+  },
+  {
+   "id": "wta:186896",
+   "sport": "wta",
+   "league": "Quito Open",
+   "match": "Polona Hercog vs Lea Ma",
+   "home": "Lea Ma",
+   "away": "Polona Hercog",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-11-30T16:05Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "186896",
+   "_cid": "186896",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Quito Open",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:186904",
+   "sport": "wta",
+   "league": "Quito Open",
+   "match": "Martina Colmegna vs Zhibek Kulambayeva",
+   "home": "Zhibek Kulambayeva",
+   "away": "Martina Colmegna",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-11-30T16:10Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "186904",
+   "_cid": "186904",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Quito Open",
+   "noMarketOk": true
   },
   {
    "id": "wta:186862",
@@ -1057,7 +1042,7 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-11-30T16:00Z",
+   "startsAt": "2026-11-30T16:20Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "186862",
@@ -1086,54 +1071,6 @@
    "_path": "tennis/wta",
    "_eid": "187622",
    "_cid": "187622",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:186896",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Polona Hercog vs Lea Ma",
-   "home": "Lea Ma",
-   "away": "Polona Hercog",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-11-30T16:30Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "186896",
-   "_cid": "186896",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:186904",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Martina Colmegna vs Zhibek Kulambayeva",
-   "home": "Zhibek Kulambayeva",
-   "away": "Martina Colmegna",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-11-30T16:30Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "186904",
-   "_cid": "186904",
    "markets": {},
    "espnUrl": null,
    "drawPossible": false,
@@ -1246,8 +1183,8 @@
    "markets": {
     "h2h": {
      "outcome": "Besiktas",
-     "bestOdds": 2.2,
-     "otherOdds": 3.1,
+     "bestOdds": 2.25,
+     "otherOdds": 3.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1375,7 +1312,7 @@
    "markets": {
     "h2h": {
      "outcome": "AC Milan",
-     "bestOdds": 1.8,
+     "bestOdds": 1.83,
      "otherOdds": 4.75,
      "bookCount": "11",
      "favSide": "away",
@@ -1552,7 +1489,7 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Pistons",
-     "bestOdds": 1.8,
+     "bestOdds": 1.83,
      "otherOdds": 2.1,
      "bookCount": "12",
      "favSide": "home",
@@ -1584,7 +1521,7 @@
     "h2h": {
      "outcome": "Carolina Hurricanes",
      "bestOdds": 1.5,
-     "otherOdds": 2.81,
+     "otherOdds": 2.8,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -1677,7 +1614,7 @@
     "h2h": {
      "outcome": "Houston Rockets",
      "bestOdds": 1.42,
-     "otherOdds": 3.25,
+     "otherOdds": 3.15,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1707,7 +1644,7 @@
    "markets": {
     "h2h": {
      "outcome": "Toronto Maple Leafs",
-     "bestOdds": 1.76,
+     "bestOdds": 1.77,
      "otherOdds": 2.2,
      "bookCount": "12",
      "favSide": "home",
@@ -3717,7 +3654,7 @@
      "outcome": "Toluca",
      "bestOdds": 2.04,
      "otherOdds": 3.39,
-     "bookCount": "4",
+     "bookCount": "5",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3931,7 +3868,7 @@
    "markets": {
     "h2h": {
      "outcome": "Athletico-PR",
-     "bestOdds": 1.541,
+     "bestOdds": 1.526,
      "otherOdds": 5.75,
      "bookCount": "1",
      "favSide": "home"
@@ -4176,7 +4113,7 @@
    "markets": {
     "h2h": {
      "outcome": "Santos",
-     "bestOdds": 1.89,
+     "bestOdds": 1.83,
      "otherOdds": 4.0,
      "bookCount": "8",
      "favSide": "home",
@@ -6370,7 +6307,7 @@
     "h2h": {
      "outcome": "Heerenveen",
      "bestOdds": 1.62,
-     "otherOdds": 5.1,
+     "otherOdds": 4.9,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -6821,7 +6758,7 @@
      "outcome": "ADO Den Haag",
      "bestOdds": 2.41,
      "otherOdds": 2.9,
-     "bookCount": "7",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6881,8 +6818,8 @@
    "markets": {
     "h2h": {
      "outcome": "Stade Rennais",
-     "bestOdds": 1.952,
-     "otherOdds": 3.45,
+     "bestOdds": 2.0,
+     "otherOdds": 3.4,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -7944,11 +7881,11 @@
    "_cid": "401915511",
    "markets": {
     "h2h": {
-     "outcome": "Anderlecht",
-     "bestOdds": 2.45,
-     "otherOdds": 2.6,
+     "outcome": "TSG Hoffenheim",
+     "bestOdds": 2.5,
+     "otherOdds": 2.55,
      "bookCount": "1",
-     "favSide": "home"
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915511/tsg-hoffenheim-anderlecht",
@@ -8245,8 +8182,8 @@
    "markets": {
     "h2h": {
      "outcome": "AFC Bournemouth",
-     "bestOdds": 1.174,
-     "otherOdds": 12.0,
+     "bestOdds": 1.182,
+     "otherOdds": 11.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -8334,11 +8271,11 @@
    "_cid": "401915486",
    "markets": {
     "h2h": {
-     "outcome": "Lech Poznan",
-     "bestOdds": 2.55,
+     "outcome": "Ferencvaros",
+     "bestOdds": 2.5,
      "otherOdds": 2.6,
      "bookCount": "1",
-     "favSide": "home"
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915486/ferencvaros-lech-poznan",
