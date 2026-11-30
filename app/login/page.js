@@ -59,7 +59,11 @@ export default function Login() {
       if (d.code === "exists") setNote("Sign in instead, or reset the password.");
       return;
     }
-    if (carry.track) {
+    const desk = carry.track === "desk";
+    if (desk) {
+      // copy the desk: additive, never untracks anything
+      await fetch("/api/follow/desk", { method: "POST" }).catch(() => null);
+    } else if (carry.track) {
       // set, never toggle: an existing member who already tracks it stays tracked
       await fetch("/api/follow", {
         method: "POST",
@@ -67,7 +71,7 @@ export default function Login() {
         body: JSON.stringify({ gameId: carry.track, on: true }),
       }).catch(() => null);
     }
-    router.push(carry.next || (carry.track ? `/p/${encodeURIComponent(carry.track)}` : "/dashboard"));
+    router.push(carry.next || (carry.track && !desk ? `/p/${encodeURIComponent(carry.track)}` : "/dashboard"));
     router.refresh();
   }
 
@@ -80,8 +84,12 @@ export default function Login() {
       <p className="lede">
         {carry.track && mode !== "forgot"
           ? mode === "up"
-            ? "One step: create a free account and that pick is tracked in your record straight away."
-            : "Sign in and that pick is tracked in your record straight away."
+            ? carry.track === "desk"
+              ? "One step: create a free account and every open pick is tracked at 1u straight away."
+              : "One step: create a free account and that pick is tracked in your record straight away."
+            : carry.track === "desk"
+              ? "Sign in and every open pick is tracked at 1u straight away."
+              : "Sign in and that pick is tracked in your record straight away."
           : mode === "up"
           ? "Picks are free during beta. Sign in to track them and keep your own record."
           : mode === "forgot"

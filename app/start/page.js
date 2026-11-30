@@ -1,9 +1,10 @@
 import Link from "next/link";
-import { topPicks, getRecord, fmtTime, SPORT_LABEL } from "../../lib/data";
+import { topPicks, getRecord, getLive, fmtTime, SPORT_LABEL } from "../../lib/data";
 import { recordLine } from "../../lib/labels";
 import { currentUser } from "../../lib/session";
 import { isFollowing } from "../../lib/userstats";
 import FollowButton from "../follow-button";
+import CopyDesk from "../copy-desk";
 
 // Onboarding: read the desk -> track a pick -> it grades itself. A stranger
 // should track a first pick inside a minute, so this is three picks and one
@@ -20,6 +21,7 @@ export default async function Start() {
   const fwd = getRecord().forward;
   const user = await currentUser();
   const tracked = picks.filter((p) => isFollowing(user, p.gameId)).length;
+  const deskOpen = (getLive().picks || []).filter((p) => !p.result && new Date(p.startsAt).getTime() > Date.now());
 
   return (
     <section className="start">
@@ -72,6 +74,12 @@ export default async function Start() {
         <div className="empty">
           No open picks right now. The board refills on the next scan — we never pad it with filler.
         </div>
+      )}
+      {deskOpen.length > 1 && (
+        <p className="deskbar">
+          <CopyDesk count={deskOpen.length} done={Boolean(user) && deskOpen.every((p) => isFollowing(user, p.gameId))} next="/start" />
+          <span>Or take the lot: every open pick, 1u each.</span>
+        </p>
       )}
       {picks.some((p) => p.modelPriced) && (
         <p className="muted-note">* model price — no bookmaker quote yet, so the price is the model&apos;s own.</p>

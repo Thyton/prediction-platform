@@ -1,12 +1,13 @@
 "use client";
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { fmtTime, SPORT_LABEL } from "../lib/labels";
+import { fmtTime, SPORT_LABEL, byKickoff, GAME_DONE } from "../lib/labels";
 
 // Every tracked game, not a slice of it. Filters are client-side so switching
 // sport or day never costs a round trip — the list is already in the payload.
 const TOP = ["nba", "nfl", "nhl", "mlb", "ncaab", "ncaaf", "epl"];
-const SHOW = 300;
+const SHOW = 600;
+const DONE = GAME_DONE;
 
 function dayKey(iso) {
   const d = new Date(iso);
@@ -35,15 +36,13 @@ export default function GamesExplore({ games }) {
     let out = games;
     if (sport !== "all") out = out.filter((g) => g.sport === sport);
     if (live) out = out.filter((g) => g.state === "in");
-    return [...out]
-      .sort((a, b) => new Date(a.startsAt) - new Date(b.startsAt))
-      .slice(0, SHOW);
+    return byKickoff(out).slice(0, SHOW);
   }, [games, sport, live]);
 
   const groups = useMemo(() => {
     const m = new Map();
     for (const g of rows) {
-      const k = dayKey(g.startsAt);
+      const k = g.state === "in" ? "In play" : DONE.has(g.state) ? "Finished" : dayKey(g.startsAt);
       if (!m.has(k)) m.set(k, []);
       m.get(k).push(g);
     }

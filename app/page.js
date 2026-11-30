@@ -7,6 +7,7 @@ import { isFollowing } from "../lib/userstats";
 import Waitlist from "./waitlist";
 import Tabs from "./tabs";
 import FollowButton from "./follow-button";
+import CopyDesk from "./copy-desk";
 import ShareButton from "./share-button";
 import LiveBoard from "./live-board";
 import GamesExplore from "./games-explore";
@@ -166,6 +167,8 @@ export default async function Home() {
   // render as a bare "0" on every card.
   const isNew = (p) => Boolean(sinceTs && p.lockTs && new Date(p.lockTs).getTime() > sinceTs);
   const sorted = [...picks].sort((a, b) => new Date(a.startsAt) - new Date(b.startsAt));
+  // what "copy the desk" would track: open picks that haven't kicked off
+  const deskOpen = picks.filter((p) => !p.result && new Date(p.startsAt).getTime() > Date.now());
   const dayEnd = new Date(); dayEnd.setHours(23, 59, 59, 999);
   const tomorrowEnd = new Date(dayEnd.getTime() + 86400000);
   const groups = [
@@ -226,7 +229,14 @@ export default async function Home() {
           liveCount={signals.length}
           tips={
             sorted.length ? (
-              groups.map(([label, list]) => (
+              <>
+              {deskOpen.length > 0 && (
+                <p className="deskbar">
+                  <CopyDesk count={deskOpen.length} done={Boolean(user) && deskOpen.every((p) => isFollowing(user, p.gameId))} next="/#tips" />
+                  <span>One tap tracks every open pick at 1u — your record grades itself.</span>
+                </p>
+              )}
+              {groups.map(([label, list]) => (
                 <div key={label}>
                   <p className="daygroup">{label} <span>{list.length}</span></p>
                   <div className="picklist">
@@ -235,7 +245,8 @@ export default async function Home() {
                     ))}
                   </div>
                 </div>
-              ))
+              ))}
+              </>
             ) : (
               <div className="empty">
                 No open picks right now. The board refills on the next scan — we never pad it with filler.

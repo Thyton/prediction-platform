@@ -1,5 +1,6 @@
 import { getGames, SPORT_LABEL } from "../../lib/data";
 import GamesExplore from "../games-explore";
+import { byKickoff } from "../../lib/labels";
 
 // Standalone every-game browser. The homepage carries the same component inside
 // a tab, but that is hidden until the tab is clicked — this route is linkable,
@@ -14,7 +15,7 @@ export const metadata = {
 export default function GamesPage() {
   const games = getGames();
   // only the fields the list renders — the full ESPN record is heavy
-  const rows = games.map((g) => ({
+  const rows = byKickoff(games).map((g) => ({
     id: g.id,
     sport: g.sport,
     league: g.league,
