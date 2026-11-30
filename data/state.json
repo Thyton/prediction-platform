@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T00:56:38.065805+00:00",
+ "generatedAt": "2026-11-30T01:27:02.127724+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -348,8 +348,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.35 \u2192 1.71 (-21%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -359,18 +359,30 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.59 \u2192 1.43 (+11%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.60 \u2192 1.35 (+18%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "nba:401910056",
    "match": "Atlanta Hawks @ New York Knicks",
    "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.48 \u2192 2.70 (-45%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "nba:401910057",
+   "match": "Denver Nuggets @ Toronto Raptors",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.50 \u2192 1.01 (+48%) \u2014 market confirming"
+    "Steam: favourite shortened 1.71 \u2192 1.30 (+32%) \u2014 market confirming"
    ]
   },
   {
@@ -380,7 +392,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.23 \u2192 1.95 (-37%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.20 \u2192 1.65 (-27%) \u2014 money moving the other way"
    ]
   },
   {
@@ -482,7 +494,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 2.15 \u2192 2.34 (-8%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.15 \u2192 2.36 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -492,7 +504,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.81 \u2192 2.42 (-25%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.81 \u2192 2.37 (-24%) \u2014 money moving the other way"
    ]
   },
   {
@@ -512,7 +524,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.40 \u2192 2.04 (+18%) \u2014 market confirming"
+    "Steam: favourite shortened 2.40 \u2192 1.95 (+23%) \u2014 market confirming"
    ]
   },
   {
