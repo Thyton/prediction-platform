@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T10:04:07.963000+00:00",
+ "generatedAt": "2026-11-30T10:34:47.586700+00:00",
  "picks": [
   {
    "gameId": "wta:186872",
@@ -32,14 +32,14 @@
    "sport": "bundesliga",
    "side": "home",
    "price": 1.95,
-   "modelProb": 0.7096,
-   "marketProb": 0.6493,
-   "edgePct": 0.0667,
+   "modelProb": 0.7142,
+   "marketProb": 0.6579,
+   "edgePct": 0.0628,
    "tier": "HIGH",
-   "bookCount": 8,
+   "bookCount": 9,
    "startsAt": "2026-12-05T14:30Z",
    "edgeKind": "market",
-   "why": "SC Freiburg rated 71% to win; across 10 tracked games per side; with 8 books quoting; a slim but real gap to the market price.",
+   "why": "SC Freiburg rated 71% to win; across 10 tracked games per side; with 9 books quoting; a slim but real gap to the market price.",
    "home": "SC Freiburg",
    "away": "TSG Hoffenheim",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
@@ -522,10 +522,9 @@
    "gameId": "superlig:401888231",
    "match": "Caykur Rizespor @ Galatasaray",
    "league": "Turkish Super Lig",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -730,6 +729,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ligapt:401885382",
+   "match": "Arouca @ Braga",
+   "league": "Portugal Primeira Liga",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.43 \u2192 1.57 (-9%) \u2014 money moving the other way"
    ]
   },
   {
