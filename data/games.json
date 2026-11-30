@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T14:07:51.300050+00:00",
+ "generatedAt": "2026-11-30T14:38:18.308635+00:00",
  "games": [
   {
    "id": "ncaab:401911189",
@@ -738,33 +738,6 @@
    "noMarketOk": true
   },
   {
-   "id": "esports:134425",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Eternal Fire vs Flyquest",
-   "home": "Flyquest",
-   "away": "Eternal Fire",
-   "startsAt": "2026-11-30T08:20:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Flyquest",
-     "bestOdds": 1.2,
-     "otherOdds": 4.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "s",
-   "boType": 3,
-   "mapScore": [
-    2,
-    1
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:135050",
    "sport": "esports",
    "league": "Esports",
@@ -779,24 +752,6 @@
    "mapScore": [
     2,
     1
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:134887",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "State vs Pcific Esport",
-   "home": "Pcific Esport",
-   "away": "State",
-   "startsAt": "2026-11-30T09:10:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
    ],
    "drawPossible": false
   },
@@ -819,29 +774,29 @@
    "drawPossible": false
   },
   {
-   "id": "esports:134591",
+   "id": "esports:134590",
    "sport": "esports",
    "league": "Esports",
-   "match": "Brute vs Fnatic",
-   "home": "Fnatic",
-   "away": "Brute",
+   "match": "Alliance Cs vs Betclic Apogee Esports",
+   "home": "Betclic Apogee Esports",
+   "away": "Alliance Cs",
    "startsAt": "2026-11-30T11:00:00.000+00:00",
-   "state": "defwin",
+   "state": "finished",
    "markets": {
     "h2h": {
-     "outcome": "Fnatic",
-     "bestOdds": 1.08,
-     "otherOdds": 6.3,
+     "outcome": "Alliance Cs",
+     "bestOdds": 1.2,
+     "otherOdds": 4.0,
      "bookCount": "1",
-     "favSide": "home",
+     "favSide": "away",
      "source": "bo3"
     }
    },
    "tier": "b",
-   "boType": 1,
+   "boType": 3,
    "mapScore": [
     1,
-    0
+    2
    ],
    "drawPossible": false
   },
@@ -891,6 +846,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:134428",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Parivision vs 100 Thieves",
+   "home": "100 Thieves",
+   "away": "Parivision",
+   "startsAt": "2026-11-30T11:45:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "100 Thieves",
+     "bestOdds": 1.22,
+     "otherOdds": 4.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "s",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:134530",
    "sport": "esports",
    "league": "Esports",
@@ -931,6 +913,24 @@
    "drawPossible": false,
    "tournament": "Open Angers Loire Trélazé",
    "noMarketOk": true
+  },
+  {
+   "id": "esports:134592",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Betclic Apogee Esports vs Brute",
+   "home": "Brute",
+   "away": "Betclic Apogee Esports",
+   "startsAt": "2026-11-30T14:30:00.000+00:00",
+   "state": "defwin",
+   "markets": {},
+   "tier": "b",
+   "boType": 1,
+   "mapScore": [
+    0,
+    1
+   ],
+   "drawPossible": false
   },
   {
    "id": "wta:186862",
@@ -1050,7 +1050,7 @@
     "h2h": {
      "outcome": "Trabzonspor",
      "bestOdds": 2.0,
-     "otherOdds": 3.42,
+     "otherOdds": 3.45,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -1398,7 +1398,7 @@
     "h2h": {
      "outcome": "Espanyol",
      "bestOdds": 2.1,
-     "otherOdds": 4.14,
+     "otherOdds": 4.2,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -1513,7 +1513,7 @@
     "h2h": {
      "outcome": "Charlotte Hornets",
      "bestOdds": 1.67,
-     "otherOdds": 2.4,
+     "otherOdds": 2.43,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1544,7 +1544,7 @@
     "h2h": {
      "outcome": "Detroit Pistons",
      "bestOdds": 1.83,
-     "otherOdds": 2.15,
+     "otherOdds": 2.1,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1667,8 +1667,8 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Rockets",
-     "bestOdds": 1.44,
-     "otherOdds": 3.05,
+     "bestOdds": 1.43,
+     "otherOdds": 3.15,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -3613,7 +3613,7 @@
    "markets": {
     "h2h": {
      "outcome": "Liverpool",
-     "bestOdds": 1.34,
+     "bestOdds": 1.33,
      "otherOdds": 9.5,
      "bookCount": "10",
      "favSide": "home",
@@ -3652,6 +3652,68 @@
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879218/leeds-united-manchester-city",
+   "drawPossible": true
+  },
+  {
+   "id": "ligamx:401931999",
+   "sport": "ligamx",
+   "league": "Liga MX",
+   "match": "Guadalajara @ Monterrey",
+   "home": "Monterrey",
+   "away": "Guadalajara",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
+   "homeAbbr": "MTY",
+   "awayAbbr": "GDL",
+   "homeId": "220",
+   "awayId": "219",
+   "startsAt": "2026-12-02T20:00Z",
+   "state": "pre",
+   "_path": "soccer/mex.1",
+   "_eid": "401931999",
+   "_cid": "401931999",
+   "markets": {
+    "h2h": {
+     "outcome": "Monterrey",
+     "bestOdds": 2.41,
+     "otherOdds": 3.06,
+     "bookCount": "4",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401931999/guadalajara-monterrey",
+   "drawPossible": true
+  },
+  {
+   "id": "ligamx:401931984",
+   "sport": "ligamx",
+   "league": "Liga MX",
+   "match": "Cruz Azul @ Toluca",
+   "home": "Toluca",
+   "away": "Cruz Azul",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+   "homeAbbr": "TOL",
+   "awayAbbr": "CAZ",
+   "homeId": "223",
+   "awayId": "218",
+   "startsAt": "2026-12-02T20:00Z",
+   "state": "pre",
+   "_path": "soccer/mex.1",
+   "_eid": "401931984",
+   "_cid": "401931984",
+   "markets": {
+    "h2h": {
+     "outcome": "Toluca",
+     "bestOdds": 2.04,
+     "otherOdds": 3.39,
+     "bookCount": "4",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401931984/cruz-azul-toluca",
    "drawPossible": true
   },
   {
@@ -3767,7 +3829,7 @@
    "markets": {
     "h2h": {
      "outcome": "Newcastle United",
-     "bestOdds": 2.3,
+     "bestOdds": 2.33,
      "otherOdds": 2.87,
      "bookCount": "10",
      "favSide": "home",
@@ -3984,7 +4046,7 @@
      "outcome": "Grêmio",
      "bestOdds": 1.91,
      "otherOdds": 4.0,
-     "bookCount": "6",
+     "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -4013,8 +4075,8 @@
    "markets": {
     "h2h": {
      "outcome": "Palmeiras",
-     "bestOdds": 2.45,
-     "otherOdds": 2.95,
+     "bestOdds": 2.5,
+     "otherOdds": 2.66,
      "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
@@ -4138,7 +4200,7 @@
      "outcome": "Vasco da Gama",
      "bestOdds": 1.48,
      "otherOdds": 6.5,
-     "bookCount": "7",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -4890,8 +4952,8 @@
    "markets": {
     "h2h": {
      "outcome": "Sporting CP",
-     "bestOdds": 1.174,
-     "otherOdds": 11.0,
+     "bestOdds": 1.154,
+     "otherOdds": 12.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -5430,7 +5492,7 @@
    "markets": {
     "h2h": {
      "outcome": "Leeds United",
-     "bestOdds": 1.56,
+     "bestOdds": 1.54,
      "otherOdds": 6.25,
      "bookCount": "8",
      "favSide": "home",
@@ -5605,7 +5667,7 @@
    "markets": {
     "h2h": {
      "outcome": "Lille",
-     "bestOdds": 1.571,
+     "bestOdds": 1.541,
      "otherOdds": 5.5,
      "bookCount": "1",
      "favSide": "home"
@@ -5850,7 +5912,7 @@
    "markets": {
     "h2h": {
      "outcome": "Napoli",
-     "bestOdds": 1.36,
+     "bestOdds": 1.38,
      "otherOdds": 8.85,
      "bookCount": "10",
      "favSide": "home",
@@ -5912,8 +5974,8 @@
    "markets": {
     "h2h": {
      "outcome": "Lens",
-     "bestOdds": 1.4,
-     "otherOdds": 6.5,
+     "bestOdds": 1.392,
+     "otherOdds": 7.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -6073,6 +6135,50 @@
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875526/pec-zwolle-fortuna-sittard",
+   "drawPossible": true
+  },
+  {
+   "id": "ligamx:401931985",
+   "sport": "ligamx",
+   "league": "Liga MX",
+   "match": "Toluca @ Cruz Azul",
+   "home": "Cruz Azul",
+   "away": "Toluca",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png",
+   "homeAbbr": "CAZ",
+   "awayAbbr": "TOL",
+   "homeId": "218",
+   "awayId": "223",
+   "startsAt": "2026-12-05T20:00Z",
+   "state": "pre",
+   "_path": "soccer/mex.1",
+   "_eid": "401931985",
+   "_cid": "401931985",
+   "markets": {},
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401931985/toluca-cruz-azul",
+   "drawPossible": true
+  },
+  {
+   "id": "ligamx:401931987",
+   "sport": "ligamx",
+   "league": "Liga MX",
+   "match": "Monterrey @ Guadalajara",
+   "home": "Guadalajara",
+   "away": "Monterrey",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
+   "homeAbbr": "GDL",
+   "awayAbbr": "MTY",
+   "homeId": "219",
+   "awayId": "220",
+   "startsAt": "2026-12-05T20:00Z",
+   "state": "pre",
+   "_path": "soccer/mex.1",
+   "_eid": "401931987",
+   "_cid": "401931987",
+   "markets": {},
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401931987/monterrey-guadalajara",
    "drawPossible": true
   },
   {
@@ -6489,8 +6595,8 @@
    "markets": {
     "h2h": {
      "outcome": "Newcastle United",
-     "bestOdds": 1.96,
-     "otherOdds": 3.94,
+     "bestOdds": 1.95,
+     "otherOdds": 4.2,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -7095,7 +7201,7 @@
    "markets": {
     "h2h": {
      "outcome": "FC Famalicao",
-     "bestOdds": 1.85,
+     "bestOdds": 1.84,
      "otherOdds": 4.1,
      "bookCount": "4",
      "favSide": "home",
