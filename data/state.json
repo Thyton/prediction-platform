@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T09:03:15.592388+00:00",
+ "generatedAt": "2026-11-30T09:33:39.520965+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -391,10 +391,11 @@
    "gameId": "superlig:401888237",
    "match": "Galatasaray @ Besiktas",
    "league": "Turkish Super Lig",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.00 \u2192 2.20 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -640,7 +641,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.61 \u2192 1.47 (+10%) \u2014 market confirming"
+    "Steam: favourite shortened 1.61 \u2192 1.49 (+8%) \u2014 market confirming"
    ]
   },
   {
