@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T16:09:47.053152+00:00",
+ "generatedAt": "2026-11-30T16:40:18.879400+00:00",
  "picks": [
   {
    "gameId": "wta:186872",
@@ -13,7 +13,7 @@
    "edgePct": 0.4614,
    "tier": "PREMIUM",
    "bookCount": 0,
-   "startsAt": "2026-12-01T05:00Z",
+   "startsAt": "2026-12-01T19:00Z",
    "modelPriced": true,
    "why": "Alice Tubello rated 72% to win; a 46-point rating gap with no market price to lean on.",
    "edgeKind": "model",
@@ -374,7 +374,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 2.00 \u2192 2.20 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.00 \u2192 2.60 (-23%) \u2014 money moving the other way"
    ]
   },
   {
@@ -395,7 +395,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.05 \u2192 2.25 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.05 \u2192 2.30 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -527,6 +527,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "brasileirao:401841345",
+   "match": "Corinthians @ Remo",
+   "league": "Brazil Serie A",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 1.91 \u2192 1.71 (+12%) \u2014 market confirming"
    ]
   },
   {
