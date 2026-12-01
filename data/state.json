@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T20:36:28.341115+00:00",
+ "generatedAt": "2026-12-01T21:06:51.985590+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -50,33 +50,6 @@
    "profitUnits": null,
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea",
    "why": "Chelsea rated 76% to win; with 1 book quoting; a slim but real gap to the market price."
-  },
-  {
-   "gameId": "wta:186872",
-   "match": "Oceane Dodin vs Alice Tubello",
-   "league": "Open Angers Loire Tr\u00e9laz\u00e9",
-   "sport": "wta",
-   "side": "home",
-   "price": 1.47,
-   "modelProb": 0.7307,
-   "marketProb": null,
-   "edgePct": 0.4614,
-   "tier": "PREMIUM",
-   "bookCount": 0,
-   "startsAt": "2026-11-30T05:00Z",
-   "modelPriced": true,
-   "why": "Alice Tubello rated 73% to win; a 46-point rating gap with no market price to lean on.",
-   "edgeKind": "model",
-   "home": "Alice Tubello",
-   "away": "Oceane Dodin",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "espnUrl": null,
-   "lockTs": "2026-11-28T19:03:19.981890+00:00",
-   "result": null,
-   "profitUnits": null
   },
   {
    "gameId": "nba:401910072",
@@ -344,6 +317,16 @@
    ]
   },
   {
+   "gameId": "epl:401879221",
+   "match": "Ipswich Town @ Coventry City",
+   "league": "EPL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 2.50 \u2192 1.45 (+72%) \u2014 market confirming"
+   ]
+  },
+  {
    "gameId": "ncaab:401920683",
    "match": "Columbia Lions @ St. John's Red Storm",
    "league": "NCAAB",
@@ -554,7 +537,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.48 \u2192 2.18 (+14%) \u2014 market confirming"
+    "Steam: favourite shortened 2.45 \u2192 2.15 (+14%) \u2014 market confirming"
    ]
   },
   {
@@ -566,6 +549,17 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Steam: favourite shortened 2.10 \u2192 1.56 (+35%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "ncaab:401917921",
+   "match": "Central Arkansas Bears @ Houston Cougars",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -592,10 +586,9 @@
    "gameId": "ncaab:401921879",
    "match": "Washington Huskies @ USC Trojans",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1334,12 +1327,12 @@
   }
  ],
  "record": {
-  "graded": 26,
+  "graded": 27,
   "correct": 16,
-  "wrong": 10,
-  "accuracy": 0.6154,
-  "units": -1.41,
-  "rolling": 0.6154,
+  "wrong": 11,
+  "accuracy": 0.5926,
+  "units": -2.41,
+  "rolling": 0.5926,
   "recent": [
    {
     "gameId": "nba:401910060",
@@ -1368,6 +1361,35 @@
     "profitUnits": 0.33,
     "final": "98-116",
     "settledAt": "2026-11-30T04:29:18.935412+00:00"
+   },
+   {
+    "gameId": "wta:186872",
+    "match": "Oceane Dodin vs Alice Tubello",
+    "league": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "sport": "wta",
+    "side": "home",
+    "price": 1.47,
+    "modelProb": 0.7307,
+    "marketProb": null,
+    "edgePct": 0.4614,
+    "tier": "PREMIUM",
+    "bookCount": 0,
+    "startsAt": "2026-11-30T05:00Z",
+    "modelPriced": true,
+    "why": "Alice Tubello rated 73% to win; a 46-point rating gap with no market price to lean on.",
+    "edgeKind": "model",
+    "home": "Alice Tubello",
+    "away": "Oceane Dodin",
+    "homeLogo": null,
+    "awayLogo": null,
+    "homeAbbr": null,
+    "awayAbbr": null,
+    "espnUrl": null,
+    "lockTs": "2026-11-28T19:03:19.981890+00:00",
+    "result": "wrong",
+    "profitUnits": -1.0,
+    "final": "0-1",
+    "settledAt": "2026-12-01T21:06:43.815096+00:00"
    },
    {
     "gameId": "wta:186843",
@@ -1977,33 +1999,6 @@
     "profitUnits": 0.17,
     "final": "107-123",
     "settledAt": "2026-11-24T21:21:21.930930+00:00"
-   },
-   {
-    "gameId": "bundesliga:401884731",
-    "match": "Borussia Dortmund @ Borussia M\u00f6nchengladbach",
-    "league": "Bundesliga",
-    "sport": "bundesliga",
-    "side": "away",
-    "price": 1.74,
-    "modelProb": 0.7762,
-    "marketProb": 0.6967,
-    "edgePct": 0.0795,
-    "tier": "HIGH",
-    "bookCount": 1,
-    "startsAt": "2026-11-21T12:00:00Z",
-    "edgeKind": "market",
-    "why": "Borussia Dortmund rated 78% to win; across 10 tracked games per side; with 1 book quoting; a 7.9-point gap to the market price.",
-    "home": "Borussia M\u00f6nchengladbach",
-    "away": "Borussia Dortmund",
-    "homeLogo": null,
-    "awayLogo": null,
-    "homeAbbr": null,
-    "awayAbbr": null,
-    "espnUrl": null,
-    "final": "0-1",
-    "result": "correct",
-    "profitUnits": 0.74,
-    "source": "backtest"
    }
   ]
  }
