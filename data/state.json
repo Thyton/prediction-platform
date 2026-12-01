@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T01:48:09.922672+00:00",
+ "generatedAt": "2026-12-01T02:18:39.471435+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -192,12 +192,10 @@
    "gameId": "nba:401910061",
    "match": "Washington Wizards @ Charlotte Hornets",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.65 \u2192 1.01 (+63%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -208,7 +206,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.83 \u2192 1.29 (+42%) \u2014 market confirming"
+    "Steam: favourite shortened 1.87 \u2192 1.02 (+83%) \u2014 market confirming"
    ]
   },
   {
@@ -219,48 +217,60 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.51 \u2192 1.25 (+21%) \u2014 market confirming"
+    "Steam: favourite shortened 1.52 \u2192 1.04 (+46%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "nhl:401892827",
+   "match": "Columbus Blue Jackets @ Pittsburgh Penguins",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.88 \u2192 1.19 (+58%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "nba:401910063",
    "match": "Oklahoma City Thunder @ Brooklyn Nets",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.31 \u2192 1.56 (-16%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "nba:401910064",
-   "match": "Los Angeles Lakers @ Houston Rockets",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 1.48 \u2192 1.83 (-19%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "nhl:401892828",
    "match": "Philadelphia Flyers @ Toronto Maple Leafs",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.77 \u2192 1.95 (-9%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.77 \u2192 1.25 (+42%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "nhl:401892829",
    "match": "Chicago Blackhawks @ Winnipeg Jets",
    "league": "NHL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.36 \u2192 1.53 (-11%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "nba:401910065",
+   "match": "Boston Celtics @ Dallas Mavericks",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.37 \u2192 1.18 (+16%) \u2014 market confirming"
+    "Steam: favourite shortened 1.77 \u2192 1.26 (+40%) \u2014 market confirming"
    ]
   },
   {
@@ -270,17 +280,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.28 \u2192 1.42 (-10%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "nfl:401873094",
-   "match": "Carolina Panthers @ Tampa Bay Buccaneers",
-   "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 1.57 \u2192 1.91 (-18%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.28 \u2192 1.59 (-20%) \u2014 money moving the other way"
    ]
   },
   {
@@ -304,6 +304,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401909710",
+   "match": "Pittsburgh Panthers @ Missouri Tigers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "nhl:401892834",
    "match": "Vancouver Canucks @ Washington Capitals",
    "league": "NHL",
@@ -317,10 +327,9 @@
    "gameId": "nba:401910071",
    "match": "New York Knicks @ Chicago Bulls",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -346,6 +355,16 @@
    ]
   },
   {
+   "gameId": "nba:401910073",
+   "match": "LA Clippers @ Phoenix Suns",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401909731",
    "match": "Wake Forest Demon Deacons @ LSU Tigers",
    "league": "NCAAB",
@@ -356,16 +375,6 @@
    ]
   },
   {
-   "gameId": "nba:401910075",
-   "match": "Utah Jazz @ Golden State Warriors",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
    "gameId": "ncaab:401921875",
    "match": "Oregon Ducks @ UCLA Bruins",
    "league": "NCAAB",
@@ -373,16 +382,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nba:401910074",
-   "match": "Minnesota Timberwolves @ Portland Trail Blazers",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -464,7 +463,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.10 \u2192 1.77 (+19%) \u2014 market confirming"
+    "Steam: favourite shortened 2.10 \u2192 1.80 (+17%) \u2014 market confirming"
    ]
   },
   {
