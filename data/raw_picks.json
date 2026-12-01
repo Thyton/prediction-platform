@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T22:07:39.792020+00:00",
+ "generatedAt": "2026-12-01T22:38:08.130567+00:00",
  "picks": [
   {
    "gameId": "bundesliga:401884715",
@@ -275,22 +275,19 @@
    "gameId": "epl:401879221",
    "match": "Ipswich Town @ Coventry City",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 2.47 \u2192 1.04 (+138%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "ncaab:401920683",
    "match": "Columbia Lions @ St. John's Red Storm",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -361,7 +358,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -520,13 +517,23 @@
    ]
   },
   {
-   "gameId": "ncaab:401921878",
-   "match": "Ohio State Buckeyes @ Nebraska Cornhuskers",
+   "gameId": "ncaab:401917921",
+   "match": "Central Arkansas Bears @ Houston Cougars",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401921878",
+   "match": "Ohio State Buckeyes @ Nebraska Cornhuskers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -541,23 +548,12 @@
    ]
   },
   {
-   "gameId": "ncaab:401906763",
-   "match": "Alabama Crimson Tide @ Miami Hurricanes",
+   "gameId": "ncaab:401921879",
+   "match": "Washington Huskies @ USC Trojans",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
-   "gameId": "ncaab:401921879",
-   "match": "Washington Huskies @ USC Trojans",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -909,13 +905,13 @@
    ]
   },
   {
-   "gameId": "ligaprof:401937487",
-   "match": "Boca Juniors @ Rosario Central",
-   "league": "Argentina Liga Profesional",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "gameId": "ligamx:401931987",
+   "match": "Monterrey @ Guadalajara",
+   "league": "Liga MX",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Drift against the favourite: 2.40 \u2192 2.70 (-11%) \u2014 money moving the other way"
    ]
   },
   {
