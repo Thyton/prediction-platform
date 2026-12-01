@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T01:17:44.851037+00:00",
+ "generatedAt": "2026-12-01T01:48:09.922672+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -192,11 +192,12 @@
    "gameId": "nba:401910061",
    "match": "Washington Wizards @ Charlotte Hornets",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.65 \u2192 1.10 (+50%) \u2014 market confirming"
+    "Steam: favourite shortened 1.65 \u2192 1.01 (+63%) \u2014 market confirming"
    ]
   },
   {
@@ -207,7 +208,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.80 \u2192 1.22 (+48%) \u2014 market confirming"
+    "Steam: favourite shortened 1.83 \u2192 1.29 (+42%) \u2014 market confirming"
    ]
   },
   {
@@ -218,7 +219,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.50 \u2192 1.27 (+18%) \u2014 market confirming"
+    "Steam: favourite shortened 1.51 \u2192 1.25 (+21%) \u2014 market confirming"
    ]
   },
   {
@@ -228,7 +229,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.31 \u2192 1.83 (-28%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.31 \u2192 1.56 (-16%) \u2014 money moving the other way"
    ]
   },
   {
@@ -238,17 +239,17 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.42 \u2192 1.91 (-26%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.48 \u2192 1.83 (-19%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nhl:401892828",
    "match": "Philadelphia Flyers @ Toronto Maple Leafs",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Steam: favourite shortened 1.77 \u2192 1.60 (+11%) \u2014 market confirming"
+    "Drift against the favourite: 1.77 \u2192 1.95 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -259,7 +260,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.39 \u2192 1.20 (+16%) \u2014 market confirming"
+    "Steam: favourite shortened 1.37 \u2192 1.18 (+16%) \u2014 market confirming"
    ]
   },
   {
@@ -269,7 +270,17 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.29 \u2192 1.45 (-11%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.28 \u2192 1.42 (-10%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "nfl:401873094",
+   "match": "Carolina Panthers @ Tampa Bay Buccaneers",
+   "league": "NFL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.57 \u2192 1.91 (-18%) \u2014 money moving the other way"
    ]
   },
   {
@@ -290,16 +301,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401909710",
-   "match": "Pittsburgh Panthers @ Missouri Tigers",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Steam: favourite shortened 1.49 \u2192 1.36 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -330,7 +331,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -355,6 +356,16 @@
    ]
   },
   {
+   "gameId": "nba:401910075",
+   "match": "Utah Jazz @ Golden State Warriors",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
    "gameId": "ncaab:401921875",
    "match": "Oregon Ducks @ UCLA Bruins",
    "league": "NCAAB",
@@ -362,6 +373,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nba:401910074",
+   "match": "Minnesota Timberwolves @ Portland Trail Blazers",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
