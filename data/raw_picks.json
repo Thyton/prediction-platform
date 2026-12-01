@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T07:53:55.322550+00:00",
+ "generatedAt": "2026-12-01T08:24:19.660627+00:00",
  "picks": [
   {
    "gameId": "wta:186872",
@@ -24,6 +24,29 @@
    "homeAbbr": null,
    "awayAbbr": null,
    "espnUrl": null
+  },
+  {
+   "gameId": "nba:401910072",
+   "match": "Toronto Raptors @ Houston Rockets",
+   "league": "NBA",
+   "sport": "nba",
+   "side": "home",
+   "price": 1.48,
+   "modelProb": 0.7125,
+   "marketProb": 0.6689,
+   "edgePct": 0.05,
+   "tier": "HIGH",
+   "bookCount": 10,
+   "startsAt": "2026-12-02T01:30Z",
+   "edgeKind": "market",
+   "why": "Houston Rockets rated 71% to win; across 20 tracked games per side; with 10 books quoting; a slim but real gap to the market price.",
+   "home": "Houston Rockets",
+   "away": "Toronto Raptors",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+   "homeAbbr": "HOU",
+   "awayAbbr": "TOR",
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910072/raptors-rockets"
   },
   {
    "gameId": "bundesliga:401884715",
@@ -55,14 +78,14 @@
    "sport": "seriea",
    "side": "home",
    "price": 1.95,
-   "modelProb": 0.7314,
-   "marketProb": 0.6211,
-   "edgePct": 0.117,
+   "modelProb": 0.7294,
+   "marketProb": 0.6174,
+   "edgePct": 0.1186,
    "tier": "HIGH",
    "bookCount": 1,
    "startsAt": "2026-12-06T14:00Z",
    "edgeKind": "market",
-   "why": "Lazio rated 73% to win; across 12 tracked games per side; with 1 book quoting; a 11.7-point gap to the market price.",
+   "why": "Lazio rated 73% to win; across 12 tracked games per side; with 1 book quoting; a 11.9-point gap to the market price.",
    "home": "Lazio",
    "away": "Atalanta",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
@@ -82,38 +105,6 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Steam: favourite shortened 1.74 \u2192 1.60 (+9%) \u2014 market confirming"
-   ]
-  },
-  {
-   "gameId": "esports:135179",
-   "match": "Bangaranga vs Fire Flux",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135183",
-   "match": "Xi Esport vs Al Ahli Esports",
-   "league": "Esports",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports:135180",
-   "match": "Jumbo Team vs Zotix",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -301,6 +292,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports:134429",
+   "match": "Mibr vs Nemiga",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
