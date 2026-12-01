@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T16:01:43.008785+00:00",
+ "generatedAt": "2026-12-01T16:32:20.449397+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -101,6 +101,33 @@
    "awayAbbr": "TOR",
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910072/raptors-rockets",
    "lockTs": "2026-12-01T08:24:19.668706+00:00",
+   "result": null,
+   "profitUnits": null
+  },
+  {
+   "gameId": "wta:186911",
+   "match": "Polona Hercog vs Ipek Oz",
+   "league": "Quito Open",
+   "sport": "wta",
+   "side": "away",
+   "price": 1.51,
+   "modelProb": 0.7128,
+   "marketProb": null,
+   "edgePct": 0.4386,
+   "tier": "PREMIUM",
+   "bookCount": 0,
+   "startsAt": "2026-12-02T05:00Z",
+   "modelPriced": true,
+   "why": "Polona Hercog rated 71% to win; across 9 tracked games per side; a 44-point rating gap with no market price to lean on.",
+   "edgeKind": "model",
+   "home": "Ipek Oz",
+   "away": "Polona Hercog",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "espnUrl": null,
+   "lockTs": "2026-12-01T16:32:20.446855+00:00",
    "result": null,
    "profitUnits": null
   }
@@ -500,16 +527,6 @@
    ]
   },
   {
-   "gameId": "mls:401933715",
-   "match": "Houston Dynamo FC @ San Jose Earthquakes",
-   "league": "MLS",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Steam: favourite shortened 2.25 \u2192 2.05 (+10%) \u2014 market confirming"
-   ]
-  },
-  {
    "gameId": "bundesliga:401884718",
    "match": "SC Paderborn 07 @ Bayern Munich",
    "league": "Bundesliga",
@@ -800,10 +817,11 @@
    "gameId": "ligue1:401876380",
    "match": "Brest @ Stade Rennais",
    "league": "Ligue 1",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.87 \u2192 2.05 (-9%) \u2014 money moving the other way"
    ]
   },
   {
