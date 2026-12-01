@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T13:28:58.143195+00:00",
+ "generatedAt": "2026-12-01T13:59:29.583240+00:00",
  "picks": [
   {
    "gameId": "wta:186872",
@@ -32,9 +32,9 @@
    "sport": "nba",
    "side": "home",
    "price": 1.48,
-   "modelProb": 0.7129,
-   "marketProb": 0.6696,
-   "edgePct": 0.0497,
+   "modelProb": 0.7088,
+   "marketProb": 0.6621,
+   "edgePct": 0.0531,
    "tier": "HIGH",
    "bookCount": 11,
    "startsAt": "2026-12-02T01:30Z",
@@ -274,8 +274,30 @@
    ]
   },
   {
+   "gameId": "esports:134596",
+   "match": "Pure vs B8",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:134595",
    "match": "Iberian Soul vs Sangal",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:134538",
+   "match": "Drama Esports vs Team Aces",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -486,16 +508,6 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "laliga:401882786",
-   "match": "Espanyol @ Alav\u00e9s",
-   "league": "La Liga",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 1.91 \u2192 2.08 (-8%) \u2014 money moving the other way"
    ]
   },
   {
