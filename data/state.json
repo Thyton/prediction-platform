@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T21:06:51.985590+00:00",
+ "generatedAt": "2026-12-01T21:37:13.663420+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -251,17 +251,6 @@
    ]
   },
   {
-   "gameId": "esports:134983",
-   "match": "L G vs Ex Astral",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:134870",
    "match": "Tulpar vs Young Tigeres",
    "league": "Esports",
@@ -323,7 +312,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.50 \u2192 1.45 (+72%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 2.45 \u2192 1.30 (+88%) \u2014 market confirming"
    ]
   },
   {
@@ -497,7 +487,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.62 \u2192 1.42 (+15%) \u2014 market confirming"
+    "Steam: favourite shortened 1.61 \u2192 1.40 (+15%) \u2014 market confirming"
    ]
   },
   {
@@ -558,7 +548,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
