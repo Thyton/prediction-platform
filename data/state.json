@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T02:49:08.781745+00:00",
+ "generatedAt": "2026-12-01T03:19:37.852522+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -212,12 +212,10 @@
    "gameId": "nhl:401892826",
    "match": "Carolina Hurricanes @ New York Rangers",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.51 \u2192 1.01 (+50%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -237,9 +235,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.30 \u2192 1.06 (+23%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -249,8 +246,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.50 \u2192 1.07 (+40%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -261,17 +257,18 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.77 \u2192 1.20 (+48%) \u2014 market confirming"
+    "Steam: favourite shortened 1.77 \u2192 1.07 (+65%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "nhl:401892829",
    "match": "Chicago Blackhawks @ Winnipeg Jets",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.36 \u2192 1.50 (-9%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.36 \u2192 1.15 (+18%) \u2014 market confirming"
    ]
   },
   {
@@ -281,8 +278,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.76 \u2192 1.02 (+72%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -293,7 +289,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.29 \u2192 1.10 (+17%) \u2014 market confirming"
+    "Steam: favourite shortened 1.29 \u2192 1.07 (+21%) \u2014 market confirming"
    ]
   },
   {
@@ -303,7 +299,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.56 \u2192 1.40 (+11%) \u2014 market confirming"
+    "Steam: favourite shortened 1.57 \u2192 1.43 (+10%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "nba:401910067",
+   "match": "New Orleans Pelicans @ Sacramento Kings",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.80 \u2192 2.15 (-16%) \u2014 money moving the other way"
    ]
   },
   {
