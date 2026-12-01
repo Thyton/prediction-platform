@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T02:18:39.471435+00:00",
+ "generatedAt": "2026-12-01T02:49:08.781745+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -195,7 +195,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -205,19 +205,19 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.87 \u2192 1.02 (+83%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nhl:401892826",
    "match": "Carolina Hurricanes @ New York Rangers",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.52 \u2192 1.04 (+46%) \u2014 market confirming"
+    "Steam: favourite shortened 1.51 \u2192 1.01 (+50%) \u2014 market confirming"
    ]
   },
   {
@@ -227,18 +227,30 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.88 \u2192 1.19 (+58%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nba:401910063",
    "match": "Oklahoma City Thunder @ Brooklyn Nets",
    "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.30 \u2192 1.06 (+23%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "nba:401910064",
+   "match": "Los Angeles Lakers @ Houston Rockets",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.50 \u2192 1.07 (+40%) \u2014 market confirming"
    ]
   },
   {
@@ -249,7 +261,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.77 \u2192 1.25 (+42%) \u2014 market confirming"
+    "Steam: favourite shortened 1.77 \u2192 1.20 (+48%) \u2014 market confirming"
    ]
   },
   {
@@ -259,7 +271,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.36 \u2192 1.53 (-11%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.36 \u2192 1.50 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -270,17 +282,28 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.77 \u2192 1.26 (+40%) \u2014 market confirming"
+    "Steam: favourite shortened 1.76 \u2192 1.02 (+72%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "nba:401910066",
    "match": "San Antonio Spurs @ Milwaukee Bucks",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.28 \u2192 1.59 (-20%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.29 \u2192 1.10 (+17%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "nfl:401873094",
+   "match": "Carolina Panthers @ Tampa Bay Buccaneers",
+   "league": "NFL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 1.56 \u2192 1.40 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -337,10 +360,9 @@
    "gameId": "ncaab:401909790",
    "match": "Northern Iowa Panthers @ Kansas Jayhawks",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
