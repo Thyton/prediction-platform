@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T15:00:34.256437+00:00",
+ "generatedAt": "2026-12-01T15:31:10.838245+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -251,17 +251,6 @@
    ]
   },
   {
-   "gameId": "esports:134431",
-   "match": "Flyquest vs 100 Thieves",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:134982",
    "match": "Basement Boys vs Hype Tech",
    "league": "Esports",
@@ -343,7 +332,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.44 \u2192 1.32 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -507,6 +497,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "mls:401933715",
+   "match": "Houston Dynamo FC @ San Jose Earthquakes",
+   "league": "MLS",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 2.25 \u2192 2.05 (+10%) \u2014 market confirming"
    ]
   },
   {
