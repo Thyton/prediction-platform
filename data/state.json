@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T12:27:59.249022+00:00",
+ "generatedAt": "2026-12-01T12:58:28.206906+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -275,6 +275,17 @@
   {
    "gameId": "esports:134982",
    "match": "Basement Boys vs Hype Tech",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:134595",
+   "match": "Iberian Soul vs Sangal",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -658,7 +669,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.44 \u2192 1.32 (+8%) \u2014 market confirming"
    ]
   },
   {
