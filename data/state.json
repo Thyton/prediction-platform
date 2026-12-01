@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T09:55:47.218996+00:00",
+ "generatedAt": "2026-12-01T10:26:10.951944+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -632,10 +632,11 @@
    "gameId": "ligue1:401876385",
    "match": "Le Havre AC @ Lens",
    "league": "Ligue 1",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -665,7 +666,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 2.20 \u2192 2.63 (-16%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.23 \u2192 2.63 (-15%) \u2014 money moving the other way"
    ]
   },
   {
