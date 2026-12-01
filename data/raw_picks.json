@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T19:35:34.906291+00:00",
+ "generatedAt": "2026-12-01T20:06:00.384809+00:00",
  "picks": [
   {
    "gameId": "wta:186872",
@@ -13,7 +13,7 @@
    "edgePct": 0.4614,
    "tier": "PREMIUM",
    "bookCount": 0,
-   "startsAt": "2026-12-01T19:40Z",
+   "startsAt": "2026-12-01T19:45Z",
    "modelPriced": true,
    "why": "Alice Tubello rated 72% to win; a 46-point rating gap with no market price to lean on.",
    "edgeKind": "model",
@@ -117,6 +117,29 @@
    "homeAbbr": "LAZ",
    "awayAbbr": "ATA",
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875029/atalanta-lazio"
+  },
+  {
+   "gameId": "ucl:401915285",
+   "match": "Manchester City @ Barcelona",
+   "league": "Champions League",
+   "sport": "ucl",
+   "side": "home",
+   "price": 1.77,
+   "modelProb": 0.7307,
+   "marketProb": 0.6878,
+   "edgePct": 0.0495,
+   "tier": "HIGH",
+   "bookCount": 8,
+   "startsAt": "2026-12-08T20:00Z",
+   "edgeKind": "market",
+   "why": "Barcelona rated 73% to win; across 4 tracked games per side; with 8 books quoting; a slim but real gap to the market price.",
+   "home": "Barcelona",
+   "away": "Manchester City",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "homeAbbr": "BAR",
+   "awayAbbr": "MNC",
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915285/manchester-city-barcelona"
   }
  ],
  "alerts": [
@@ -366,7 +389,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.85 \u2192 1.62 (+14%) \u2014 market confirming"
+    "Steam: favourite shortened 1.87 \u2192 1.61 (+16%) \u2014 market confirming"
    ]
   },
   {
@@ -452,6 +475,39 @@
    ]
   },
   {
+   "gameId": "ncaab:401921877",
+   "match": "Minnesota Golden Gophers @ Michigan State Spartans",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401920430",
+   "match": "Kentucky Wildcats @ Virginia Cavaliers",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401921647",
+   "match": "Vanderbilt Commodores @ Notre Dame Fighting Irish",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "brasileirao:401841338",
    "match": "S\u00e3o Paulo @ Athletico-PR",
    "league": "Brazil Serie A",
@@ -514,6 +570,17 @@
    ]
   },
   {
+   "gameId": "ncaab:401921878",
+   "match": "Ohio State Buckeyes @ Nebraska Cornhuskers",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "mls:401933735",
    "match": "LAFC @ St. Louis CITY SC",
    "league": "MLS",
@@ -521,6 +588,38 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401906763",
+   "match": "Alabama Crimson Tide @ Miami Hurricanes",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401921879",
+   "match": "Washington Huskies @ USC Trojans",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "eredivisie:401875522",
+   "match": "FC Groningen @ Telstar",
+   "league": "Dutch Eredivisie",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 2.43 \u2192 2.25 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -902,38 +1001,8 @@
    ]
   },
   {
-   "gameId": "ucl:401915289",
-   "match": "Galatasaray @ AEK Athens",
-   "league": "Champions League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ucl:401915288",
    "match": "Sporting CP @ AS Roma",
-   "league": "Champions League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ucl:401915286",
-   "match": "Paris Saint-Germain @ Aston Villa",
-   "league": "Champions League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ucl:401915285",
-   "match": "Manchester City @ Barcelona",
    "league": "Champions League",
    "severity": 1,
    "signal": "integrity_watch",
@@ -950,26 +1019,6 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ucl:401915371",
-   "match": "RB Leipzig @ Manchester United",
-   "league": "Champions League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ucl:401915287",
-   "match": "Club Brugge @ Napoli",
-   "league": "Champions League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
