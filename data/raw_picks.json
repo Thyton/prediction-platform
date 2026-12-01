@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T19:05:09.179807+00:00",
+ "generatedAt": "2026-12-01T19:35:34.906291+00:00",
  "picks": [
   {
    "gameId": "wta:186872",
@@ -13,7 +13,7 @@
    "edgePct": 0.4614,
    "tier": "PREMIUM",
    "bookCount": 0,
-   "startsAt": "2026-12-01T19:20Z",
+   "startsAt": "2026-12-01T19:40Z",
    "modelPriced": true,
    "why": "Alice Tubello rated 72% to win; a 46-point rating gap with no market price to lean on.",
    "edgeKind": "model",
@@ -31,10 +31,10 @@
    "league": "NBA",
    "sport": "nba",
    "side": "home",
-   "price": 1.48,
-   "modelProb": 0.7066,
-   "marketProb": 0.6582,
-   "edgePct": 0.0549,
+   "price": 1.45,
+   "modelProb": 0.7117,
+   "marketProb": 0.6674,
+   "edgePct": 0.0507,
    "tier": "HIGH",
    "bookCount": 12,
    "startsAt": "2026-12-02T01:30Z",
@@ -265,17 +265,6 @@
    ]
   },
   {
-   "gameId": "esports:134596",
-   "match": "Pure vs B8",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:134983",
    "match": "L G vs Ex Astral",
    "league": "Esports",
@@ -311,6 +300,17 @@
   {
    "gameId": "esports:134597",
    "match": "Pure vs Sangal",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:134599",
+   "match": "Iberian Soul 1 vs Sangal",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -366,7 +366,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.87 \u2192 1.64 (+14%) \u2014 market confirming"
+    "Steam: favourite shortened 1.85 \u2192 1.62 (+14%) \u2014 market confirming"
    ]
   },
   {
@@ -458,7 +458,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.62 \u2192 1.49 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -475,11 +476,10 @@
    "gameId": "brasileirao:401841341",
    "match": "Chapecoense @ Flamengo",
    "league": "Brazil Serie A",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 1.07 \u2192 19.74 (-95%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -859,6 +859,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ligaprof:401937487",
+   "match": "Boca Juniors @ Rosario Central",
+   "league": "Argentina Liga Profesional",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
    ]
   },
   {
