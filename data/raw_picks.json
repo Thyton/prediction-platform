@@ -1,29 +1,6 @@
 {
- "generatedAt": "2026-12-02T14:22:48.399035+00:00",
+ "generatedAt": "2026-12-02T14:53:18.752115+00:00",
  "picks": [
-  {
-   "gameId": "nba:401910085",
-   "match": "Indiana Pacers @ Atlanta Hawks",
-   "league": "NBA",
-   "sport": "nba",
-   "side": "home",
-   "price": 1.45,
-   "modelProb": 0.7221,
-   "marketProb": 0.6778,
-   "edgePct": 0.0501,
-   "tier": "HIGH",
-   "bookCount": 11,
-   "startsAt": "2026-12-03T01:00Z",
-   "edgeKind": "market",
-   "why": "Atlanta Hawks rated 72% to win; across 20 tracked games per side; with 11 books quoting; a slim but real gap to the market price.",
-   "home": "Atlanta Hawks",
-   "away": "Indiana Pacers",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-   "homeAbbr": "ATL",
-   "awayAbbr": "IND",
-   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910085/pacers-hawks"
-  },
   {
    "gameId": "seriea:401875029",
    "match": "Atalanta @ Lazio",
@@ -407,6 +384,17 @@
   {
    "gameId": "esports:134600",
    "match": "Metizport vs Envyus",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:134434",
+   "match": "1win vs Aurora Gaming",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
