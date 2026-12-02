@@ -1,56 +1,6 @@
 {
- "generatedAt": "2026-12-02T21:00:01.051683+00:00",
+ "generatedAt": "2026-12-02T21:30:36.172876+00:00",
  "picks": [
-  {
-   "gameId": "epl:401879219",
-   "match": "Sunderland @ Liverpool",
-   "league": "EPL",
-   "sport": "epl",
-   "side": "home",
-   "price": 1.47,
-   "modelProb": 0.8138,
-   "marketProb": 0.8038,
-   "edgePct": 0.0101,
-   "tier": "PREMIUM",
-   "bookCount": 1,
-   "startsAt": "2026-12-02T19:30Z",
-   "home": "Liverpool",
-   "away": "Sunderland",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-   "homeAbbr": "LIV",
-   "awayAbbr": "SUN",
-   "lockTs": "2026-11-23T20:59:06.229138+00:00",
-   "result": null,
-   "profitUnits": null,
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liverpool",
-   "why": "Liverpool rated 81% to win; with 1 book quoting; a slim but real gap to the market price."
-  },
-  {
-   "gameId": "epl:401879222",
-   "match": "Crystal Palace @ Chelsea",
-   "league": "EPL",
-   "sport": "epl",
-   "side": "home",
-   "price": 1.62,
-   "modelProb": 0.7599,
-   "marketProb": 0.7347,
-   "edgePct": 0.0252,
-   "tier": "PREMIUM",
-   "bookCount": 1,
-   "startsAt": "2026-12-02T19:30Z",
-   "home": "Chelsea",
-   "away": "Crystal Palace",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-   "homeAbbr": "CHE",
-   "awayAbbr": "CRY",
-   "lockTs": "2026-11-23T20:59:06.229138+00:00",
-   "result": null,
-   "profitUnits": null,
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea",
-   "why": "Chelsea rated 76% to win; with 1 book quoting; a slim but real gap to the market price."
-  },
   {
    "gameId": "nba:401910085",
    "match": "Indiana Pacers @ Atlanta Hawks",
@@ -358,17 +308,6 @@
    ]
   },
   {
-   "gameId": "esports:135288",
-   "match": "Falcons Force vs Ttg Esports",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:135289",
    "match": "Vitality Academy vs Fortress",
    "league": "Esports",
@@ -412,6 +351,17 @@
    ]
   },
   {
+   "gameId": "esports:135287",
+   "match": "Bangaranga vs Zotix",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:135290",
    "match": "Spirit Academy Green vs Partizan Ru",
    "league": "Esports",
@@ -440,7 +390,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.64 \u2192 1.87 (-12%) \u2014 money moving the other way"
+    "Big underdog priced: market implies low confidence",
+    "Drift against the favourite: 1.62 \u2192 23.00 (-93%) \u2014 money moving the other way"
    ]
   },
   {
@@ -450,7 +401,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.97 \u2192 2.70 (-27%) \u2014 money moving the other way"
+    "Big underdog priced: market implies low confidence",
+    "Drift against the favourite: 1.96 \u2192 17.00 (-88%) \u2014 money moving the other way"
    ]
   },
   {
@@ -460,18 +412,20 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.30 \u2192 2.00 (-35%) \u2014 money moving the other way"
+    "Big underdog priced: market implies low confidence",
+    "Drift against the favourite: 1.31 \u2192 6.00 (-78%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "epl:401879218",
    "match": "Leeds United @ Manchester City",
    "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.68 \u2192 1.02 (+65%) \u2014 market confirming"
+    "Steam: favourite shortened 1.67 \u2192 1.01 (+65%) \u2014 market confirming"
    ]
   },
   {
@@ -482,7 +436,17 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.25 \u2192 2.45 (-8%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.15 \u2192 3.45 (-38%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "epl:401878751",
+   "match": "Everton @ Aston Villa",
+   "league": "EPL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 1.95 \u2192 1.75 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -492,8 +456,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 2.00 \u2192 1.33 (+50%) \u2014 market confirming"
+    "Steam: favourite shortened 2.00 \u2192 1.38 (+45%) \u2014 market confirming"
    ]
   },
   {
@@ -503,7 +466,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.40 \u2192 1.59 (+51%) \u2014 market confirming"
+    "Steam: favourite shortened 2.40 \u2192 1.43 (+68%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "laliga:401882700",
+   "match": "Atl\u00e9tico Madrid @ Barcelona",
+   "league": "La Liga",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.42 \u2192 1.22 (+16%) \u2014 market confirming"
    ]
   },
   {
@@ -524,7 +498,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.39 \u2192 1.62 (-14%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.40 \u2192 1.65 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -654,7 +628,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1545,12 +1519,12 @@
   }
  ],
  "record": {
-  "graded": 29,
-  "correct": 17,
+  "graded": 31,
+  "correct": 19,
   "wrong": 12,
-  "accuracy": 0.5862,
-  "units": -2.93,
-  "rolling": 0.5862,
+  "accuracy": 0.6129,
+  "units": -1.84,
+  "rolling": 0.6129,
   "recent": [
    {
     "gameId": "wta:186911",
@@ -2121,6 +2095,32 @@
     "settledAt": "2026-11-30T21:44:15.965350+00:00"
    },
    {
+    "gameId": "epl:401879222",
+    "match": "Crystal Palace @ Chelsea",
+    "league": "EPL",
+    "sport": "epl",
+    "side": "home",
+    "price": 1.62,
+    "modelProb": 0.7599,
+    "marketProb": 0.7347,
+    "edgePct": 0.0252,
+    "tier": "PREMIUM",
+    "bookCount": 1,
+    "startsAt": "2026-12-02T19:30Z",
+    "home": "Chelsea",
+    "away": "Crystal Palace",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "homeAbbr": "CHE",
+    "awayAbbr": "CRY",
+    "lockTs": "2026-11-23T20:59:06.229138+00:00",
+    "result": "correct",
+    "profitUnits": 0.62,
+    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea",
+    "final": "2-1",
+    "settledAt": "2026-12-02T21:30:25.149092+00:00"
+   },
+   {
     "gameId": "bundesliga:401884720",
     "match": "Borussia M\u00f6nchengladbach @ Werder Bremen",
     "league": "Bundesliga",
@@ -2197,32 +2197,6 @@
     "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882796/rayo-vallecano-real-betis",
     "final": "0-1",
     "settledAt": "2026-11-28T14:59:57.093001+00:00"
-   },
-   {
-    "gameId": "seriea:401875081",
-    "match": "Parma @ Frosinone",
-    "league": "Serie A",
-    "sport": "seriea",
-    "side": "home",
-    "price": 1.55,
-    "modelProb": 0.8012,
-    "marketProb": 0.7891,
-    "edgePct": 0.0121,
-    "tier": "PREMIUM",
-    "bookCount": 10,
-    "startsAt": "2026-11-28T14:00Z",
-    "home": "Frosinone",
-    "away": "Parma",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-    "homeAbbr": "FRO",
-    "awayAbbr": "PAR",
-    "lockTs": "2026-11-23T20:59:06.229138+00:00",
-    "result": "correct",
-    "profitUnits": 0.55,
-    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875081/parma-frosinone",
-    "final": "3-0",
-    "settledAt": "2026-11-28T16:00:37.700159+00:00"
    }
   ]
  }

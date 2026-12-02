@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T21:00:00.867172+00:00",
+ "generatedAt": "2026-12-02T21:30:36.009476+00:00",
  "games": [
   {
    "id": "wta:186907",
@@ -878,69 +878,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:135288",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Falcons Force vs Ttg Esports",
-   "home": "Ttg Esports",
-   "away": "Falcons Force",
-   "startsAt": "2026-12-02T15:10:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Falcons Force",
-     "bestOdds": 1.27,
-     "otherOdds": 3.51,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    1,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:134988",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Phantom Esports vs Maybe Ukr",
-   "home": "Maybe Ukr",
-   "away": "Phantom Esports",
-   "startsAt": "2026-12-02T15:30:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    0,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:134542",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Noir Verse vs Forze Reload",
-   "home": "Forze Reload",
-   "away": "Noir Verse",
-   "startsAt": "2026-12-02T15:40:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:135289",
    "sport": "esports",
    "league": "Esports",
@@ -1052,6 +989,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135287",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Bangaranga vs Zotix",
+   "home": "Zotix",
+   "away": "Bangaranga",
+   "startsAt": "2026-12-02T19:15:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Bangaranga",
+     "bestOdds": 1.04,
+     "otherOdds": 8.3,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:135290",
    "sport": "esports",
    "league": "Esports",
@@ -1137,21 +1101,21 @@
    "homeId": "363",
    "awayId": "384",
    "startsAt": "2026-12-02T19:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/eng.1",
    "_eid": "401879222",
    "_cid": "401879222",
    "markets": {
     "h2h": {
-     "outcome": "Crystal Palace",
-     "bestOdds": 1.87,
-     "otherOdds": 6.0,
+     "outcome": "Chelsea",
+     "bestOdds": 23.0,
+     "otherOdds": 101.0,
      "bookCount": "7",
-     "favSide": "away",
+     "favSide": "home",
      "source": "oddsapi"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea",
    "drawPossible": true
   },
   {
@@ -1175,8 +1139,8 @@
    "markets": {
     "h2h": {
      "outcome": "Nottingham Forest",
-     "bestOdds": 2.7,
-     "otherOdds": 5.4,
+     "bestOdds": 17.0,
+     "otherOdds": 21.0,
      "bookCount": "7",
      "favSide": "away",
      "source": "oddsapi"
@@ -1199,21 +1163,21 @@
    "homeId": "364",
    "awayId": "366",
    "startsAt": "2026-12-02T19:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/eng.1",
    "_eid": "401879219",
    "_cid": "401879219",
    "markets": {
     "h2h": {
      "outcome": "Liverpool",
-     "bestOdds": 2.0,
-     "otherOdds": 14.0,
+     "bestOdds": 6.0,
+     "otherOdds": 1001.0,
      "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liverpool",
    "drawPossible": true
   },
   {
@@ -1230,21 +1194,21 @@
    "homeId": "382",
    "awayId": "357",
    "startsAt": "2026-12-02T19:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/eng.1",
    "_eid": "401879218",
    "_cid": "401879218",
    "markets": {
     "h2h": {
      "outcome": "Manchester City",
-     "bestOdds": 1.02,
-     "otherOdds": 401.0,
-     "bookCount": "7",
+     "bestOdds": 1.01,
+     "otherOdds": 1001.0,
+     "bookCount": "2",
      "favSide": "home",
      "source": "oddsapi"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879218/leeds-united-manchester-city",
    "drawPossible": true
   },
   {
@@ -1272,6 +1236,24 @@
    "noMarketOk": true
   },
   {
+   "id": "esports:135507",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Ulotota vs Red Canids Academy",
+   "home": "Red Canids Academy",
+   "away": "Ulotota",
+   "startsAt": "2026-12-02T20:15:00.000+00:00",
+   "state": "finished",
+   "markets": {},
+   "tier": "c",
+   "boType": 1,
+   "mapScore": [
+    0,
+    1
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "epl:401879223",
    "sport": "epl",
    "league": "EPL",
@@ -1292,8 +1274,8 @@
    "markets": {
     "h2h": {
      "outcome": "AFC Bournemouth",
-     "bestOdds": 2.45,
-     "otherOdds": 3.25,
+     "bestOdds": 3.45,
+     "otherOdds": 3.45,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -1322,8 +1304,8 @@
    "markets": {
     "h2h": {
      "outcome": "Everton",
-     "bestOdds": 1.95,
-     "otherOdds": 4.7,
+     "bestOdds": 1.75,
+     "otherOdds": 6.5,
      "bookCount": "7",
      "favSide": "away",
      "source": "oddsapi"
@@ -1353,8 +1335,8 @@
    "markets": {
     "h2h": {
      "outcome": "Arsenal",
-     "bestOdds": 1.33,
-     "otherOdds": 12.0,
+     "bestOdds": 1.38,
+     "otherOdds": 14.0,
      "bookCount": "7",
      "favSide": "away",
      "source": "oddsapi"
@@ -1384,8 +1366,8 @@
    "markets": {
     "h2h": {
      "outcome": "Newcastle United",
-     "bestOdds": 1.59,
-     "otherOdds": 6.5,
+     "bestOdds": 1.43,
+     "otherOdds": 10.5,
      "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
@@ -1393,6 +1375,24 @@
    },
    "espnUrl": null,
    "drawPossible": true
+  },
+  {
+   "id": "esports:135509",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Bestia Academy vs Mira Br",
+   "home": "Mira Br",
+   "away": "Bestia Academy",
+   "startsAt": "2026-12-02T20:20:00.000+00:00",
+   "state": "finished",
+   "markets": {},
+   "tier": "c",
+   "boType": 1,
+   "mapScore": [
+    0,
+    1
+   ],
+   "drawPossible": false
   },
   {
    "id": "laliga:401882700",
@@ -1415,9 +1415,9 @@
    "markets": {
     "h2h": {
      "outcome": "Barcelona",
-     "bestOdds": 1.51,
-     "otherOdds": 14.0,
-     "bookCount": "4",
+     "bestOdds": 1.22,
+     "otherOdds": 15.0,
+     "bookCount": "5",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -1476,8 +1476,8 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Pistons",
-     "bestOdds": 1.62,
-     "otherOdds": 2.41,
+     "bestOdds": 1.65,
+     "otherOdds": 2.46,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1663,7 +1663,7 @@
     "h2h": {
      "outcome": "Montreal Canadiens",
      "bestOdds": 1.73,
-     "otherOdds": 2.27,
+     "otherOdds": 2.26,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1754,7 +1754,7 @@
     "h2h": {
      "outcome": "Cruzeiro",
      "bestOdds": 2.05,
-     "otherOdds": 3.51,
+     "otherOdds": 3.42,
      "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
@@ -1847,7 +1847,7 @@
     "h2h": {
      "outcome": "Coritiba",
      "bestOdds": 2.57,
-     "otherOdds": 2.7,
+     "otherOdds": 2.66,
      "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
@@ -2062,8 +2062,8 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Lakers",
-     "bestOdds": 1.31,
-     "otherOdds": 3.75,
+     "bestOdds": 1.33,
+     "otherOdds": 3.74,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -2186,9 +2186,9 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Cougars",
-     "bestOdds": 1.01,
+     "bestOdds": 1.0,
      "otherOdds": 71.0,
-     "bookCount": "2",
+     "bookCount": "1",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2310,7 +2310,7 @@
     "h2h": {
      "outcome": "Phoenix Suns",
      "bestOdds": 1.29,
-     "otherOdds": 4.2,
+     "otherOdds": 4.0,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -2464,8 +2464,8 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Timberwolves",
-     "bestOdds": 1.461,
-     "otherOdds": 2.8,
+     "bestOdds": 1.541,
+     "otherOdds": 2.55,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -3217,7 +3217,7 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Wild",
-     "bestOdds": 1.77,
+     "bestOdds": 1.76,
      "otherOdds": 2.25,
      "bookCount": "10",
      "favSide": "away",
@@ -3249,7 +3249,7 @@
     "h2h": {
      "outcome": "Monterrey",
      "bestOdds": 2.35,
-     "otherOdds": 3.0,
+     "otherOdds": 2.9,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -3520,7 +3520,7 @@
     "h2h": {
      "outcome": "Galatasaray",
      "bestOdds": 1.39,
-     "otherOdds": 8.0,
+     "otherOdds": 7.5,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -5732,7 +5732,7 @@
      "outcome": "Charlotte FC",
      "bestOdds": 2.1,
      "otherOdds": 3.1,
-     "bookCount": "9",
+     "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6351,7 +6351,7 @@
     "h2h": {
      "outcome": "Paris Saint-Germain",
      "bestOdds": 1.91,
-     "otherOdds": 3.75,
+     "otherOdds": 3.85,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
