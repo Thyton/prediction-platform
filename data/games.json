@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T13:21:38.807272+00:00",
+ "generatedAt": "2026-12-02T13:52:08.932452+00:00",
  "games": [
   {
    "id": "wta:186907",
@@ -498,24 +498,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:134745",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Detonate vs Iowa Stormboar",
-   "home": "Iowa Stormboar",
-   "away": "Detonate",
-   "startsAt": "2026-12-02T02:00:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    1,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "nba:401910073",
    "sport": "nba",
    "league": "NBA",
@@ -838,33 +820,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:134438",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "100 Thieves vs Falcons Esports",
-   "home": "Falcons Esports",
-   "away": "100 Thieves",
-   "startsAt": "2026-12-02T04:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Falcons Esports",
-     "bestOdds": 1.001,
-     "otherOdds": 12.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "s",
-   "boType": 3,
-   "mapScore": [
-    2,
-    1
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "nba:401910074",
    "sport": "nba",
    "league": "NBA",
@@ -1048,6 +1003,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:134601",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Nexus vs Inner Circle Esports",
+   "home": "Inner Circle Esports",
+   "away": "Nexus",
+   "startsAt": "2026-12-02T11:00:00.000+00:00",
+   "state": "current",
+   "markets": {
+    "h2h": {
+     "outcome": "Nexus",
+     "bestOdds": 1.05,
+     "otherOdds": 7.5,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    1,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:134600",
    "sport": "esports",
    "league": "Esports",
@@ -1067,6 +1049,24 @@
     }
    },
    "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:134889",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Natus Vincere Junior vs State",
+   "home": "State",
+   "away": "Natus Vincere Junior",
+   "startsAt": "2026-12-02T11:30:00.000+00:00",
+   "state": "finished",
+   "markets": {},
+   "tier": "c",
    "boType": 3,
    "mapScore": [
     2,
@@ -1266,7 +1266,7 @@
    "markets": {
     "h2h": {
      "outcome": "Real Madrid",
-     "bestOdds": 1.43,
+     "bestOdds": 1.44,
      "otherOdds": 6.75,
      "bookCount": "7",
      "favSide": "away",
@@ -1414,8 +1414,8 @@
    "markets": {
     "h2h": {
      "outcome": "Manchester City",
-     "bestOdds": 1.7,
-     "otherOdds": 5.1,
+     "bestOdds": 1.69,
+     "otherOdds": 5.25,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -1592,8 +1592,8 @@
    "markets": {
     "h2h": {
      "outcome": "Barcelona",
-     "bestOdds": 1.39,
-     "otherOdds": 6.75,
+     "bestOdds": 1.4,
+     "otherOdds": 7.0,
      "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
@@ -1653,9 +1653,9 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Pistons",
-     "bestOdds": 1.4,
-     "otherOdds": 3.2,
-     "bookCount": "11",
+     "bestOdds": 1.39,
+     "otherOdds": 3.25,
+     "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -1685,8 +1685,8 @@
     "h2h": {
      "outcome": "Denver Nuggets",
      "bestOdds": 1.45,
-     "otherOdds": 3.06,
-     "bookCount": "11",
+     "otherOdds": 3.25,
+     "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -1715,7 +1715,7 @@
    "markets": {
     "h2h": {
      "outcome": "Philadelphia Union",
-     "bestOdds": 2.45,
+     "bestOdds": 2.46,
      "otherOdds": 2.94,
      "bookCount": "11",
      "favSide": "away",
@@ -1778,7 +1778,7 @@
     "h2h": {
      "outcome": "Vanderbilt Commodores",
      "bestOdds": 1.4,
-     "otherOdds": 3.3,
+     "otherOdds": 3.25,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -1809,8 +1809,8 @@
     "h2h": {
      "outcome": "Boston Celtics",
      "bestOdds": 1.17,
-     "otherOdds": 5.6,
-     "bookCount": "11",
+     "otherOdds": 5.75,
+     "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -1962,7 +1962,7 @@
     "h2h": {
      "outcome": "Flamengo",
      "bestOdds": 1.1,
-     "otherOdds": 23.79,
+     "otherOdds": 23.89,
      "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
@@ -2023,8 +2023,8 @@
    "markets": {
     "h2h": {
      "outcome": "Coritiba",
-     "bestOdds": 2.35,
-     "otherOdds": 2.95,
+     "bestOdds": 2.45,
+     "otherOdds": 2.85,
      "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
@@ -2054,7 +2054,7 @@
    "markets": {
     "h2h": {
      "outcome": "Red Bull Bragantino",
-     "bestOdds": 1.606,
+     "bestOdds": 1.588,
      "otherOdds": 5.0,
      "bookCount": "1",
      "favSide": "home"
@@ -2084,8 +2084,8 @@
    "markets": {
     "h2h": {
      "outcome": "Corinthians",
-     "bestOdds": 1.77,
-     "otherOdds": 5.25,
+     "bestOdds": 1.8,
+     "otherOdds": 5.0,
      "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
@@ -2115,8 +2115,8 @@
    "markets": {
     "h2h": {
      "outcome": "Santos",
-     "bestOdds": 1.77,
-     "otherOdds": 4.3,
+     "bestOdds": 1.82,
+     "otherOdds": 4.25,
      "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
@@ -2199,9 +2199,9 @@
    "markets": {
     "h2h": {
      "outcome": "Dallas Mavericks",
-     "bestOdds": 1.86,
+     "bestOdds": 1.91,
      "otherOdds": 2.02,
-     "bookCount": "11",
+     "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2232,7 +2232,7 @@
      "outcome": "New York Knicks",
      "bestOdds": 1.34,
      "otherOdds": 3.6,
-     "bookCount": "11",
+     "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2263,7 +2263,7 @@
      "outcome": "Los Angeles Lakers",
      "bestOdds": 1.27,
      "otherOdds": 4.2,
-     "bookCount": "11",
+     "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2292,9 +2292,9 @@
    "markets": {
     "h2h": {
      "outcome": "Oklahoma City Thunder",
-     "bestOdds": 1.19,
+     "bestOdds": 1.18,
      "otherOdds": 5.56,
-     "bookCount": "10",
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2387,7 +2387,7 @@
      "outcome": "Houston Cougars",
      "bestOdds": 1.01,
      "otherOdds": 71.0,
-     "bookCount": "2",
+     "bookCount": "3",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2515,7 +2515,7 @@
      "outcome": "Nebraska Cornhuskers",
      "bestOdds": 1.32,
      "otherOdds": 4.1,
-     "bookCount": "11",
+     "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2576,7 +2576,7 @@
      "outcome": "Phoenix Suns",
      "bestOdds": 1.29,
      "otherOdds": 4.21,
-     "bookCount": "11",
+     "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2690,7 +2690,7 @@
     "h2h": {
      "outcome": "Utah Mammoth",
      "bestOdds": 1.8,
-     "otherOdds": 2.16,
+     "otherOdds": 2.14,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -5932,7 +5932,7 @@
     "h2h": {
      "outcome": "Getafe",
      "bestOdds": 2.55,
-     "otherOdds": 3.25,
+     "otherOdds": 3.3,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -6367,7 +6367,7 @@
    "markets": {
     "h2h": {
      "outcome": "Alverca",
-     "bestOdds": 1.96,
+     "bestOdds": 1.98,
      "otherOdds": 4.0,
      "bookCount": "8",
      "favSide": "home",
