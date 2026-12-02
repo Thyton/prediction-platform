@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T17:56:42.558325+00:00",
+ "generatedAt": "2026-12-02T18:27:15.685997+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -50,33 +50,6 @@
    "profitUnits": null,
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea",
    "why": "Chelsea rated 76% to win; with 1 book quoting; a slim but real gap to the market price."
-  },
-  {
-   "gameId": "wta:186911",
-   "match": "Polona Hercog vs Ipek Oz",
-   "league": "Quito Open",
-   "sport": "wta",
-   "side": "away",
-   "price": 1.51,
-   "modelProb": 0.7128,
-   "marketProb": null,
-   "edgePct": 0.4386,
-   "tier": "PREMIUM",
-   "bookCount": 0,
-   "startsAt": "2026-12-02T05:00Z",
-   "modelPriced": true,
-   "why": "Polona Hercog rated 71% to win; across 9 tracked games per side; a 44-point rating gap with no market price to lean on.",
-   "edgeKind": "model",
-   "home": "Ipek Oz",
-   "away": "Polona Hercog",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "espnUrl": null,
-   "lockTs": "2026-12-01T16:32:20.446855+00:00",
-   "result": null,
-   "profitUnits": null
   },
   {
    "gameId": "nba:401910085",
@@ -374,17 +347,6 @@
    ]
   },
   {
-   "gameId": "esports:134601",
-   "match": "Nexus vs Inner Circle Esports",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:134434",
    "match": "1win vs Aurora Gaming",
    "league": "Esports",
@@ -438,6 +400,17 @@
    ]
   },
   {
+   "gameId": "esports:134603",
+   "match": "Nexus vs Envyus",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:134602",
    "match": "Inner Circle Esports vs Metizport",
    "league": "Esports",
@@ -488,6 +461,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nba:401910076",
+   "match": "Memphis Grizzlies @ Detroit Pistons",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.40 \u2192 1.63 (-14%) \u2014 money moving the other way"
    ]
   },
   {
@@ -935,16 +918,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ligapt:401885383",
-   "match": "Gil Vicente @ Estrela",
-   "league": "Portugal Primeira Liga",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 2.45 \u2192 2.70 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1537,13 +1510,42 @@
   }
  ],
  "record": {
-  "graded": 28,
+  "graded": 29,
   "correct": 17,
-  "wrong": 11,
-  "accuracy": 0.6071,
-  "units": -1.93,
-  "rolling": 0.6071,
+  "wrong": 12,
+  "accuracy": 0.5862,
+  "units": -2.93,
+  "rolling": 0.5862,
   "recent": [
+   {
+    "gameId": "wta:186911",
+    "match": "Polona Hercog vs Ipek Oz",
+    "league": "Quito Open",
+    "sport": "wta",
+    "side": "away",
+    "price": 1.51,
+    "modelProb": 0.7128,
+    "marketProb": null,
+    "edgePct": 0.4386,
+    "tier": "PREMIUM",
+    "bookCount": 0,
+    "startsAt": "2026-12-02T05:00Z",
+    "modelPriced": true,
+    "why": "Polona Hercog rated 71% to win; across 9 tracked games per side; a 44-point rating gap with no market price to lean on.",
+    "edgeKind": "model",
+    "home": "Ipek Oz",
+    "away": "Polona Hercog",
+    "homeLogo": null,
+    "awayLogo": null,
+    "homeAbbr": null,
+    "awayAbbr": null,
+    "espnUrl": null,
+    "lockTs": "2026-12-01T16:32:20.446855+00:00",
+    "result": "wrong",
+    "profitUnits": -1.0,
+    "final": "1-0",
+    "settledAt": "2026-12-02T18:27:01.988811+00:00"
+   },
    {
     "gameId": "nba:401910072",
     "match": "Toronto Raptors @ Houston Rockets",
@@ -2186,32 +2188,6 @@
     "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875081/parma-frosinone",
     "final": "3-0",
     "settledAt": "2026-11-28T16:00:37.700159+00:00"
-   },
-   {
-    "gameId": "wta:186827",
-    "match": "Leyre Romero Gormaz vs Nadia Podoroska",
-    "league": "IEB+ Argentina Open",
-    "sport": "wta",
-    "side": "away",
-    "price": 1.18,
-    "modelProb": 0.833,
-    "marketProb": null,
-    "edgePct": 0.6661,
-    "tier": "PREMIUM",
-    "bookCount": 0,
-    "startsAt": "2026-11-24T19:30Z",
-    "modelPriced": true,
-    "home": "Nadia Podoroska",
-    "away": "Leyre Romero Gormaz",
-    "homeLogo": null,
-    "awayLogo": null,
-    "homeAbbr": null,
-    "awayAbbr": null,
-    "lockTs": "2026-11-23T20:59:06.229138+00:00",
-    "result": "wrong",
-    "profitUnits": -1.0,
-    "final": "1-0",
-    "settledAt": "2026-11-24T22:13:00.127779+00:00"
    }
   ]
  }

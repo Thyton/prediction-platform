@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T17:56:42.399025+00:00",
+ "generatedAt": "2026-12-02T18:27:15.446549+00:00",
  "games": [
   {
    "id": "wta:186907",
@@ -851,33 +851,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:134601",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Nexus vs Inner Circle Esports",
-   "home": "Inner Circle Esports",
-   "away": "Nexus",
-   "startsAt": "2026-12-02T11:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Nexus",
-     "bestOdds": 1.05,
-     "otherOdds": 7.5,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    1,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:134434",
    "sport": "esports",
    "league": "Esports",
@@ -1013,6 +986,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:134603",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Nexus vs Envyus",
+   "home": "Envyus",
+   "away": "Nexus",
+   "startsAt": "2026-12-02T14:25:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Envyus",
+     "bestOdds": 1.003,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    2,
+    1
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:134602",
    "sport": "esports",
    "league": "Esports",
@@ -1085,30 +1085,6 @@
    "drawPossible": false
   },
   {
-   "id": "wta:186911",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Polona Hercog vs Ipek Oz",
-   "home": "Ipek Oz",
-   "away": "Polona Hercog",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-02T15:35Z",
-   "state": "in",
-   "_path": "tennis/wta",
-   "_eid": "186911",
-   "_cid": "186911",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
    "id": "esports:134542",
    "sport": "esports",
    "league": "Esports",
@@ -1125,30 +1101,6 @@
     0
    ],
    "drawPossible": false
-  },
-  {
-   "id": "wta:186865",
-   "sport": "wta",
-   "league": "Open Angers Loire Trélazé",
-   "match": "Greet Minnen vs Sonay Kartal",
-   "home": "Sonay Kartal",
-   "away": "Greet Minnen",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-02T15:50Z",
-   "state": "in",
-   "_path": "tennis/wta",
-   "_eid": "186865",
-   "_cid": "186865",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open Angers Loire Trélazé",
-   "noMarketOk": true
   },
   {
    "id": "wta:186912",
@@ -1188,46 +1140,22 @@
    "homeId": "89",
    "awayId": "86",
    "startsAt": "2026-12-02T18:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/esp.1",
    "_eid": "401882698",
    "_cid": "401882698",
    "markets": {
     "h2h": {
      "outcome": "Real Madrid",
-     "bestOdds": 1.43,
-     "otherOdds": 7.0,
-     "bookCount": "7",
+     "bestOdds": 1.45,
+     "otherOdds": 7.5,
+     "bookCount": "5",
      "favSide": "away",
      "source": "oddsapi"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882698/real-madrid-real-sociedad",
-   "drawPossible": true
-  },
-  {
-   "id": "wta:186914",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Laura Pigossi vs Tatjana Maria",
-   "home": "Tatjana Maria",
-   "away": "Laura Pigossi",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-02T18:05Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "186914",
-   "_cid": "186914",
-   "markets": {},
    "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
+   "drawPossible": true
   },
   {
    "id": "wta:186873",
@@ -1242,8 +1170,8 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-02T18:10Z",
-   "state": "pre",
+   "startsAt": "2026-12-02T18:20Z",
+   "state": "in",
    "_path": "tennis/wta",
    "_eid": "186873",
    "_cid": "186873",
@@ -1251,6 +1179,30 @@
    "espnUrl": null,
    "drawPossible": false,
    "tournament": "Open Angers Loire Trélazé",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:186914",
+   "sport": "wta",
+   "league": "Quito Open",
+   "match": "Laura Pigossi vs Tatjana Maria",
+   "home": "Tatjana Maria",
+   "away": "Laura Pigossi",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-02T18:25Z",
+   "state": "in",
+   "_path": "tennis/wta",
+   "_eid": "186914",
+   "_cid": "186914",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Quito Open",
    "noMarketOk": true
   },
   {
@@ -1274,8 +1226,8 @@
    "markets": {
     "h2h": {
      "outcome": "Chelsea",
-     "bestOdds": 1.62,
-     "otherOdds": 5.3,
+     "bestOdds": 1.68,
+     "otherOdds": 5.25,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -1336,8 +1288,8 @@
    "markets": {
     "h2h": {
      "outcome": "Liverpool",
-     "bestOdds": 1.31,
-     "otherOdds": 11.0,
+     "bestOdds": 1.34,
+     "otherOdds": 10.5,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -1367,8 +1319,8 @@
    "markets": {
     "h2h": {
      "outcome": "Manchester City",
-     "bestOdds": 1.67,
-     "otherOdds": 5.25,
+     "bestOdds": 1.64,
+     "otherOdds": 5.4,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -1390,7 +1342,7 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-02T19:30Z",
+   "startsAt": "2026-12-02T19:50Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "186855",
@@ -1606,8 +1558,8 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Pistons",
-     "bestOdds": 1.45,
-     "otherOdds": 3.0,
+     "bestOdds": 1.63,
+     "otherOdds": 2.46,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1637,8 +1589,8 @@
    "markets": {
     "h2h": {
      "outcome": "Denver Nuggets",
-     "bestOdds": 1.43,
-     "otherOdds": 3.1,
+     "bestOdds": 1.38,
+     "otherOdds": 3.65,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -1731,7 +1683,7 @@
     "h2h": {
      "outcome": "Vanderbilt Commodores",
      "bestOdds": 1.45,
-     "otherOdds": 3.05,
+     "otherOdds": 2.9,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -1762,7 +1714,7 @@
     "h2h": {
      "outcome": "Boston Celtics",
      "bestOdds": 1.17,
-     "otherOdds": 5.7,
+     "otherOdds": 5.75,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1793,7 +1745,7 @@
     "h2h": {
      "outcome": "Montreal Canadiens",
      "bestOdds": 1.78,
-     "otherOdds": 2.2,
+     "otherOdds": 2.18,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -1884,7 +1836,7 @@
     "h2h": {
      "outcome": "Cruzeiro",
      "bestOdds": 2.12,
-     "otherOdds": 3.24,
+     "otherOdds": 3.26,
      "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
@@ -2037,8 +1989,8 @@
    "markets": {
     "h2h": {
      "outcome": "Corinthians",
-     "bestOdds": 1.83,
-     "otherOdds": 4.9,
+     "bestOdds": 1.8,
+     "otherOdds": 5.25,
      "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
@@ -2130,7 +2082,7 @@
    "markets": {
     "h2h": {
      "outcome": "Dallas Mavericks",
-     "bestOdds": 1.87,
+     "bestOdds": 1.91,
      "otherOdds": 2.02,
      "bookCount": "12",
      "favSide": "home",
@@ -2192,8 +2144,8 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Lakers",
-     "bestOdds": 1.29,
-     "otherOdds": 4.01,
+     "bestOdds": 1.31,
+     "otherOdds": 3.9,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -2254,8 +2206,8 @@
    "markets": {
     "h2h": {
      "outcome": "Atlanta Hawks",
-     "bestOdds": 1.5,
-     "otherOdds": 2.88,
+     "bestOdds": 1.44,
+     "otherOdds": 3.0,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -2285,8 +2237,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Antonio Spurs",
-     "bestOdds": 1.15,
-     "otherOdds": 7.0,
+     "bestOdds": 1.12,
+     "otherOdds": 8.0,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -2348,7 +2300,7 @@
     "h2h": {
      "outcome": "St. Louis Blues",
      "bestOdds": 1.78,
-     "otherOdds": 2.2,
+     "otherOdds": 2.19,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -2901,8 +2853,8 @@
     "h2h": {
      "outcome": "Florida Panthers",
      "bestOdds": 1.7,
-     "otherOdds": 2.3,
-     "bookCount": "7",
+     "otherOdds": 2.36,
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2964,7 +2916,7 @@
      "outcome": "Colorado Avalanche",
      "bestOdds": 1.67,
      "otherOdds": 2.35,
-     "bookCount": "7",
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2995,7 +2947,7 @@
      "outcome": "New York Rangers",
      "bestOdds": 1.57,
      "otherOdds": 2.6,
-     "bookCount": "7",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3026,7 +2978,7 @@
      "outcome": "Carolina Hurricanes",
      "bestOdds": 1.32,
      "otherOdds": 3.64,
-     "bookCount": "7",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -5452,8 +5404,8 @@
    "markets": {
     "h2h": {
      "outcome": "Newcastle United",
-     "bestOdds": 1.87,
-     "otherOdds": 4.25,
+     "bestOdds": 1.86,
+     "otherOdds": 4.3,
      "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
