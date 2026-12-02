@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T11:19:34.644227+00:00",
+ "generatedAt": "2026-12-02T11:50:03.188728+00:00",
  "picks": [
   {
    "gameId": "nba:401910085",
@@ -30,10 +30,10 @@
    "league": "Bundesliga",
    "sport": "bundesliga",
    "side": "home",
-   "price": 1.89,
-   "modelProb": 0.7235,
-   "marketProb": 0.6736,
-   "edgePct": 0.0558,
+   "price": 1.9,
+   "modelProb": 0.7229,
+   "marketProb": 0.6724,
+   "edgePct": 0.0563,
    "tier": "HIGH",
    "bookCount": 10,
    "startsAt": "2026-12-05T14:30Z",
@@ -196,17 +196,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports:134744",
-   "match": "Empire vs Lag Gaming",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -440,6 +429,17 @@
    ]
   },
   {
+   "gameId": "esports:134439",
+   "match": "Natus Vincere vs Legacy Br",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "epl:401879219",
    "match": "Sunderland @ Liverpool",
    "league": "EPL",
@@ -468,8 +468,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Drift against the favourite: 1.17 \u2192 1.28 (-8%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -511,16 +510,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "brasileirao:401841340",
-   "match": "Internacional @ Cruzeiro",
-   "league": "Brazil Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Steam: favourite shortened 2.33 \u2192 2.14 (+9%) \u2014 market confirming"
    ]
   },
   {

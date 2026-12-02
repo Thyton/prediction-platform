@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T11:19:34.502281+00:00",
+ "generatedAt": "2026-12-02T11:50:03.022359+00:00",
  "games": [
   {
    "id": "wta:186907",
@@ -323,33 +323,6 @@
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892832/sharks-devils",
-   "drawPossible": false
-  },
-  {
-   "id": "esports:134744",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Empire vs Lag Gaming",
-   "home": "Lag Gaming",
-   "away": "Empire",
-   "startsAt": "2026-12-02T01:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Lag Gaming",
-     "bestOdds": 1.33,
-     "otherOdds": 3.06,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
    "drawPossible": false
   },
   {
@@ -1075,6 +1048,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:134439",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Natus Vincere vs Legacy Br",
+   "home": "Legacy Br",
+   "away": "Natus Vincere",
+   "startsAt": "2026-12-02T09:30:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Natus Vincere",
+     "bestOdds": 1.001,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "s",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "wta:186870",
    "sport": "wta",
    "league": "Open Angers Loire Trélazé",
@@ -1088,7 +1088,7 @@
    "homeId": null,
    "awayId": null,
    "startsAt": "2026-12-02T11:20Z",
-   "state": "pre",
+   "state": "in",
    "_path": "tennis/wta",
    "_eid": "186870",
    "_cid": "186870",
@@ -1496,7 +1496,7 @@
    "markets": {
     "h2h": {
      "outcome": "Aston Villa",
-     "bestOdds": 1.99,
+     "bestOdds": 1.95,
      "otherOdds": 3.9,
      "bookCount": "8",
      "favSide": "home",
@@ -1528,7 +1528,7 @@
     "h2h": {
      "outcome": "Arsenal",
      "bestOdds": 2.0,
-     "otherOdds": 3.95,
+     "otherOdds": 3.9,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -1620,8 +1620,8 @@
    "markets": {
     "h2h": {
      "outcome": "Michigan State Spartans",
-     "bestOdds": 1.282,
-     "otherOdds": 3.8,
+     "bestOdds": 1.253,
+     "otherOdds": 4.1,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1682,7 +1682,7 @@
     "h2h": {
      "outcome": "Denver Nuggets",
      "bestOdds": 1.45,
-     "otherOdds": 3.0,
+     "otherOdds": 2.95,
      "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
@@ -1838,7 +1838,7 @@
      "outcome": "Montreal Canadiens",
      "bestOdds": 1.77,
      "otherOdds": 2.2,
-     "bookCount": "12",
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -1927,7 +1927,7 @@
    "markets": {
     "h2h": {
      "outcome": "Cruzeiro",
-     "bestOdds": 2.14,
+     "bestOdds": 2.19,
      "otherOdds": 3.23,
      "bookCount": "10",
      "favSide": "home",
@@ -1989,7 +1989,7 @@
    "markets": {
     "h2h": {
      "outcome": "Grêmio",
-     "bestOdds": 1.83,
+     "bestOdds": 1.85,
      "otherOdds": 4.5,
      "bookCount": "9",
      "favSide": "home",
@@ -2228,7 +2228,7 @@
     "h2h": {
      "outcome": "New York Knicks",
      "bestOdds": 1.32,
-     "otherOdds": 3.85,
+     "otherOdds": 3.65,
      "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
@@ -2259,7 +2259,7 @@
     "h2h": {
      "outcome": "Los Angeles Lakers",
      "bestOdds": 1.27,
-     "otherOdds": 4.3,
+     "otherOdds": 4.2,
      "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
@@ -2415,7 +2415,7 @@
      "outcome": "St. Louis Blues",
      "bestOdds": 1.75,
      "otherOdds": 2.26,
-     "bookCount": "12",
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -2688,7 +2688,7 @@
      "outcome": "Utah Mammoth",
      "bestOdds": 1.8,
      "otherOdds": 2.14,
-     "bookCount": "12",
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -4414,7 +4414,7 @@
    "markets": {
     "h2h": {
      "outcome": "SC Freiburg",
-     "bestOdds": 1.89,
+     "bestOdds": 1.9,
      "otherOdds": 3.9,
      "bookCount": "10",
      "favSide": "home",
@@ -4538,7 +4538,7 @@
    "markets": {
     "h2h": {
      "outcome": "Manchester United",
-     "bestOdds": 1.49,
+     "bestOdds": 1.5,
      "otherOdds": 6.0,
      "bookCount": "10",
      "favSide": "home",
@@ -5354,7 +5354,7 @@
      "outcome": "Erzurum BB",
      "bestOdds": 2.63,
      "otherOdds": 2.96,
-     "bookCount": "7",
+     "bookCount": "6",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6484,7 +6484,7 @@
    "markets": {
     "h2h": {
      "outcome": "Alverca",
-     "bestOdds": 1.87,
+     "bestOdds": 1.9,
      "otherOdds": 4.25,
      "bookCount": "8",
      "favSide": "home",
