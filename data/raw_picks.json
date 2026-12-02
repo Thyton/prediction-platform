@@ -1,29 +1,6 @@
 {
- "generatedAt": "2026-12-02T05:14:01.324954+00:00",
+ "generatedAt": "2026-12-02T05:44:25.624549+00:00",
  "picks": [
-  {
-   "gameId": "nba:401910085",
-   "match": "Indiana Pacers @ Atlanta Hawks",
-   "league": "NBA",
-   "sport": "nba",
-   "side": "home",
-   "price": 1.43,
-   "modelProb": 0.7209,
-   "marketProb": 0.6757,
-   "edgePct": 0.051,
-   "tier": "HIGH",
-   "bookCount": 3,
-   "startsAt": "2026-12-03T01:00Z",
-   "edgeKind": "market",
-   "why": "Atlanta Hawks rated 72% to win; across 20 tracked games per side; with 3 books quoting; a slim but real gap to the market price.",
-   "home": "Atlanta Hawks",
-   "away": "Indiana Pacers",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-   "homeAbbr": "ATL",
-   "awayAbbr": "IND",
-   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910085/pacers-hawks"
-  },
   {
    "gameId": "bundesliga:401884715",
    "match": "TSG Hoffenheim @ SC Freiburg",
@@ -363,19 +340,19 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.53 \u2192 1.01 (+52%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nba:401910075",
    "match": "Utah Jazz @ Golden State Warriors",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.55 \u2192 1.13 (+37%) \u2014 market confirming"
+    "Steam: favourite shortened 1.54 \u2192 1.01 (+52%) \u2014 market confirming"
    ]
   },
   {
@@ -396,18 +373,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.65 \u2192 1.80 (-8%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "nhl:401892839",
-   "match": "Vegas Golden Knights @ Los Angeles Kings",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.82 \u2192 1.11 (+64%) \u2014 market confirming"
+    "Drift against the favourite: 1.72 \u2192 1.87 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -519,7 +485,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.59 \u2192 1.74 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.59 \u2192 1.77 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -621,17 +587,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nhl:401892852",
-   "match": "Dallas Stars @ Seattle Kraken",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.53 \u2192 1.01 (+52%) \u2014 market confirming"
    ]
   },
   {
