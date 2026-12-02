@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T01:40:54.732673+00:00",
+ "generatedAt": "2026-12-02T02:11:22.982907+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -176,10 +176,11 @@
    "gameId": "nba:401910068",
    "match": "Indiana Pacers @ Cleveland Cavaliers",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.80 \u2192 2.02 (-11%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.80 \u2192 1.10 (+64%) \u2014 market confirming"
    ]
   },
   {
@@ -189,7 +190,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.61 \u2192 1.94 (-17%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.59 \u2192 1.76 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -199,7 +200,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -209,7 +210,19 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.32 \u2192 2.05 (-36%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nhl:401892831",
+   "match": "Calgary Flames @ Detroit Red Wings",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.65 \u2192 1.33 (+24%) \u2014 market confirming"
    ]
   },
   {
@@ -220,7 +233,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.78 \u2192 1.02 (+74%) \u2014 market confirming"
+    "Steam: favourite shortened 1.77 \u2192 1.01 (+75%) \u2014 market confirming"
    ]
   },
   {
@@ -230,17 +243,19 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.28 \u2192 1.11 (+15%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "nba:401910070",
    "match": "Atlanta Hawks @ Miami Heat",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.61 \u2192 1.88 (-14%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.61 \u2192 1.27 (+27%) \u2014 market confirming"
    ]
   },
   {
@@ -251,17 +266,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.37 \u2192 1.08 (+27%) \u2014 market confirming"
+    "Steam: favourite shortened 1.36 \u2192 1.01 (+35%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "nba:401910071",
    "match": "New York Knicks @ Chicago Bulls",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.32 \u2192 1.59 (-17%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -288,10 +303,10 @@
    "gameId": "nhl:401892836",
    "match": "Buffalo Sabres @ Edmonton Oilers",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.74 \u2192 2.05 (-15%) \u2014 money moving the other way"
+    "Steam: favourite shortened 1.72 \u2192 1.50 (+15%) \u2014 market confirming"
    ]
   },
   {
@@ -445,7 +460,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.95 \u2192 1.59 (+23%) \u2014 market confirming"
+    "Steam: favourite shortened 1.83 \u2192 1.59 (+15%) \u2014 market confirming"
    ]
   },
   {
@@ -844,16 +859,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ligamx:401931987",
-   "match": "Monterrey @ Guadalajara",
-   "league": "Liga MX",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 2.40 \u2192 2.70 (-11%) \u2014 money moving the other way"
    ]
   },
   {
