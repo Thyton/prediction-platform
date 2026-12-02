@@ -1,6 +1,29 @@
 {
- "generatedAt": "2026-12-02T06:45:25.653673+00:00",
+ "generatedAt": "2026-12-02T07:15:54.535187+00:00",
  "picks": [
+  {
+   "gameId": "nba:401910085",
+   "match": "Indiana Pacers @ Atlanta Hawks",
+   "league": "NBA",
+   "sport": "nba",
+   "side": "home",
+   "price": 1.43,
+   "modelProb": 0.7221,
+   "marketProb": 0.6779,
+   "edgePct": 0.05,
+   "tier": "HIGH",
+   "bookCount": 9,
+   "startsAt": "2026-12-03T01:00Z",
+   "edgeKind": "market",
+   "why": "Atlanta Hawks rated 72% to win; across 20 tracked games per side; with 9 books quoting; a slim but real gap to the market price.",
+   "home": "Atlanta Hawks",
+   "away": "Indiana Pacers",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+   "homeAbbr": "ATL",
+   "awayAbbr": "IND",
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910085/pacers-hawks"
+  },
   {
    "gameId": "bundesliga:401884715",
    "match": "TSG Hoffenheim @ SC Freiburg",
@@ -72,28 +95,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "esports:134599",
-   "match": "Iberian Soul 1 vs Sangal",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:134985",
-   "match": "Donstu Esports vs Nice Try CS2",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401920683",
    "match": "Columbia Lions @ St. John's Red Storm",
@@ -396,6 +397,28 @@
    ]
   },
   {
+   "gameId": "esports:134438",
+   "match": "100 Thieves vs Falcons Esports",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:134437",
+   "match": "Nemiga vs Betboom Team",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "nba:401910074",
    "match": "Minnesota Timberwolves @ Portland Trail Blazers",
    "league": "NBA",
@@ -465,7 +488,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.40 \u2192 1.53 (-8%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.39 \u2192 1.51 (-8%) \u2014 money moving the other way"
    ]
   },
   {
