@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T19:28:34.692094+00:00",
+ "generatedAt": "2026-12-02T19:59:05.625048+00:00",
  "picks": [],
  "alerts": [
   {
@@ -362,8 +362,27 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.44 \u2192 1.14 (+26%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "epl:401879222",
+   "match": "Crystal Palace @ Chelsea",
+   "league": "EPL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.65 \u2192 1.87 (-12%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "epl:401879220",
+   "match": "Nottingham Forest @ Hull City",
+   "league": "EPL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.95 \u2192 2.15 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -373,7 +392,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.32 \u2192 1.12 (+18%) \u2014 market confirming"
    ]
   },
   {
@@ -384,7 +404,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.20 \u2192 2.40 (-8%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.25 \u2192 2.45 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -405,7 +425,17 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.40 \u2192 1.63 (-14%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.39 \u2192 1.62 (-14%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "nba:401910077",
+   "match": "Denver Nuggets @ Philadelphia 76ers",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -465,7 +495,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 2.15 \u2192 2.45 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.14 \u2192 2.45 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -597,16 +627,6 @@
    "signal": "high_risk_alert",
    "flags": [
     "Drift against the favourite: 1.25 \u2192 1.60 (-22%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "eredivisie:401875522",
-   "match": "FC Groningen @ Telstar",
-   "league": "Dutch Eredivisie",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Steam: favourite shortened 2.43 \u2192 2.25 (+8%) \u2014 market confirming"
    ]
   },
   {
