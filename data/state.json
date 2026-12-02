@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T11:50:03.197954+00:00",
+ "generatedAt": "2026-12-02T12:20:34.656980+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -440,6 +440,17 @@
    ]
   },
   {
+   "gameId": "esports:134986",
+   "match": "Lunacy Team vs Forze Reload",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:134439",
    "match": "Natus Vincere vs Legacy Br",
    "league": "Esports",
@@ -506,11 +517,10 @@
    "gameId": "brasileirao:401841338",
    "match": "S\u00e3o Paulo @ Athletico-PR",
    "league": "Brazil Serie A",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.39 \u2192 1.51 (-8%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
