@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T05:44:25.624549+00:00",
+ "generatedAt": "2026-12-02T06:14:56.057143+00:00",
  "picks": [
   {
    "gameId": "bundesliga:401884715",
@@ -347,12 +347,10 @@
    "gameId": "nba:401910075",
    "match": "Utah Jazz @ Golden State Warriors",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.54 \u2192 1.01 (+52%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -370,10 +368,42 @@
    "gameId": "nhl:401892838",
    "match": "Minnesota Wild @ Anaheim Ducks",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892839",
+   "match": "Vegas Golden Knights @ Los Angeles Kings",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
+   "gameId": "esports:134747",
+   "match": "Milk Us vs Overtake",
+   "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.72 \u2192 1.87 (-8%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nba:401910074",
+   "match": "Minnesota Timberwolves @ Portland Trail Blazers",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.60 \u2192 1.25 (+28%) \u2014 market confirming"
    ]
   },
   {
@@ -432,10 +462,11 @@
    "gameId": "brasileirao:401841338",
    "match": "S\u00e3o Paulo @ Athletico-PR",
    "league": "Brazil Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.40 \u2192 1.53 (-8%) \u2014 money moving the other way"
    ]
   },
   {
