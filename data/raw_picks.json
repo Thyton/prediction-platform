@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T03:12:13.165911+00:00",
+ "generatedAt": "2026-12-02T03:42:37.123802+00:00",
  "picks": [
   {
    "gameId": "bundesliga:401884715",
@@ -75,17 +75,6 @@
   {
    "gameId": "esports:134598",
    "match": "B8 vs Iberian Soul",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:134597",
-   "match": "Pure vs Sangal",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -206,19 +195,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.69 \u2192 1.45 (+17%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nhl:401892832",
    "match": "San Jose Sharks @ New Jersey Devils",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.37 \u2192 1.01 (+36%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -239,7 +226,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.32 \u2192 1.87 (-29%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.32 \u2192 1.60 (-18%) \u2014 money moving the other way"
    ]
   },
   {
@@ -261,7 +248,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.88 \u2192 1.25 (+50%) \u2014 market confirming"
+    "Steam: favourite shortened 1.87 \u2192 1.08 (+73%) \u2014 market confirming"
    ]
   },
   {
@@ -276,6 +263,17 @@
    ]
   },
   {
+   "gameId": "nba:401910072",
+   "match": "Toronto Raptors @ Houston Rockets",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.48 \u2192 1.27 (+16%) \u2014 market confirming"
+   ]
+  },
+  {
    "gameId": "nba:401910073",
    "match": "LA Clippers @ Phoenix Suns",
    "league": "NBA",
@@ -283,7 +281,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.42 \u2192 1.74 (-18%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.42 \u2192 2.45 (-42%) \u2014 money moving the other way"
    ]
   },
   {
@@ -293,18 +291,29 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.18 \u2192 1.05 (+12%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "ncaab:401906775",
-   "match": "Duke Blue Devils @ Florida Gators",
+   "gameId": "ncaab:401920383",
+   "match": "Ole Miss Rebels @ Virginia Tech Hokies",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.59 \u2192 1.43 (+11%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.78 \u2192 1.19 (+50%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "esports:134748",
+   "match": "Regain vs Swole Patrol",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -315,7 +324,18 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.56 \u2192 1.25 (+25%) \u2014 market confirming"
+    "Steam: favourite shortened 1.57 \u2192 1.10 (+43%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "nba:401910075",
+   "match": "Utah Jazz @ Golden State Warriors",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.57 \u2192 1.14 (+38%) \u2014 market confirming"
    ]
   },
   {
@@ -335,7 +355,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.74 \u2192 1.60 (+9%) \u2014 market confirming"
+    "Steam: favourite shortened 1.74 \u2192 1.59 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -398,7 +418,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.54 \u2192 1.39 (+11%) \u2014 market confirming"
+    "Steam: favourite shortened 1.53 \u2192 1.41 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -438,7 +458,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.45 \u2192 2.14 (+14%) \u2014 market confirming"
+    "Steam: favourite shortened 2.40 \u2192 2.20 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -511,7 +531,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.53 \u2192 1.25 (+22%) \u2014 market confirming"
+    "Steam: favourite shortened 1.53 \u2192 1.10 (+39%) \u2014 market confirming"
    ]
   },
   {
