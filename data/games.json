@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T15:54:34.049220+00:00",
+ "generatedAt": "2026-12-02T16:25:07.261677+00:00",
  "games": [
   {
    "id": "wta:186907",
@@ -690,10 +690,11 @@
    "markets": {
     "h2h": {
      "outcome": "Dallas Stars",
-     "bestOdds": 1.488,
-     "otherOdds": 2.7,
-     "bookCount": "1",
-     "favSide": "away"
+     "bestOdds": 1.59,
+     "otherOdds": 2.49,
+     "bookCount": "5",
+     "favSide": "away",
+     "source": "oddsapi"
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892837/stars-kraken",
@@ -847,33 +848,6 @@
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910074/timberwolves-trail-blazers",
-   "drawPossible": false
-  },
-  {
-   "id": "esports:134986",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Lunacy Team vs Forze Reload",
-   "home": "Forze Reload",
-   "away": "Lunacy Team",
-   "startsAt": "2026-12-02T09:10:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Lunacy Team",
-     "bestOdds": 1.08,
-     "otherOdds": 5.3,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    1,
-    2
-   ],
    "drawPossible": false
   },
   {
@@ -1111,6 +1085,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:134602",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Inner Circle Esports vs Metizport",
+   "home": "Metizport",
+   "away": "Inner Circle Esports",
+   "startsAt": "2026-12-02T14:25:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Metizport",
+     "bestOdds": 1.02,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "wta:186911",
    "sport": "wta",
    "league": "Quito Open",
@@ -1307,7 +1308,7 @@
     "h2h": {
      "outcome": "Chelsea",
      "bestOdds": 1.62,
-     "otherOdds": 5.25,
+     "otherOdds": 5.3,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -1337,7 +1338,7 @@
    "markets": {
     "h2h": {
      "outcome": "Nottingham Forest",
-     "bestOdds": 1.96,
+     "bestOdds": 1.95,
      "otherOdds": 4.1,
      "bookCount": "8",
      "favSide": "away",
@@ -1369,7 +1370,7 @@
     "h2h": {
      "outcome": "Liverpool",
      "bestOdds": 1.3,
-     "otherOdds": 10.5,
+     "otherOdds": 11.0,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -1400,7 +1401,7 @@
     "h2h": {
      "outcome": "Manchester City",
      "bestOdds": 1.68,
-     "otherOdds": 5.1,
+     "otherOdds": 5.25,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -1516,7 +1517,7 @@
     "h2h": {
      "outcome": "Arsenal",
      "bestOdds": 2.0,
-     "otherOdds": 3.9,
+     "otherOdds": 4.1,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -1577,8 +1578,8 @@
    "markets": {
     "h2h": {
      "outcome": "Barcelona",
-     "bestOdds": 1.4,
-     "otherOdds": 6.55,
+     "bestOdds": 1.42,
+     "otherOdds": 6.5,
      "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
@@ -1608,8 +1609,8 @@
    "markets": {
     "h2h": {
      "outcome": "Michigan State Spartans",
-     "bestOdds": 1.263,
-     "otherOdds": 4.0,
+     "bestOdds": 1.267,
+     "otherOdds": 3.95,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1793,7 +1794,7 @@
    "markets": {
     "h2h": {
      "outcome": "Boston Celtics",
-     "bestOdds": 1.18,
+     "bestOdds": 1.17,
      "otherOdds": 5.7,
      "bookCount": "12",
      "favSide": "home",
@@ -1824,8 +1825,8 @@
    "markets": {
     "h2h": {
      "outcome": "Montreal Canadiens",
-     "bestOdds": 1.79,
-     "otherOdds": 2.18,
+     "bestOdds": 1.78,
+     "otherOdds": 2.2,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -2070,7 +2071,7 @@
     "h2h": {
      "outcome": "Corinthians",
      "bestOdds": 1.8,
-     "otherOdds": 4.9,
+     "otherOdds": 5.0,
      "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
@@ -2100,7 +2101,7 @@
    "markets": {
     "h2h": {
      "outcome": "Santos",
-     "bestOdds": 1.8,
+     "bestOdds": 1.79,
      "otherOdds": 4.4,
      "bookCount": "10",
      "favSide": "home",
@@ -2184,8 +2185,8 @@
    "markets": {
     "h2h": {
      "outcome": "Dallas Mavericks",
-     "bestOdds": 1.83,
-     "otherOdds": 2.05,
+     "bestOdds": 1.87,
+     "otherOdds": 2.02,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -2215,8 +2216,8 @@
    "markets": {
     "h2h": {
      "outcome": "New York Knicks",
-     "bestOdds": 1.35,
-     "otherOdds": 3.5,
+     "bestOdds": 1.4,
+     "otherOdds": 3.4,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -2339,8 +2340,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Antonio Spurs",
-     "bestOdds": 1.16,
-     "otherOdds": 6.0,
+     "bestOdds": 1.15,
+     "otherOdds": 7.0,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -2401,8 +2402,8 @@
    "markets": {
     "h2h": {
      "outcome": "St. Louis Blues",
-     "bestOdds": 1.76,
-     "otherOdds": 2.22,
+     "bestOdds": 1.77,
+     "otherOdds": 2.2,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -2559,7 +2560,7 @@
    "markets": {
     "h2h": {
      "outcome": "Phoenix Suns",
-     "bestOdds": 1.27,
+     "bestOdds": 1.26,
      "otherOdds": 4.21,
      "bookCount": "12",
      "favSide": "home",
@@ -2733,7 +2734,15 @@
    "_path": "basketball/nba",
    "_eid": "401910084",
    "_cid": "401910084",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Minnesota Timberwolves",
+     "bestOdds": 1.461,
+     "otherOdds": 2.8,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910084/timberwolves-clippers",
    "drawPossible": false
   },
@@ -3031,7 +3040,16 @@
    "_path": "hockey/nhl",
    "_eid": "401892843",
    "_cid": "401892843",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Florida Panthers",
+     "bestOdds": 1.7,
+     "otherOdds": 2.26,
+     "bookCount": "5",
+     "favSide": "away",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892843/panthers-maple-leafs",
    "drawPossible": false
   },
@@ -3053,7 +3071,16 @@
    "_path": "hockey/nhl",
    "_eid": "401892844",
    "_cid": "401892844",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Ottawa Senators",
+     "bestOdds": 1.83,
+     "otherOdds": 2.06,
+     "bookCount": "5",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892844/devils-senators",
    "drawPossible": false
   },
@@ -3075,7 +3102,16 @@
    "_path": "hockey/nhl",
    "_eid": "401892845",
    "_cid": "401892845",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Colorado Avalanche",
+     "bestOdds": 1.65,
+     "otherOdds": 2.45,
+     "bookCount": "5",
+     "favSide": "away",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892845/avalanche-red-wings",
    "drawPossible": false
   },
@@ -3097,7 +3133,16 @@
    "_path": "hockey/nhl",
    "_eid": "401892846",
    "_cid": "401892846",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "New York Rangers",
+     "bestOdds": 1.57,
+     "otherOdds": 2.6,
+     "bookCount": "5",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892846/sharks-rangers",
    "drawPossible": false
   },
@@ -3119,7 +3164,16 @@
    "_path": "hockey/nhl",
    "_eid": "401892848",
    "_cid": "401892848",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Carolina Hurricanes",
+     "bestOdds": 1.32,
+     "otherOdds": 3.64,
+     "bookCount": "5",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892848/blue-jackets-hurricanes",
    "drawPossible": false
   },
@@ -3163,7 +3217,16 @@
    "_path": "hockey/nhl",
    "_eid": "401892847",
    "_cid": "401892847",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Philadelphia Flyers",
+     "bestOdds": 1.93,
+     "otherOdds": 1.93,
+     "bookCount": "5",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892847/islanders-flyers",
    "drawPossible": false
   },
@@ -3207,7 +3270,16 @@
    "_path": "hockey/nhl",
    "_eid": "401892849",
    "_cid": "401892849",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Nashville Predators",
+     "bestOdds": 1.48,
+     "otherOdds": 2.9,
+     "bookCount": "5",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892849/blackhawks-predators",
    "drawPossible": false
   },
@@ -3229,7 +3301,16 @@
    "_path": "hockey/nhl",
    "_eid": "401892850",
    "_cid": "401892850",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Buffalo Sabres",
+     "bestOdds": 1.71,
+     "otherOdds": 2.23,
+     "bookCount": "5",
+     "favSide": "away",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892850/sabres-flames",
    "drawPossible": false
   },
@@ -3251,7 +3332,16 @@
    "_path": "hockey/nhl",
    "_eid": "401892851",
    "_cid": "401892851",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Edmonton Oilers",
+     "bestOdds": 1.85,
+     "otherOdds": 2.05,
+     "bookCount": "5",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892851/capitals-oilers",
    "drawPossible": false
   },
@@ -3326,7 +3416,16 @@
    "_path": "hockey/nhl",
    "_eid": "401892852",
    "_cid": "401892852",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Dallas Stars",
+     "bestOdds": 1.59,
+     "otherOdds": 2.49,
+     "bookCount": "5",
+     "favSide": "away",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892852/stars-kraken",
    "drawPossible": false
   },
@@ -3348,7 +3447,16 @@
    "_path": "hockey/nhl",
    "_eid": "401892853",
    "_cid": "401892853",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Vegas Golden Knights",
+     "bestOdds": 1.56,
+     "otherOdds": 2.6,
+     "bookCount": "5",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892853/mammoth-golden-knights",
    "drawPossible": false
   },
@@ -3370,7 +3478,16 @@
    "_path": "hockey/nhl",
    "_eid": "401892854",
    "_cid": "401892854",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Minnesota Wild",
+     "bestOdds": 1.74,
+     "otherOdds": 2.23,
+     "bookCount": "5",
+     "favSide": "away",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892854/wild-kings",
    "drawPossible": false
   },
@@ -3820,7 +3937,7 @@
    "markets": {
     "h2h": {
      "outcome": "Alavés",
-     "bestOdds": 2.01,
+     "bestOdds": 2.0,
      "otherOdds": 4.33,
      "bookCount": "9",
      "favSide": "home",
@@ -4275,7 +4392,7 @@
     "h2h": {
      "outcome": "SC Freiburg",
      "bestOdds": 1.91,
-     "otherOdds": 3.75,
+     "otherOdds": 3.8,
      "bookCount": "10",
      "favSide": "home",
      "source": "oddsapi"
@@ -4520,8 +4637,8 @@
    "markets": {
     "h2h": {
      "outcome": "Fenerbahce",
-     "bestOdds": 1.87,
-     "otherOdds": 3.3,
+     "bestOdds": 1.909,
+     "otherOdds": 3.35,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -5664,7 +5781,7 @@
      "outcome": "Rio Ave",
      "bestOdds": 2.26,
      "otherOdds": 3.3,
-     "bookCount": "7",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -5877,8 +5994,8 @@
    "markets": {
     "h2h": {
      "outcome": "Charlotte FC",
-     "bestOdds": 2.05,
-     "otherOdds": 3.18,
+     "bestOdds": 2.22,
+     "otherOdds": 3.12,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -6560,7 +6677,7 @@
     "h2h": {
      "outcome": "Bayern Munich",
      "bestOdds": 1.167,
-     "otherOdds": 12.0,
+     "otherOdds": 13.0,
      "bookCount": "1",
      "favSide": "home"
     }
