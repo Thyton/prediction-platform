@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T12:20:34.656980+00:00",
+ "generatedAt": "2026-12-02T12:51:07.054154+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -303,17 +303,6 @@
    ]
   },
   {
-   "gameId": "esports:134748",
-   "match": "Regain vs Swole Patrol",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "ncaab:401906775",
    "match": "Duke Blue Devils @ Florida Gators",
    "league": "NCAAB",
@@ -372,17 +361,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports:134747",
-   "match": "Milk Us vs Overtake",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -451,8 +429,29 @@
    ]
   },
   {
+   "gameId": "esports:134433",
+   "match": "G2 vs Vitality",
+   "league": "Esports",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "esports:134439",
    "match": "Natus Vincere vs Legacy Br",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:134600",
+   "match": "Metizport vs Envyus",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -540,8 +539,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 19.74 \u2192 1.10 (+1694%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -552,6 +550,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "brasileirao:401841345",
+   "match": "Corinthians @ Remo",
+   "league": "Brazil Serie A",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.61 \u2192 1.77 (-9%) \u2014 money moving the other way"
    ]
   },
   {
