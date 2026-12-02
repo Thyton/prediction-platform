@@ -1,6 +1,29 @@
 {
- "generatedAt": "2026-12-02T04:43:22.705752+00:00",
+ "generatedAt": "2026-12-02T05:14:01.324954+00:00",
  "picks": [
+  {
+   "gameId": "nba:401910085",
+   "match": "Indiana Pacers @ Atlanta Hawks",
+   "league": "NBA",
+   "sport": "nba",
+   "side": "home",
+   "price": 1.43,
+   "modelProb": 0.7209,
+   "marketProb": 0.6757,
+   "edgePct": 0.051,
+   "tier": "HIGH",
+   "bookCount": 3,
+   "startsAt": "2026-12-03T01:00Z",
+   "edgeKind": "market",
+   "why": "Atlanta Hawks rated 72% to win; across 20 tracked games per side; with 3 books quoting; a slim but real gap to the market price.",
+   "home": "Atlanta Hawks",
+   "away": "Indiana Pacers",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+   "homeAbbr": "ATL",
+   "awayAbbr": "IND",
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910085/pacers-hawks"
+  },
   {
    "gameId": "bundesliga:401884715",
    "match": "TSG Hoffenheim @ SC Freiburg",
@@ -330,8 +353,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.62 \u2192 1.04 (+56%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -342,28 +364,29 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.56 \u2192 1.04 (+50%) \u2014 market confirming"
+    "Steam: favourite shortened 1.53 \u2192 1.01 (+52%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "nba:401910075",
    "match": "Utah Jazz @ Golden State Warriors",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.57 \u2192 2.00 (-22%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.55 \u2192 1.13 (+37%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "ncaab:401921875",
    "match": "Oregon Ducks @ UCLA Bruins",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.15 \u2192 1.01 (+14%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -383,18 +406,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.83 \u2192 1.40 (+31%) \u2014 market confirming"
-   ]
-  },
-  {
-   "gameId": "nba:401910074",
-   "match": "Minnesota Timberwolves @ Portland Trail Blazers",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.74 \u2192 1.31 (+33%) \u2014 market confirming"
+    "Steam: favourite shortened 1.82 \u2192 1.11 (+64%) \u2014 market confirming"
    ]
   },
   {
@@ -470,6 +483,16 @@
    ]
   },
   {
+   "gameId": "brasileirao:401841340",
+   "match": "Internacional @ Cruzeiro",
+   "league": "Brazil Serie A",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 2.70 \u2192 2.25 (+20%) \u2014 market confirming"
+   ]
+  },
+  {
    "gameId": "brasileirao:401841341",
    "match": "Chapecoense @ Flamengo",
    "league": "Brazil Serie A",
@@ -480,16 +503,6 @@
    ]
   },
   {
-   "gameId": "brasileirao:401841347",
-   "match": "Mirassol @ Gr\u00eamio",
-   "league": "Brazil Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Steam: favourite shortened 2.04 \u2192 1.83 (+12%) \u2014 market confirming"
-   ]
-  },
-  {
    "gameId": "brasileirao:401841344",
    "match": "Fluminense @ Red Bull Bragantino",
    "league": "Brazil Serie A",
@@ -497,6 +510,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "brasileirao:401841345",
+   "match": "Corinthians @ Remo",
+   "league": "Brazil Serie A",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.59 \u2192 1.74 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -581,6 +604,16 @@
    ]
   },
   {
+   "gameId": "nba:401910084",
+   "match": "Minnesota Timberwolves @ LA Clippers",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401921879",
    "match": "Washington Huskies @ USC Trojans",
    "league": "NCAAB",
@@ -598,7 +631,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.53 \u2192 1.04 (+47%) \u2014 market confirming"
+    "Steam: favourite shortened 1.53 \u2192 1.01 (+52%) \u2014 market confirming"
    ]
   },
   {
