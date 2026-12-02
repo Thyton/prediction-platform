@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T21:30:36.164976+00:00",
+ "generatedAt": "2026-12-02T22:01:11.490746+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -294,25 +294,13 @@
    ]
   },
   {
-   "gameId": "esports:134603",
-   "match": "Nexus vs Envyus",
+   "gameId": "esports:134989",
+   "match": "Mouz Nxt vs Butterfly",
    "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135289",
-   "match": "Vitality Academy vs Fortress",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -339,6 +327,17 @@
   {
    "gameId": "esports:134604",
    "match": "Nexus vs Metizport",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135286",
+   "match": "Al Ahli Esports vs Sinqu",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -384,22 +383,21 @@
    "gameId": "epl:401879222",
    "match": "Crystal Palace @ Chelsea",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 1.62 \u2192 23.00 (-93%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "epl:401879220",
    "match": "Nottingham Forest @ Hull City",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 1.96 \u2192 17.00 (-88%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.96 \u2192 1.80 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -409,20 +407,18 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 1.31 \u2192 6.00 (-78%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "epl:401879218",
    "match": "Leeds United @ Manchester City",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.67 \u2192 1.01 (+65%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -433,7 +429,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.15 \u2192 3.45 (-38%) \u2014 money moving the other way"
+    "Big underdog priced: market implies low confidence",
+    "Drift against the favourite: 2.20 \u2192 9.00 (-76%) \u2014 money moving the other way"
    ]
   },
   {
@@ -443,7 +440,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.95 \u2192 1.75 (+11%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.99 \u2192 1.18 (+69%) \u2014 market confirming"
    ]
   },
   {
@@ -453,7 +451,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.00 \u2192 1.38 (+45%) \u2014 market confirming"
+    "Steam: favourite shortened 2.00 \u2192 1.62 (+24%) \u2014 market confirming"
    ]
   },
   {
@@ -463,7 +461,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.40 \u2192 1.43 (+68%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 2.40 \u2192 1.16 (+107%) \u2014 market confirming"
    ]
   },
   {
@@ -474,7 +473,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.42 \u2192 1.22 (+16%) \u2014 market confirming"
+    "Steam: favourite shortened 1.41 \u2192 1.02 (+38%) \u2014 market confirming"
    ]
   },
   {
@@ -496,16 +495,6 @@
    "signal": "high_risk_alert",
    "flags": [
     "Drift against the favourite: 1.40 \u2192 1.65 (-15%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "nba:401910077",
-   "match": "Denver Nuggets @ Philadelphia 76ers",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
