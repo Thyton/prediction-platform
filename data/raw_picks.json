@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T03:42:37.123802+00:00",
+ "generatedAt": "2026-12-02T04:13:02.357421+00:00",
  "picks": [
   {
    "gameId": "bundesliga:401884715",
@@ -8,14 +8,14 @@
    "sport": "bundesliga",
    "side": "home",
    "price": 1.89,
-   "modelProb": 0.7222,
+   "modelProb": 0.7265,
    "marketProb": 0.6791,
    "edgePct": 0.0533,
    "tier": "HIGH",
    "bookCount": 10,
    "startsAt": "2026-12-05T14:30Z",
    "edgeKind": "market",
-   "why": "SC Freiburg rated 72% to win; across 10 tracked games per side; with 10 books quoting; a slim but real gap to the market price.",
+   "why": "SC Freiburg rated 73% to win; across 10 tracked games per side; with 10 books quoting; a slim but real gap to the market price.",
    "home": "SC Freiburg",
    "away": "TSG Hoffenheim",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
@@ -31,7 +31,7 @@
    "sport": "seriea",
    "side": "home",
    "price": 1.95,
-   "modelProb": 0.7257,
+   "modelProb": 0.7301,
    "marketProb": 0.6174,
    "edgePct": 0.1186,
    "tier": "HIGH",
@@ -54,7 +54,7 @@
    "sport": "ucl",
    "side": "home",
    "price": 1.77,
-   "modelProb": 0.727,
+   "modelProb": 0.7315,
    "marketProb": 0.6878,
    "edgePct": 0.0495,
    "tier": "HIGH",
@@ -226,7 +226,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.32 \u2192 1.60 (-18%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -247,8 +248,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.87 \u2192 1.08 (+73%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892836",
+   "match": "Buffalo Sabres @ Edmonton Oilers",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -266,11 +276,12 @@
    "gameId": "nba:401910072",
    "match": "Toronto Raptors @ Houston Rockets",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.48 \u2192 1.27 (+16%) \u2014 market confirming"
+    "Steam: favourite shortened 1.48 \u2192 1.01 (+46%) \u2014 market confirming"
    ]
   },
   {
@@ -281,28 +292,39 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.42 \u2192 2.45 (-42%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.43 \u2192 3.05 (-53%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "ncaab:401906870",
+   "match": "Texas Longhorns @ Louisville Cardinals",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.44 \u2192 1.03 (+40%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "ncaab:401909731",
    "match": "Wake Forest Demon Deacons @ LSU Tigers",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.19 \u2192 1.56 (-24%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ncaab:401920383",
    "match": "Ole Miss Rebels @ Virginia Tech Hokies",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.78 \u2192 1.19 (+50%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -317,6 +339,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401906775",
+   "match": "Duke Blue Devils @ Florida Gators",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.61 \u2192 1.87 (-14%) \u2014 money moving the other way"
+   ]
+  },
+  {
    "gameId": "nhl:401892837",
    "match": "Dallas Stars @ Seattle Kraken",
    "league": "NHL",
@@ -324,7 +356,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.57 \u2192 1.10 (+43%) \u2014 market confirming"
+    "Steam: favourite shortened 1.57 \u2192 1.05 (+50%) \u2014 market confirming"
    ]
   },
   {
@@ -335,7 +367,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.57 \u2192 1.14 (+38%) \u2014 market confirming"
+    "Steam: favourite shortened 1.57 \u2192 1.12 (+40%) \u2014 market confirming"
    ]
   },
   {
@@ -345,7 +377,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.15 \u2192 1.05 (+10%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "nhl:401892838",
+   "match": "Minnesota Wild @ Anaheim Ducks",
+   "league": "NHL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.65 \u2192 2.14 (-23%) \u2014 money moving the other way"
    ]
   },
   {
@@ -355,7 +398,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.74 \u2192 1.59 (+9%) \u2014 market confirming"
+    "Steam: favourite shortened 1.74 \u2192 1.58 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -452,24 +495,13 @@
    ]
   },
   {
-   "gameId": "brasileirao:401841343",
-   "match": "Coritiba @ Palmeiras",
-   "league": "Brazil Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Steam: favourite shortened 2.40 \u2192 2.20 (+9%) \u2014 market confirming"
-   ]
-  },
-  {
    "gameId": "brasileirao:401841344",
    "match": "Fluminense @ Red Bull Bragantino",
    "league": "Brazil Serie A",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.83 \u2192 1.59 (+15%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -531,7 +563,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.53 \u2192 1.10 (+39%) \u2014 market confirming"
+    "Steam: favourite shortened 1.53 \u2192 1.05 (+46%) \u2014 market confirming"
    ]
   },
   {
