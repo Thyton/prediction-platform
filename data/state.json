@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T18:57:49.517256+00:00",
+ "generatedAt": "2026-12-02T19:28:34.703679+00:00",
  "picks": [
   {
    "gameId": "epl:401879219",
@@ -347,17 +347,6 @@
    ]
   },
   {
-   "gameId": "esports:134434",
-   "match": "1win vs Aurora Gaming",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:134541",
    "match": "Xmeta vs Butterfly",
    "league": "Esports",
@@ -433,13 +422,25 @@
    ]
   },
   {
-   "gameId": "laliga:401882698",
-   "match": "Real Madrid @ Real Sociedad",
-   "league": "La Liga",
+   "gameId": "esports:135289",
+   "match": "Vitality Academy vs Fortress",
+   "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.43 \u2192 1.57 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "laliga:401882698",
+   "match": "Real Madrid @ Real Sociedad",
+   "league": "La Liga",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.44 \u2192 1.14 (+26%) \u2014 market confirming"
    ]
   },
   {
@@ -456,10 +457,11 @@
    "gameId": "epl:401879223",
    "match": "Brighton & Hove Albion @ AFC Bournemouth",
    "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.20 \u2192 2.40 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -551,6 +553,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910080",
+   "match": "New York Knicks @ Milwaukee Bucks",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -826,16 +838,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "eredivisie:401875523",
-   "match": "NEC Nijmegen @ Sparta Rotterdam",
-   "league": "Dutch Eredivisie",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Steam: favourite shortened 2.45 \u2192 2.20 (+11%) \u2014 market confirming"
    ]
   },
   {
