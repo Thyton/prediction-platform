@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T12:45:42.045936+00:00",
+ "generatedAt": "2026-12-03T13:16:17.423930+00:00",
  "games": [
   {
    "id": "wta:186907",
@@ -2196,33 +2196,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:134750",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Detonate vs Lag Gaming",
-   "home": "Lag Gaming",
-   "away": "Detonate",
-   "startsAt": "2026-12-03T02:15:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Lag Gaming",
-     "bestOdds": 1.46,
-     "otherOdds": 2.55,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "ncaab:401906763",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -2542,33 +2515,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:134444",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Nemiga vs Spirit",
-   "home": "Spirit",
-   "away": "Nemiga",
-   "startsAt": "2026-12-03T04:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Spirit",
-     "bestOdds": 1.02,
-     "otherOdds": 10.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "s",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:134447",
    "sport": "esports",
    "league": "Esports",
@@ -2722,30 +2668,6 @@
    "drawPossible": false
   },
   {
-   "id": "wta:186861",
-   "sport": "wta",
-   "league": "Open Angers Loire Trélazé",
-   "match": "Weronika Falkowska vs Veronika Podrez",
-   "home": "Veronika Podrez",
-   "away": "Weronika Falkowska",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-03T10:05Z",
-   "state": "in",
-   "_path": "tennis/wta",
-   "_eid": "186861",
-   "_cid": "186861",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open Angers Loire Trélazé",
-   "noMarketOk": true
-  },
-  {
    "id": "esports:135403",
    "sport": "esports",
    "league": "Esports",
@@ -2773,6 +2695,60 @@
    "drawPossible": false
   },
   {
+   "id": "esports:134606",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Eyeballers vs Big",
+   "home": "Big",
+   "away": "Eyeballers",
+   "startsAt": "2026-12-03T11:00:00.000+00:00",
+   "state": "current",
+   "markets": {
+    "h2h": {
+     "outcome": "Big",
+     "bestOdds": 1.008,
+     "otherOdds": 11.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:134605",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Saw vs Gamerlegion",
+   "home": "Gamerlegion",
+   "away": "Saw",
+   "startsAt": "2026-12-03T11:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Gamerlegion",
+     "bestOdds": 1.008,
+     "otherOdds": 11.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "wta:186874",
    "sport": "wta",
    "league": "Open Angers Loire Trélazé",
@@ -2785,8 +2761,8 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-03T13:00Z",
-   "state": "pre",
+   "startsAt": "2026-12-03T13:05Z",
+   "state": "in",
    "_path": "tennis/wta",
    "_eid": "186874",
    "_cid": "186874",
@@ -3013,7 +2989,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401916292",
    "_cid": "401916292",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Indiana Hoosiers",
+     "bestOdds": 1.01,
+     "otherOdds": 34.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401916292/w-illinois-indiana",
    "drawPossible": false
   },
@@ -3038,9 +3023,9 @@
    "markets": {
     "h2h": {
      "outcome": "Princeton Tigers",
-     "bestOdds": 1.82,
-     "otherOdds": 2.1,
-     "bookCount": "6",
+     "bestOdds": 1.79,
+     "otherOdds": 2.15,
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -3093,7 +3078,7 @@
      "outcome": "North Florida Ospreys",
      "bestOdds": 1.8,
      "otherOdds": 2.1,
-     "bookCount": "6",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3199,7 +3184,7 @@
      "outcome": "Le Moyne Dolphins",
      "bestOdds": 1.82,
      "otherOdds": 2.15,
-     "bookCount": "6",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3459,7 +3444,7 @@
     "h2h": {
      "outcome": "Green Bay Phoenix",
      "bestOdds": 1.8,
-     "otherOdds": 2.12,
+     "otherOdds": 2.1,
      "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
@@ -3553,7 +3538,7 @@
      "outcome": "Arkansas State Red Wolves",
      "bestOdds": 1.19,
      "otherOdds": 5.3,
-     "bookCount": "10",
+     "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3584,7 +3569,7 @@
      "outcome": "Howard Bison",
      "bestOdds": 1.22,
      "otherOdds": 4.6,
-     "bookCount": "6",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3645,7 +3630,7 @@
      "outcome": "Washington State Cougars",
      "bestOdds": 1.87,
      "otherOdds": 2.0,
-     "bookCount": "10",
+     "bookCount": "11",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -3698,7 +3683,7 @@
      "outcome": "Wright State Raiders",
      "bestOdds": 1.59,
      "otherOdds": 2.6,
-     "bookCount": "11",
+     "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -3729,7 +3714,7 @@
      "outcome": "Northern Arizona Lumberjacks",
      "bestOdds": 1.77,
      "otherOdds": 2.15,
-     "bookCount": "11",
+     "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3757,11 +3742,11 @@
    "_cid": "401913417",
    "markets": {
     "h2h": {
-     "outcome": "Idaho Vandals",
-     "bestOdds": 1.94,
-     "otherOdds": 2.0,
-     "bookCount": "6",
-     "favSide": "away",
+     "outcome": "Northern Colorado Bears",
+     "bestOdds": 1.95,
+     "otherOdds": 1.98,
+     "bookCount": "7",
+     "favSide": "home",
      "source": "oddsapi"
     }
    },
@@ -3791,7 +3776,7 @@
      "outcome": "North Dakota State Bison",
      "bestOdds": 1.54,
      "otherOdds": 2.65,
-     "bookCount": "11",
+     "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3913,7 +3898,7 @@
    "markets": {
     "h2h": {
      "outcome": "Kansas City Chiefs",
-     "bestOdds": 1.83,
+     "bestOdds": 1.85,
      "otherOdds": 2.1,
      "bookCount": "12",
      "favSide": "away",
@@ -4286,7 +4271,7 @@
     "h2h": {
      "outcome": "Minnesota Wild",
      "bestOdds": 1.77,
-     "otherOdds": 2.21,
+     "otherOdds": 2.22,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -4347,7 +4332,7 @@
    "markets": {
     "h2h": {
      "outcome": "UC San Diego Tritons",
-     "bestOdds": 1.11,
+     "bestOdds": 1.12,
      "otherOdds": 7.75,
      "bookCount": "10",
      "favSide": "home",
@@ -4711,7 +4696,7 @@
     "h2h": {
      "outcome": "AS Roma",
      "bestOdds": 1.7,
-     "otherOdds": 4.93,
+     "otherOdds": 5.5,
      "bookCount": "11",
      "favSide": "away",
      "source": "oddsapi"
@@ -4803,8 +4788,8 @@
    "markets": {
     "h2h": {
      "outcome": "Sporting CP",
-     "bestOdds": 1.154,
-     "otherOdds": 14.0,
+     "bestOdds": 1.133,
+     "otherOdds": 15.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -5934,7 +5919,7 @@
     "h2h": {
      "outcome": "FC Augsburg",
      "bestOdds": 2.0,
-     "otherOdds": 3.1,
+     "otherOdds": 3.15,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9404,8 +9389,8 @@
    "markets": {
     "h2h": {
      "outcome": "New England Revolution",
-     "bestOdds": 2.52,
-     "otherOdds": 2.76,
+     "bestOdds": 2.51,
+     "otherOdds": 2.8,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -10127,7 +10112,7 @@
     "h2h": {
      "outcome": "Heerenveen",
      "bestOdds": 1.62,
-     "otherOdds": 4.9,
+     "otherOdds": 5.2,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -10188,8 +10173,8 @@
    "markets": {
     "h2h": {
      "outcome": "Osasuna",
-     "bestOdds": 2.05,
-     "otherOdds": 3.5,
+     "bestOdds": 2.1,
+     "otherOdds": 3.55,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -10240,8 +10225,8 @@
    "markets": {
     "h2h": {
      "outcome": "Genclerbirligi",
-     "bestOdds": 1.435,
-     "otherOdds": 6.5,
+     "bestOdds": 1.444,
+     "otherOdds": 7.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -10669,7 +10654,7 @@
     "h2h": {
      "outcome": "Arsenal",
      "bestOdds": 2.05,
-     "otherOdds": 3.67,
+     "otherOdds": 3.7,
      "bookCount": "10",
      "favSide": "away",
      "source": "oddsapi"
@@ -10795,7 +10780,7 @@
    "markets": {
     "h2h": {
      "outcome": "Juventus",
-     "bestOdds": 1.48,
+     "bestOdds": 1.47,
      "otherOdds": 8.0,
      "bookCount": "11",
      "favSide": "home",
@@ -11126,7 +11111,7 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bengals",
-     "bestOdds": 1.31,
+     "bestOdds": 1.32,
      "otherOdds": 4.1,
      "bookCount": "12",
      "favSide": "away",
@@ -13084,7 +13069,7 @@
    "markets": {
     "h2h": {
      "outcome": "Napoli",
-     "bestOdds": 1.8,
+     "bestOdds": 1.82,
      "otherOdds": 4.1,
      "bookCount": "8",
      "favSide": "home",
