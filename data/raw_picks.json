@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T15:49:15.796934+00:00",
+ "generatedAt": "2026-12-03T16:19:52.346043+00:00",
  "picks": [],
  "alerts": [
   {
@@ -787,8 +787,8 @@
    ]
   },
   {
-   "gameId": "esports:134445",
-   "match": "Natus Vincere vs Furia",
+   "gameId": "esports:135513",
+   "match": "Balkan Outlaws vs Acend CS2",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -798,8 +798,18 @@
    ]
   },
   {
-   "gameId": "esports:134544",
-   "match": "Drama Esports vs Lunacy Team",
+   "gameId": "esports:135522",
+   "match": "Lavked vs Inner Circle Academy",
+   "league": "Esports",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports:135517",
+   "match": "G2 Ares vs Tpudcatb Tpu",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -809,14 +819,24 @@
    ]
   },
   {
-   "gameId": "esports:134878",
-   "match": "Ryvex vs Donstu Esports",
+   "gameId": "esports:135528",
+   "match": "Saw Youngsters vs Magic Ru",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135527",
+   "match": "Pcific Esport vs Johnny Speeds",
+   "league": "Esports",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -859,7 +879,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.61 \u2192 1.82 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.61 \u2192 1.80 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -986,6 +1006,16 @@
    ]
   },
   {
+   "gameId": "nhl:401892855",
+   "match": "San Jose Sharks @ New York Islanders",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
    "gameId": "ncaaf:401869542",
    "match": "San Diego State Aztecs @ Boise State Broncos",
    "league": "NCAAF",
@@ -996,6 +1026,26 @@
    ]
   },
   {
+   "gameId": "nhl:401892856",
+   "match": "Chicago Blackhawks @ St. Louis Blues",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
+   "gameId": "nhl:401892857",
+   "match": "Buffalo Sabres @ Vancouver Canucks",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
    "gameId": "nba:401909451",
    "match": "San Antonio Spurs @ Dallas Mavericks",
    "league": "NBA",
@@ -1003,6 +1053,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nhl:401892858",
+   "match": "Seattle Kraken @ Anaheim Ducks",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
    ]
   },
   {
