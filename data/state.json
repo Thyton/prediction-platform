@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T19:54:10.431491+00:00",
+ "generatedAt": "2026-12-03T20:24:44.605046+00:00",
  "picks": [],
  "alerts": [
   {
@@ -787,17 +787,6 @@
    ]
   },
   {
-   "gameId": "esports:134442",
-   "match": "Nip vs Aurora Gaming",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:135512",
    "match": "Mellren vs Nice Try CS2",
    "league": "Esports",
@@ -810,17 +799,6 @@
   {
    "gameId": "esports:134607",
    "match": "Saw vs Eyeballers",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135479",
-   "match": "Nexvoid vs Blight Nv",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -852,6 +830,17 @@
    ]
   },
   {
+   "gameId": "esports:135525",
+   "match": "Inner Circle Academy vs Private",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:135524",
    "match": "Lavked vs Mouz Nxt",
    "league": "Esports",
@@ -859,6 +848,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "epl:401878749",
+   "match": "Fulham @ Tottenham Hotspur",
+   "league": "EPL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.80 \u2192 3.50 (-49%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1060,10 +1059,9 @@
    "gameId": "ncaab:401925832",
    "match": "Bradley Braves @ North Texas Mean Green",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1562,23 +1560,12 @@
    ]
   },
   {
-   "gameId": "uel:401915493",
-   "match": "Sunderland @ AC Milan",
+   "gameId": "uel:401915488",
+   "match": "Viktoria Plzen @ AFC Bournemouth",
    "league": "Europa League",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "uel:401915488",
-   "match": "Viktoria Plzen @ AFC Bournemouth",
-   "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1596,10 +1583,9 @@
    "gameId": "uel:401915491",
    "match": "OFI Crete @ Benfica",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1647,10 +1633,9 @@
    "gameId": "uel:401915490",
    "match": "Torreense @ Real Sociedad",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },

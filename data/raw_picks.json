@@ -1,6 +1,30 @@
 {
- "generatedAt": "2026-12-03T19:54:10.420011+00:00",
- "picks": [],
+ "generatedAt": "2026-12-03T20:24:44.596472+00:00",
+ "picks": [
+  {
+   "gameId": "uel:401915493",
+   "match": "Sunderland @ AC Milan",
+   "league": "Europa League",
+   "sport": "uel",
+   "side": "home",
+   "price": 1.87,
+   "modelProb": 0.7414,
+   "marketProb": 0.6919,
+   "edgePct": 0.0724,
+   "tier": "HIGH",
+   "bookCount": 7,
+   "startsAt": "2026-12-10T20:00Z",
+   "edgeKind": "market",
+   "why": "AC Milan rated 74% to win; across 4 tracked games per side; with 7 books quoting; a 7.2-point gap to the market price.",
+   "home": "AC Milan",
+   "away": "Sunderland",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+   "homeAbbr": "MIL",
+   "awayAbbr": "SUN",
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915493/sunderland-ac-milan"
+  }
+ ],
  "alerts": [
   {
    "gameId": "ncaab:401912233",
@@ -787,17 +811,6 @@
    ]
   },
   {
-   "gameId": "esports:134442",
-   "match": "Nip vs Aurora Gaming",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:135512",
    "match": "Mellren vs Nice Try CS2",
    "league": "Esports",
@@ -810,17 +823,6 @@
   {
    "gameId": "esports:134607",
    "match": "Saw vs Eyeballers",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135479",
-   "match": "Nexvoid vs Blight Nv",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -852,6 +854,17 @@
    ]
   },
   {
+   "gameId": "esports:135525",
+   "match": "Inner Circle Academy vs Private",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:135524",
    "match": "Lavked vs Mouz Nxt",
    "league": "Esports",
@@ -859,6 +872,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "epl:401878749",
+   "match": "Fulham @ Tottenham Hotspur",
+   "league": "EPL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.80 \u2192 3.50 (-49%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1060,10 +1083,9 @@
    "gameId": "ncaab:401925832",
    "match": "Bradley Braves @ North Texas Mean Green",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1562,23 +1584,12 @@
    ]
   },
   {
-   "gameId": "uel:401915493",
-   "match": "Sunderland @ AC Milan",
+   "gameId": "uel:401915488",
+   "match": "Viktoria Plzen @ AFC Bournemouth",
    "league": "Europa League",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "uel:401915488",
-   "match": "Viktoria Plzen @ AFC Bournemouth",
-   "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1596,10 +1607,9 @@
    "gameId": "uel:401915491",
    "match": "OFI Crete @ Benfica",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1647,10 +1657,9 @@
    "gameId": "uel:401915490",
    "match": "Torreense @ Real Sociedad",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
