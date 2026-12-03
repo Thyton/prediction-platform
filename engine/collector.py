@@ -233,7 +233,14 @@ SPARSE = {"epl", "laliga", "seriea", "bundesliga", "ligue1", "ucl", "uel", "mls"
           "brasileirao", "ligaprof", "superlig", "ligapt", "eredivisie", "ligamx"}
 
 
-def collect_espn(limit_per_league=60):
+def scoreboard(path, day):
+    params = {"dates": day} if day else {}
+    if path == "basketball/mens-college-basketball":
+        params.update(groups="50", limit=200)  # full Division I slate
+    return get(f"{ESPN}/{path}/scoreboard", params=params)
+
+
+def collect_espn(limit_per_league=200):
     """Pull today + next 3 days (10 for sparse leagues) so boards aren't empty.
 
     Leagues are fetched in parallel — serially this took ~3 minutes, which times
@@ -241,14 +248,14 @@ def collect_espn(limit_per_league=60):
     from concurrent.futures import ThreadPoolExecutor
 
     days4 = [(datetime.date.today() + datetime.timedelta(days=d)).strftime("%Y%m%d") for d in range(0, 4)]
-    days_near = [(datetime.date.today() - datetime.timedelta(days=1)).strftime("%Y%m%d")] + days4[:2]
+    days_near = [(datetime.date.today() - datetime.timedelta(days=1)).strftime("%Y%m%d")] + days4[:3]
     days10 = [(datetime.date.today() + datetime.timedelta(days=d)).strftime("%Y%m%d") for d in range(0, 11)]
 
     def fetch_board(args):
         path, sport, day = args
         for attempt in range(3):
             try:
-                return sport, path, day, get(f"{ESPN}/{path}/scoreboard", params={"dates": day})
+                return sport, path, day, scoreboard(path, day)
             except Exception as e:
                 if attempt == 2:
                     if day == day:

@@ -18,7 +18,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 def day_finals(path, day):
     try:
-        d = C.get(f"{C.ESPN}/{path}/scoreboard", params={"dates": day})
+        d = C.scoreboard(path, day)
     except Exception:
         return []
     out = []
@@ -60,7 +60,7 @@ def tennis_finals(path, days):
     for back in range(days):
         day = (datetime.date.today() - datetime.timedelta(days=back)).strftime("%Y%m%d")
         try:
-            d = C.get(f"{C.ESPN}/{path}/scoreboard", params={"dates": day})
+            d = C.scoreboard(path, day)
         except Exception:
             continue
         for ev in d.get("events") or []:

@@ -88,9 +88,8 @@ def tennis_live_state(game_id, starts_at=None):
     days = [(st0 + datetime.timedelta(days=k)).strftime("%Y%m%d") for k in (-1, 0, 1)] if st0 else []
     days.append(None)
     for day in days:
-        params = {"dates": day} if day else None
         try:
-            d = C.get(f"{C.ESPN}/{path}/scoreboard", params=params)
+            d = C.scoreboard(path, day)
         except Exception:
             continue
         for ev in d.get("events") or []:
@@ -183,9 +182,8 @@ def live_state(game_id, starts_at=None):
             days.append((st0 + datetime.timedelta(days=k)).strftime("%Y%m%d"))
     days.append(None)  # today as a fallback
     for day in days:
-        params = {"dates": day} if day else None
         try:
-            d = C.get(f"{C.ESPN}/{path}/scoreboard", params=params)
+            d = C.scoreboard(path, day)
         except Exception:
             continue
         for ev in d.get("events") or []:
@@ -217,8 +215,7 @@ def live_price(item):
     table = _PRICE_CACHE[sport]
     if not table:
         return None, None
-    key = f"{oddsapi.norm(item.get('home') or '')}|{oddsapi.norm(item.get('away') or '')}"
-    hit = table.get(key)
+    hit = oddsapi.fixture_price(table, item)
     if not hit:
         return None, None
     # the pick's side price: bestOdds is always the favourite side

@@ -45,11 +45,20 @@ def norm(name):
         return ""
     s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
     s = re.sub(r"[^a-z0-9 ]", " ", s.lower())
-    stop = (" fc", " cf", " sc", " ac", " afc", " city", " united", " utd", " club")
-    s = " " + re.sub(r"\s+", " ", s).strip() + " "
-    for w in stop:
-        s = s.replace(w + " ", " ")
-    return re.sub(r"\s+", " ", s).strip()
+    words = [w for w in s.split() if w not in {"fc", "cf", "afc", "sc"}]
+    key = " ".join(words)
+    aliases = {
+        "la clippers": "los angeles clippers",
+        "brighton hove albion": "brighton and hove albion",
+        "feyenoord rotterdam": "feyenoord",
+        "sporting lisbon": "sporting cp",
+        "slavia praha": "slavia prague",
+        "sk slovan bratislava": "slovan bratislava",
+        "internazionale": "inter milan",
+        "lask linz": "lask",
+        "michigan st spartans": "michigan state spartans",
+    }
+    return aliases.get(key, key)
 
 
 def _american_to_decimal(ml):
@@ -96,31 +105,43 @@ def fetch_sport(sport, timeout=25):
         best_home = best_away = None
         books = set()
         for bm in ev.get("bookmakers") or []:
-            books.add(bm.get("key"))
             for market in bm.get("markets") or []:
-                if market.get("key") != "h2h":
+                if market.get("key") != "h2h" or not bm.get("key"):
                     continue
-                for oc in market.get("outcomes") or []:
-                    price = oc.get("price")
-                    if not price:
-                        continue
-                    if norm(oc.get("name")) == norm(home):
-                        if best_home is None or price > best_home:
-                            best_home = price
-                    elif norm(oc.get("name")) == norm(away):
-                        if best_away is None or price > best_away:
-                            best_away = price
+                prices = {oc.get("name"): oc["price"] for oc in market.get("outcomes") or []
+                          if isinstance(oc.get("price"), (int, float)) and oc["price"] > 1}
+                if home in prices and away in prices:
+                    books.add(bm["key"])
+                    best_home = max(best_home or 0, prices[home])
+                    best_away = max(best_away or 0, prices[away])
         if not best_home or not best_away:
             continue
         fav = "home" if best_home <= best_away else "away"
-        out[f"{norm(home)}|{norm(away)}"] = {
+        out.setdefault((norm(home), norm(away)), []).append({
             "bestOdds": min(best_home, best_away),
             "otherOdds": max(best_home, best_away),
             "favSide": fav,
             "bookCount": str(len(books)),
             "commence": ev.get("commence_time"),
-        }
+        })
     return out
+
+
+def fixture_price(table, game):
+    """Match both teams and kickoff. Reject ambiguous or malformed fixtures."""
+    from datetime import datetime
+    def instant(value):
+        return datetime.fromisoformat(value.replace("Z", "+00:00"))
+
+    matches = []
+    for price in table.get((norm(game.get("home")), norm(game.get("away"))), []):
+        try:
+            delta = instant(price["commence"]) - instant(game["startsAt"])
+        except (AttributeError, KeyError, ValueError, TypeError):
+            continue
+        if abs(delta.total_seconds()) <= 3600:
+            matches.append(price)
+    return matches[0] if len(matches) == 1 else None
 
 
 def enrich(games, sport_keys=None):
@@ -150,19 +171,9 @@ def enrich(games, sport_keys=None):
         table = price_map.get(g["sport"])
         if not table:
             continue
-        key = f"{norm(g['home'])}|{norm(g['away'])}"
-        hit = table.get(key)
-        if not hit:
+        hit = fixture_price(table, g)
+        if not hit or (have and int(have.get("bookCount") or 0) > int(hit["bookCount"])):
             continue
-        # guard against back-to-backs: the price must be for a game close in time
-        try:
-            import datetime as _dt
-            a = _dt.datetime.fromisoformat(str(g.get("startsAt")).replace("Z", "+00:00"))
-            b = _dt.datetime.fromisoformat(str(hit.get("commence")).replace("Z", "+00:00"))
-            if abs((a - b).total_seconds()) > 72 * 3600:
-                continue
-        except Exception:
-            pass
         g["markets"] = {
             "h2h": {
                 "outcome": g["home"] if hit["favSide"] == "home" else g["away"],

@@ -36,7 +36,7 @@ def day_results(path, sport, day):
         return SCORE_CACHE[key]
     out = {}
     try:
-        d = C.get(f"{C.ESPN}/{path}/scoreboard", params={"dates": day})
+        d = C.scoreboard(path, day)
     except Exception:
         SCORE_CACHE[key] = out
         return out
