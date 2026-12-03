@@ -248,7 +248,7 @@ def collect_espn(limit_per_league=200):
     from concurrent.futures import ThreadPoolExecutor
 
     days4 = [(datetime.date.today() + datetime.timedelta(days=d)).strftime("%Y%m%d") for d in range(0, 4)]
-    days_near = [(datetime.date.today() - datetime.timedelta(days=1)).strftime("%Y%m%d")] + days4[:3]
+    days_near = [(datetime.date.today() - datetime.timedelta(days=1)).strftime("%Y%m%d")] + days4
     days10 = [(datetime.date.today() + datetime.timedelta(days=d)).strftime("%Y%m%d") for d in range(0, 11)]
 
     def fetch_board(args):

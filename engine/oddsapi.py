@@ -46,6 +46,9 @@ def norm(name):
     s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
     s = re.sub(r"[^a-z0-9 ]", " ", s.lower())
     words = [w for w in s.split() if w not in {"fc", "cf", "afc", "sc"}]
+    # Non-leading "St" is State in these college team names. Keep leading
+    # Saint (St Louis, St Johns) distinct.
+    words = ["state" if i and word == "st" else word for i, word in enumerate(words)]
     key = " ".join(words)
     aliases = {
         "la clippers": "los angeles clippers",
@@ -56,7 +59,13 @@ def norm(name):
         "sk slovan bratislava": "slovan bratislava",
         "internazionale": "inter milan",
         "lask linz": "lask",
-        "michigan st spartans": "michigan state spartans",
+        "grambling state tigers": "grambling tigers",
+        "n colorado bears": "northern colorado bears",
+        "csu bakersfield roadrunners": "cal state bakersfield roadrunners",
+        "csu fullerton titans": "cal state fullerton titans",
+        "csu northridge matadors": "cal state northridge matadors",
+        "long beach state 49ers": "long beach state beach",
+        "cal baptist lancers": "california baptist lancers",
     }
     return aliases.get(key, key)
 
@@ -72,7 +81,7 @@ def _american_to_decimal(ml):
 
 
 def fetch_sport(sport, timeout=25):
-    """Return {norm_home|norm_away: {bestOdds, otherOdds, favSide, bookCount}} for one sport."""
+    """Index complete moneyline quotes by home and away, retaining repeat fixtures."""
     key = os.environ.get("ODDS_API_KEY")
     api_key = SPORTS.get(sport)
     if not key or not api_key:
@@ -145,7 +154,7 @@ def fixture_price(table, game):
 
 
 def enrich(games, sport_keys=None):
-    """Attach real prices to games. Only fills games that have none."""
+    """Attach fixture-matched quotes where the existing market lacks depth."""
     wanted = {g["sport"] for g in games}
     if sport_keys:
         wanted &= set(sport_keys)
