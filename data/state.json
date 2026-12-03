@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T13:46:53.284161+00:00",
+ "generatedAt": "2026-12-03T14:17:24.386747+00:00",
  "picks": [],
  "alerts": [
   {
@@ -787,28 +787,6 @@
    ]
   },
   {
-   "gameId": "esports:134447",
-   "match": "G2 vs Fut CS2",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:134443",
-   "match": "Legacy Br vs Betboom Team",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:134446",
    "match": "1win vs Falcons Esports",
    "league": "Esports",
@@ -885,6 +863,16 @@
    ]
   },
   {
+   "gameId": "esports:134991",
+   "match": "Basement Boys vs Baks Esports",
+   "league": "Esports",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401916292",
    "match": "Western Illinois Leathernecks @ Indiana Hoosiers",
    "league": "NCAAB",
@@ -893,6 +881,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401920696",
+   "match": "Princeton Tigers @ Vermont Catamounts",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 1.98 \u2192 1.83 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -913,7 +911,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.61 \u2192 1.82 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.61 \u2192 1.80 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1051,16 +1049,6 @@
   {
    "gameId": "ncaaf:401869542",
    "match": "San Diego State Aztecs @ Boise State Broncos",
-   "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaaf:401874049",
-   "match": "North Dakota State Bison @ New Mexico Lobos",
    "league": "NCAAF",
    "severity": 1,
    "signal": "integrity_watch",
@@ -1267,7 +1255,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 2.05 \u2192 1.62 (+26%) \u2014 market confirming"
+    "Steam: favourite shortened 2.05 \u2192 1.56 (+31%) \u2014 market confirming"
    ]
   },
   {
