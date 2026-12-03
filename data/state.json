@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T07:40:22.057065+00:00",
+ "generatedAt": "2026-12-03T08:10:46.169008+00:00",
  "picks": [],
  "alerts": [
   {
@@ -24,29 +24,8 @@
    ]
   },
   {
-   "gameId": "esports:134989",
-   "match": "Mouz Nxt vs Butterfly",
-   "league": "Esports",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "esports:135286",
    "match": "Al Ahli Esports vs Sinqu",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135287",
-   "match": "Bangaranga vs Zotix",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -862,6 +841,17 @@
    ]
   },
   {
+   "gameId": "esports:134447",
+   "match": "G2 vs Fut CS2",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401911281",
    "match": "Binghamton Bearcats @ Le Moyne Dolphins",
    "league": "NCAAB",
@@ -968,7 +958,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 2.35 \u2192 2.60 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.35 \u2192 2.69 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1407,16 +1397,6 @@
    ]
   },
   {
-   "gameId": "mls:401937447",
-   "match": "San Jose Earthquakes @ Vancouver Whitecaps",
-   "league": "MLS",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
    "gameId": "ligamx:401931987",
    "match": "Monterrey @ Guadalajara",
    "league": "Liga MX",
@@ -1535,7 +1515,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.15 \u2192 2.40 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.15 \u2192 2.45 (-12%) \u2014 money moving the other way"
    ]
   },
   {
