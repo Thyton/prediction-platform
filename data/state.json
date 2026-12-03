@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T13:16:17.753596+00:00",
+ "generatedAt": "2026-12-03T13:46:53.284161+00:00",
  "picks": [],
  "alerts": [
   {
@@ -787,17 +787,6 @@
    ]
   },
   {
-   "gameId": "esports:134441",
-   "match": "100 Thieves vs Mouz CS2",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:134447",
    "match": "G2 vs Fut CS2",
    "league": "Esports",
@@ -863,6 +852,17 @@
    ]
   },
   {
+   "gameId": "esports:134440",
+   "match": "Astralis vs Vitality",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:134606",
    "match": "Eyeballers vs Big",
    "league": "Esports",
@@ -887,6 +887,17 @@
   {
    "gameId": "ncaab:401916292",
    "match": "Western Illinois Leathernecks @ Indiana Hoosiers",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401920203",
+   "match": "Coppin State Eagles @ VCU Rams",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -983,16 +994,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nhl:401892852",
-   "match": "Dallas Stars @ Seattle Kraken",
-   "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 1.01 \u2192 1.53 (-34%) \u2014 money moving the other way"
    ]
   },
   {
