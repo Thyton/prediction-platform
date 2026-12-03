@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T10:12:49.318432+00:00",
+ "generatedAt": "2026-12-03T10:43:21.517106+00:00",
  "picks": [],
  "alerts": [
   {
@@ -832,6 +832,17 @@
   {
    "gameId": "esports:134447",
    "match": "G2 vs Fut CS2",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:134443",
+   "match": "Legacy Br vs Betboom Team",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
