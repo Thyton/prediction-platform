@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T22:58:08.787346+00:00",
+ "generatedAt": "2026-12-03T23:28:43.785032+00:00",
  "games": [
   {
    "id": "wta:186907",
@@ -2765,12 +2765,21 @@
    "homeId": "84",
    "awayId": "2710",
    "startsAt": "2026-12-03T23:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401916292",
    "_cid": "401916292",
-   "markets": {},
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401916292/w-illinois-indiana",
+   "markets": {
+    "h2h": {
+     "outcome": "Indiana Hoosiers",
+     "bestOdds": 1.01,
+     "otherOdds": 34.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -2787,21 +2796,21 @@
    "homeId": "261",
    "awayId": "163",
    "startsAt": "2026-12-03T23:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401920696",
    "_cid": "401920696",
    "markets": {
     "h2h": {
      "outcome": "Princeton Tigers",
-     "bestOdds": 1.59,
-     "otherOdds": 2.68,
-     "bookCount": "10",
+     "bestOdds": 1.49,
+     "otherOdds": 3.1,
+     "bookCount": "7",
      "favSide": "away",
      "source": "oddsapi"
     }
    },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920696/princeton-vermont",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -2901,7 +2910,7 @@
     "h2h": {
      "outcome": "James Madison Dukes",
      "bestOdds": 1.68,
-     "otherOdds": 2.4,
+     "otherOdds": 2.43,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -3223,8 +3232,8 @@
    "markets": {
     "h2h": {
      "outcome": "Green Bay Phoenix",
-     "bestOdds": 1.8,
-     "otherOdds": 2.12,
+     "bestOdds": 1.87,
+     "otherOdds": 2.07,
      "bookCount": "11",
      "favSide": "home",
      "source": "oddsapi"
@@ -3255,7 +3264,7 @@
     "h2h": {
      "outcome": "New York Islanders",
      "bestOdds": 1.93,
-     "otherOdds": 1.98,
+     "otherOdds": 1.97,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -3286,7 +3295,7 @@
     "h2h": {
      "outcome": "Cleveland Cavaliers",
      "bestOdds": 1.59,
-     "otherOdds": 2.65,
+     "otherOdds": 2.55,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -3408,8 +3417,8 @@
    "markets": {
     "h2h": {
      "outcome": "Washington State Cougars",
-     "bestOdds": 1.83,
-     "otherOdds": 2.1,
+     "bestOdds": 1.8,
+     "otherOdds": 2.17,
      "bookCount": "11",
      "favSide": "away",
      "source": "oddsapi"
@@ -3462,7 +3471,7 @@
     "h2h": {
      "outcome": "Wright State Raiders",
      "bestOdds": 1.62,
-     "otherOdds": 2.54,
+     "otherOdds": 2.55,
      "bookCount": "12",
      "favSide": "away",
      "source": "oddsapi"
@@ -3647,7 +3656,7 @@
    "markets": {
     "h2h": {
      "outcome": "Edmonton Oilers",
-     "bestOdds": 1.86,
+     "bestOdds": 1.87,
      "otherOdds": 2.04,
      "bookCount": "12",
      "favSide": "home",
@@ -3678,7 +3687,7 @@
    "markets": {
     "h2h": {
      "outcome": "Kansas City Chiefs",
-     "bestOdds": 1.89,
+     "bestOdds": 1.94,
      "otherOdds": 1.98,
      "bookCount": "12",
      "favSide": "away",
@@ -4020,7 +4029,7 @@
     "h2h": {
      "outcome": "Vegas Golden Knights",
      "bestOdds": 1.57,
-     "otherOdds": 2.6,
+     "otherOdds": 2.65,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -4123,150 +4132,6 @@
    "drawPossible": false
   },
   {
-   "id": "wta:186901",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Anastasia Zolotareva vs TBD",
-   "home": "TBD",
-   "away": "Anastasia Zolotareva",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-04T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "186901",
-   "_cid": "186901",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:186917",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "TBD vs Laura Pigossi",
-   "home": "Laura Pigossi",
-   "away": "TBD",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-04T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "186917",
-   "_cid": "186917",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:186916",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Ipek Oz vs Julia Riera",
-   "home": "Julia Riera",
-   "away": "Ipek Oz",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-04T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "186916",
-   "_cid": "186916",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:186915",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "TBD vs TBD",
-   "home": "TBD",
-   "away": "TBD",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-04T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "186915",
-   "_cid": "186915",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:186923",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "TBD vs TBD",
-   "home": "TBD",
-   "away": "TBD",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-04T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "186923",
-   "_cid": "186923",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:186922",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "TBD vs TBD",
-   "home": "TBD",
-   "away": "TBD",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-04T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "186922",
-   "_cid": "186922",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
    "id": "wta:186877",
    "sport": "wta",
    "league": "Open Angers Loire Trélazé",
@@ -4312,6 +4177,102 @@
    "espnUrl": null,
    "drawPossible": false,
    "tournament": "Open Angers Loire Trélazé",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:186901",
+   "sport": "wta",
+   "league": "Quito Open",
+   "match": "Anastasia Zolotareva vs Valeriya Strakhova",
+   "home": "Valeriya Strakhova",
+   "away": "Anastasia Zolotareva",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-04T15:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "186901",
+   "_cid": "186901",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Quito Open",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:186917",
+   "sport": "wta",
+   "league": "Quito Open",
+   "match": "Marie Vogt vs Laura Pigossi",
+   "home": "Laura Pigossi",
+   "away": "Marie Vogt",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-04T15:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "186917",
+   "_cid": "186917",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Quito Open",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:186915",
+   "sport": "wta",
+   "league": "Quito Open",
+   "match": "Darja Semenistaja vs Diletta Cherubini",
+   "home": "Diletta Cherubini",
+   "away": "Darja Semenistaja",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-04T15:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "186915",
+   "_cid": "186915",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Quito Open",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:186916",
+   "sport": "wta",
+   "league": "Quito Open",
+   "match": "Ipek Oz vs Julia Riera",
+   "home": "Julia Riera",
+   "away": "Ipek Oz",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-04T16:30Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "186916",
+   "_cid": "186916",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Quito Open",
    "noMarketOk": true
   },
   {
@@ -4747,9 +4708,9 @@
    "markets": {
     "h2h": {
      "outcome": "Philadelphia 76ers",
-     "bestOdds": 1.91,
-     "otherOdds": 2.0,
-     "bookCount": "6",
+     "bestOdds": 1.92,
+     "otherOdds": 2.1,
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -4895,7 +4856,7 @@
      "outcome": "Fairfield Stags",
      "bestOdds": 1.27,
      "otherOdds": 4.1,
-     "bookCount": "5",
+     "bookCount": "6",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -4979,7 +4940,7 @@
      "outcome": "Canisius Golden Griffins",
      "bestOdds": 1.64,
      "otherOdds": 2.35,
-     "bookCount": "4",
+     "bookCount": "5",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -5169,7 +5130,7 @@
      "outcome": "North Texas Mean Green",
      "bestOdds": 1.21,
      "otherOdds": 4.9,
-     "bookCount": "4",
+     "bookCount": "5",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -5260,7 +5221,7 @@
     "h2h": {
      "outcome": "Boise State Broncos",
      "bestOdds": 1.13,
-     "otherOdds": 6.75,
+     "otherOdds": 6.61,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -5406,7 +5367,7 @@
     "h2h": {
      "outcome": "San Antonio Spurs",
      "bestOdds": 1.3,
-     "otherOdds": 4.0,
+     "otherOdds": 3.85,
      "bookCount": "7",
      "favSide": "away",
      "source": "oddsapi"
@@ -5438,7 +5399,7 @@
      "outcome": "Loyola Marymount Lions",
      "bestOdds": 1.49,
      "otherOdds": 2.8,
-     "bookCount": "5",
+     "bookCount": "6",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -8447,7 +8408,7 @@
     "h2h": {
      "outcome": "Georgia Bulldogs",
      "bestOdds": 1.31,
-     "otherOdds": 3.8,
+     "otherOdds": 3.9,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -9495,7 +9456,7 @@
     "h2h": {
      "outcome": "UTSA Roadrunners",
      "bestOdds": 1.52,
-     "otherOdds": 2.8,
+     "otherOdds": 2.9,
      "bookCount": "12",
      "favSide": "home",
      "source": "oddsapi"
@@ -9701,7 +9662,7 @@
    "markets": {
     "h2h": {
      "outcome": "Portland Trail Blazers",
-     "bestOdds": 1.54,
+     "bestOdds": 1.5,
      "otherOdds": 2.8,
      "bookCount": "7",
      "favSide": "home",
@@ -12866,7 +12827,7 @@
     "h2h": {
      "outcome": "Barcelona",
      "bestOdds": 1.88,
-     "otherOdds": 3.55,
+     "otherOdds": 3.65,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
