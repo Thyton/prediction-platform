@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T02:03:16.013128+00:00",
+ "generatedAt": "2026-12-04T02:33:40.053875+00:00",
  "picks": [],
  "alerts": [
   {
@@ -199,18 +199,17 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.23 \u2192 3.00 (-59%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.23 \u2192 1.51 (-19%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ncaab:401919206",
    "match": "Northern Illinois Huskies @ Green Bay Phoenix",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.87 \u2192 2.05 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -227,11 +226,10 @@
    "gameId": "nba:401910087",
    "match": "Cleveland Cavaliers @ Chicago Bulls",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.59 \u2192 1.83 (-13%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -271,10 +269,11 @@
    "gameId": "ncaab:401920955",
    "match": "Washington State Cougars @ Southern Illinois Salukis",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.83 \u2192 2.10 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -294,7 +293,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -344,7 +343,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -361,21 +360,21 @@
    "gameId": "ncaab:401913418",
    "match": "Idaho State Bengals @ Southern Utah Thunderbirds",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.71 \u2192 2.24 (-24%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "ncaab:401913420",
    "match": "Weber State Wildcats @ Utah Tech Trailblazers",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.47 \u2192 1.91 (-23%) \u2014 money moving the other way"
    ]
   },
   {
@@ -567,6 +566,27 @@
    ]
   },
   {
+   "gameId": "ncaab:401911708",
+   "match": "Grambling Tigers @ Tennessee State Tigers",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911314",
+   "match": "Brown Bears @ Bryant Bulldogs",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaaf:401869535",
    "match": "Jacksonville State Gamecocks @ Liberty Flames",
    "league": "NCAAF",
@@ -714,6 +734,16 @@
    "gameId": "nhl:401892856",
    "match": "Chicago Blackhawks @ St. Louis Blues",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401925899",
+   "match": "Florida A&M Rattlers @ Norfolk State Spartans",
+   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1221,6 +1251,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Steam: favourite shortened 1.62 \u2192 1.42 (+14%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "ncaab:401926138",
+   "match": "Gonzaga Bulldogs @ UCLA Bruins",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
