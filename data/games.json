@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T04:36:06.907552+00:00",
+ "generatedAt": "2026-12-04T05:06:40.703086+00:00",
  "games": [
   {
    "id": "wta:186907",
@@ -76,33 +76,6 @@
    "mapScore": [
     2,
     1
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:135421",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Galorys Cs vs Isurus Gaming Cs Go",
-   "home": "Isurus Gaming Cs Go",
-   "away": "Galorys Cs",
-   "startsAt": "2026-12-03T22:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Galorys Cs",
-     "bestOdds": 1.03,
-     "otherOdds": 14.0,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    1,
-    2
    ],
    "drawPossible": false
   },
@@ -1068,6 +1041,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135454",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Team Villainous vs Overtake",
+   "home": "Overtake",
+   "away": "Team Villainous",
+   "startsAt": "2026-12-04T02:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Overtake",
+     "bestOdds": 1.26,
+     "otherOdds": 3.47,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    2,
+    1
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:135455",
    "sport": "esports",
    "league": "Esports",
@@ -1264,20 +1264,20 @@
    "homeId": "2934",
    "awayId": "2540",
    "startsAt": "2026-12-04T02:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401917378",
    "_cid": "401917378",
    "markets": {
     "h2h": {
      "outcome": "UC Santa Barbara Gauchos",
-     "bestOdds": 2.75,
+     "bestOdds": 1.213,
      "otherOdds": 4.6,
-     "bookCount": "2",
+     "bookCount": "1",
      "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917378/santa-barbara-bakersfield",
    "drawPossible": false
   },
   {
@@ -1301,7 +1301,7 @@
    "markets": {
     "h2h": {
      "outcome": "Portland Trail Blazers",
-     "bestOdds": 1.294,
+     "bestOdds": 1.377,
      "otherOdds": 4.31,
      "bookCount": "2",
      "favSide": "home"
@@ -1332,8 +1332,8 @@
     "h2h": {
      "outcome": "Cal State Northridge Matadors",
      "bestOdds": 1.556,
-     "otherOdds": 15.0,
-     "bookCount": "2",
+     "otherOdds": 2.5,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
@@ -1362,39 +1362,9 @@
     "h2h": {
      "outcome": "UC Irvine Anteaters",
      "bestOdds": 1.187,
-     "otherOdds": 5.0,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401917375",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Utah Valley Wolverines @ Long Beach State Beach",
-   "home": "Long Beach State Beach",
-   "away": "Utah Valley Wolverines",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/299.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3084.png",
-   "homeAbbr": "LBSU",
-   "awayAbbr": "UVU",
-   "homeId": "299",
-   "awayId": "3084",
-   "startsAt": "2026-12-04T03:00Z",
-   "state": "in",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401917375",
-   "_cid": "401917375",
-   "markets": {
-    "h2h": {
-     "outcome": "Utah Valley Wolverines",
-     "bestOdds": 1.351,
-     "otherOdds": 3.6,
+     "otherOdds": 13.0,
      "bookCount": "2",
-     "favSide": "away"
+     "favSide": "home"
     }
    },
    "espnUrl": null,
@@ -1422,7 +1392,7 @@
     "h2h": {
      "outcome": "Cal State Fullerton Titans",
      "bestOdds": 1.351,
-     "otherOdds": 12.0,
+     "otherOdds": 6.75,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -1452,12 +1422,42 @@
     "h2h": {
      "outcome": "Portland State Vikings",
      "bestOdds": 1.459,
-     "otherOdds": 2.8,
-     "bookCount": "1",
+     "otherOdds": 5.7,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
    "espnUrl": null,
+   "drawPossible": false
+  },
+  {
+   "id": "ncaab:401917375",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Utah Valley Wolverines @ Long Beach State Beach",
+   "home": "Long Beach State Beach",
+   "away": "Utah Valley Wolverines",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/299.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3084.png",
+   "homeAbbr": "LBSU",
+   "awayAbbr": "UVU",
+   "homeId": "299",
+   "awayId": "3084",
+   "startsAt": "2026-12-04T03:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401917375",
+   "_cid": "401917375",
+   "markets": {
+    "h2h": {
+     "outcome": "Utah Valley Wolverines",
+     "bestOdds": 1.351,
+     "otherOdds": 3.3,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917375/utah-valley-long-beach-st",
    "drawPossible": false
   },
   {
@@ -1482,7 +1482,7 @@
     "h2h": {
      "outcome": "Seattle Kraken",
      "bestOdds": 2.95,
-     "otherOdds": 3.7,
+     "otherOdds": 5.0,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -1512,8 +1512,8 @@
     "h2h": {
      "outcome": "Vegas Golden Knights",
      "bestOdds": 1.541,
-     "otherOdds": 3.8,
-     "bookCount": "2",
+     "otherOdds": 2.54,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
@@ -1542,8 +1542,8 @@
     "h2h": {
      "outcome": "Minnesota Wild",
      "bestOdds": 1.676,
-     "otherOdds": 2.24,
-     "bookCount": "1",
+     "otherOdds": 4.0,
+     "bookCount": "2",
      "favSide": "away"
     }
    },
@@ -1571,8 +1571,8 @@
    "markets": {
     "h2h": {
      "outcome": "UC San Diego Tritons",
-     "bestOdds": 1.111,
-     "otherOdds": 8.0,
+     "bestOdds": 1.303,
+     "otherOdds": 7.0,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -1853,7 +1853,7 @@
    "markets": {
     "h2h": {
      "outcome": "Bayern Munich",
-     "bestOdds": 1.125,
+     "bestOdds": 1.133,
      "otherOdds": 13.0,
      "bookCount": "1",
      "favSide": "home"
@@ -1884,7 +1884,7 @@
     "h2h": {
      "outcome": "AS Roma",
      "bestOdds": 1.69,
-     "otherOdds": 4.4,
+     "otherOdds": 4.5,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2005,36 +2005,6 @@
    "drawPossible": false
   },
   {
-   "id": "ncaab:401911708",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Grambling Tigers @ Tennessee State Tigers",
-   "home": "Tennessee State Tigers",
-   "away": "Grambling Tigers",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
-   "homeAbbr": "TNST",
-   "awayAbbr": "GRAM",
-   "homeId": "2634",
-   "awayId": "2755",
-   "startsAt": "2026-12-04T23:00Z",
-   "state": "pre",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401911708",
-   "_cid": "401911708",
-   "markets": {
-    "h2h": {
-     "outcome": "Tennessee State Tigers",
-     "bestOdds": 1.336,
-     "otherOdds": 3.4,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911708/grambling-tennessee-st",
-   "drawPossible": false
-  },
-  {
    "id": "ncaab:401924706",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -2062,6 +2032,36 @@
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924706/columbia-new-haven",
+   "drawPossible": false
+  },
+  {
+   "id": "ncaab:401911708",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Grambling Tigers @ Tennessee State Tigers",
+   "home": "Tennessee State Tigers",
+   "away": "Grambling Tigers",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
+   "homeAbbr": "TNST",
+   "awayAbbr": "GRAM",
+   "homeId": "2634",
+   "awayId": "2755",
+   "startsAt": "2026-12-04T23:00Z",
+   "state": "pre",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401911708",
+   "_cid": "401911708",
+   "markets": {
+    "h2h": {
+     "outcome": "Tennessee State Tigers",
+     "bestOdds": 1.336,
+     "otherOdds": 3.4,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911708/grambling-tennessee-st",
    "drawPossible": false
   },
   {
@@ -8429,8 +8429,8 @@
    "markets": {
     "h2h": {
      "outcome": "Washington Commanders",
-     "bestOdds": 1.495,
-     "otherOdds": 2.69,
+     "bestOdds": 1.49,
+     "otherOdds": 2.71,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -8489,8 +8489,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Francisco 49ers",
-     "bestOdds": 1.316,
-     "otherOdds": 3.56,
+     "bestOdds": 1.315,
+     "otherOdds": 3.57,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -8519,8 +8519,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tampa Bay Buccaneers",
-     "bestOdds": 1.333,
-     "otherOdds": 3.44,
+     "bestOdds": 1.339,
+     "otherOdds": 3.4,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9331,8 +9331,8 @@
    "markets": {
     "h2h": {
      "outcome": "Philadelphia Eagles",
-     "bestOdds": 1.478,
-     "otherOdds": 2.74,
+     "bestOdds": 1.483,
+     "otherOdds": 2.73,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -9361,8 +9361,8 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Vikings",
-     "bestOdds": 1.316,
-     "otherOdds": 3.56,
+     "bestOdds": 1.311,
+     "otherOdds": 3.6,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9392,7 +9392,7 @@
     "h2h": {
      "outcome": "Buffalo Bills",
      "bestOdds": 1.195,
-     "otherOdds": 4.91,
+     "otherOdds": 4.92,
      "bookCount": "1",
      "favSide": "away"
     }
