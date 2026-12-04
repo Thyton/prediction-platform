@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T14:46:29.596402+00:00",
+ "generatedAt": "2026-12-04T15:17:04.217034+00:00",
  "picks": [],
  "alerts": [
   {
@@ -447,6 +447,17 @@
    ]
   },
   {
+   "gameId": "esports:134454",
+   "match": "100 Thieves vs Aurora Gaming",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:135492",
    "match": "Not A Squad Esports vs Tyloo Cs Go",
    "league": "Esports",
@@ -543,10 +554,11 @@
    "gameId": "ncaab:401911708",
    "match": "Grambling Tigers @ Tennessee State Tigers",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -763,7 +775,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.40 \u2192 1.29 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -806,7 +819,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.47 \u2192 1.60 (-8%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.48 \u2192 1.65 (-10%) \u2014 money moving the other way"
    ]
   },
   {
