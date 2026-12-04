@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T01:32:30.341898+00:00",
+ "generatedAt": "2026-12-04T02:03:15.727448+00:00",
  "games": [
   {
    "id": "wta:186907",
@@ -339,28 +339,6 @@
    "drawPossible": false
   },
   {
-   "id": "ncaab:401925752",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Mitchell Mariners @ Central Connecticut Blue Devils",
-   "home": "Central Connecticut Blue Devils",
-   "away": "Mitchell Mariners",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2115.png",
-   "awayLogo": null,
-   "homeAbbr": "CCSU",
-   "awayAbbr": "MITC",
-   "homeId": "2115",
-   "awayId": "108838",
-   "startsAt": "2026-12-04T00:00Z",
-   "state": "in",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401925752",
-   "_cid": "401925752",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
    "id": "ncaab:401922225",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -380,36 +358,13 @@
    "_cid": "401922225",
    "markets": {
     "h2h": {
-     "outcome": "South Dakota Coyotes",
-     "bestOdds": 1.02,
-     "otherOdds": 23.0,
-     "bookCount": "3",
-     "favSide": "away",
-     "source": "oddsapi"
+     "outcome": "North Florida Ospreys",
+     "bestOdds": 1.893,
+     "otherOdds": 1.926,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401922056",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Virginia Lynchburg Dragons @ Radford Highlanders",
-   "home": "Radford Highlanders",
-   "away": "Virginia Lynchburg Dragons",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
-   "awayLogo": null,
-   "homeAbbr": "RAD",
-   "awayAbbr": "VUL",
-   "homeId": "2515",
-   "awayId": "3229",
-   "startsAt": "2026-12-04T00:00Z",
-   "state": "in",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401922056",
-   "_cid": "401922056",
-   "markets": {},
    "espnUrl": null,
    "drawPossible": false
   },
@@ -433,12 +388,11 @@
    "_cid": "401921143",
    "markets": {
     "h2h": {
-     "outcome": "Elon Phoenix",
-     "bestOdds": 2.18,
-     "otherOdds": 2.2,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "outcome": "James Madison Dukes",
+     "bestOdds": 1.617,
+     "otherOdds": 2.36,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -458,21 +412,12 @@
    "homeId": "2670",
    "awayId": "2154",
    "startsAt": "2026-12-04T00:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401920203",
    "_cid": "401920203",
-   "markets": {
-    "h2h": {
-     "outcome": "VCU Rams",
-     "bestOdds": 1.01,
-     "otherOdds": 34.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "oddsapi"
-    }
-   },
-   "espnUrl": null,
+   "markets": {},
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920203/coppin-st-vcu",
    "drawPossible": false
   },
   {
@@ -496,14 +441,57 @@
    "markets": {
     "h2h": {
      "outcome": "Le Moyne Dolphins",
-     "bestOdds": 1.87,
-     "otherOdds": 2.0,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.676,
+     "otherOdds": 2.24,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": null,
+   "drawPossible": false
+  },
+  {
+   "id": "ncaab:401925752",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Mitchell Mariners @ Central Connecticut Blue Devils",
+   "home": "Central Connecticut Blue Devils",
+   "away": "Mitchell Mariners",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2115.png",
+   "awayLogo": null,
+   "homeAbbr": "CCSU",
+   "awayAbbr": "MITC",
+   "homeId": "2115",
+   "awayId": "108838",
+   "startsAt": "2026-12-04T00:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401925752",
+   "_cid": "401925752",
+   "markets": {},
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925752/mitchell-c-connecticut",
+   "drawPossible": false
+  },
+  {
+   "id": "ncaab:401922056",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Virginia Lynchburg Dragons @ Radford Highlanders",
+   "home": "Radford Highlanders",
+   "away": "Virginia Lynchburg Dragons",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
+   "awayLogo": null,
+   "homeAbbr": "RAD",
+   "awayAbbr": "VUL",
+   "homeId": "2515",
+   "awayId": "3229",
+   "startsAt": "2026-12-04T00:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401922056",
+   "_cid": "401922056",
+   "markets": {},
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922056/va-lynchburg-radford",
    "drawPossible": false
   },
   {
@@ -520,12 +508,12 @@
    "homeId": "2230",
    "awayId": "2595",
    "startsAt": "2026-12-04T00:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401911204",
    "_cid": "401911204",
    "markets": {},
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911204/st-francis-il-fordham",
    "drawPossible": false
   },
   {
@@ -549,11 +537,10 @@
    "markets": {
     "h2h": {
      "outcome": "Florida Panthers",
-     "bestOdds": 1.28,
-     "otherOdds": 3.85,
-     "bookCount": "7",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.645,
+     "otherOdds": 2.3,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -579,12 +566,11 @@
    "_cid": "401892844",
    "markets": {
     "h2h": {
-     "outcome": "New Jersey Devils",
-     "bestOdds": 1.18,
-     "otherOdds": 6.0,
-     "bookCount": "7",
-     "favSide": "away",
-     "source": "oddsapi"
+     "outcome": "Ottawa Senators",
+     "bestOdds": 1.704,
+     "otherOdds": 2.2,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": null,
@@ -611,11 +597,10 @@
    "markets": {
     "h2h": {
      "outcome": "Colorado Avalanche",
-     "bestOdds": 1.02,
-     "otherOdds": 31.0,
-     "bookCount": "4",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.741,
+     "otherOdds": 2.14,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -642,11 +627,10 @@
    "markets": {
     "h2h": {
      "outcome": "New York Rangers",
-     "bestOdds": 1.03,
-     "otherOdds": 18.0,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.602,
+     "otherOdds": 2.4,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": null,
@@ -673,11 +657,10 @@
    "markets": {
     "h2h": {
      "outcome": "Carolina Hurricanes",
-     "bestOdds": 1.5,
-     "otherOdds": 2.76,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.351,
+     "otherOdds": 5.7,
+     "bookCount": "2",
+     "favSide": "home"
     }
    },
    "espnUrl": null,
@@ -704,11 +687,10 @@
    "markets": {
     "h2h": {
      "outcome": "Miami Heat",
-     "bestOdds": 1.41,
-     "otherOdds": 3.95,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 3.0,
+     "otherOdds": 4.31,
+     "bookCount": "2",
+     "favSide": "home"
     }
    },
    "espnUrl": null,
@@ -756,12 +738,11 @@
    "_cid": "401919206",
    "markets": {
     "h2h": {
-     "outcome": "Green Bay Phoenix",
-     "bestOdds": 1.96,
-     "otherOdds": 1.98,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "outcome": "Northern Illinois Huskies",
+     "bestOdds": 2.05,
+     "otherOdds": 9.5,
+     "bookCount": "2",
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -788,11 +769,10 @@
    "markets": {
     "h2h": {
      "outcome": "New York Islanders",
-     "bestOdds": 1.43,
-     "otherOdds": 3.1,
-     "bookCount": "7",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.893,
+     "otherOdds": 1.926,
+     "bookCount": "2",
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -819,11 +799,10 @@
    "markets": {
     "h2h": {
      "outcome": "Cleveland Cavaliers",
-     "bestOdds": 1.5,
-     "otherOdds": 2.9,
-     "bookCount": "8",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.833,
+     "otherOdds": 2.57,
+     "bookCount": "2",
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -850,11 +829,10 @@
    "markets": {
     "h2h": {
      "outcome": "Arkansas State Red Wolves",
-     "bestOdds": 1.09,
-     "otherOdds": 8.5,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.174,
+     "otherOdds": 26.0,
+     "bookCount": "2",
+     "favSide": "home"
     }
    },
    "espnUrl": null,
@@ -881,11 +859,10 @@
    "markets": {
     "h2h": {
      "outcome": "Howard Bison",
-     "bestOdds": 1.16,
-     "otherOdds": 5.5,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.22,
+     "otherOdds": 6.0,
+     "bookCount": "2",
+     "favSide": "home"
     }
    },
    "espnUrl": null,
@@ -913,8 +890,8 @@
     "h2h": {
      "outcome": "UT Rio Grande Valley Vaqueros",
      "bestOdds": 1.704,
-     "otherOdds": 2.2,
-     "bookCount": "1",
+     "otherOdds": 3.7,
+     "bookCount": "2",
      "favSide": "away"
     }
    },
@@ -942,11 +919,10 @@
    "markets": {
     "h2h": {
      "outcome": "Washington State Cougars",
-     "bestOdds": 2.06,
-     "otherOdds": 2.15,
-     "bookCount": "7",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.769,
+     "otherOdds": 2.1,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -995,11 +971,10 @@
    "markets": {
     "h2h": {
      "outcome": "Wright State Raiders",
-     "bestOdds": 1.25,
-     "otherOdds": 5.75,
-     "bookCount": "8",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.541,
+     "otherOdds": 10.0,
+     "bookCount": "2",
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -1026,11 +1001,10 @@
    "markets": {
     "h2h": {
      "outcome": "Northern Arizona Lumberjacks",
-     "bestOdds": 1.71,
-     "otherOdds": 2.75,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.87,
+     "otherOdds": 1.952,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": null,
@@ -1057,11 +1031,10 @@
    "markets": {
     "h2h": {
      "outcome": "Idaho Vandals",
-     "bestOdds": 1.43,
-     "otherOdds": 3.85,
-     "bookCount": "7",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.893,
+     "otherOdds": 6.75,
+     "bookCount": "2",
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -1088,11 +1061,10 @@
    "markets": {
     "h2h": {
      "outcome": "North Dakota State Bison",
-     "bestOdds": 1.48,
-     "otherOdds": 3.0,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.488,
+     "otherOdds": 4.5,
+     "bookCount": "2",
+     "favSide": "home"
     }
    },
    "espnUrl": null,
@@ -1119,11 +1091,10 @@
    "markets": {
     "h2h": {
      "outcome": "Nashville Predators",
-     "bestOdds": 1.11,
-     "otherOdds": 8.0,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.505,
+     "otherOdds": 2.64,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": null,
@@ -1150,11 +1121,10 @@
    "markets": {
     "h2h": {
      "outcome": "Buffalo Sabres",
-     "bestOdds": 1.71,
-     "otherOdds": 2.24,
-     "bookCount": "7",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.645,
+     "otherOdds": 2.3,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -1181,11 +1151,10 @@
    "markets": {
     "h2h": {
      "outcome": "Edmonton Oilers",
-     "bestOdds": 1.88,
+     "bestOdds": 1.847,
      "otherOdds": 1.98,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": null,
@@ -1211,12 +1180,11 @@
    "_cid": "401873096",
    "markets": {
     "h2h": {
-     "outcome": "Los Angeles Rams",
-     "bestOdds": 1.83,
-     "otherOdds": 2.5,
-     "bookCount": "10",
-     "favSide": "home",
-     "source": "oddsapi"
+     "outcome": "Kansas City Chiefs",
+     "bestOdds": 1.901,
+     "otherOdds": 1.943,
+     "bookCount": "2",
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -1236,21 +1204,20 @@
    "homeId": "253",
    "awayId": "304",
    "startsAt": "2026-12-04T01:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401913418",
    "_cid": "401913418",
    "markets": {
     "h2h": {
-     "outcome": "Southern Utah Thunderbirds",
-     "bestOdds": 1.74,
-     "otherOdds": 2.28,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "outcome": "Idaho State Bengals",
+     "bestOdds": 2.24,
+     "otherOdds": 3.6,
+     "bookCount": "2",
+     "favSide": "away"
     }
    },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913418/idaho-st-southern-utah",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -1267,21 +1234,20 @@
    "homeId": "3101",
    "awayId": "2692",
    "startsAt": "2026-12-04T02:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401913420",
    "_cid": "401913420",
    "markets": {
     "h2h": {
      "outcome": "Utah Tech Trailblazers",
-     "bestOdds": 1.38,
-     "otherOdds": 3.25,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.37,
+     "otherOdds": 3.2,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913420/weber-st-utah-tech",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -1305,11 +1271,10 @@
    "markets": {
     "h2h": {
      "outcome": "UC Santa Barbara Gauchos",
-     "bestOdds": 1.23,
-     "otherOdds": 4.9,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.213,
+     "otherOdds": 4.6,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917378/santa-barbara-bakersfield",
@@ -1336,11 +1301,10 @@
    "markets": {
     "h2h": {
      "outcome": "Portland Trail Blazers",
-     "bestOdds": 1.24,
-     "otherOdds": 4.46,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.236,
+     "otherOdds": 4.31,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910089/jazz-trail-blazers",
@@ -1367,11 +1331,10 @@
    "markets": {
     "h2h": {
      "outcome": "Cal State Northridge Matadors",
-     "bestOdds": 1.57,
-     "otherOdds": 2.57,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.556,
+     "otherOdds": 2.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917379/cal-poly-csu-northridge",
@@ -1398,11 +1361,10 @@
    "markets": {
     "h2h": {
      "outcome": "UC Irvine Anteaters",
-     "bestOdds": 1.22,
-     "otherOdds": 5.1,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.2,
+     "otherOdds": 4.8,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917376/uc-riverside-uc-irvine",
@@ -1429,11 +1391,10 @@
    "markets": {
     "h2h": {
      "outcome": "Utah Valley Wolverines",
-     "bestOdds": 1.38,
-     "otherOdds": 3.49,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.336,
+     "otherOdds": 3.4,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917375/utah-valley-long-beach-st",
@@ -1460,11 +1421,10 @@
    "markets": {
     "h2h": {
      "outcome": "Cal State Fullerton Titans",
-     "bestOdds": 1.37,
-     "otherOdds": 3.5,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.351,
+     "otherOdds": 3.3,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917374/sacramento-st-fullerton",
@@ -1491,11 +1451,10 @@
    "markets": {
     "h2h": {
      "outcome": "Portland State Vikings",
-     "bestOdds": 1.48,
-     "otherOdds": 2.9,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.459,
+     "otherOdds": 2.8,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913416/e-washington-portland-st",
@@ -1522,11 +1481,10 @@
    "markets": {
     "h2h": {
      "outcome": "Dallas Stars",
-     "bestOdds": 1.49,
+     "bestOdds": 1.42,
      "otherOdds": 2.95,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892852/stars-kraken",
@@ -1553,11 +1511,10 @@
    "markets": {
     "h2h": {
      "outcome": "Vegas Golden Knights",
-     "bestOdds": 1.57,
-     "otherOdds": 2.65,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.541,
+     "otherOdds": 2.54,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892853/mammoth-golden-knights",
@@ -1584,11 +1541,10 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Wild",
-     "bestOdds": 1.7,
-     "otherOdds": 2.3,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.676,
+     "otherOdds": 2.24,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892854/wild-kings",
@@ -1615,11 +1571,10 @@
    "markets": {
     "h2h": {
      "outcome": "UC San Diego Tritons",
-     "bestOdds": 1.13,
-     "otherOdds": 7.5,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.111,
+     "otherOdds": 7.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917377/ca-baptist-uc-san-diego",
@@ -1790,11 +1745,10 @@
    "markets": {
     "h2h": {
      "outcome": "Galatasaray",
-     "bestOdds": 1.37,
-     "otherOdds": 7.5,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.364,
+     "otherOdds": 7.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888231/caykur-rizespor-galatasaray",
@@ -1845,11 +1799,10 @@
    "markets": {
     "h2h": {
      "outcome": "FC Groningen",
-     "bestOdds": 2.25,
-     "otherOdds": 3.01,
-     "bookCount": "9",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 2.2,
+     "otherOdds": 2.95,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875522/fc-groningen-telstar",
@@ -1930,11 +1883,10 @@
    "markets": {
     "h2h": {
      "outcome": "AS Roma",
-     "bestOdds": 1.74,
-     "otherOdds": 5.0,
-     "bookCount": "11",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.69,
+     "otherOdds": 4.4,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401874984/as-roma-bologna",
@@ -1961,11 +1913,10 @@
    "markets": {
     "h2h": {
      "outcome": "Paris Saint-Germain",
-     "bestOdds": 1.48,
-     "otherOdds": 6.5,
-     "bookCount": "10",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.455,
+     "otherOdds": 6.0,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401876378/paris-saint-germain-toulouse",
@@ -1992,11 +1943,10 @@
    "markets": {
     "h2h": {
      "outcome": "Alavés",
-     "bestOdds": 1.98,
-     "otherOdds": 4.21,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.952,
+     "otherOdds": 4.1,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882786/espanyol-alaves",
@@ -2094,16 +2044,7 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401924706",
    "_cid": "401924706",
-   "markets": {
-    "h2h": {
-     "outcome": "Columbia Lions",
-     "bestOdds": 1.25,
-     "otherOdds": 4.1,
-     "bookCount": "2",
-     "favSide": "away",
-     "source": "oddsapi"
-    }
-   },
+   "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924706/columbia-new-haven",
    "drawPossible": false
   },
@@ -2125,16 +2066,7 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401911314",
    "_cid": "401911314",
-   "markets": {
-    "h2h": {
-     "outcome": "Bryant Bulldogs",
-     "bestOdds": 1.65,
-     "otherOdds": 2.3,
-     "bookCount": "2",
-     "favSide": "home",
-     "source": "oddsapi"
-    }
-   },
+   "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911314/brown-bryant",
    "drawPossible": false
   },
@@ -2160,10 +2092,9 @@
     "h2h": {
      "outcome": "Liberty Flames",
      "bestOdds": 1.2,
-     "otherOdds": 5.0,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "otherOdds": 4.8,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401869535/jax-state-liberty",
@@ -2220,11 +2151,10 @@
    "markets": {
     "h2h": {
      "outcome": "Philadelphia 76ers",
-     "bestOdds": 1.91,
-     "otherOdds": 2.05,
-     "bookCount": "9",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.855,
+     "otherOdds": 1.99,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401909450/76ers-hawks",
@@ -2251,11 +2181,10 @@
    "markets": {
     "h2h": {
      "outcome": "Illinois Fighting Illini",
-     "bestOdds": 1.47,
+     "bestOdds": 1.435,
      "otherOdds": 2.9,
-     "bookCount": "5",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913532/uconn-illinois",
@@ -2304,11 +2233,10 @@
    "markets": {
     "h2h": {
      "outcome": "Siena Saints",
-     "bestOdds": 1.58,
-     "otherOdds": 2.5,
-     "bookCount": "6",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.571,
+     "otherOdds": 2.45,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924812/merrimack-siena",
@@ -2335,11 +2263,10 @@
    "markets": {
     "h2h": {
      "outcome": "Marist Red Foxes",
-     "bestOdds": 1.58,
-     "otherOdds": 2.48,
-     "bookCount": "6",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.571,
+     "otherOdds": 2.45,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924797/sacred-heart-marist",
@@ -2366,11 +2293,10 @@
    "markets": {
     "h2h": {
      "outcome": "Fairfield Stags",
-     "bestOdds": 1.27,
-     "otherOdds": 4.1,
-     "bookCount": "6",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.263,
+     "otherOdds": 4.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924765/manhattan-fairfield",
@@ -2397,11 +2323,10 @@
    "markets": {
     "h2h": {
      "outcome": "Iona Gaels",
-     "bestOdds": 1.59,
-     "otherOdds": 2.5,
-     "bookCount": "6",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.571,
+     "otherOdds": 2.45,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921193/quinnipiac-iona",
@@ -2447,16 +2372,7 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401920281",
    "_cid": "401920281",
-   "markets": {
-    "h2h": {
-     "outcome": "Canisius Golden Griffins",
-     "bestOdds": 1.67,
-     "otherOdds": 2.3,
-     "bookCount": "4",
-     "favSide": "home",
-     "source": "oddsapi"
-    }
-   },
+   "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920281/rider-canisius",
    "drawPossible": false
   },
@@ -2478,16 +2394,7 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401919763",
    "_cid": "401919763",
-   "markets": {
-    "h2h": {
-     "outcome": "Lafayette Leopards",
-     "bestOdds": 1.8,
-     "otherOdds": 2.1,
-     "bookCount": "2",
-     "favSide": "away",
-     "source": "oddsapi"
-    }
-   },
+   "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919763/lafayette-fdu",
    "drawPossible": false
   },
@@ -2509,16 +2416,7 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401909801",
    "_cid": "401909801",
-   "markets": {
-    "h2h": {
-     "outcome": "Seton Hall Pirates",
-     "bestOdds": 1.22,
-     "otherOdds": 4.9,
-     "bookCount": "5",
-     "favSide": "home",
-     "source": "oddsapi"
-    }
-   },
+   "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909801/kansas-st-seton-hall",
    "drawPossible": false
   },
@@ -2543,11 +2441,10 @@
    "markets": {
     "h2h": {
      "outcome": "Georgia Southern Eagles",
-     "bestOdds": 1.63,
-     "otherOdds": 2.4,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.617,
+     "otherOdds": 2.36,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401869546/louisiana-tech-ga-southern",
@@ -2574,11 +2471,10 @@
    "markets": {
     "h2h": {
      "outcome": "New York Islanders",
-     "bestOdds": 1.59,
-     "otherOdds": 2.6,
-     "bookCount": "10",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.556,
+     "otherOdds": 2.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892855/sharks-islanders",
@@ -2649,11 +2545,10 @@
    "markets": {
     "h2h": {
      "outcome": "North Texas Mean Green",
-     "bestOdds": 1.25,
-     "otherOdds": 4.7,
-     "bookCount": "5",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.213,
+     "otherOdds": 4.6,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925832/bradley-north-texas",
@@ -2710,11 +2605,10 @@
    "markets": {
     "h2h": {
      "outcome": "Utah Utes",
-     "bestOdds": 1.77,
-     "otherOdds": 2.22,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.741,
+     "otherOdds": 2.14,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah",
@@ -2741,11 +2635,10 @@
    "markets": {
     "h2h": {
      "outcome": "Boise State Broncos",
-     "bestOdds": 1.13,
-     "otherOdds": 7.25,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.125,
+     "otherOdds": 6.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401869542/san-diego-st-boise-st",
@@ -2772,11 +2665,10 @@
    "markets": {
     "h2h": {
      "outcome": "St. Louis Blues",
-     "bestOdds": 1.41,
-     "otherOdds": 3.28,
-     "bookCount": "10",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.36,
+     "otherOdds": 3.25,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892856/blackhawks-blues",
@@ -2800,16 +2692,7 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401925899",
    "_cid": "401925899",
-   "markets": {
-    "h2h": {
-     "outcome": "Norfolk State Spartans",
-     "bestOdds": 1.4,
-     "otherOdds": 3.2,
-     "bookCount": "2",
-     "favSide": "home",
-     "source": "oddsapi"
-    }
-   },
+   "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925899/florida-am-norfolk-st",
    "drawPossible": false
   },
@@ -2834,11 +2717,10 @@
    "markets": {
     "h2h": {
      "outcome": "New Mexico Lobos",
-     "bestOdds": 1.29,
-     "otherOdds": 4.0,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.282,
+     "otherOdds": 3.8,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401874049/n-dakota-st-new-mexico",
@@ -2865,11 +2747,10 @@
    "markets": {
     "h2h": {
      "outcome": "Buffalo Sabres",
-     "bestOdds": 1.5,
-     "otherOdds": 2.81,
-     "bookCount": "10",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.488,
+     "otherOdds": 2.7,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892857/sabres-canucks",
@@ -2896,11 +2777,10 @@
    "markets": {
     "h2h": {
      "outcome": "San Antonio Spurs",
-     "bestOdds": 1.31,
-     "otherOdds": 3.85,
-     "bookCount": "9",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.29,
+     "otherOdds": 3.76,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401909451/spurs-mavericks",
@@ -2927,11 +2807,10 @@
    "markets": {
     "h2h": {
      "outcome": "Loyola Marymount Lions",
-     "bestOdds": 1.49,
+     "bestOdds": 1.459,
      "otherOdds": 2.8,
-     "bookCount": "6",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917557/hawaii-lmu",
@@ -2958,11 +2837,10 @@
    "markets": {
     "h2h": {
      "outcome": "Anaheim Ducks",
-     "bestOdds": 1.56,
-     "otherOdds": 2.6,
-     "bookCount": "10",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.541,
+     "otherOdds": 2.54,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892858/kraken-ducks",
@@ -3115,11 +2993,10 @@
    "markets": {
     "h2h": {
      "outcome": "Liverpool",
-     "bestOdds": 2.06,
-     "otherOdds": 3.4,
-     "bookCount": "11",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 2.05,
+     "otherOdds": 3.35,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879213/liverpool-chelsea",
@@ -3206,11 +3083,10 @@
    "markets": {
     "h2h": {
      "outcome": "Como",
-     "bestOdds": 1.44,
-     "otherOdds": 8.0,
-     "bookCount": "11",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.392,
+     "otherOdds": 7.0,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401874975/como-monza",
@@ -3267,11 +3143,10 @@
    "markets": {
     "h2h": {
      "outcome": "Bayer Leverkusen",
-     "bestOdds": 1.31,
-     "otherOdds": 9.5,
-     "bookCount": "10",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.278,
+     "otherOdds": 7.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401884716/borussia-monchengladbach-bayer-leverkusen",
@@ -3358,11 +3233,10 @@
    "markets": {
     "h2h": {
      "outcome": "SC Freiburg",
-     "bestOdds": 1.87,
-     "otherOdds": 4.1,
-     "bookCount": "10",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.833,
+     "otherOdds": 3.6,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401884715/tsg-hoffenheim-sc-freiburg",
@@ -3389,11 +3263,10 @@
    "markets": {
     "h2h": {
      "outcome": "AFC Bournemouth",
-     "bestOdds": 1.43,
-     "otherOdds": 7.87,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.392,
+     "otherOdds": 7.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879216/hull-city-afc-bournemouth",
@@ -3420,11 +3293,10 @@
    "markets": {
     "h2h": {
      "outcome": "Aston Villa",
-     "bestOdds": 1.72,
-     "otherOdds": 5.0,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.69,
+     "otherOdds": 4.7,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879215/crystal-palace-aston-villa",
@@ -3451,11 +3323,10 @@
    "markets": {
     "h2h": {
      "outcome": "Leeds United",
-     "bestOdds": 1.48,
-     "otherOdds": 7.0,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.465,
+     "otherOdds": 6.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879211/ipswich-town-leeds-united",
@@ -3482,11 +3353,10 @@
    "markets": {
     "h2h": {
      "outcome": "Manchester United",
-     "bestOdds": 1.55,
-     "otherOdds": 5.93,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.541,
+     "otherOdds": 5.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879210/coventry-city-manchester-united",
@@ -3514,10 +3384,9 @@
     "h2h": {
      "outcome": "Rayo Vallecano",
      "bestOdds": 1.8,
-     "otherOdds": 4.5,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "otherOdds": 4.3,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882779/levante-rayo-vallecano",
@@ -3544,8 +3413,8 @@
    "markets": {
     "h2h": {
      "outcome": "Benfica",
-     "bestOdds": 1.154,
-     "otherOdds": 13.0,
+     "bestOdds": 1.143,
+     "otherOdds": 14.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -3574,11 +3443,10 @@
    "markets": {
     "h2h": {
      "outcome": "Feyenoord Rotterdam",
-     "bestOdds": 1.22,
-     "otherOdds": 12.5,
-     "bookCount": "9",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.174,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875521/feyenoord-rotterdam-willem-ii",
@@ -3797,11 +3665,10 @@
    "markets": {
     "h2h": {
      "outcome": "Miami Hurricanes",
-     "bestOdds": 1.67,
-     "otherOdds": 2.42,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.617,
+     "otherOdds": 2.36,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
@@ -3828,11 +3695,10 @@
    "markets": {
     "h2h": {
      "outcome": "Toledo Rockets",
-     "bestOdds": 1.35,
-     "otherOdds": 3.55,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.345,
+     "otherOdds": 3.35,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401869536/toledo-buffalo",
@@ -3859,11 +3725,10 @@
    "markets": {
     "h2h": {
      "outcome": "Internazionale",
-     "bestOdds": 1.53,
-     "otherOdds": 5.5,
-     "bookCount": "10",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.465,
+     "otherOdds": 5.0,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875023/internazionale-frosinone",
@@ -3912,11 +3777,10 @@
    "markets": {
     "h2h": {
      "outcome": "Brighton & Hove Albion",
-     "bestOdds": 2.52,
-     "otherOdds": 2.95,
-     "bookCount": "11",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 2.45,
+     "otherOdds": 2.9,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401878747/brighton-hove-albion-nottingham-forest",
@@ -3943,11 +3807,10 @@
    "markets": {
     "h2h": {
      "outcome": "Villarreal",
-     "bestOdds": 1.8,
-     "otherOdds": 4.25,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.769,
+     "otherOdds": 3.95,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882777/real-sociedad-villarreal",
@@ -3974,11 +3837,10 @@
    "markets": {
     "h2h": {
      "outcome": "Eintracht Frankfurt",
-     "bestOdds": 2.1,
-     "otherOdds": 3.3,
-     "bookCount": "10",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 2.0,
+     "otherOdds": 3.1,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401884714/werder-bremen-eintracht-frankfurt",
@@ -4005,11 +3867,10 @@
    "markets": {
     "h2h": {
      "outcome": "NEC Nijmegen",
-     "bestOdds": 2.1,
-     "otherOdds": 3.3,
-     "bookCount": "9",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 2.05,
+     "otherOdds": 3.15,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875523/nec-nijmegen-sparta-rotterdam",
@@ -4344,11 +4205,10 @@
    "markets": {
     "h2h": {
      "outcome": "FC Porto",
-     "bestOdds": 1.44,
-     "otherOdds": 7.75,
-     "bookCount": "8",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.426,
+     "otherOdds": 7.5,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885377/fc-porto-santa-clara",
@@ -5101,11 +4961,10 @@
    "markets": {
     "h2h": {
      "outcome": "PSV Eindhoven",
-     "bestOdds": 2.3,
-     "otherOdds": 2.9,
-     "bookCount": "9",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 2.25,
+     "otherOdds": 2.75,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875527/psv-eindhoven-az-alkmaar",
@@ -5198,11 +5057,10 @@
    "markets": {
     "h2h": {
      "outcome": "Napoli",
-     "bestOdds": 1.36,
-     "otherOdds": 9.06,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.312,
+     "otherOdds": 8.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401874788/lecce-napoli",
@@ -5229,11 +5087,10 @@
    "markets": {
     "h2h": {
      "outcome": "AS Monaco",
-     "bestOdds": 1.28,
-     "otherOdds": 11.0,
-     "bookCount": "10",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.27,
+     "otherOdds": 10.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401876382/angers-as-monaco",
@@ -5290,11 +5147,10 @@
    "markets": {
     "h2h": {
      "outcome": "Paris FC",
-     "bestOdds": 1.49,
-     "otherOdds": 7.0,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.476,
+     "otherOdds": 6.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401876381/le-mans-paris-fc",
@@ -5322,10 +5178,9 @@
     "h2h": {
      "outcome": "Strasbourg",
      "bestOdds": 2.1,
-     "otherOdds": 3.77,
-     "bookCount": "10",
-     "favSide": "home",
-     "source": "oddsapi"
+     "otherOdds": 3.65,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401876379/lorient-strasbourg",
@@ -5528,11 +5383,10 @@
    "markets": {
     "h2h": {
      "outcome": "Manchester City",
-     "bestOdds": 2.02,
-     "otherOdds": 3.4,
-     "bookCount": "11",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 2.0,
+     "otherOdds": 3.35,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879214/manchester-city-brentford",
@@ -5559,11 +5413,10 @@
    "markets": {
     "h2h": {
      "outcome": "Barcelona",
-     "bestOdds": 1.18,
-     "otherOdds": 15.0,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.154,
+     "otherOdds": 13.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882783/celta-vigo-barcelona",
@@ -5686,11 +5539,10 @@
    "markets": {
     "h2h": {
      "outcome": "Braga",
-     "bestOdds": 1.57,
+     "bestOdds": 1.526,
      "otherOdds": 6.0,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885382/arouca-braga",
@@ -5937,11 +5789,10 @@
    "markets": {
     "h2h": {
      "outcome": "Georgia Bulldogs",
-     "bestOdds": 1.31,
-     "otherOdds": 3.8,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.29,
+     "otherOdds": 3.75,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
@@ -6738,11 +6589,10 @@
    "markets": {
     "h2h": {
      "outcome": "Boston Celtics",
-     "bestOdds": 1.71,
-     "otherOdds": 2.3,
-     "bookCount": "7",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.676,
+     "otherOdds": 2.24,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons",
@@ -6769,11 +6619,10 @@
    "markets": {
     "h2h": {
      "outcome": "New England Revolution",
-     "bestOdds": 2.51,
-     "otherOdds": 2.83,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 2.4,
+     "otherOdds": 2.75,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401937601/columbus-crew-new-england-revolution",
@@ -6954,11 +6803,10 @@
    "markets": {
     "h2h": {
      "outcome": "Indiana Hoosiers",
-     "bestOdds": 1.17,
-     "otherOdds": 6.0,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.154,
+     "otherOdds": 5.7,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401869534/ucla-indiana",
@@ -6985,11 +6833,10 @@
    "markets": {
     "h2h": {
      "outcome": "UTSA Roadrunners",
-     "bestOdds": 1.52,
-     "otherOdds": 2.85,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.488,
+     "otherOdds": 2.7,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401869532/north-texas-utsa",
@@ -7192,11 +7039,10 @@
    "markets": {
     "h2h": {
      "outcome": "Portland Trail Blazers",
-     "bestOdds": 1.5,
-     "otherOdds": 2.8,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.488,
+     "otherOdds": 2.71,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401909453/grizzlies-trail-blazers",
@@ -7311,11 +7157,10 @@
    "markets": {
     "h2h": {
      "outcome": "Cruz Azul",
-     "bestOdds": 1.43,
-     "otherOdds": 7.5,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.417,
+     "otherOdds": 6.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401931985/toluca-cruz-azul",
@@ -7460,11 +7305,10 @@
    "markets": {
     "h2h": {
      "outcome": "Erzurum BB",
-     "bestOdds": 2.63,
-     "otherOdds": 2.96,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 2.6,
+     "otherOdds": 2.85,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888229/kocaelispor-erzurum-bb",
@@ -7491,11 +7335,10 @@
    "markets": {
     "h2h": {
      "outcome": "Heerenveen",
-     "bestOdds": 1.57,
+     "bestOdds": 1.526,
      "otherOdds": 5.0,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875524/sc-cambuur-heerenveen",
@@ -7522,11 +7365,10 @@
    "markets": {
     "h2h": {
      "outcome": "Genoa",
-     "bestOdds": 2.25,
-     "otherOdds": 3.63,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 2.2,
+     "otherOdds": 3.3,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875017/torino-genoa",
@@ -7695,11 +7537,10 @@
    "markets": {
     "h2h": {
      "outcome": "Everton",
-     "bestOdds": 2.41,
+     "bestOdds": 2.35,
      "otherOdds": 3.05,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879212/fulham-everton",
@@ -7726,11 +7567,10 @@
    "markets": {
     "h2h": {
      "outcome": "Newcastle United",
-     "bestOdds": 1.82,
-     "otherOdds": 4.84,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.8,
+     "otherOdds": 4.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401878748/sunderland-newcastle-united",
@@ -7787,11 +7627,10 @@
    "markets": {
     "h2h": {
      "outcome": "Lyon",
-     "bestOdds": 2.02,
-     "otherOdds": 3.8,
-     "bookCount": "10",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.952,
+     "otherOdds": 3.75,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401876377/lyon-troyes",
@@ -7818,11 +7657,10 @@
    "markets": {
     "h2h": {
      "outcome": "Borussia Dortmund",
-     "bestOdds": 1.64,
-     "otherOdds": 5.04,
-     "bookCount": "10",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.606,
+     "otherOdds": 4.7,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401884711/borussia-dortmund-schalke-04",
@@ -7879,11 +7717,10 @@
    "markets": {
     "h2h": {
      "outcome": "Gil Vicente",
-     "bestOdds": 2.55,
-     "otherOdds": 2.92,
-     "bookCount": "8",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 2.5,
+     "otherOdds": 2.8,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885383/gil-vicente-estrela",
@@ -7910,11 +7747,10 @@
    "markets": {
     "h2h": {
      "outcome": "Rio Ave",
-     "bestOdds": 2.26,
-     "otherOdds": 3.25,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 2.2,
+     "otherOdds": 3.2,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885378/casa-pia-rio-ave",
@@ -7941,11 +7777,10 @@
    "markets": {
     "h2h": {
      "outcome": "ADO Den Haag",
-     "bestOdds": 2.41,
-     "otherOdds": 2.85,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 2.35,
+     "otherOdds": 2.75,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875529/excelsior-ado-den-haag",
@@ -7972,11 +7807,10 @@
    "markets": {
     "h2h": {
      "outcome": "Trabzonspor",
-     "bestOdds": 1.42,
-     "otherOdds": 6.7,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.4,
+     "otherOdds": 6.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888366/corum-fk-trabzonspor",
@@ -8033,11 +7867,10 @@
    "markets": {
     "h2h": {
      "outcome": "Arsenal",
-     "bestOdds": 1.97,
-     "otherOdds": 4.11,
-     "bookCount": "11",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.952,
+     "otherOdds": 3.95,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879209/arsenal-tottenham-hotspur",
@@ -8160,11 +7993,10 @@
    "markets": {
     "h2h": {
      "outcome": "Juventus",
-     "bestOdds": 1.47,
-     "otherOdds": 8.0,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.417,
+     "otherOdds": 7.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875006/udinese-juventus",
@@ -8191,11 +8023,10 @@
    "markets": {
     "h2h": {
      "outcome": "Charlotte FC",
-     "bestOdds": 2.14,
-     "otherOdds": 3.05,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 2.1,
+     "otherOdds": 2.9,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401937455/fc-cincinnati-charlotte-fc",
@@ -8223,10 +8054,9 @@
     "h2h": {
      "outcome": "Getafe",
      "bestOdds": 2.55,
-     "otherOdds": 3.4,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "otherOdds": 3.25,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882782/valencia-getafe",
@@ -8429,11 +8259,10 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Lions",
-     "bestOdds": 1.43,
-     "otherOdds": 3.15,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.402,
+     "otherOdds": 3.05,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873098/lions-falcons",
@@ -8460,11 +8289,10 @@
    "markets": {
     "h2h": {
      "outcome": "Chicago Bears",
-     "bestOdds": 1.64,
-     "otherOdds": 2.43,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.621,
+     "otherOdds": 2.35,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873100/jaguars-bears",
@@ -8491,11 +8319,10 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bengals",
-     "bestOdds": 1.3,
-     "otherOdds": 4.1,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.282,
+     "otherOdds": 3.84,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873097/bengals-browns",
@@ -8522,11 +8349,10 @@
    "markets": {
     "h2h": {
      "outcome": "Washington Commanders",
-     "bestOdds": 1.53,
-     "otherOdds": 2.8,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.495,
+     "otherOdds": 2.69,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873102/commanders-titans",
@@ -8553,11 +8379,10 @@
    "markets": {
     "h2h": {
      "outcome": "Green Bay Packers",
-     "bestOdds": 1.38,
-     "otherOdds": 3.4,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.376,
+     "otherOdds": 3.19,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873099/packers-saints",
@@ -8584,11 +8409,10 @@
    "markets": {
     "h2h": {
      "outcome": "San Francisco 49ers",
-     "bestOdds": 1.36,
-     "otherOdds": 3.6,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.318,
+     "otherOdds": 3.55,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants",
@@ -8615,11 +8439,10 @@
    "markets": {
     "h2h": {
      "outcome": "Tampa Bay Buccaneers",
-     "bestOdds": 1.36,
-     "otherOdds": 3.45,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.333,
+     "otherOdds": 3.44,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers",
@@ -8940,11 +8763,10 @@
    "markets": {
     "h2h": {
      "outcome": "AC Milan",
-     "bestOdds": 1.23,
-     "otherOdds": 14.0,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.2,
+     "otherOdds": 11.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401874995/parma-ac-milan",
@@ -8972,10 +8794,9 @@
     "h2h": {
      "outcome": "Marseille",
      "bestOdds": 2.0,
-     "otherOdds": 3.65,
-     "bookCount": "10",
-     "favSide": "home",
-     "source": "oddsapi"
+     "otherOdds": 3.45,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401876383/nice-marseille",
@@ -9090,11 +8911,10 @@
    "markets": {
     "h2h": {
      "outcome": "Atlético Madrid",
-     "bestOdds": 1.67,
-     "otherOdds": 4.95,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.645,
+     "otherOdds": 4.8,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882784/real-betis-atletico-madrid",
@@ -9165,11 +8985,10 @@
    "markets": {
     "h2h": {
      "outcome": "FC Famalicao",
-     "bestOdds": 2.02,
-     "otherOdds": 4.15,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 2.0,
+     "otherOdds": 3.95,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885380/academico-de-viseu-fc-famalicao",
@@ -9196,11 +9015,10 @@
    "markets": {
     "h2h": {
      "outcome": "FC Dallas",
-     "bestOdds": 2.0,
-     "otherOdds": 3.65,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.909,
+     "otherOdds": 3.55,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401937600/st-louis-city-sc-fc-dallas",
@@ -9403,11 +9221,10 @@
    "markets": {
     "h2h": {
      "outcome": "Denver Broncos",
-     "bestOdds": 1.07,
-     "otherOdds": 12.0,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.074,
+     "otherOdds": 9.1,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873103/dolphins-broncos",
@@ -9434,11 +9251,10 @@
    "markets": {
     "h2h": {
      "outcome": "Philadelphia Eagles",
-     "bestOdds": 1.48,
-     "otherOdds": 2.9,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.474,
+     "otherOdds": 2.76,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873104/eagles-cardinals",
@@ -9465,11 +9281,10 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Vikings",
-     "bestOdds": 1.32,
-     "otherOdds": 3.7,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.316,
+     "otherOdds": 3.56,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873106/panthers-vikings",
@@ -9496,11 +9311,10 @@
    "markets": {
     "h2h": {
      "outcome": "Buffalo Bills",
-     "bestOdds": 1.22,
-     "otherOdds": 5.1,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.195,
+     "otherOdds": 4.91,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873105/bills-patriots",
@@ -9615,11 +9429,10 @@
    "markets": {
     "h2h": {
      "outcome": "River Plate",
-     "bestOdds": 1.53,
-     "otherOdds": 7.0,
-     "bookCount": "6",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.488,
+     "otherOdds": 6.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401937453/independiente-river-plate",
@@ -9712,11 +9525,10 @@
    "markets": {
     "h2h": {
      "outcome": "Vancouver Whitecaps",
-     "bestOdds": 1.41,
-     "otherOdds": 6.75,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.377,
+     "otherOdds": 6.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401937447/san-jose-earthquakes-vancouver-whitecaps",
@@ -9942,10 +9754,9 @@
     "h2h": {
      "outcome": "Boca Juniors",
      "bestOdds": 2.5,
-     "otherOdds": 3.05,
-     "bookCount": "6",
-     "favSide": "away",
-     "source": "oddsapi"
+     "otherOdds": 3.0,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401937487/boca-juniors-rosario-central",
@@ -9972,11 +9783,10 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Texans",
-     "bestOdds": 1.76,
-     "otherOdds": 2.2,
-     "bookCount": "12",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.741,
+     "otherOdds": 2.16,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873107/texans-steelers",
@@ -10099,11 +9909,10 @@
    "markets": {
     "h2h": {
      "outcome": "Venezia",
-     "bestOdds": 2.3,
-     "otherOdds": 3.23,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 2.2,
+     "otherOdds": 3.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875011/sassuolo-venezia",
@@ -10152,11 +9961,10 @@
    "markets": {
     "h2h": {
      "outcome": "Fiorentina",
-     "bestOdds": 1.7,
-     "otherOdds": 5.25,
-     "bookCount": "11",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.625,
+     "otherOdds": 4.7,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875107/cagliari-fiorentina",
@@ -10183,11 +9991,10 @@
    "markets": {
     "h2h": {
      "outcome": "Sevilla",
-     "bestOdds": 1.45,
-     "otherOdds": 7.47,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.435,
+     "otherOdds": 7.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882778/malaga-sevilla",
@@ -10214,11 +10021,10 @@
    "markets": {
     "h2h": {
      "outcome": "Alverca",
-     "bestOdds": 1.98,
-     "otherOdds": 4.0,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.909,
+     "otherOdds": 3.85,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885384/moreirense-alverca",
@@ -10751,11 +10557,10 @@
    "markets": {
     "h2h": {
      "outcome": "Seattle Seahawks",
-     "bestOdds": 1.35,
-     "otherOdds": 3.7,
-     "bookCount": "12",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.347,
+     "otherOdds": 3.35,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks",
@@ -10849,10 +10654,9 @@
     "h2h": {
      "outcome": "Feyenoord Rotterdam",
      "bestOdds": 2.45,
-     "otherOdds": 2.65,
-     "bookCount": "9",
-     "favSide": "away",
-     "source": "oddsapi"
+     "otherOdds": 2.6,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915290/feyenoord-rotterdam-viking-fk",
@@ -10879,11 +10683,10 @@
    "markets": {
     "h2h": {
      "outcome": "Villarreal",
-     "bestOdds": 1.21,
-     "otherOdds": 13.0,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.19,
+     "otherOdds": 11.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915372/sabah-fk-villarreal",
@@ -10911,10 +10714,9 @@
     "h2h": {
      "outcome": "AEK Athens",
      "bestOdds": 2.55,
-     "otherOdds": 2.65,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "otherOdds": 2.6,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915289/galatasaray-aek-athens",
@@ -10941,11 +10743,10 @@
    "markets": {
     "h2h": {
      "outcome": "AS Roma",
-     "bestOdds": 1.62,
-     "otherOdds": 5.25,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.588,
+     "otherOdds": 5.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915288/sporting-cp-as-roma",
@@ -10972,11 +10773,10 @@
    "markets": {
     "h2h": {
      "outcome": "Paris Saint-Germain",
-     "bestOdds": 1.91,
-     "otherOdds": 3.85,
-     "bookCount": "9",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.87,
+     "otherOdds": 3.6,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915286/paris-saint-germain-aston-villa",
@@ -11003,11 +10803,10 @@
    "markets": {
     "h2h": {
      "outcome": "Barcelona",
-     "bestOdds": 1.88,
-     "otherOdds": 3.65,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.833,
+     "otherOdds": 3.45,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915285/manchester-city-barcelona",
@@ -11034,11 +10833,10 @@
    "markets": {
     "h2h": {
      "outcome": "Bayern Munich",
-     "bestOdds": 1.18,
-     "otherOdds": 15.0,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.167,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915284/slavia-prague-bayern-munich",
@@ -11066,10 +10864,9 @@
     "h2h": {
      "outcome": "Manchester United",
      "bestOdds": 2.0,
-     "otherOdds": 3.4,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "otherOdds": 3.15,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915371/rb-leipzig-manchester-united",
@@ -11096,11 +10893,10 @@
    "markets": {
     "h2h": {
      "outcome": "Napoli",
-     "bestOdds": 1.82,
-     "otherOdds": 4.1,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.769,
+     "otherOdds": 3.9,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915287/club-brugge-napoli",
@@ -11127,11 +10923,10 @@
    "markets": {
     "h2h": {
      "outcome": "Como",
-     "bestOdds": 2.45,
-     "otherOdds": 2.7,
-     "bookCount": "9",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 2.4,
+     "otherOdds": 2.65,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915283/como-real-betis",
@@ -11158,11 +10953,10 @@
    "markets": {
     "h2h": {
      "outcome": "Shakhtar Donetsk",
-     "bestOdds": 1.7,
-     "otherOdds": 4.9,
-     "bookCount": "9",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.667,
+     "otherOdds": 4.7,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915282/shakhtar-donetsk-slovan-bratislava",
@@ -11219,11 +11013,10 @@
    "markets": {
     "h2h": {
      "outcome": "Arsenal",
-     "bestOdds": 2.25,
-     "otherOdds": 3.0,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 2.2,
+     "otherOdds": 2.85,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915367/real-madrid-arsenal",
@@ -11250,11 +11043,10 @@
    "markets": {
     "h2h": {
      "outcome": "Borussia Dortmund",
-     "bestOdds": 2.55,
-     "otherOdds": 2.6,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 2.5,
+     "otherOdds": 2.5,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915368/internazionale-borussia-dortmund",
@@ -11281,11 +11073,10 @@
    "markets": {
     "h2h": {
      "outcome": "Fenerbahce",
-     "bestOdds": 2.38,
-     "otherOdds": 2.85,
-     "bookCount": "8",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 2.35,
+     "otherOdds": 2.75,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915281/fenerbahce-lask-linz",
@@ -11342,11 +11133,10 @@
    "markets": {
     "h2h": {
      "outcome": "Liverpool",
-     "bestOdds": 1.52,
-     "otherOdds": 6.25,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.5,
+     "otherOdds": 5.75,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915369/fc-porto-liverpool",
@@ -11373,11 +11163,10 @@
    "markets": {
     "h2h": {
      "outcome": "Atlético Madrid",
-     "bestOdds": 1.97,
-     "otherOdds": 3.45,
-     "bookCount": "9",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.952,
+     "otherOdds": 3.3,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915366/atletico-madrid-psv-eindhoven",
@@ -11404,11 +11193,10 @@
    "markets": {
     "h2h": {
      "outcome": "VfB Stuttgart",
-     "bestOdds": 1.76,
-     "otherOdds": 4.4,
-     "bookCount": "9",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.714,
+     "otherOdds": 4.2,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915365/lille-vfb-stuttgart",
@@ -11434,12 +11222,11 @@
    "_cid": "401915511",
    "markets": {
     "h2h": {
-     "outcome": "TSG Hoffenheim",
+     "outcome": "Anderlecht",
      "bestOdds": 2.55,
-     "otherOdds": 2.6,
-     "bookCount": "8",
-     "favSide": "away",
-     "source": "oddsapi"
+     "otherOdds": 2.55,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915511/tsg-hoffenheim-anderlecht",
@@ -11466,11 +11253,10 @@
    "markets": {
     "h2h": {
      "outcome": "NEC Nijmegen",
-     "bestOdds": 1.43,
-     "otherOdds": 7.0,
-     "bookCount": "7",
-     "favSide": "away",
-     "source": "oddsapi"
+     "bestOdds": 1.4,
+     "otherOdds": 6.0,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915500/nec-nijmegen-ararat-armenia",
@@ -11497,11 +11283,10 @@
    "markets": {
     "h2h": {
      "outcome": "AZ Alkmaar",
-     "bestOdds": 1.48,
-     "otherOdds": 6.25,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.465,
+     "otherOdds": 6.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915494/sk-sturm-graz-az-alkmaar",
@@ -11588,11 +11373,10 @@
    "markets": {
     "h2h": {
      "outcome": "Marseille",
-     "bestOdds": 2.5,
-     "otherOdds": 3.0,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 2.45,
+     "otherOdds": 2.85,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915495/celta-vigo-marseille",
@@ -11709,11 +11493,10 @@
    "markets": {
     "h2h": {
      "outcome": "AC Milan",
-     "bestOdds": 1.87,
+     "bestOdds": 1.833,
      "otherOdds": 4.2,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915493/sunderland-ac-milan",
@@ -11740,11 +11523,10 @@
    "markets": {
     "h2h": {
      "outcome": "AFC Bournemouth",
-     "bestOdds": 1.22,
-     "otherOdds": 12.5,
-     "bookCount": "7",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.19,
+     "otherOdds": 11.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915488/viktoria-plzen-afc-bournemouth",
@@ -11801,11 +11583,10 @@
    "markets": {
     "h2h": {
      "outcome": "Benfica",
-     "bestOdds": 1.14,
-     "otherOdds": 19.0,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.125,
+     "otherOdds": 16.0,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915491/ofi-crete-benfica",
@@ -11952,11 +11733,10 @@
    "markets": {
     "h2h": {
      "outcome": "Real Sociedad",
-     "bestOdds": 1.25,
+     "bestOdds": 1.222,
      "otherOdds": 13.0,
-     "bookCount": "8",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915490/torreense-real-sociedad",
