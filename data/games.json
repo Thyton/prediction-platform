@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:18:15.730406+00:00",
+ "generatedAt": "2026-12-04T16:48:40.674076+00:00",
  "games": [
   {
    "id": "wta:186907",
@@ -1347,6 +1347,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135526",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Mouz Nxt vs Private",
+   "home": "Private",
+   "away": "Mouz Nxt",
+   "startsAt": "2026-12-04T14:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Private",
+     "bestOdds": 1.003,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    2,
+    1
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:135531",
    "sport": "esports",
    "league": "Esports",
@@ -1482,51 +1509,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:135492",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Not A Squad Esports vs Tyloo Cs Go",
-   "home": "Tyloo Cs Go",
-   "away": "Not A Squad Esports",
-   "startsAt": "2026-12-04T14:10:00.000+00:00",
-   "state": "defwin",
-   "markets": {
-    "h2h": {
-     "outcome": "Tyloo Cs Go",
-     "bestOdds": 1.4,
-     "otherOdds": 2.9,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 1,
-   "mapScore": [
-    1,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:135516",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Nice Try CS2 vs Mellren",
-   "home": "Mellren",
-   "away": "Nice Try CS2",
-   "startsAt": "2026-12-04T14:10:00.000+00:00",
-   "state": "defwin",
-   "markets": {},
-   "tier": "c",
-   "boType": 1,
-   "mapScore": [
-    0,
-    1
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:134448",
    "sport": "esports",
    "league": "Esports",
@@ -1546,6 +1528,33 @@
     }
    },
    "tier": "s",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:134996",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Lunacy Team vs Butterfly",
+   "home": "Butterfly",
+   "away": "Lunacy Team",
+   "startsAt": "2026-12-04T15:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Butterfly",
+     "bestOdds": 1.003,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
    "boType": 3,
    "mapScore": [
     2,
@@ -1602,54 +1611,6 @@
    "noMarketOk": true
   },
   {
-   "id": "wta:186915",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Darja Semenistaja vs Diletta Cherubini",
-   "home": "Diletta Cherubini",
-   "away": "Darja Semenistaja",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-04T15:05Z",
-   "state": "in",
-   "_path": "tennis/wta",
-   "_eid": "186915",
-   "_cid": "186915",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:186917",
-   "sport": "wta",
-   "league": "Quito Open",
-   "match": "Marie Vogt vs Laura Pigossi",
-   "home": "Laura Pigossi",
-   "away": "Marie Vogt",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-04T15:30Z",
-   "state": "in",
-   "_path": "tennis/wta",
-   "_eid": "186917",
-   "_cid": "186917",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Quito Open",
-   "noMarketOk": true
-  },
-  {
    "id": "wta:186916",
    "sport": "wta",
    "league": "Quito Open",
@@ -1662,8 +1623,8 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-04T16:30Z",
-   "state": "pre",
+   "startsAt": "2026-12-04T16:35Z",
+   "state": "in",
    "_path": "tennis/wta",
    "_eid": "186916",
    "_cid": "186916",
@@ -1694,8 +1655,8 @@
    "markets": {
     "h2h": {
      "outcome": "Galatasaray",
-     "bestOdds": 1.385,
-     "otherOdds": 6.5,
+     "bestOdds": 1.37,
+     "otherOdds": 7.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1892,8 +1853,8 @@
    "markets": {
     "h2h": {
      "outcome": "Alavés",
-     "bestOdds": 1.952,
-     "otherOdds": 4.2,
+     "bestOdds": 2.0,
+     "otherOdds": 4.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1974,8 +1935,8 @@
    "markets": {
     "h2h": {
      "outcome": "Columbia Lions",
-     "bestOdds": 1.213,
-     "otherOdds": 4.6,
+     "bestOdds": 1.235,
+     "otherOdds": 4.3,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2700,8 +2661,8 @@
    "markets": {
     "h2h": {
      "outcome": "Norfolk State Spartans",
-     "bestOdds": 1.29,
-     "otherOdds": 3.75,
+     "bestOdds": 1.308,
+     "otherOdds": 3.6,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2935,8 +2896,8 @@
    "id": "wta:186918",
    "sport": "wta",
    "league": "Quito Open",
-   "match": "TBD vs TBD",
-   "home": "TBD",
+   "match": "TBD vs Darja Semenistaja",
+   "home": "Darja Semenistaja",
    "away": "TBD",
    "homeLogo": null,
    "awayLogo": null,
@@ -5452,8 +5413,8 @@
    "markets": {
     "h2h": {
      "outcome": "Manchester City",
-     "bestOdds": 2.0,
-     "otherOdds": 3.35,
+     "bestOdds": 2.05,
+     "otherOdds": 3.25,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -7446,8 +7407,8 @@
    "markets": {
     "h2h": {
      "outcome": "Erzurum BB",
-     "bestOdds": 2.6,
-     "otherOdds": 2.8,
+     "bestOdds": 2.65,
+     "otherOdds": 2.7,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9924,7 +9885,7 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Texans",
-     "bestOdds": 1.752,
+     "bestOdds": 1.746,
      "otherOdds": 2.14,
      "bookCount": "1",
      "favSide": "away"
@@ -10698,8 +10659,8 @@
    "markets": {
     "h2h": {
      "outcome": "Seattle Seahawks",
-     "bestOdds": 1.345,
-     "otherOdds": 3.37,
+     "bestOdds": 1.344,
+     "otherOdds": 3.38,
      "bookCount": "1",
      "favSide": "home"
     }

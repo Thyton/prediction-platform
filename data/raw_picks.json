@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:18:16.029552+00:00",
+ "generatedAt": "2026-12-04T16:48:40.975865+00:00",
  "picks": [],
  "alerts": [
   {
@@ -403,6 +403,17 @@
    ]
   },
   {
+   "gameId": "esports:135526",
+   "match": "Mouz Nxt vs Private",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:135531",
    "match": "Saw Youngsters vs Johnny Speeds",
    "league": "Esports",
@@ -435,18 +446,19 @@
    ]
   },
   {
-   "gameId": "esports:135492",
-   "match": "Not A Squad Esports vs Tyloo Cs Go",
+   "gameId": "esports:134448",
+   "match": "1win vs Furia",
    "league": "Esports",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports:134448",
-   "match": "1win vs Furia",
+   "gameId": "esports:134996",
+   "match": "Lunacy Team vs Butterfly",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -763,8 +775,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.40 \u2192 1.29 (+8%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
