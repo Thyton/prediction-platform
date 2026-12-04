@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:06:40.703086+00:00",
+ "generatedAt": "2026-12-04T05:37:03.980403+00:00",
  "games": [
   {
    "id": "wta:186907",
@@ -49,33 +49,6 @@
    "mapScore": [
     1,
     2
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:135422",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Red Canids Academy vs Pain Gaming",
-   "home": "Pain Gaming",
-   "away": "Red Canids Academy",
-   "startsAt": "2026-12-03T22:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Pain Gaming",
-     "bestOdds": 1.05,
-     "otherOdds": 14.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    2,
-    1
    ],
    "drawPossible": false
   },
@@ -1041,6 +1014,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135452",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Nutorious vs Lag Gaming",
+   "home": "Lag Gaming",
+   "away": "Nutorious",
+   "startsAt": "2026-12-04T02:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Lag Gaming",
+     "bestOdds": 1.18,
+     "otherOdds": 4.25,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    2,
+    1
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:135454",
    "sport": "esports",
    "league": "Esports",
@@ -1294,20 +1294,20 @@
    "homeId": "22",
    "awayId": "26",
    "startsAt": "2026-12-04T03:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/nba",
    "_eid": "401910089",
    "_cid": "401910089",
    "markets": {
     "h2h": {
      "outcome": "Portland Trail Blazers",
-     "bestOdds": 1.377,
+     "bestOdds": 1.236,
      "otherOdds": 4.31,
-     "bookCount": "2",
+     "bookCount": "1",
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910089/jazz-trail-blazers",
    "drawPossible": false
   },
   {
@@ -1324,7 +1324,7 @@
    "homeId": "2463",
    "awayId": "13",
    "startsAt": "2026-12-04T03:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401917379",
    "_cid": "401917379",
@@ -1337,7 +1337,7 @@
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917379/cal-poly-csu-northridge",
    "drawPossible": false
   },
   {
@@ -1354,7 +1354,7 @@
    "homeId": "300",
    "awayId": "27",
    "startsAt": "2026-12-04T03:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401917376",
    "_cid": "401917376",
@@ -1362,72 +1362,12 @@
     "h2h": {
      "outcome": "UC Irvine Anteaters",
      "bestOdds": 1.187,
-     "otherOdds": 13.0,
-     "bookCount": "2",
+     "otherOdds": 5.0,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401917374",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Sacramento State Hornets @ Cal State Fullerton Titans",
-   "home": "Cal State Fullerton Titans",
-   "away": "Sacramento State Hornets",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2239.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png",
-   "homeAbbr": "CSUF",
-   "awayAbbr": "SAC",
-   "homeId": "2239",
-   "awayId": "16",
-   "startsAt": "2026-12-04T03:00Z",
-   "state": "in",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401917374",
-   "_cid": "401917374",
-   "markets": {
-    "h2h": {
-     "outcome": "Cal State Fullerton Titans",
-     "bestOdds": 1.351,
-     "otherOdds": 6.75,
-     "bookCount": "2",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401913416",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Eastern Washington Eagles @ Portland State Vikings",
-   "home": "Portland State Vikings",
-   "away": "Eastern Washington Eagles",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2502.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png",
-   "homeAbbr": "PRST",
-   "awayAbbr": "EWU",
-   "homeId": "2502",
-   "awayId": "331",
-   "startsAt": "2026-12-04T03:00Z",
-   "state": "in",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401913416",
-   "_cid": "401913416",
-   "markets": {
-    "h2h": {
-     "outcome": "Portland State Vikings",
-     "bestOdds": 1.459,
-     "otherOdds": 5.7,
-     "bookCount": "2",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917376/uc-riverside-uc-irvine",
    "drawPossible": false
   },
   {
@@ -1461,6 +1401,66 @@
    "drawPossible": false
   },
   {
+   "id": "ncaab:401917374",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Sacramento State Hornets @ Cal State Fullerton Titans",
+   "home": "Cal State Fullerton Titans",
+   "away": "Sacramento State Hornets",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2239.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png",
+   "homeAbbr": "CSUF",
+   "awayAbbr": "SAC",
+   "homeId": "2239",
+   "awayId": "16",
+   "startsAt": "2026-12-04T03:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401917374",
+   "_cid": "401917374",
+   "markets": {
+    "h2h": {
+     "outcome": "Cal State Fullerton Titans",
+     "bestOdds": 1.351,
+     "otherOdds": 3.3,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917374/sacramento-st-fullerton",
+   "drawPossible": false
+  },
+  {
+   "id": "ncaab:401913416",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Eastern Washington Eagles @ Portland State Vikings",
+   "home": "Portland State Vikings",
+   "away": "Eastern Washington Eagles",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2502.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png",
+   "homeAbbr": "PRST",
+   "awayAbbr": "EWU",
+   "homeId": "2502",
+   "awayId": "331",
+   "startsAt": "2026-12-04T03:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401913416",
+   "_cid": "401913416",
+   "markets": {
+    "h2h": {
+     "outcome": "Portland State Vikings",
+     "bestOdds": 1.459,
+     "otherOdds": 2.8,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913416/e-washington-portland-st",
+   "drawPossible": false
+  },
+  {
    "id": "nhl:401892852",
    "sport": "nhl",
    "league": "NHL",
@@ -1482,7 +1482,7 @@
     "h2h": {
      "outcome": "Seattle Kraken",
      "bestOdds": 2.95,
-     "otherOdds": 5.0,
+     "otherOdds": 4.1,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -1542,8 +1542,8 @@
     "h2h": {
      "outcome": "Minnesota Wild",
      "bestOdds": 1.676,
-     "otherOdds": 4.0,
-     "bookCount": "2",
+     "otherOdds": 2.24,
+     "bookCount": "1",
      "favSide": "away"
     }
    },
@@ -1564,20 +1564,20 @@
    "homeId": "28",
    "awayId": "2856",
    "startsAt": "2026-12-04T03:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401917377",
    "_cid": "401917377",
    "markets": {
     "h2h": {
-     "outcome": "UC San Diego Tritons",
-     "bestOdds": 1.303,
-     "otherOdds": 7.0,
+     "outcome": "California Baptist Lancers",
+     "bestOdds": 7.0,
+     "otherOdds": 13.0,
      "bookCount": "2",
-     "favSide": "home"
+     "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917377/ca-baptist-uc-san-diego",
    "drawPossible": false
   },
   {
@@ -1745,8 +1745,8 @@
    "markets": {
     "h2h": {
      "outcome": "Galatasaray",
-     "bestOdds": 1.377,
-     "otherOdds": 6.5,
+     "bestOdds": 1.444,
+     "otherOdds": 6.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1800,7 +1800,7 @@
     "h2h": {
      "outcome": "FC Groningen",
      "bestOdds": 2.2,
-     "otherOdds": 2.95,
+     "otherOdds": 3.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2847,8 +2847,8 @@
    "markets": {
     "h2h": {
      "outcome": "Loyola Marymount Lions",
-     "bestOdds": 1.541,
-     "otherOdds": 2.54,
+     "bestOdds": 1.571,
+     "otherOdds": 2.45,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -7767,7 +7767,7 @@
    "markets": {
     "h2h": {
      "outcome": "Real Madrid",
-     "bestOdds": 1.588,
+     "bestOdds": 1.571,
      "otherOdds": 5.0,
      "bookCount": "1",
      "favSide": "away"
@@ -8339,7 +8339,7 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Lions",
-     "bestOdds": 1.402,
+     "bestOdds": 1.4,
      "otherOdds": 3.05,
      "bookCount": "1",
      "favSide": "away"
@@ -8369,7 +8369,7 @@
    "markets": {
     "h2h": {
      "outcome": "Chicago Bears",
-     "bestOdds": 1.621,
+     "bestOdds": 1.625,
      "otherOdds": 2.35,
      "bookCount": "1",
      "favSide": "home"
@@ -8399,8 +8399,8 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bengals",
-     "bestOdds": 1.283,
-     "otherOdds": 3.83,
+     "bestOdds": 1.282,
+     "otherOdds": 3.84,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -8430,7 +8430,7 @@
     "h2h": {
      "outcome": "Washington Commanders",
      "bestOdds": 1.49,
-     "otherOdds": 2.71,
+     "otherOdds": 2.7,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -8519,8 +8519,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tampa Bay Buccaneers",
-     "bestOdds": 1.339,
-     "otherOdds": 3.4,
+     "bestOdds": 1.338,
+     "otherOdds": 3.41,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9361,8 +9361,8 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Vikings",
-     "bestOdds": 1.311,
-     "otherOdds": 3.6,
+     "bestOdds": 1.315,
+     "otherOdds": 3.57,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9391,8 +9391,8 @@
    "markets": {
     "h2h": {
      "outcome": "Buffalo Bills",
-     "bestOdds": 1.195,
-     "otherOdds": 4.92,
+     "bestOdds": 1.188,
+     "otherOdds": 5.03,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -10637,8 +10637,8 @@
    "markets": {
     "h2h": {
      "outcome": "Seattle Seahawks",
-     "bestOdds": 1.347,
-     "otherOdds": 3.35,
+     "bestOdds": 1.345,
+     "otherOdds": 3.37,
      "bookCount": "1",
      "favSide": "home"
     }

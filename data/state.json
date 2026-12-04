@@ -1,21 +1,10 @@
 {
- "generatedAt": "2026-12-04T05:06:40.930983+00:00",
+ "generatedAt": "2026-12-04T05:37:04.269271+00:00",
  "picks": [],
  "alerts": [
   {
    "gameId": "esports:135425",
    "match": "Procyon Gaming vs Axorfy Gaming",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135422",
-   "match": "Red Canids Academy vs Pain Gaming",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -300,6 +289,17 @@
    ]
   },
   {
+   "gameId": "esports:135452",
+   "match": "Nutorious vs Lag Gaming",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:135454",
    "match": "Team Villainous vs Overtake",
    "league": "Esports",
@@ -392,8 +392,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.24 \u2192 1.38 (-10%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -413,8 +413,18 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401917375",
+   "match": "Utah Valley Wolverines @ Long Beach State Beach",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -424,22 +434,12 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "ncaab:401913416",
    "match": "Eastern Washington Eagles @ Portland State Vikings",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
-   "gameId": "ncaab:401917375",
-   "match": "Utah Valley Wolverines @ Long Beach State Beach",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
@@ -455,7 +455,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.51 \u2192 2.95 (-49%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.49 \u2192 2.95 (-50%) \u2014 money moving the other way"
    ]
   },
   {
@@ -475,7 +475,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -486,8 +486,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin",
-    "Drift against the favourite: 1.12 \u2192 1.30 (-14%) \u2014 money moving the other way"
+    "Big underdog priced: market implies low confidence",
+    "Drift against the favourite: 1.13 \u2192 7.00 (-84%) \u2014 money moving the other way"
    ]
   },
   {
