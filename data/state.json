@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T04:05:37.855474+00:00",
+ "generatedAt": "2026-12-04T04:36:07.183903+00:00",
  "picks": [],
  "alerts": [
   {
@@ -382,7 +382,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.26 \u2192 3.20 (-61%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.23 \u2192 2.75 (-55%) \u2014 money moving the other way"
    ]
   },
   {
@@ -393,7 +393,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.25 \u2192 1.59 (-21%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -413,7 +413,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -444,18 +444,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nhl:401892852",
    "match": "Dallas Stars @ Seattle Kraken",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.55 \u2192 1.42 (+9%) \u2014 market confirming"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.54 \u2192 2.95 (-48%) \u2014 money moving the other way"
    ]
   },
   {
@@ -465,7 +465,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -475,7 +475,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1014,6 +1014,26 @@
    ]
   },
   {
+   "gameId": "ncaab:401909745",
+   "match": "Arizona Wildcats @ St. John's Red Storm",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401918951",
+   "match": "Louisville Cardinals @ Michigan Wolverines",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaaf:401858318",
    "match": "Wake Forest Demon Deacons @ Miami Hurricanes",
    "league": "NCAAF",
@@ -1078,6 +1098,16 @@
    "gameId": "eredivisie:401875523",
    "match": "NEC Nijmegen @ Sparta Rotterdam",
    "league": "Dutch Eredivisie",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401909497",
+   "match": "Nebraska Cornhuskers @ Creighton Bluejays",
+   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1227,6 +1257,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401909777",
+   "match": "Purdue Boilermakers @ Iowa State Cyclones",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1646,7 +1687,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.12 \u2192 1.91 (+11%) \u2014 market confirming"
+    "Steam: favourite shortened 2.12 \u2192 1.87 (+13%) \u2014 market confirming"
    ]
   },
   {
