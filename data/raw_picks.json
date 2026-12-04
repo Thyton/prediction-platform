@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T06:38:04.749188+00:00",
+ "generatedAt": "2026-12-04T07:08:35.561030+00:00",
  "picks": [],
  "alerts": [
   {
@@ -11,16 +11,6 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135420",
-   "match": "Low Cortisol Br vs Turma Do Pagode",
-   "league": "Esports",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -489,6 +479,17 @@
    ]
   },
   {
+   "gameId": "esports:134452",
+   "match": "Nemiga vs Mouz CS2",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "superlig:401888231",
    "match": "Caykur Rizespor @ Galatasaray",
    "league": "Turkish Super Lig",
@@ -677,6 +678,27 @@
   {
    "gameId": "ncaab:401920416",
    "match": "Wagner Seahawks @ High Point Panthers",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401920281",
+   "match": "Rider Broncs @ Canisius Golden Griffins",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401909801",
+   "match": "Kansas State Wildcats @ Seton Hall Pirates",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
