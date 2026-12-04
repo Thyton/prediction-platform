@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:14:27.917197+00:00",
+ "generatedAt": "2026-12-04T13:45:13.200794+00:00",
  "picks": [],
  "alerts": [
   {
@@ -403,28 +403,6 @@
    ]
   },
   {
-   "gameId": "esports:134994",
-   "match": "Donstu Esports vs Phantom Esports",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:134547",
-   "match": "Xmeta vs Acend CS2",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:135300",
    "match": "Coinstep United vs Leo Se",
    "league": "Esports",
@@ -481,6 +459,17 @@
   {
    "gameId": "esports:135404",
    "match": "Ground Zero vs Killzone",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:134611",
+   "match": "Nexus vs Big",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -835,10 +824,11 @@
    "gameId": "ncaab:401917557",
    "match": "Hawai'i Rainbow Warriors @ Loyola Marymount Lions",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.47 \u2192 1.60 (-8%) \u2014 money moving the other way"
    ]
   },
   {
