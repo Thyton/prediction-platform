@@ -1,10 +1,21 @@
 {
- "generatedAt": "2026-12-04T01:02:00.345159+00:00",
+ "generatedAt": "2026-12-04T01:32:30.580984+00:00",
  "picks": [],
  "alerts": [
   {
    "gameId": "esports:135529",
    "match": "Pcific Esport vs Saw Youngsters",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135425",
+   "match": "Procyon Gaming vs Axorfy Gaming",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -108,17 +119,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.80 \u2192 1.16 (+55%) \u2014 market confirming"
+    "Steam: favourite shortened 1.83 \u2192 1.02 (+79%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "ncaab:401921143",
    "match": "James Madison Dukes @ Elon Phoenix",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Steam: favourite shortened 1.69 \u2192 1.50 (+13%) \u2014 market confirming"
+    "Drift against the favourite: 1.69 \u2192 2.18 (-22%) \u2014 money moving the other way"
    ]
   },
   {
@@ -133,6 +144,28 @@
    ]
   },
   {
+   "gameId": "nhl:401892843",
+   "match": "Florida Panthers @ Toronto Maple Leafs",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.69 \u2192 1.28 (+32%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "nhl:401892844",
+   "match": "New Jersey Devils @ Ottawa Senators",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.79 \u2192 1.18 (+52%) \u2014 market confirming"
+   ]
+  },
+  {
    "gameId": "nhl:401892845",
    "match": "Colorado Avalanche @ Detroit Red Wings",
    "league": "NHL",
@@ -140,7 +173,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.70 \u2192 1.32 (+29%) \u2014 market confirming"
+    "Steam: favourite shortened 1.70 \u2192 1.02 (+67%) \u2014 market confirming"
    ]
   },
   {
@@ -151,18 +184,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.59 \u2192 1.05 (+51%) \u2014 market confirming"
+    "Steam: favourite shortened 1.59 \u2192 1.03 (+54%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "nhl:401892848",
    "match": "Columbus Blue Jackets @ Carolina Hurricanes",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.34 \u2192 1.21 (+11%) \u2014 market confirming"
+    "Drift against the favourite: 1.34 \u2192 1.50 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -172,7 +204,17 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.23 \u2192 1.43 (-14%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.22 \u2192 1.41 (-14%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "nhl:401892847",
+   "match": "New York Islanders @ Philadelphia Flyers",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 1.94 \u2192 1.43 (+36%) \u2014 market confirming"
    ]
   },
   {
@@ -182,7 +224,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.21 \u2192 1.09 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -204,6 +247,58 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Steam: favourite shortened 1.87 \u2192 1.70 (+10%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "ncaab:401920955",
+   "match": "Washington State Cougars @ Southern Illinois Salukis",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.88 \u2192 2.06 (-9%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "ncaab:401919207",
+   "match": "Wright State Raiders @ Milwaukee Panthers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.59 \u2192 1.25 (+27%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "ncaab:401913419",
+   "match": "Montana Grizzlies @ Northern Arizona Lumberjacks",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 1.87 \u2192 1.71 (+9%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "ncaab:401913417",
+   "match": "Idaho Vandals @ Northern Colorado Bears",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 1.93 \u2192 1.43 (+35%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "nhl:401892849",
+   "match": "Chicago Blackhawks @ Nashville Predators",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.49 \u2192 1.11 (+34%) \u2014 market confirming"
    ]
   },
   {
@@ -269,6 +364,27 @@
    ]
   },
   {
+   "gameId": "ncaab:401924706",
+   "match": "Columbia Lions @ New Haven Chargers",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911314",
+   "match": "Brown Bears @ Bryant Bulldogs",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
    "gameId": "ncaaf:401869535",
    "match": "Jacksonville State Gamecocks @ Liberty Flames",
    "league": "NCAAF",
@@ -296,6 +412,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401919763",
+   "match": "Lafayette Leopards @ Fairleigh Dickinson Knights",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -336,6 +462,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401925899",
+   "match": "Florida A&M Rattlers @ Norfolk State Spartans",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
    ]
   },
   {
