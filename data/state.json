@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T19:51:33.942227+00:00",
+ "generatedAt": "2026-12-04T20:22:05.219846+00:00",
  "picks": [],
  "alerts": [
   {
@@ -392,27 +392,6 @@
    ]
   },
   {
-   "gameId": "esports:135490",
-   "match": "Avengers Cn vs Ex Alter Ego",
-   "league": "Esports",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports:135521",
-   "match": "G2 Ares vs Infinite Gaming",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:134549",
    "match": "Spirit Academy vs Unity",
    "league": "Esports",
@@ -460,6 +439,16 @@
    "gameId": "superlig:401888231",
    "match": "Caykur Rizespor @ Galatasaray",
    "league": "Turkish Super Lig",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports:135534",
+   "match": "Acend CS2 vs Private",
+   "league": "Esports",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -527,7 +516,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.71 \u2192 1.95 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.71 \u2192 2.15 (-20%) \u2014 money moving the other way"
    ]
   },
   {
@@ -548,7 +537,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Steam: favourite shortened 1.98 \u2192 1.80 (+10%) \u2014 market confirming"
    ]
   },
@@ -559,7 +548,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
