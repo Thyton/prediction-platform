@@ -1,18 +1,7 @@
 {
- "generatedAt": "2026-12-04T07:08:35.561030+00:00",
+ "generatedAt": "2026-12-04T07:39:09.195350+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "esports:135425",
-   "match": "Procyon Gaming vs Axorfy Gaming",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401920696",
    "match": "Princeton Tigers @ Vermont Catamounts",
@@ -479,6 +468,17 @@
    ]
   },
   {
+   "gameId": "esports:134451",
+   "match": "Legacy Br vs G2",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:134452",
    "match": "Nemiga vs Mouz CS2",
    "league": "Esports",
@@ -689,6 +689,16 @@
   {
    "gameId": "ncaab:401920281",
    "match": "Rider Broncs @ Canisius Golden Griffins",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401919763",
+   "match": "Lafayette Leopards @ Fairleigh Dickinson Knights",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
