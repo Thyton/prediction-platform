@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:54:26.937230+00:00",
+ "generatedAt": "2026-12-04T23:24:53.096221+00:00",
  "picks": [],
  "alerts": [
   {
@@ -520,6 +520,17 @@
    ]
   },
   {
+   "gameId": "esports:135429",
+   "match": "Axorfy Gaming vs Bth",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:135427",
    "match": "Low Cortisol Br vs Meia Noite",
    "league": "Esports",
@@ -536,8 +547,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.25 \u2192 1.57 (-20%) \u2014 money moving the other way"
    ]
   },
   {
@@ -558,7 +569,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -568,7 +579,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1611,6 +1622,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401926865",
+   "match": "Valparaiso Beacons @ UNC Wilmington Seahawks",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nhl:401892864",
    "match": "Tampa Bay Lightning @ Ottawa Senators",
    "league": "NHL",
@@ -2110,6 +2131,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401937096",
+   "match": "Phoenix Suns @ Houston Rockets",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
