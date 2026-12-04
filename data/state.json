@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T21:53:27.384696+00:00",
+ "generatedAt": "2026-12-04T22:24:02.250162+00:00",
  "picks": [],
  "alerts": [
   {
@@ -434,17 +434,6 @@
    ]
   },
   {
-   "gameId": "esports:134550",
-   "match": "Lunacy Team vs Wbt",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:135307",
    "match": "Minkens Finest vs Kappa Bar",
    "league": "Esports",
@@ -512,11 +501,11 @@
    "gameId": "laliga:401882786",
    "match": "Espanyol @ Alav\u00e9s",
    "league": "La Liga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.95 \u2192 4.70 (-58%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.95 \u2192 1.80 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -526,8 +515,18 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135427",
+   "match": "Low Cortisol Br vs Meia Noite",
+   "league": "Esports",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1252,6 +1251,17 @@
    ]
   },
   {
+   "gameId": "ncaab:401927370",
+   "match": "Western Kentucky Hilltoppers @ Evansville Purple Aces",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401920908",
    "match": "Yale Bulldogs @ Delaware Blue Hens",
    "league": "NCAAB",
@@ -1289,6 +1299,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911822",
+   "match": "Furman Paladins @ UNC Greensboro Spartans",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1456,6 +1477,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401917558",
+   "match": "Saint Mary's Gaels @ Oklahoma State Cowboys",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nhl:401892863",
    "match": "Washington Capitals @ Calgary Flames",
    "league": "NHL",
@@ -1469,6 +1500,16 @@
    "gameId": "ligapt:401885382",
    "match": "Arouca @ Braga",
    "league": "Portugal Primeira Liga",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911823",
+   "match": "Wofford Terriers @ Mercer Bears",
+   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -2100,7 +2141,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.60 \u2192 1.91 (+36%) \u2014 market confirming"
+    "Steam: favourite shortened 2.70 \u2192 1.91 (+41%) \u2014 market confirming"
    ]
   },
   {
