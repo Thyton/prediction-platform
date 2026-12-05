@@ -4,6 +4,7 @@ import { getLive, getLedger, fmtTime, SPORT_LABEL } from "../../../lib/data";
 import { currentUser } from "../../../lib/session";
 import { isFollowing } from "../../../lib/userstats";
 import FollowButton from "../../follow-button";
+import Watch from "../../watch";
 
 // A single pick, public — the landing page for a shared link. It has to stand
 // alone for a stranger: what was picked, at what price, when it locked, and
@@ -80,7 +81,11 @@ export default async function PickPage({ params }) {
               </div>
             </>
           ) : (
-            <div className="pick-edge">{(p.modelProb * 100).toFixed(0)}%</div>
+            <>
+              <div className="pick-edge">{(p.modelProb * 100).toFixed(0)}%</div>
+              {/* live score in place — a shared pick link should be followable */}
+              <Watch gameId={p.gameId} start={p.startsAt} home={p.home} away={p.away} />
+            </>
           )}
         </div>
       </article>
