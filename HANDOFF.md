@@ -53,10 +53,15 @@ re-subscribe). If a new key is issued, update the GitHub secret
 
 All deployed and verified live (multiple ships, all routes 200).
 
+Also landed 2026-12-05, later: WNBA and Europa League sport hubs were 404s
+(missing from `LEAGUE_PATH` — fixed), the sitemap now generates sport hubs from
+`LEAGUE_PATH` (so one can never be forgotten again), email verification
+consumes its token and signs the member in, and the app has branded 404
+(`app/not-found.js`) and error (`app/error.js`) pages.
+
 **Everything below is committed and pushed on `main`. Nothing is half-saved.**
-The one thing not done is the *deploy*: Vercel's 100-API-deployments-per-day cap
-is spent (resets ~03:44Z), so the tree is ahead of the live site. `engine/ship.sh`
-retries automatically and `bash engine/ship.sh` is the way to land it.
+Deploys are current — every ship in this section is live. The `engine/ship.sh`
+retry script is the way to land future changes.
 
 ## 1. What this product is
 
@@ -312,6 +317,10 @@ and keep `publish.py` as the break-glass path.
 
 ## 4b. Account steps only Marco can do (blockers, not code)
 
+0. **THE odds key (top priority, 2026-12-05).** Log in at the-odds-api.com and
+   fix the subscription (failed payment or cancelled). If a new key is issued,
+   update the GitHub secret `ODDS_API_KEY` AND `engine/.env`. Until then the
+   desk quotes from ESPN's single book (fallback mode — works, but thin).
 1. **Vercel → GitHub login connection.** For the git deploy path to work,
    connect GitHub on the Vercel account, then Project `web` → Settings → Git →
    Connect Repository → `Thyton/prediction-platform`, production `main`.
