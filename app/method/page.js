@@ -35,14 +35,17 @@ export default function Method() {
           <h3>Only real agreement ships</h3>
           <p>
             A pick releases only when the market favourite also carries a 70–85% model probability,
-            is priced at odds of 2.00 or shorter, and still beats the de-vigged price (2%, plus 1%
-            when under three books quote it). Conviction does the heavy lifting — in a 14-day replay
-            the 70%+ band won 88% — and the edge test is the tie-breaker against the price.
+            is priced at odds of 2.00 or shorter, and still beats the de-vigged price by at least 4.5%
+            (7.5% when fewer than three books quote it — a thin market has to argue harder).
+            Conviction does the heavy lifting — in a 14-day replay the 70%+ band won 88% — and the
+            edge test is the tie-breaker against the price.
           </p>
           <p>
-            Tennis and esports have no book to argue with us, so they are held to the same 70% floor
-            with a 16-point model disagreement, and the price is written 7% below our own probability
-            so the number is not just our opinion marked up.
+            Tennis and esports have no real market depth, so they are held to the same 70% floor
+            with a 16–34-point model disagreement — a smaller gap is noise and a bigger one usually
+            means the ratings are wrong, not the player that good — and the price is written 7%
+            below our own probability so the number is not just our opinion marked up.
+            Tennis is never tipped off a single book's quote.
           </p>
         </article>
         <article>
