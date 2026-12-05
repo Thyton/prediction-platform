@@ -6,7 +6,7 @@ import { fmtTime, SPORT_LABEL, byKickoff, GAME_DONE } from "../lib/labels";
 // Every tracked game, not a slice of it. Filters are client-side so switching
 // sport or day never costs a round trip — the list is already in the payload.
 const TOP = ["nba", "nfl", "nhl", "mlb", "ncaab", "ncaaf", "epl"];
-const SHOW = 600;
+const SHOW = 900;
 const DONE = GAME_DONE;
 
 function dayKey(iso) {
