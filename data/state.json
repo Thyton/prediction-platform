@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T04:29:49.254714+00:00",
+ "generatedAt": "2026-12-05T05:00:17.047186+00:00",
  "picks": [],
  "alerts": [
   {
@@ -21,17 +21,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports:135430",
-   "match": "Alka vs Borracheiros",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -70,17 +59,6 @@
    "gameId": "ncaaf:401869535",
    "match": "Jacksonville State Gamecocks @ Liberty Flames",
    "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135580",
-   "match": "Tropa Do Micha vs Mibr_fe",
-   "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -247,11 +225,10 @@
    "gameId": "ncaaf:401869533",
    "match": "Texas Tech Red Raiders @ Utah Utes",
    "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.83 \u2192 2.00 (-8%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -317,7 +294,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.29 \u2192 1.53 (-16%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.28 \u2192 2.10 (-39%) \u2014 money moving the other way"
    ]
   },
   {
@@ -327,7 +304,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports:135463",
+   "match": "Marsborne vs Overtake",
+   "league": "Esports",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -349,7 +336,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.60 \u2192 2.40 (-33%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.65 \u2192 2.40 (-32%) \u2014 money moving the other way"
    ]
   },
   {
@@ -359,7 +346,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1030,8 +1017,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.20 \u2192 2.00 (+10%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -2416,6 +2402,17 @@
    ]
   },
   {
+   "gameId": "ncaab:401917384",
+   "match": "UC San Diego Tritons @ UC Irvine Anteaters",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401909765",
    "match": "Colorado State Rams @ Colorado Buffaloes",
    "league": "NCAAB",
@@ -3067,6 +3064,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401937099",
+   "match": "Washington Wizards @ New York Knicks",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
