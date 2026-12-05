@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Analytics } from "@vercel/analytics/react";
+import BottomNav from "./bottom-nav";
 import "./globals.css";
 
 export const metadata = {
@@ -46,6 +47,7 @@ export default function RootLayout({ children }) {
               <span>© TipLab</span>
             </span>
           </footer>
+          <BottomNav />
         </main>
       </body>
     </html>

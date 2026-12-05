@@ -29,10 +29,14 @@ K_BY_SPORT = {  # lower K = more stable ratings
     "ucl": 14, "uel": 14, "mls": 16, "atp": 20, "wta": 20, "ufc": 20, "esports": 24,
 }
 DIV = {"esports":600,"epl":220,"laliga":220,"seriea":220,"bundesliga":220,"ligue1":220,"ucl":220,"uel":220,"mls":220,
-       "brasileirao":220,"ligaprof":220,"superlig":220,"ligapt":220,"eredivisie":220,"ligamx":220}
+       "brasileirao":220,"ligaprof":220,"superlig":220,"ligapt":220,"eredivisie":220,"ligamx":220,
+       "uecl":220,"eng2":220,"esp2":220,"ger2":220,"ita2":220,"fra2":220,
+       "facup":220,"dfbpokal":220,"copadelrey":220,"unl":220,"libertadores":220,"sudamericana":220,"cwc":220}
 CROSS_LEAGUE_MEMBERS = {"epl","laliga","seriea","bundesliga","ligue1","ucl","uel","mls",
-                        "brasileirao","ligaprof","superlig","ligapt","eredivisie","ligamx"}
-CUP = {"ucl","uel"}
+                        "brasileirao","ligaprof","superlig","ligapt","eredivisie","ligamx",
+                        "uecl","eng2","esp2","ger2","ita2","fra2",
+                        "facup","dfbpokal","copadelrey","unl","libertadores","sudamericana","cwc"}
+CUP = {"ucl","uel","uecl","facup","dfbpokal","copadelrey","unl","libertadores","sudamericana","cwc"}
 DRAW_BASE = {"epl": .26, "laliga": .25, "seriea": .27, "bundesliga": .24,
              "ligue1": .25, "ucl": .24, "uel": .25, "mls": .24,
              "brasileirao": .26, "ligaprof": .25, "superlig": .25, "ligapt": .24,

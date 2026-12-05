@@ -159,6 +159,10 @@ export default async function Home() {
     away: g.away,
     homeId: g.homeId,
     awayId: g.awayId,
+    homeAbbr: g.homeAbbr,
+    awayAbbr: g.awayAbbr,
+    homeLogo: g.homeLogo,
+    awayLogo: g.awayLogo,
     price: g.markets?.h2h ? Number(g.markets.h2h.bestOdds) : null,
     books: g.markets?.h2h ? String(g.markets.h2h.bookCount) : null,
     oddsSource: g.markets?.h2h?.source || null,
@@ -173,6 +177,8 @@ export default async function Home() {
     .slice(0, 24)
     .map((g) => ({
       id: g.id, sport: g.sport, league: g.league, home: g.home, away: g.away,
+      homeAbbr: g.homeAbbr, awayAbbr: g.awayAbbr,
+      homeLogo: g.homeLogo, awayLogo: g.awayLogo,
       hs: null, as_: null, state: g.state, startsAt: g.startsAt,
     }));
   const sinceTs = since ? Number(since) : 0;

@@ -30,6 +30,10 @@ export default function GamesPage() {
     away: g.away,
     homeId: g.homeId,
     awayId: g.awayId,
+    homeAbbr: g.homeAbbr,
+    awayAbbr: g.awayAbbr,
+    homeLogo: g.homeLogo,
+    awayLogo: g.awayLogo,
   }));
 
   return (

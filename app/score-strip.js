@@ -8,6 +8,19 @@ import { SPORT_LABEL } from "../lib/labels";
 // refreshes itself. Never leaves the site for a score.
 const REFRESH = 30000;
 
+// Show the crest when we have one, the abbreviation when we don't — the
+// app-style read is logo-first, name-second.
+function TeamMark({ logo, abbr, name }) {
+  return (
+    <span className="tile-team">
+      {logo
+        ? <img src={logo} alt="" width={20} height={20} />
+        : <span className="tile-abbr">{abbr || name.slice(0, 3).toUpperCase()}</span>}
+      <span className="tile-name">{abbr && logo ? name : name}</span>
+    </span>
+  );
+}
+
 export default function ScoreStrip({ initial = [] }) {
   const [games, setGames] = useState(
     // seed tiles say WHICH games are live; scores arrive on the first poll
@@ -18,6 +31,10 @@ export default function ScoreStrip({ initial = [] }) {
       league: g.league,
       home: g.home,
       away: g.away,
+      homeAbbr: g.homeAbbr || "",
+      awayAbbr: g.awayAbbr || "",
+      homeLogo: g.homeLogo || "",
+      awayLogo: g.awayLogo || "",
       hs: g.hs,
       as_: g.as_,
       state: g.state,
@@ -48,7 +65,7 @@ export default function ScoreStrip({ initial = [] }) {
 
   const live = games.filter((g) => g.state === "in");
   const done = games.filter((g) => g.state === "post");
-  const shown = showAll ? games : [...live, ...done].slice(0, 8);
+  const shown = showAll ? games : [...live, ...done].slice(0, 10);
   const rest = games.length - shown.length;
 
   return (
@@ -64,11 +81,11 @@ export default function ScoreStrip({ initial = [] }) {
             )}
           </div>
           <div className="scoretile-row">
-            <span className="team">{g.away}</span>
+            <TeamMark logo={g.awayLogo} abbr={g.awayAbbr} name={g.away} />
             <b>{g.as_ ?? "–"}</b>
           </div>
           <div className="scoretile-row">
-            <span className="team">{g.home}</span>
+            <TeamMark logo={g.homeLogo} abbr={g.homeAbbr} name={g.home} />
             <b>{g.hs ?? "–"}</b>
           </div>
           <div className="scoretile-clock">

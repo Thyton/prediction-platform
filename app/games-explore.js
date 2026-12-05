@@ -83,33 +83,44 @@ export default function GamesExplore({ games }) {
         groups.map(([label, list]) => (
           <div key={label}>
             <p className="daygroup">{label} <span>{list.length}</span></p>
-            <table>
-              <tbody>
-                {list.map((g) => (
-                  <tr key={g.id}>
-                    <td>
-                      <span className="league">{SPORT_LABEL[g.sport] || g.league}</span>
-                      {g.state === "in" && <span className="live-pulse" style={{ marginLeft: 6 }} />}
-                      {g.awayId ? (
-                        <Link href={`/team/${g.sport}/${g.awayId}`}>{g.away}</Link>
-                      ) : g.away}
-                      {" vs "}
-                      {g.homeId ? (
-                        <Link href={`/team/${g.sport}/${g.homeId}`}>{g.home}</Link>
-                      ) : g.home}
-                    </td>
-                    <td>{fmtTime(g.startsAt)}</td>
-                    <td>
-                      {g.markets?.h2h
-                        ? `${Number(g.markets.h2h.bestOdds).toFixed(2)} · ${g.markets.h2h.bookCount} book(s)${g.markets.h2h.source === "espn-fallback" ? " · ESPN only" : ""}`
-                        : g.price
-                          ? `${g.price.toFixed(2)} · ${g.books || "?"} book(s)${g.oddsSource === "espn-fallback" ? " · ESPN only" : ""}`
-                          : "—"}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+            <div className="gamelists">
+              {list.map((g) => {
+                const h2h = g.markets?.h2h;
+                const price = h2h ? Number(h2h.bestOdds) : g.price;
+                const books = h2h ? String(h2h.bookCount) : g.books;
+                const espnOnly = (h2h && h2h.source === "espn-fallback") || g.oddsSource === "espn-fallback";
+                const liveGame = g.state === "in";
+                const done = DONE.has(g.state);
+                return (
+                  <Link key={g.id} href={g.homeId ? `/team/${g.sport}/${g.homeId}` : "/games"} className={"gamerow" + (liveGame ? " live" : "")}>
+                    <span className="leaguemark">{SPORT_LABEL[g.sport] || g.league}</span>
+                    <span className="matchside">
+                      <span className="teamline">
+                        {g.awayLogo ? <img src={g.awayLogo} alt="" width={22} height={22} /> : <span className="teamdot" />}
+                        <span className="teamname">{g.away}</span>
+                      </span>
+                      <span className="teamline">
+                        {g.homeLogo ? <img src={g.homeLogo} alt="" width={22} height={22} /> : <span className="teamdot" />}
+                        <span className="teamname">{g.home}</span>
+                      </span>
+                    </span>
+                    <span className="matchstatus">
+                      {liveGame || done ? (
+                        <>
+                          <b className="scoreline">{g.as_ ?? "–"} : {g.hs ?? "–"}</b>
+                          <small className={"clock" + (liveGame ? " on" : "")}>{liveGame ? "LIVE" : "FT"}</small>
+                        </>
+                      ) : (
+                        <>
+                          <b className="kick">{fmtTime(g.startsAt)}</b>
+                          {price ? <small className="oddshint">{price.toFixed(2)}{books ? ` · ${books}bk` : ""}{espnOnly ? " · ESPN" : ""}</small> : <small className="oddshint">—</small>}
+                        </>
+                      )}
+                    </span>
+                  </Link>
+                );
+              })}
+            </div>
           </div>
         ))
       ) : (

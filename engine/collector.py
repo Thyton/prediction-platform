@@ -63,6 +63,19 @@ ESPN_LEAGUES = [
     ("soccer/mex.1",                        "ligamx",     "Liga MX",      False),
     ("soccer/uefa.champions",               "ucl",        "Champions League", False),
     ("soccer/uefa.europa",                  "uel",        "Europa League", False),
+    ("soccer/uefa.europa.conf",             "uecl",       "Conference League", False),
+    ("soccer/eng.2",                        "eng2",       "Championship", False),
+    ("soccer/esp.2",                        "esp2",       "La Liga 2", False),
+    ("soccer/ger.2",                        "ger2",       "2. Bundesliga", False),
+    ("soccer/ita.2",                        "ita2",       "Serie B", False),
+    ("soccer/fra.2",                        "fra2",       "Ligue 2", False),
+    ("soccer/eng.fa",                       "facup",      "FA Cup", False),
+    ("soccer/ger.dfb_pokal",                "dfbpokal",   "DFB Pokal", False),
+    ("soccer/esp.copa_del_rey",             "copadelrey", "Copa del Rey", False),
+    ("soccer/uefa.nations",                 "unl",        "Nations League", False),
+    ("soccer/conmebol.libertadores",        "libertadores","Libertadores", False),
+    ("soccer/conmebol.sudamericana",        "sudamericana","Sudamericana", False),
+    ("soccer/fifa.cwc",                     "cwc",        "FIFA Club World Cup", False),
     ("soccer/usa.1",                        "mls",        "MLS",          False),
     ("tennis/atp",                          "atp",        "ATP Tour",     True),
     ("tennis/wta",                          "wta",        "WTA Tour",     True),
@@ -230,7 +243,9 @@ def parse_espn_event(event, sport, league, two_way):
 
 NEAR_WINDOW = {"nba", "nhl", "nfl", "ncaab", "ncaaf", "mlb", "wnba"}
 SPARSE = {"epl", "laliga", "seriea", "bundesliga", "ligue1", "ucl", "uel", "mls",
-          "brasileirao", "ligaprof", "superlig", "ligapt", "eredivisie", "ligamx"}
+          "brasileirao", "ligaprof", "superlig", "ligapt", "eredivisie", "ligamx",
+          "uecl", "eng2", "esp2", "ger2", "ita2", "fra2",
+          "facup", "dfbpokal", "copadelrey", "unl", "libertadores", "sudamericana", "cwc"}
 
 
 def scoreboard(path, day):
