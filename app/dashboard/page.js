@@ -6,6 +6,7 @@ import { personalRecord } from "../../lib/userstats";
 import SignOut from "./signout";
 import DigestToggle from "./digest-toggle";
 import Upgrade from "./upgrade";
+import Watch from "../watch";
 
 export const dynamic = "force-dynamic";
 
@@ -109,6 +110,7 @@ export default async function Dashboard({ searchParams }) {
                 <div className="pick-right">
                   <div className="pick-price">{Number(p.price).toFixed(2)}</div>
                   <div className={"pick-tier " + p.tier}>{p.tier.toLowerCase()}</div>
+                  <Watch gameId={p.gameId} start={p.startsAt} home={p.home} away={p.away} />
                 </div>
               </article>
             ))}
