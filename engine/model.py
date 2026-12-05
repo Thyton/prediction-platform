@@ -275,7 +275,13 @@ def evaluate(g, s):
 
 def evaluate_no_market(g, s):
     """No price available (esports). Publish only clear model edges, priced at
-    the model probability with a small margin — flagged as 'model price'."""
+    the model probability with a small margin — flagged as 'model price'.
+
+    The forward record audited this path: 5 tennis picks, 1 won (−3u). Every
+    loser claimed 70-73% from rating gaps alone. Tennis ratings from 21 days of
+    ATP/WTA finals are far noisier than a team-sport Elo, so tennis model prices
+    demand a wider gap and a higher floor than esports (whose BO3 results are
+    cleaner). Esports keeps the original looser gate."""
     if g.get("sport") not in ("esports", "atp", "wta"):
         return None
     if g.get("sport") == "esports" and not g.get("boType"):
@@ -285,7 +291,14 @@ def evaluate_no_market(g, s):
     edge = abs(pH - pA)
     scale, floor = tuned_for(g.get("sport"))
     prob = min(0.97, prob * scale)
-    if edge < 0.16 or prob < floor:   # tuned conviction floor (default 0.70)
+    # tennis rating gaps are noise-dominated: every historical model-price loss
+    # claimed a 40-46% edge. Huge gaps in a matchup sport usually mean the
+    # ratings are wrong, not that the player is that good. Cap rather than
+    # floor — reject both too-small AND too-large gaps for tennis.
+    if g.get("sport") in ("atp", "wta"):
+        if edge < 0.16 or edge > 0.34 or prob < floor:
+            return None
+    elif edge < 0.16 or prob < floor:   # tuned conviction floor (default 0.70)
         return None
     # A model price is our own opinion, and the forward record shows the opinion runs
     # hot: 71% claimed against 40% realised. A 2% markup only breaks even when the
