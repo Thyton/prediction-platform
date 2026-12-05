@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T22:48:08.786293+00:00",
+ "generatedAt": "2026-12-05T23:18:41.799684+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -1397,7 +1397,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1494,17 +1494,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401920738",
-   "match": "Northwestern Wildcats @ BYU Cougars",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "ncaab:401921880",
    "match": "USC Trojans @ Oregon Ducks",
    "league": "NCAAB",
@@ -1521,18 +1510,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401926147",
-   "match": "Denver Pioneers @ SIU Edwardsville Cougars",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1542,7 +1521,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1552,7 +1531,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1571,11 +1550,10 @@
    "gameId": "ncaab:401913421",
    "match": "Eastern Washington Eagles @ Northern Colorado Bears",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.77 \u2192 2.05 (-14%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1596,7 +1574,28 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.11 \u2192 3.70 (-70%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.11 \u2192 2.35 (-53%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "ncaab:401920738",
+   "match": "Northwestern Wildcats @ BYU Cougars",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401926147",
+   "match": "Denver Pioneers @ SIU Edwardsville Cougars",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1629,7 +1628,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.24 \u2192 1.62 (-23%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.24 \u2192 1.37 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1640,7 +1639,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.28 \u2192 1.72 (-25%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1651,7 +1650,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.89 \u2192 1.70 (+11%) \u2014 market confirming"
+    "Steam: favourite shortened 1.85 \u2192 1.70 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -1662,7 +1661,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.18 \u2192 1.40 (-16%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1679,21 +1678,21 @@
    "gameId": "ncaab:401913422",
    "match": "Idaho Vandals @ Portland State Vikings",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "ncaab:401911824",
    "match": "Samford Bulldogs @ Tennessee Tech Golden Eagles",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.31 \u2192 2.05 (-36%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1707,8 +1706,8 @@
    ]
   },
   {
-   "gameId": "ncaab:401909508",
-   "match": "SMU Mustangs @ DePaul Blue Demons",
+   "gameId": "ncaab:401925704",
+   "match": "Texas State Bobcats @ Houston Cougars",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -1728,13 +1727,24 @@
    ]
   },
   {
+   "gameId": "ncaab:401909508",
+   "match": "SMU Mustangs @ DePaul Blue Demons",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.32 \u2192 2.43 (-46%) \u2014 money moving the other way"
+   ]
+  },
+  {
    "gameId": "ncaab:401919023",
    "match": "UAB Blazers @ Troy Trojans",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1744,7 +1754,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1765,7 +1775,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Drift against the favourite: 1.60 \u2192 1.77 (-9%) \u2014 money moving the other way"
    ]
   },
@@ -2837,10 +2847,11 @@
    "gameId": "ncaab:401909791",
    "match": "Kansas Jayhawks @ Missouri Tigers",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -2898,11 +2909,10 @@
    "gameId": "nba:401937100",
    "match": "LA Clippers @ Minnesota Timberwolves",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
