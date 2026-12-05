@@ -1,28 +1,20 @@
+import { LEAGUE_PATH } from "../lib/team";
+
+// Sport hubs generate straight from the league table so a hub can never be
+// forgotten here again (wnba and uel were both missing).
 export default function sitemap() {
+  const hub = (sport) => ({
+    url: `https://tiplab.io/sport/${sport}`,
+    changeFrequency: "hourly",
+    priority: 0.8,
+  });
   return [
     { url: "https://tiplab.io/", changeFrequency: "hourly", priority: 1 },
     { url: "https://tiplab.io/start", changeFrequency: "hourly", priority: 0.9 },
     { url: "https://tiplab.io/record", changeFrequency: "hourly", priority: 0.9 },
+    { url: "https://tiplab.io/games", changeFrequency: "hourly", priority: 0.7 },
     { url: "https://tiplab.io/pricing", changeFrequency: "monthly", priority: 0.7 },
     { url: "https://tiplab.io/method", changeFrequency: "monthly", priority: 0.6 },
-    { url: "https://tiplab.io/sport/nba", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/nfl", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/mlb", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/nhl", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/ncaab", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/ncaaf", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/epl", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/laliga", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/seriea", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/bundesliga", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/ligue1", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/ucl", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/mls", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/brasileirao", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/ligamx", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/superlig", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/ligapt", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/eredivisie", changeFrequency: "hourly", priority: 0.8 },
-    { url: "https://tiplab.io/sport/ligaprof", changeFrequency: "hourly", priority: 0.8 },
+    ...Object.keys(LEAGUE_PATH).map(hub),
   ];
 }
