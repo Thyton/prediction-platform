@@ -510,6 +510,10 @@ def main():
     except Exception as e:
         print(f"  oddsapi error: {e}", file=sys.stderr)
 
+    # yesterday finished and left the board; a TBD placeholder from last week
+    # is noise. Keep only today onward — history lives in the ledger, not here.
+    cutoff = (datetime.datetime.now(datetime.UTC) - datetime.timedelta(hours=12)).isoformat()
+    games = [g for g in games if (g.get("startsAt") or "") >= cutoff]
     games.sort(key=lambda g: g.get("startsAt") or "")
     payload = {"generatedAt": datetime.datetime.now(datetime.UTC).isoformat(), "games": games}
     js = json.dumps(payload, indent=1, ensure_ascii=False)
