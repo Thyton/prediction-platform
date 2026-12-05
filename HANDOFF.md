@@ -1,7 +1,42 @@
-# TipLab — state and handoff (updated 2026-11-26, evening)
+# TipLab — state and handoff (updated 2026-12-05, morning)
 
 Read this before touching anything. Sections 1-3 are what the product is and
 where it stands; section 4 is the open work, top item first.
+
+## 0. BLOCKER first (2026-12-05): the odds key is dead
+
+The Odds API key (`c074f1d0...`) returns **401 DEACTIVATED_KEY** since
+2026-12-03 — "cancelation or a failed payment". The engine kept running the
+whole time but no game had real multi-book prices, every edge gate rejected,
+and the board sat empty for two days (nobody noticed — that silence is what
+the resilience fixes below now prevent).
+
+**Marco's job:** log in at the-odds-api.com, fix the subscription (card or
+re-subscribe). If a new key is issued, update the GitHub secret
+`ODDS_API_KEY` (repo Settings → Secrets and variables → Actions) AND
+`engine/.env` locally. Picks reappear on the next cycle (~30 min) — no deploy.
+
+## 0b. What shipped 2026-12-05 (commit e4c5bc3, pushed)
+
+- **Dead key fails loudly.** `oddsapi.py` raises `OddsKeyError` on 401/403/429;
+  `collector.py` exits 3; `cycle.py` propagates. A full pass can no longer
+  publish a price-less board. The site keeps its last good board.
+- **Daily retrain.** `cycle.py` runs `train.py --days 21` on the first pass of
+  each UTC day (stamp = `model_state.json:trainedAt`, which CI commits).
+  Ratings were 12 days stale — NCAAB coverage went 25 → 358 teams with 4+
+  tracked games, so the cold-team gate stops eating the college board.
+- **Starved-feed alert.** <30 priced games surfaces as a high-risk integrity
+  alert (`gameId: feed:odds`) so the site explains an empty board.
+- **Live signals degrade, not die**, on a dead key (score-only, `oddsKeyOk`
+  flag in live.json).
+- **envcheck no longer leaks the odds key** on a public route.
+- **Empty-board honesty.** When the board is empty and >60 min stale, the
+  homepage says the feed may be having a bad day instead of implying nobody
+  qualified.
+- **why-text** now says "modest gap against a soft market" for 1–2 book games.
+
+Verified locally: full cycle with the dead key trains, then exits 3 before
+publishing; build passes. Deploy pending (ship.sh or the Git path).
 
 **Everything below is committed and pushed on `main`. Nothing is half-saved.**
 The one thing not done is the *deploy*: Vercel's 100-API-deployments-per-day cap
