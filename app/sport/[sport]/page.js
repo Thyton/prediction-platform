@@ -131,7 +131,9 @@ export default async function SportPage({ params }) {
                   <tr key={g.id}>
                     <td>{g.away} at {g.home}</td>
                     <td>{fmtTime(g.startsAt)}</td>
-                    <td className="hide-sm">{h ? Number(h.bestOdds).toFixed(2) : "—"}</td>
+                    <td className="hide-sm">
+                      {h ? `${Number(h.bestOdds).toFixed(2)}${h.source === "espn-fallback" ? " (ESPN)" : ""}` : "—"}
+                    </td>
                   </tr>
                 );
               })}
