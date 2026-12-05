@@ -25,6 +25,7 @@ export default function GamesPage() {
     state: g.state,
     price: g.markets?.h2h ? Number(g.markets.h2h.bestOdds) : null,
     books: g.markets?.h2h ? String(g.markets.h2h.bookCount) : null,
+    oddsSource: g.markets?.h2h?.source || null,
     home: g.home,
     away: g.away,
     homeId: g.homeId,
