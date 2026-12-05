@@ -101,9 +101,9 @@ export default function GamesExplore({ games }) {
                     <td>{fmtTime(g.startsAt)}</td>
                     <td>
                       {g.markets?.h2h
-                        ? `${Number(g.markets.h2h.bestOdds).toFixed(2)} · ${g.markets.h2h.bookCount} book(s)`
+                        ? `${Number(g.markets.h2h.bestOdds).toFixed(2)} · ${g.markets.h2h.bookCount} book(s)${g.markets.h2h.source === "espn-fallback" ? " · ESPN only" : ""}`
                         : g.price
-                          ? `${g.price.toFixed(2)} · ${g.books || "?"} book(s)`
+                          ? `${g.price.toFixed(2)} · ${g.books || "?"} book(s)${g.oddsSource === "espn-fallback" ? " · ESPN only" : ""}`
                           : "—"}
                     </td>
                   </tr>

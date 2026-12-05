@@ -161,6 +161,7 @@ export default async function Home() {
     awayId: g.awayId,
     price: g.markets?.h2h ? Number(g.markets.h2h.bestOdds) : null,
     books: g.markets?.h2h ? String(g.markets.h2h.bookCount) : null,
+    oddsSource: g.markets?.h2h?.source || null,
   }));
 
   // whole board, soonest first, grouped so today's action isn't buried under
