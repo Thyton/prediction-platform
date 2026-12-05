@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { fmtTime, SPORT_LABEL, byKickoff, GAME_DONE } from "../lib/labels";
 
 // Every tracked game, not a slice of it. Filters are client-side so switching
@@ -25,6 +25,27 @@ function dayKey(iso) {
 export default function GamesExplore({ games }) {
   const [sport, setSport] = useState("all");
   const [live, setLive] = useState(false);
+  // the collector snapshot doesn't carry scores; the scores API does. Merge it
+  // in so in-play rows show real numbers instead of dashes (30s poll, shared
+  // with the strip's endpoint).
+  const [scores, setScores] = useState({});
+
+  useEffect(() => {
+    let alive = true;
+    async function tick() {
+      try {
+        const r = await fetch("/api/scores", { cache: "no-store" });
+        const j = await r.json();
+        if (!alive || !Array.isArray(j.games)) return;
+        const m = {};
+        for (const g of j.games) m[g.id] = g;
+        setScores(m);
+      } catch { /* keep whatever we have */ }
+    }
+    tick();
+    const t = setInterval(tick, 30000);
+    return () => { alive = false; clearInterval(t); };
+  }, []);
 
   const sports = useMemo(() => {
     const counts = {};
@@ -91,6 +112,7 @@ export default function GamesExplore({ games }) {
                 const espnOnly = (h2h && h2h.source === "espn-fallback") || g.oddsSource === "espn-fallback";
                 const liveGame = g.state === "in";
                 const done = DONE.has(g.state);
+                const sc = scores[g.id];
                 return (
                   <Link key={g.id} href={g.homeId ? `/team/${g.sport}/${g.homeId}` : "/games"} className={"gamerow" + (liveGame ? " live" : "")}>
                     <span className="leaguemark">{SPORT_LABEL[g.sport] || g.league}</span>
@@ -107,8 +129,8 @@ export default function GamesExplore({ games }) {
                     <span className="matchstatus">
                       {liveGame || done ? (
                         <>
-                          <b className="scoreline">{g.as_ ?? "–"} : {g.hs ?? "–"}</b>
-                          <small className={"clock" + (liveGame ? " on" : "")}>{liveGame ? "LIVE" : "FT"}</small>
+                          <b className="scoreline">{(sc ? sc.as_ : g.as_) ?? "–"} : {(sc ? sc.hs : g.hs) ?? "–"}</b>
+                          <small className={"clock" + (liveGame ? " on" : "")}>{liveGame ? (sc?.clock || "LIVE") : "FT"}</small>
                         </>
                       ) : (
                         <>
