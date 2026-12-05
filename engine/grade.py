@@ -144,13 +144,22 @@ def main():
     led = load(a.ledger)
     s = M.load()
     trained_at = s.get("trainedAt")
+    # Look-ahead guard, made retrain-safe: the guard must not use *today's*
+    # trainedAt against a pick that locked days ago. With the daily retrain
+    # (cycle.py), trainedAt moves every day, so "startsAt < trainedAt" would
+    # permanently skip any pick that kicked off before that day's retrain but
+    # finished after it — a late-night game still in play at retrain time is
+    # never graded at all. The pick's own lockTs records what the model knew
+    # when it published; grade against that, falling back to the old behavior
+    # only when no lockTs exists.
     settled = 0
     for it in led["items"]:
         if it.get("result"):
             continue
-        if trained_at and it.get("startsAt"):
+        reference = it.get("lockTs") or trained_at
+        if reference and it.get("startsAt"):
             try:
-                if datetime.datetime.fromisoformat(it["startsAt"].replace("Z", "+00:00")) < datetime.datetime.fromisoformat(trained_at):
+                if datetime.datetime.fromisoformat(it["startsAt"].replace("Z", "+00:00")) < datetime.datetime.fromisoformat(reference):
                     continue          # finished before the model learned it: skip, no look-ahead
             except Exception:
                 pass
