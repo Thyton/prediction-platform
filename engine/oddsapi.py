@@ -6,7 +6,7 @@ come from here and are matched onto collected games by team name.
 
 Usage: imported by the model step. Requires ODDS_API_KEY.
 """
-import json, os, re, sys, time, urllib.request, unicodedata
+import json, os, re, sys, time, urllib.error, urllib.request, unicodedata
 
 BASE = "https://api.the-odds-api.com/v4"
 
@@ -80,11 +80,20 @@ def _american_to_decimal(ml):
     return round(1 + (ml / 100 if ml > 0 else 100 / abs(ml)), 3)
 
 
+class OddsKeyError(Exception):
+    """The key is dead (deactivated / quota burned / revoked). A full pass must
+    fail loudly on this — otherwise the cycle publishes a plausible-looking board
+    with no prices, the gates reject everything, and the site goes quietly empty
+    for days. That exact failure ran 2026-12-03 to 2026-12-05 unnoticed."""
+
+
 def fetch_sport(sport, timeout=25):
     """Index complete moneyline quotes by home and away, retaining repeat fixtures."""
     key = os.environ.get("ODDS_API_KEY")
     api_key = SPORTS.get(sport)
     if not key or not api_key:
+        if not key:
+            raise OddsKeyError("ODDS_API_KEY is not set")
         return {}
     import datetime as _dt
     now = _dt.datetime.now(_dt.UTC)
@@ -98,8 +107,22 @@ def fetch_sport(sport, timeout=25):
     try:
         req = urllib.request.Request(url, headers=UA)
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            events = json.loads(r.read())
+            body = r.read()
+            events = json.loads(body)
             remaining = r.headers.get("x-requests-remaining")
+    except urllib.error.HTTPError as e:
+        # 401 = deactivated key, 429 = credit quota spent. Both mean "no prices
+        # for anybody": fail loudly, don't publish an empty board.
+        try:
+            detail = json.loads(e.read().decode()).get("message", "")
+        except Exception:
+            detail = ""
+        if e.code in (401, 403):
+            raise OddsKeyError(f"odds API rejected the key ({e.code}): {detail}") from e
+        if e.code == 429:
+            raise OddsKeyError(f"odds API credit quota spent: {detail}") from e
+        print(f"  oddsapi {sport} fetch failed: {e}", file=sys.stderr)
+        return {}
     except Exception as e:
         print(f"  oddsapi {sport} fetch failed: {e}", file=sys.stderr)
         return {}
@@ -154,7 +177,11 @@ def fixture_price(table, game):
 
 
 def enrich(games, sport_keys=None):
-    """Attach fixture-matched quotes where the existing market lacks depth."""
+    """Attach fixture-matched quotes where the existing market lacks depth.
+
+    Raises OddsKeyError through fetch_sport when the key is dead: the caller
+    (collector main) treats that as a failed collection, so the cycle never
+    publishes a price-less board as if it were a normal one."""
     wanted = {g["sport"] for g in games}
     if sport_keys:
         wanted &= set(sport_keys)

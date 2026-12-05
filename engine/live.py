@@ -210,6 +210,9 @@ def live_price(item):
     if sport not in _PRICE_CACHE:
         try:
             _PRICE_CACHE[sport] = oddsapi.fetch_sport(sport)
+        except oddsapi.OddsKeyError:
+            _PRICE_CACHE[sport] = {}
+            raise
         except Exception:
             _PRICE_CACHE[sport] = {}
     table = _PRICE_CACHE[sport]
@@ -347,12 +350,22 @@ def main():
     a = ap.parse_args()
     led = json.load(open(a.ledger)) if os.path.exists(a.ledger) else {"items": []}
     sigs = []
+    key_error = False
     for item in led.get("items", []):
-        s = signal_for(item)
+        try:
+            s = signal_for(item)
+        except oddsapi.OddsKeyError as e:
+            # a dead key degrades signals (no live price) but must not kill them:
+            # the score-based signal is still true. Note it and carry on.
+            key_error = True
+            print(f"  live_price unavailable: {e}", file=sys.stderr)
+            continue
         if s:
             sigs.append(s)
     sigs.sort(key=lambda x: -x["progress"])
-    json.dump({"generatedAt": datetime.datetime.now(datetime.UTC).isoformat(), "signals": sigs},
+    json.dump({"generatedAt": datetime.datetime.now(datetime.UTC).isoformat(),
+               "signals": sigs,
+               "oddsKeyOk": not key_error},
               open(a.out, "w"), indent=1)
     print(f"{len(sigs)} live signals -> {a.out}", file=sys.stderr)
 

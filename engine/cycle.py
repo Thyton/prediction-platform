@@ -87,11 +87,29 @@ def main():
         # tune first, from what grading just settled — model.py reads tuned.json
         r = run("learn.py")
         print(r.stdout, r.stderr, sep="", file=sys.stderr)
+        # retrain the Elo ratings once a day. train.py replays three weeks of
+        # finals into model_state.json; without it the ratings rot (they went
+        # three weeks stale once and the desk priced from museum data). The
+        # once-a-day check reads model_state.json's own trainedAt — that file is
+        # committed by the workflow's data step, so a fresh runner inherits it.
+        try:
+            trained_at = json.load(open(os.path.join(HERE, "model_state.json"))).get("trainedAt", "")[:10]
+        except Exception:
+            trained_at = ""
+        today = datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d")
+        if trained_at != today:
+            r = run("train.py", "--days", "21")
+            print(r.stdout, r.stderr, sep="", file=sys.stderr)
+            if r.returncode != 0:
+                print("train failed, will retry next pass", file=sys.stderr)
         gpath = os.path.join(DATA, "games.json")
         r = run("collector.py", "--out", gpath)
         if r.returncode:
             print("collect failed", r.stderr, file=sys.stderr)
-            return 1
+            # exit 3 = odds key dead (deactivated / quota spent). That used to
+            # publish an empty board silently for days; now the job fails and
+            # the site keeps its last good board until the key is fixed.
+            return r.returncode
         r = run("model.py", "--games", gpath, "--out", os.path.join(DATA, "raw_picks.json"))
         if r.returncode:
             print("model failed", r.stderr, file=sys.stderr)
@@ -170,9 +188,21 @@ def main():
         for p in state_picks:
             if not p.get("why"):
                 p["why"] = why_from_ledger(p)
+        alerts_out = list(raw["alerts"])
+        # feed health must be visible on the site: a dead odds key used to leave
+        # the board empty for days with no explanation anywhere. One alert, and
+        # only while the starved state persists.
+        priced = sum(1 for g in json.load(open(gpath))["games"] if (g.get("markets") or {}).get("h2h"))
+        if priced < 30:
+            feed_alert = {"gameId": "feed:odds", "match": "Odds price feed",
+                          "league": "Engine", "severity": 2, "signal": "high_risk_alert",
+                          "flags": [f"Price feed starved: only {priced} of 524 games carry odds. "
+                                    f"The desk holds new picks until prices return — the record stays live."]}
+            if not any(a.get("gameId") == "feed:odds" for a in alerts_out):
+                alerts_out.append(feed_alert)
         json.dump({"generatedAt": datetime.datetime.now(datetime.UTC).isoformat(),
                    "picks": state_picks,
-                   "alerts": raw["alerts"],
+                   "alerts": alerts_out,
                    "record": record_summary(led)},
                   open(os.path.join(DATA, "state.json"), "w"), indent=1)
         print(f"state: {len(led['items'])} total, "

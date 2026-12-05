@@ -163,6 +163,10 @@ def why_text(g, side, prob, edge, books, counts=None):
         bits.append(f"with {books} book{'s' if books > 1 else ''} quoting")
         if edge >= 0.07:
             bits.append(f"a {edge*100:.1f}-point gap to the market price")
+        elif books <= 2:
+            # one or two books is a soft market: an "edge" against a single quote
+            # is not the same claim as a gap against a real consensus
+            bits.append("a modest gap against a soft market")
         else:
             bits.append("a slim but real gap to the market price")
     else:

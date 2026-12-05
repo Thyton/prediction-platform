@@ -479,6 +479,12 @@ def main():
     try:
         filled = oddsapi.enrich(games)
         print(f"  oddsapi filled {filled} games", file=sys.stderr)
+    except oddsapi.OddsKeyError as e:
+        # a dead key means no prices at all: fail the collection rather than
+        # write a price-less games.json that the model will (correctly) reject
+        # wholesale. cycle.py exits non-zero and the site keeps the last good board.
+        print(f"  oddsapi fatal: {e}", file=sys.stderr)
+        sys.exit(3)
     except Exception as e:
         print(f"  oddsapi error: {e}", file=sys.stderr)
 

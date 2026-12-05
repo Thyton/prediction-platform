@@ -129,6 +129,8 @@ export default async function Home() {
     const label = min < 2 ? "just updated" : min < 60 ? `${min}m old` : `${Math.round(min / 60)}h old`;
     return { min, label };
   })();
+  // an empty board on a stale feed reads as "broken" — say so once, honestly
+  const feedStale = age && age.min > 60 && (live.picks || []).length === 0;
   const signals = getSignals();
   // only advertise a run when there is one, and only from 3 up
   const run = streakOf(getLedger());
@@ -250,6 +252,13 @@ export default async function Home() {
             ) : (
               <div className="empty">
                 No open picks right now. The board refills on the next scan — we never pad it with filler.
+                {feedStale && (
+                  <p className="feednote">
+                    The board is older than an hour, which usually means the price feed is
+                    having a bad day. The desk withholds picks rather than quote them blind —
+                    the last good record stays up in <Link href="/record">the record</Link>.
+                  </p>
+                )}
               </div>
             )
           }

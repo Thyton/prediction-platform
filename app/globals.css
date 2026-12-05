@@ -84,6 +84,8 @@ tbody tr:hover { background: #0b1829; }
 .empty { padding: 44px 20px; text-align: center; color: var(--muted); background: var(--panel);
   border: 1px dashed var(--line); border-radius: var(--radius); margin-top: 18px; }
 
+.feednote { margin: 12px auto 0; max-width: 46ch; font-size: 13.5px; color: var(--muted); }
+
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 20px; }
 .cards article { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
 .cards h3 { margin: 0 0 10px; font-size: 17px; }
