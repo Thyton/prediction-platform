@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T10:05:53.000345+00:00",
+ "generatedAt": "2026-12-05T10:36:22.637842+00:00",
  "games": [
   {
    "id": "ncaab:401924706",
@@ -889,24 +889,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:135462",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Lag Gaming vs Regain",
-   "home": "Regain",
-   "away": "Lag Gaming",
-   "startsAt": "2026-12-05T02:00:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "ncaaf:401874049",
    "sport": "ncaaf",
    "league": "NCAAF",
@@ -1143,6 +1125,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:134456",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Betboom Team vs Natus Vincere",
+   "home": "Natus Vincere",
+   "away": "Betboom Team",
+   "startsAt": "2026-12-05T08:20:00.000+00:00",
+   "state": "current",
+   "markets": {
+    "h2h": {
+     "outcome": "Natus Vincere",
+     "bestOdds": 1.02,
+     "otherOdds": 10.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
+   "tier": "s",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:135623",
    "sport": "esports",
    "league": "Esports",
@@ -1174,21 +1183,21 @@
    "homeId": "7648",
    "awayId": "20070",
    "startsAt": "2026-12-05T10:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/tur.1",
    "_eid": "401888232",
    "_cid": "401888232",
    "markets": {
     "h2h": {
      "outcome": "Konyaspor",
-     "bestOdds": 1.952,
-     "otherOdds": 3.85,
+     "bestOdds": 1.87,
+     "otherOdds": 4.0,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888232/gaziantep-fk-konyaspor",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -1646,8 +1655,8 @@
    "markets": {
     "h2h": {
      "outcome": "Mantova",
-     "bestOdds": 1.833,
-     "otherOdds": 4.0,
+     "bestOdds": 1.8,
+     "otherOdds": 4.1,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -1763,7 +1772,7 @@
    "markets": {
     "h2h": {
      "outcome": "Bayer Leverkusen",
-     "bestOdds": 1.303,
+     "bestOdds": 1.312,
      "otherOdds": 7.0,
      "bookCount": "1",
      "favSide": "home",
@@ -2259,8 +2268,8 @@
    "markets": {
     "h2h": {
      "outcome": "Stevenage",
-     "bestOdds": 2.35,
-     "otherOdds": 3.15,
+     "bestOdds": 2.4,
+     "otherOdds": 3.05,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -2322,7 +2331,7 @@
     "h2h": {
      "outcome": "Port Vale",
      "bestOdds": 2.45,
-     "otherOdds": 2.75,
+     "otherOdds": 2.85,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -2476,8 +2485,8 @@
    "markets": {
     "h2h": {
      "outcome": "Wigan Athletic",
-     "bestOdds": 2.3,
-     "otherOdds": 2.85,
+     "bestOdds": 2.25,
+     "otherOdds": 2.8,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -2600,8 +2609,8 @@
    "markets": {
     "h2h": {
      "outcome": "Benfica",
-     "bestOdds": 1.154,
-     "otherOdds": 14.0,
+     "bestOdds": 1.174,
+     "otherOdds": 13.0,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -3292,8 +3301,8 @@
    "markets": {
     "h2h": {
      "outcome": "NEC Nijmegen",
-     "bestOdds": 2.25,
-     "otherOdds": 2.75,
+     "bestOdds": 2.15,
+     "otherOdds": 2.9,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -3770,8 +3779,8 @@
    "markets": {
     "h2h": {
      "outcome": "Benevento",
-     "bestOdds": 2.15,
-     "otherOdds": 3.4,
+     "bestOdds": 2.2,
+     "otherOdds": 3.35,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -5005,8 +5014,8 @@
    "markets": {
     "h2h": {
      "outcome": "Lens",
-     "bestOdds": 1.345,
-     "otherOdds": 8.0,
+     "bestOdds": 1.339,
+     "otherOdds": 8.5,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -7024,8 +7033,8 @@
    "markets": {
     "h2h": {
      "outcome": "Boston Celtics",
-     "bestOdds": 1.541,
-     "otherOdds": 2.55,
+     "bestOdds": 1.488,
+     "otherOdds": 2.71,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -7644,8 +7653,8 @@
    "markets": {
     "h2h": {
      "outcome": "Portland Trail Blazers",
-     "bestOdds": 1.617,
-     "otherOdds": 2.36,
+     "bestOdds": 1.556,
+     "otherOdds": 2.51,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -8566,8 +8575,8 @@
    "markets": {
     "h2h": {
      "outcome": "Luton Town",
-     "bestOdds": 1.526,
-     "otherOdds": 5.25,
+     "bestOdds": 1.513,
+     "otherOdds": 5.5,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -10779,8 +10788,8 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Timberwolves",
-     "bestOdds": 1.403,
-     "otherOdds": 3.04,
+     "bestOdds": 1.347,
+     "otherOdds": 3.34,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -11057,8 +11066,8 @@
    "markets": {
     "h2h": {
      "outcome": "Denver Nuggets",
-     "bestOdds": 1.156,
-     "otherOdds": 5.66,
+     "bestOdds": 1.127,
+     "otherOdds": 6.54,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T10:05:53.379735+00:00",
+ "generatedAt": "2026-12-05T10:36:23.118819+00:00",
  "picks": [],
  "alerts": [
   {
@@ -341,6 +341,17 @@
   {
    "gameId": "esports:134459",
    "match": "Vitality vs Nip",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:134456",
+   "match": "Betboom Team vs Natus Vincere",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -2204,7 +2215,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.74 \u2192 1.54 (+13%) \u2014 market confirming"
+    "Steam: favourite shortened 1.74 \u2192 1.49 (+17%) \u2014 market confirming"
    ]
   },
   {
@@ -3117,10 +3128,11 @@
    "gameId": "nba:401937100",
    "match": "LA Clippers @ Minnesota Timberwolves",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
