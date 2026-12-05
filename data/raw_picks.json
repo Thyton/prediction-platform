@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T10:36:23.097904+00:00",
+ "generatedAt": "2026-12-05T11:07:09.570849+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -26,49 +26,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401924706",
-   "match": "Columbia Lions @ New Haven Chargers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911708",
-   "match": "Grambling Tigers @ Tennessee State Tigers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911314",
-   "match": "Brown Bears @ Bryant Bulldogs",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaaf:401869535",
-   "match": "Jacksonville State Gamecocks @ Liberty Flames",
-   "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401920925",
    "match": "Mount St. Mary's Mountaineers @ Niagara Purple Eagles",
@@ -279,17 +236,6 @@
    ]
   },
   {
-   "gameId": "esports:135464",
-   "match": "Detonate vs Voca",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "ncaaf:401874049",
    "match": "North Dakota State Bison @ New Mexico Lobos",
    "league": "NCAAF",
@@ -374,8 +320,30 @@
    ]
   },
   {
+   "gameId": "esports:134460",
+   "match": "Mouz CS2 vs 1win",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:134456",
    "match": "Betboom Team vs Natus Vincere",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135308",
+   "match": "Minkens Finest vs Xept",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -391,7 +359,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -730,10 +698,11 @@
    "gameId": "facup:401933816",
    "match": "Stevenage @ Exeter City",
    "league": "FA Cup",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.25 \u2192 2.45 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1226,11 +1195,10 @@
    "gameId": "ncaab:401929041",
    "match": "Omaha Mavericks @ Lindenwood Lions",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.74 \u2192 1.89 (-8%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
