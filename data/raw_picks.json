@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T12:08:09.516370+00:00",
+ "generatedAt": "2026-12-05T12:38:30.784081+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -143,17 +143,6 @@
    ]
   },
   {
-   "gameId": "esports:134458",
-   "match": "Legacy Br vs Nemiga",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:134460",
    "match": "Mouz CS2 vs 1win",
    "league": "Esports",
@@ -236,28 +225,40 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 2.05 \u2192 1.87 (+10%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports:134614",
+   "match": "Big vs Fnatic",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "ger2:401885033",
    "match": "VfL Bochum @ 1. FC N\u00fcrnberg",
    "league": "2. Bundesliga",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.10 \u2192 3.30 (-36%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ger2:401885034",
    "match": "SpVgg Greuther F\u00fcrth @ Kaiserslautern",
    "league": "2. Bundesliga",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.91 \u2192 2.15 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -267,7 +268,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -277,7 +278,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -287,7 +288,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -297,7 +298,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -307,8 +308,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.24 \u2192 1.69 (-27%) \u2014 money moving the other way"
    ]
   },
   {
@@ -318,7 +319,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -395,10 +396,11 @@
    "gameId": "ita2:401899513",
    "match": "Arezzo @ Modena",
    "league": "Serie B",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1574,7 +1576,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.10 \u2192 2.30 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.10 \u2192 2.35 (-11%) \u2014 money moving the other way"
    ]
   },
   {

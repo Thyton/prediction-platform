@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T12:08:09.074144+00:00",
+ "generatedAt": "2026-12-05T12:38:30.349743+00:00",
  "games": [
   {
    "id": "ncaab:401927393",
@@ -387,33 +387,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:134458",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Legacy Br vs Nemiga",
-   "home": "Nemiga",
-   "away": "Legacy Br",
-   "startsAt": "2026-12-05T06:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Legacy Br",
-     "bestOdds": 1.22,
-     "otherOdds": 3.8,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "espn-fallback"
-    }
-   },
-   "tier": "s",
-   "boType": 3,
-   "mapScore": [
-    0,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:134460",
    "sport": "esports",
    "league": "Esports",
@@ -652,7 +625,7 @@
    "homeId": "7648",
    "awayId": "20070",
    "startsAt": "2026-12-05T10:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/tur.1",
    "_eid": "401888232",
    "_cid": "401888232",
@@ -660,14 +633,41 @@
     "h2h": {
      "outcome": "Konyaspor",
      "bestOdds": 1.87,
-     "otherOdds": 36.0,
-     "bookCount": "2",
+     "otherOdds": 4.0,
+     "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888232/gaziantep-fk-konyaspor",
    "drawPossible": true
+  },
+  {
+   "id": "esports:134614",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Big vs Fnatic",
+   "home": "Fnatic",
+   "away": "Big",
+   "startsAt": "2026-12-05T11:00:00.000+00:00",
+   "state": "current",
+   "markets": {
+    "h2h": {
+     "outcome": "Big",
+     "bestOdds": 1.001,
+     "otherOdds": 11.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "espn-fallback"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
+   ],
+   "drawPossible": false
   },
   {
    "id": "ger2:401885033",
@@ -689,11 +689,11 @@
    "_cid": "401885033",
    "markets": {
     "h2h": {
-     "outcome": "1. FC Nürnberg",
-     "bestOdds": 2.05,
-     "otherOdds": 3.3,
-     "bookCount": "1",
-     "favSide": "home",
+     "outcome": "VfL Bochum",
+     "bestOdds": 3.3,
+     "otherOdds": 11.0,
+     "bookCount": "2",
+     "favSide": "away",
      "source": "espn-fallback"
     }
    },
@@ -721,8 +721,8 @@
    "markets": {
     "h2h": {
      "outcome": "Kaiserslautern",
-     "bestOdds": 2.05,
-     "otherOdds": 3.7,
+     "bestOdds": 2.15,
+     "otherOdds": 4.0,
      "bookCount": "2",
      "favSide": "home",
      "source": "espn-fallback"
@@ -751,11 +751,11 @@
    "_cid": "401885032",
    "markets": {
     "h2h": {
-     "outcome": "Karlsruher SC",
-     "bestOdds": 2.55,
-     "otherOdds": 2.55,
-     "bookCount": "1",
-     "favSide": "home",
+     "outcome": "Holstein Kiel",
+     "bestOdds": 2.6,
+     "otherOdds": 7.5,
+     "bookCount": "2",
+     "favSide": "away",
      "source": "espn-fallback"
     }
    },
@@ -776,21 +776,21 @@
    "homeId": "363",
    "awayId": "364",
    "startsAt": "2026-12-05T12:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/eng.1",
    "_eid": "401879213",
    "_cid": "401879213",
    "markets": {
     "h2h": {
      "outcome": "Liverpool",
-     "bestOdds": 2.0,
-     "otherOdds": 3.45,
-     "bookCount": "1",
+     "bestOdds": 2.05,
+     "otherOdds": 3.35,
+     "bookCount": "2",
      "favSide": "away",
      "source": "espn-fallback"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879213/liverpool-chelsea",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -807,21 +807,21 @@
    "homeId": "358",
    "awayId": "365",
    "startsAt": "2026-12-05T12:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/eng.2",
    "_eid": "401880124",
    "_cid": "401880124",
    "markets": {
     "h2h": {
      "outcome": "Bolton Wanderers",
-     "bestOdds": 2.2,
-     "otherOdds": 3.15,
-     "bookCount": "1",
+     "bestOdds": 2.25,
+     "otherOdds": 3.2,
+     "bookCount": "2",
      "favSide": "home",
      "source": "espn-fallback"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401880124/blackburn-rovers-bolton-wanderers",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -838,7 +838,7 @@
    "homeId": "333",
    "awayId": "318",
    "startsAt": "2026-12-05T12:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/eng.2",
    "_eid": "401880123",
    "_cid": "401880123",
@@ -846,13 +846,13 @@
     "h2h": {
      "outcome": "Swansea City",
      "bestOdds": 2.55,
-     "otherOdds": 2.7,
-     "bookCount": "1",
+     "otherOdds": 5.25,
+     "bookCount": "2",
      "favSide": "away",
      "source": "espn-fallback"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401880123/swansea-city-bristol-city",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -869,21 +869,21 @@
    "homeId": "369",
    "awayId": "374",
    "startsAt": "2026-12-05T12:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/eng.2",
    "_eid": "401880119",
    "_cid": "401880119",
    "markets": {
     "h2h": {
      "outcome": "Middlesbrough",
-     "bestOdds": 1.263,
-     "otherOdds": 10.5,
-     "bookCount": "1",
+     "bestOdds": 1.69,
+     "otherOdds": 10.0,
+     "bookCount": "2",
      "favSide": "home",
      "source": "espn-fallback"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401880119/derby-county-middlesbrough",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -900,7 +900,7 @@
    "homeId": "395",
    "awayId": "391",
    "startsAt": "2026-12-05T12:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/eng.2",
    "_eid": "401880114",
    "_cid": "401880114",
@@ -909,12 +909,12 @@
      "outcome": "Millwall",
      "bestOdds": 2.25,
      "otherOdds": 3.15,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "away",
      "source": "espn-fallback"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401880114/millwall-watford",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -938,8 +938,8 @@
    "markets": {
     "h2h": {
      "outcome": "Racing Santander",
-     "bestOdds": 2.3,
-     "otherOdds": 2.9,
+     "bestOdds": 2.35,
+     "otherOdds": 2.85,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -969,7 +969,7 @@
    "markets": {
     "h2h": {
      "outcome": "Amed SFK",
-     "bestOdds": 1.588,
+     "bestOdds": 1.571,
      "otherOdds": 5.25,
      "bookCount": "1",
      "favSide": "home",
@@ -1155,8 +1155,8 @@
    "markets": {
     "h2h": {
      "outcome": "Modena",
-     "bestOdds": 1.357,
-     "otherOdds": 8.5,
+     "bestOdds": 1.333,
+     "otherOdds": 9.0,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -1365,7 +1365,7 @@
    "markets": {
     "h2h": {
      "outcome": "AFC Bournemouth",
-     "bestOdds": 1.364,
+     "bestOdds": 1.377,
      "otherOdds": 8.5,
      "bookCount": "1",
      "favSide": "home",
@@ -1427,8 +1427,8 @@
    "markets": {
     "h2h": {
      "outcome": "Leeds United",
-     "bestOdds": 1.426,
-     "otherOdds": 7.5,
+     "bestOdds": 1.465,
+     "otherOdds": 7.0,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -4142,8 +4142,8 @@
    "markets": {
     "h2h": {
      "outcome": "Old Dominion Monarchs",
-     "bestOdds": 1.893,
-     "otherOdds": 1.926,
+     "bestOdds": 1.87,
+     "otherOdds": 1.952,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -4452,8 +4452,8 @@
    "markets": {
     "h2h": {
      "outcome": "AS Monaco",
-     "bestOdds": 1.263,
-     "otherOdds": 10.5,
+     "bestOdds": 1.27,
+     "otherOdds": 11.0,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -4855,8 +4855,8 @@
    "markets": {
     "h2h": {
      "outcome": "Manchester City",
-     "bestOdds": 2.05,
-     "otherOdds": 3.3,
+     "bestOdds": 2.0,
+     "otherOdds": 3.4,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -4917,8 +4917,8 @@
    "markets": {
     "h2h": {
      "outcome": "Fortuna Sittard",
-     "bestOdds": 2.3,
-     "otherOdds": 2.95,
+     "bestOdds": 2.35,
+     "otherOdds": 2.9,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -5559,8 +5559,8 @@
    "markets": {
     "h2h": {
      "outcome": "Temple Owls",
-     "bestOdds": 1.8,
-     "otherOdds": 2.05,
+     "bestOdds": 1.769,
+     "otherOdds": 2.1,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -6533,8 +6533,8 @@
    "markets": {
     "h2h": {
      "outcome": "Villanova Wildcats",
-     "bestOdds": 1.192,
-     "otherOdds": 4.9,
+     "bestOdds": 1.174,
+     "otherOdds": 5.25,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -7598,7 +7598,7 @@
     "h2h": {
      "outcome": "SV Darmstadt 98",
      "bestOdds": 2.45,
-     "otherOdds": 2.65,
+     "otherOdds": 2.7,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -7629,7 +7629,7 @@
     "h2h": {
      "outcome": "VfL Wolfsburg",
      "bestOdds": 1.769,
-     "otherOdds": 3.9,
+     "otherOdds": 3.95,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
