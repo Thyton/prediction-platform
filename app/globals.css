@@ -173,8 +173,13 @@ footer { margin-top: 70px; padding: 26px 0 44px; border-top: 1px solid var(--lin
 .pick {
   display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: center;
   background: linear-gradient(150deg, var(--panel2), var(--panel));
-  border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px;
+  border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px;
+  border-left-width: 4px;
 }
+.pick.won { border-left-color: var(--accent); }
+.pick.lost { border-left-color: var(--bad); }
+.pickat { color: var(--ink); background: var(--panel2); border-radius: 8px; padding: 3px 9px;
+  font-size: 13.5px; font-variant-numeric: tabular-nums; }
 .pick-main { min-width: 0; }
 .pick-league { font-size: 10.5px; letter-spacing: .09em; text-transform: uppercase;
   color: var(--muted); display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }

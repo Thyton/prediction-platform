@@ -47,7 +47,7 @@ function PickCard({ p, trackable, following, isNew, run }) {
   const pickedLogo = p.side === "home" ? p.homeLogo : p.awayLogo;
   const graded = ["correct", "wrong", "push"].includes(p.result);
   return (
-    <article className="pick">
+    <article className={"pick" + (p.result === "correct" ? " won" : p.result === "wrong" ? " lost" : "")}>
       <div className="pick-main">
         <div className="pick-league">
           <span className="league">{SPORT_LABEL[p.sport] || p.league}</span>
@@ -69,7 +69,8 @@ function PickCard({ p, trackable, following, isNew, run }) {
         </div>
         <div className="pick-choice">
           {pickedLogo && <img src={pickedLogo} alt="" />}
-          <span>Pick: {picked}</span>
+          <span>{picked}</span>
+          <span className="pickat">@ {Number(p.price).toFixed(2)}</span>
           {/* signed out, the tap goes through signup and back with the pick tracked */}
           {!graded && <FollowButton gameId={p.gameId} following={trackable && following} />}
           <ShareButton
