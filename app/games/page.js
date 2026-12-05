@@ -1,5 +1,6 @@
 import { getGames, SPORT_LABEL } from "../../lib/data";
 import GamesExplore from "../games-explore";
+import ScoreStrip from "../score-strip";
 import { byKickoff } from "../../lib/labels";
 
 // Standalone every-game browser. The homepage carries the same component inside
@@ -41,6 +42,7 @@ export default function GamesPage() {
         </p>
       </section>
       <section>
+        <ScoreStrip />
         <GamesExplore games={rows} />
       </section>
     </>

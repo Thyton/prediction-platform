@@ -13,6 +13,7 @@ import LiveBoard from "./live-board";
 import GamesExplore from "./games-explore";
 import ActivityFeed from "./activity-feed";
 import Watch from "./watch";
+import ScoreStrip from "./score-strip";
 
 export const dynamic = "force-dynamic";
 
@@ -164,6 +165,15 @@ export default async function Home() {
 
   // whole board, soonest first, grouped so today's action isn't buried under
   // fixtures two days out. Every card still prints its own date.
+  // seed tiles for the scores strip (which games are live right now, from the
+  // collector snapshot) — the strip's own poll fills in the actual numbers
+  const liveSeeds = games
+    .filter((g) => g.state === "in" || g.state === "post")
+    .slice(0, 24)
+    .map((g) => ({
+      id: g.id, sport: g.sport, league: g.league, home: g.home, away: g.away,
+      hs: null, as_: null, state: g.state, startsAt: g.startsAt,
+    }));
   const sinceTs = since ? Number(since) : 0;
   // Boolean, not truthy: on a first visit sinceTs is 0 and the raw value would
   // render as a bare "0" on every card.
@@ -208,6 +218,8 @@ export default async function Home() {
         <strong>Free during beta.</strong> Every pick, the alerts and the full graded record are open.
         Pro ($9/month) unlocks the live in-play signals — founding members keep that price for life.
       </div>
+
+      <ScoreStrip initial={liveSeeds} />
 
       <section id="tips">
         <div className="section-head">
