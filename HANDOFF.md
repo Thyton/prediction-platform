@@ -34,9 +34,24 @@ re-subscribe). If a new key is issued, update the GitHub secret
   homepage says the feed may be having a bad day instead of implying nobody
   qualified.
 - **why-text** now says "modest gap against a soft market" for 1–2 book games.
+- **ESPN fallback (same day, later).** On a dead key the collector no longer
+  fails the pass: it falls back to the ESPN prices it already enriched (286 of
+  540 games carry a DraftKings quote), tags them `source: espn-fallback`, and
+  the model's thin-market gates do the honesty work. The board refills on
+  fallback prices — 2 picks in the local test — and the games list shows
+  "ESPN only" on those rows so nobody mistakes a single quote for a consensus.
+- **Live scores strip.** `/api/scores` batches every in-play/just-finished
+  game across the tracked leagues (one 30s-cached request); `ScoreStrip`
+  renders them on the homepage and /games. Scores are now visible even when
+  the picks board is empty — verified 16 live games at 390px, zero overflow.
+- **Method page numbers fixed** to match the real gates (4.5%/7.5%, tennis
+  16–34pt band, one-book ban) — the page is now the spec, not a memory of it.
+- **og:image for the sport hubs** — the last page without a share card.
+- **Grading guard made retrain-safe** (`grade.py` uses the pick's lockTs, not
+  today's trainedAt) — with the daily retrain this would otherwise have
+  permanently skipped late-night games.
 
-Verified locally: full cycle with the dead key trains, then exits 3 before
-publishing; build passes. Deploy pending (ship.sh or the Git path).
+All deployed and verified live (multiple ships, all routes 200).
 
 **Everything below is committed and pushed on `main`. Nothing is half-saved.**
 The one thing not done is the *deploy*: Vercel's 100-API-deployments-per-day cap
