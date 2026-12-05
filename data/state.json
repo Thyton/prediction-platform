@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T18:14:05.114531+00:00",
+ "generatedAt": "2026-12-05T18:44:37.167416+00:00",
  "picks": [],
  "alerts": [
   {
@@ -596,7 +596,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -607,7 +607,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.65 \u2192 1.83 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.62 \u2192 2.36 (-32%) \u2014 money moving the other way"
    ]
   },
   {
@@ -618,7 +618,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.42 \u2192 2.50 (-43%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.44 \u2192 2.50 (-43%) \u2014 money moving the other way"
    ]
   },
   {
@@ -694,7 +694,7 @@
    "flags": [
     "Thin market: only 2 books quoting",
     "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 1.46 \u2192 5.50 (-74%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.44 \u2192 5.50 (-74%) \u2014 money moving the other way"
    ]
   },
   {
@@ -704,7 +704,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -726,28 +726,28 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.45 \u2192 2.70 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.40 \u2192 3.10 (-23%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "laliga:401882777",
    "match": "Real Sociedad @ Villarreal",
    "league": "La Liga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.80 \u2192 2.20 (-18%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "bundesliga:401884714",
    "match": "Werder Bremen @ Eintracht Frankfurt",
    "league": "Bundesliga",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.00 \u2192 2.25 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -757,19 +757,40 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 2.10 \u2192 1.91 (+10%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "eredivisie:401875523",
    "match": "NEC Nijmegen @ Sparta Rotterdam",
    "league": "Dutch Eredivisie",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
+   "gameId": "ncaab:401909497",
+   "match": "Nebraska Cornhuskers @ Creighton Bluejays",
+   "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.05 \u2192 2.40 (-15%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.87 \u2192 2.24 (-16%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "ncaab:401923308",
+   "match": "Stony Brook Seawolves @ Maine Black Bears",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.46 \u2192 1.34 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -779,8 +800,50 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401919852",
+   "match": "Holy Cross Crusaders @ Stonehill Skyhawks",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.35 \u2192 1.51 (-11%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "ncaab:401919213",
+   "match": "Youngstown State Penguins @ Robert Morris Colonials",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
+   "gameId": "ncaab:401919210",
+   "match": "Northern Kentucky Norse @ Detroit Mercy Titans",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.57 \u2192 2.30 (-32%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911821",
+   "match": "East Tennessee State Buccaneers @ VMI Keydets",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -801,72 +864,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401909497",
-   "match": "Nebraska Cornhuskers @ Creighton Bluejays",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.89 \u2192 1.68 (+13%) \u2014 market confirming"
-   ]
-  },
-  {
-   "gameId": "ncaab:401923308",
-   "match": "Stony Brook Seawolves @ Maine Black Bears",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.46 \u2192 1.34 (+8%) \u2014 market confirming"
-   ]
-  },
-  {
-   "gameId": "ncaab:401919852",
-   "match": "Holy Cross Crusaders @ Stonehill Skyhawks",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401919213",
-   "match": "Youngstown State Penguins @ Robert Morris Colonials",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401919210",
-   "match": "Northern Kentucky Norse @ Detroit Mercy Titans",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911821",
-   "match": "East Tennessee State Buccaneers @ VMI Keydets",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.22 \u2192 1.87 (-35%) \u2014 money moving the other way"
    ]
   },
   {
@@ -876,7 +875,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -886,7 +885,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -896,7 +895,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -907,17 +906,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.44 \u2192 1.59 (-9%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "ita2:401899515",
-   "match": "Benevento @ Juve Stabia",
-   "league": "Serie B",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Drift against the favourite: 1.44 \u2192 1.65 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1228,7 +1217,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 2.35 \u2192 2.15 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -3655,7 +3645,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 2.00 \u2192 1.80 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -4121,7 +4112,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Price feed on fallback: the odds provider is unreachable, quoting from ESPN's single-book prices (20 games with a two-way market). Picks continue under the stricter thin-market gates until the provider returns."
+    "Price feed on fallback: the odds provider is unreachable, quoting from ESPN's single-book prices (27 games with a two-way market). Picks continue under the stricter thin-market gates until the provider returns."
    ]
   }
  ],
