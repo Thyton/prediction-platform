@@ -192,12 +192,23 @@ def main():
         # feed health must be visible on the site: a dead odds key used to leave
         # the board empty for days with no explanation anywhere. One alert, and
         # only while the starved state persists.
-        priced = sum(1 for g in json.load(open(gpath))["games"] if (g.get("markets") or {}).get("h2h"))
-        if priced < 30:
+        gdata = json.load(open(gpath))["games"]
+        priced = sum(1 for g in gdata if (g.get("markets") or {}).get("h2h"))
+        espn_only = any(
+            (g.get("markets") or {}).get("h2h", {}).get("source") == "espn-fallback"
+            for g in gdata
+        )
+        if priced < 30 or espn_only:
+            n_books = sum(1 for g in gdata
+                          if int(((g.get("markets") or {}).get("h2h") or {}).get("bookCount") or 0) >= 2)
+            flags = [f"Price feed on fallback: the odds provider is unreachable, quoting from ESPN's "
+                     f"single-book prices ({n_books} games with a two-way market). Picks continue under "
+                     f"the stricter thin-market gates until the provider returns."]
+            if priced < 30:
+                flags.insert(0, f"Price feed starved: only {priced} games carry any odds.")
             feed_alert = {"gameId": "feed:odds", "match": "Odds price feed",
                           "league": "Engine", "severity": 2, "signal": "high_risk_alert",
-                          "flags": [f"Price feed starved: only {priced} of 524 games carry odds. "
-                                    f"The desk holds new picks until prices return — the record stays live."]}
+                          "flags": flags}
             if not any(a.get("gameId") == "feed:odds" for a in alerts_out):
                 alerts_out.append(feed_alert)
         json.dump({"generatedAt": datetime.datetime.now(datetime.UTC).isoformat(),

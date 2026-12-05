@@ -480,11 +480,18 @@ def main():
         filled = oddsapi.enrich(games)
         print(f"  oddsapi filled {filled} games", file=sys.stderr)
     except oddsapi.OddsKeyError as e:
-        # a dead key means no prices at all: fail the collection rather than
-        # write a price-less games.json that the model will (correctly) reject
-        # wholesale. cycle.py exits non-zero and the site keeps the last good board.
-        print(f"  oddsapi fatal: {e}", file=sys.stderr)
-        sys.exit(3)
+        # The key is dead. Failing the whole pass was right when ESPN prices
+        # were missing too — but ESPN core odds still carry a DraftKings quote
+        # for most events, and an empty board for days helps nobody. Fall back
+        # to whatever ESPN prices survived, tag them, and let the model's
+        # thin-market gates (which demand more edge from 1-2 books) do the
+        # honesty work they were built for.
+        print(f"  oddsapi fatal (falling back to ESPN prices): {e}", file=sys.stderr)
+        for g in games:
+            h2h = (g.get("markets") or {}).get("h2h")
+            if h2h:
+                h2h["source"] = "espn-fallback"
+        globals()["_ODDS_FALLBACK"] = True
     except Exception as e:
         print(f"  oddsapi error: {e}", file=sys.stderr)
 
