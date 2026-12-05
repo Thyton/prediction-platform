@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T21:47:05.693592+00:00",
+ "generatedAt": "2026-12-05T22:17:41.764194+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -914,16 +914,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401926759",
-   "match": "Monmouth Hawks @ Lehigh Mountain Hawks",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaab:401921812",
    "match": "Hofstra Pride @ LSU Tigers",
    "league": "NCAAB",
@@ -963,6 +953,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401926759",
+   "match": "Monmouth Hawks @ Lehigh Mountain Hawks",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1335,7 +1335,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1356,7 +1356,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1373,11 +1373,10 @@
    "gameId": "ncaab:401920881",
    "match": "Florida International Panthers @ Jacksonville Dolphins",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.74 \u2192 2.10 (-17%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1408,19 +1407,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "epl:401879214",
    "match": "Manchester City @ Brentford",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 2.00 \u2192 7.00 (-71%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1438,35 +1435,30 @@
    "gameId": "eredivisie:401875526",
    "match": "PEC Zwolle @ Fortuna Sittard",
    "league": "Dutch Eredivisie",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 2.20 \u2192 7.50 (-71%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "esp2:401883095",
    "match": "Eldense @ Tenerife",
    "league": "La Liga 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 2.05 \u2192 6.50 (-68%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "facup:401933791",
    "match": "Kidderminster Harriers @ Barrow",
    "league": "FA Cup",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.83 \u2192 5.25 (-65%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1487,7 +1479,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1539,7 +1531,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1571,7 +1563,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.24 \u2192 1.56 (-20%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.23 \u2192 1.48 (-17%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1589,22 +1581,20 @@
    "gameId": "ncaab:401913421",
    "match": "Eastern Washington Eagles @ Northern Colorado Bears",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.77 \u2192 2.05 (-14%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "ncaab:401911823",
    "match": "Wofford Terriers @ Mercer Bears",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.46 \u2192 1.87 (-22%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1615,14 +1605,24 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin",
-    "Drift against the favourite: 1.11 \u2192 1.24 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.11 \u2192 1.71 (-35%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ncaaf:401869545",
    "match": "Texas Longhorns @ Georgia Bulldogs",
    "league": "NCAAF",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401924914",
+   "match": "UNLV Rebels @ San Diego State Aztecs",
+   "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -1638,7 +1638,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.24 \u2192 1.36 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1659,7 +1659,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Steam: favourite shortened 1.87 \u2192 1.70 (+10%) \u2014 market confirming"
    ]
   },
@@ -1670,8 +1670,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.18 \u2192 1.40 (-16%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1681,18 +1681,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "ncaab:401913422",
    "match": "Idaho Vandals @ Portland State Vikings",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1702,8 +1701,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.31 \u2192 1.71 (-24%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1713,7 +1712,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1924,7 +1923,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.80 \u2192 1.65 (+9%) \u2014 market confirming"
+    "Steam: favourite shortened 1.80 \u2192 1.62 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -1965,7 +1964,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.70 \u2192 1.46 (+16%) \u2014 market confirming"
+    "Steam: favourite shortened 1.71 \u2192 1.49 (+15%) \u2014 market confirming"
    ]
   },
   {
@@ -2730,6 +2729,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401902284",
+   "match": "Butler Bulldogs @ North Carolina Tar Heels",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nhl:401892871",
    "match": "San Jose Sharks @ Pittsburgh Penguins",
    "league": "NHL",
@@ -2954,6 +2963,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401918059",
+   "match": "Vanderbilt Commodores @ California Golden Bears",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
