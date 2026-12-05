@@ -107,6 +107,7 @@ export default async function TeamPage({ params }) {
               {t.upcoming.map((e) => (
                 <div key={e.id} className="feed-item">
                   <span className="dot in" />
+                  {e.oppLogo && <img src={e.oppLogo} alt="" width={22} height={22} style={{ borderRadius: 4, flex: "none" }} />}
                   <div className="feed-main">
                     {e.home} vs {e.away}
                     <small>{fmtTime(e.at)}</small>
@@ -123,6 +124,7 @@ export default async function TeamPage({ params }) {
               {t.recent.map((e) => (
                 <div key={e.id} className="feed-item">
                   <span className={"dot " + (e.won ? "win" : "loss")} />
+                  {e.oppLogo && <img src={e.oppLogo} alt="" width={22} height={22} style={{ borderRadius: 4, flex: "none" }} />}
                   <div className="feed-main">
                     {e.home} {e.hs ?? ""}–{e.as ?? ""} {e.away}
                     <small>{fmtTime(e.at)}</small>
