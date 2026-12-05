@@ -1,17 +1,7 @@
 {
- "generatedAt": "2026-12-05T11:07:09.585203+00:00",
+ "generatedAt": "2026-12-05T11:37:45.970427+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401920925",
-   "match": "Mount St. Mary's Mountaineers @ Niagara Purple Eagles",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "nba:401909450",
    "match": "Philadelphia 76ers @ Atlanta Hawks",
@@ -201,17 +191,6 @@
    ]
   },
   {
-   "gameId": "esports:135461",
-   "match": "Without A Roof vs Desi Boyz",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "ncaaf:401874049",
    "match": "North Dakota State Bison @ New Mexico Lobos",
    "league": "NCAAF",
@@ -226,16 +205,6 @@
    "gameId": "nhl:401892857",
    "match": "Buffalo Sabres @ Vancouver Canucks",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports:135463",
-   "match": "Marsborne vs Overtake",
-   "league": "Esports",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -318,8 +287,29 @@
    ]
   },
   {
+   "gameId": "esports:134551",
+   "match": "L G vs Genone",
+   "league": "Esports",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "esports:135308",
    "match": "Minkens Finest vs Xept",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:134998",
+   "match": "Mouz Nxt vs Baks Esports",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -332,10 +322,11 @@
    "gameId": "superlig:401888232",
    "match": "Gaziantep FK @ Konyaspor",
    "league": "Turkish Super Lig",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.00 \u2192 2.30 (-13%) \u2014 money moving the other way"
    ]
   },
   {
