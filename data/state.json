@@ -1,18 +1,7 @@
 {
- "generatedAt": "2026-12-05T08:03:46.990563+00:00",
+ "generatedAt": "2026-12-05T08:34:24.132413+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "esports:135432",
-   "match": "Pain Gaming vs Galorys Cs",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401924706",
    "match": "Columbia Lions @ New Haven Chargers",
@@ -336,6 +325,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports:134458",
+   "match": "Legacy Br vs Nemiga",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -985,10 +985,11 @@
    "gameId": "laliga:401882777",
    "match": "Real Sociedad @ Villarreal",
    "league": "La Liga",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.79 \u2192 2.05 (-13%) \u2014 money moving the other way"
    ]
   },
   {
