@@ -42,8 +42,8 @@ export default function GamesPage() {
         <p className="eyebrow">EVERY FIXTURE</p>
         <h1>What we are watching</h1>
         <p className="lede">
-          Every game the desk has priced, across {new Set(games.map((g) => g.sport)).size} competitions.
-          Filter by sport or jump to a team.
+          Every game the desk tracks, across {new Set(games.map((g) => g.sport)).size} competitions —
+          live scores first, then everything on today's slate. Filter by sport or jump to a team.
         </p>
       </section>
       <section>
