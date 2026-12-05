@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { fmtTime, SPORT_LABEL, byKickoff, GAME_DONE } from "../lib/labels";
+import MatchSheet from "./match-sheet";
 
 // Every tracked game, not a slice of it. Filters are client-side so switching
 // sport or day never costs a round trip — the list is already in the payload.
@@ -25,6 +26,8 @@ function dayKey(iso) {
 export default function GamesExplore({ games }) {
   const [sport, setSport] = useState("all");
   const [live, setLive] = useState(false);
+  // which match sheet is open (one at a time — tap to expand, tap to close)
+  const [openId, setOpenId] = useState(null);
   // the collector snapshot doesn't carry scores; the scores API does. Merge it
   // in so in-play rows show real numbers instead of dashes (30s poll, shared
   // with the strip's endpoint).
@@ -113,33 +116,43 @@ export default function GamesExplore({ games }) {
                 const liveGame = g.state === "in";
                 const done = DONE.has(g.state);
                 const sc = scores[g.id];
+                const open = openId === g.id;
                 return (
-                  <Link key={g.id} href={g.homeId ? `/team/${g.sport}/${g.homeId}` : "/games"} className={"gamerow" + (liveGame ? " live" : "")}>
-                    <span className="leaguemark">{SPORT_LABEL[g.sport] || g.league}</span>
-                    <span className="matchside">
-                      <span className="teamline">
-                        {g.awayLogo ? <img src={g.awayLogo} alt="" width={22} height={22} /> : <span className="teamdot" />}
-                        <span className="teamname">{g.away}</span>
+                  <div key={g.id} className={"gamecell" + (liveGame ? " live" : "") + (open ? " open" : "")}>
+                    <div
+                      className={"gamerow" + (liveGame ? " live" : "")}
+                      role="button"
+                      tabIndex={0}
+                      onClick={() => setOpenId(open ? null : g.id)}
+                      onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setOpenId(open ? null : g.id); } }}
+                    >
+                      <span className="leaguemark">{SPORT_LABEL[g.sport] || g.league}</span>
+                      <span className="matchside">
+                        <span className="teamline">
+                          {g.awayLogo ? <img src={g.awayLogo} alt="" width={22} height={22} /> : <span className="teamdot" />}
+                          <span className="teamname">{g.away}</span>
+                        </span>
+                        <span className="teamline">
+                          {g.homeLogo ? <img src={g.homeLogo} alt="" width={22} height={22} /> : <span className="teamdot" />}
+                          <span className="teamname">{g.home}</span>
+                        </span>
                       </span>
-                      <span className="teamline">
-                        {g.homeLogo ? <img src={g.homeLogo} alt="" width={22} height={22} /> : <span className="teamdot" />}
-                        <span className="teamname">{g.home}</span>
+                      <span className="matchstatus">
+                        {liveGame || done ? (
+                          <>
+                            <b className="scoreline">{(sc ? sc.as_ : g.as_) ?? "–"} : {(sc ? sc.hs : g.hs) ?? "–"}</b>
+                            <small className={"clock" + (liveGame ? " on" : "")}>{liveGame ? (sc?.clock || "LIVE") : "FT"}</small>
+                          </>
+                        ) : (
+                          <>
+                            <b className="kick">{fmtTime(g.startsAt)}</b>
+                            {price ? <small className="oddshint">{price.toFixed(2)}{books ? ` · ${books}bk` : ""}{espnOnly ? " · ESPN" : ""}</small> : <small className="oddshint">—</small>}
+                          </>
+                        )}
                       </span>
-                    </span>
-                    <span className="matchstatus">
-                      {liveGame || done ? (
-                        <>
-                          <b className="scoreline">{(sc ? sc.as_ : g.as_) ?? "–"} : {(sc ? sc.hs : g.hs) ?? "–"}</b>
-                          <small className={"clock" + (liveGame ? " on" : "")}>{liveGame ? (sc?.clock || "LIVE") : "FT"}</small>
-                        </>
-                      ) : (
-                        <>
-                          <b className="kick">{fmtTime(g.startsAt)}</b>
-                          {price ? <small className="oddshint">{price.toFixed(2)}{books ? ` · ${books}bk` : ""}{espnOnly ? " · ESPN" : ""}</small> : <small className="oddshint">—</small>}
-                        </>
-                      )}
-                    </span>
-                  </Link>
+                    </div>
+                    {open && <MatchSheet game={g} open={open} onToggle={() => setOpenId(null)} />}
+                  </div>
                 );
               })}
             </div>

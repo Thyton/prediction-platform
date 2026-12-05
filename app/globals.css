@@ -115,6 +115,41 @@ td.loss { color: var(--bad); font-weight: 700; }
   .leaguemark { font-size: 9px; }
 }
 
+/* ── match detail sheet ─────────────────────────────────────────────── */
+.gamecell { display: flex; flex-direction: column; min-width: 0;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.gamecell.live { border-left: 3px solid var(--accent); }
+.gamecell.open { border-color: var(--accent); }
+.gamecell .gamerow { background: none; border: none; border-radius: 12px; }
+.gamecell.open .gamerow { border-bottom: 1px solid var(--line); border-radius: 12px 12px 0 0; }
+.sheet-toggle { margin: 0 12px 10px; align-self: flex-start; font-size: 11px; font-weight: 800;
+  letter-spacing: .06em; padding: 4px 12px; border-radius: 14px; }
+.sheet-toggle.on { background: var(--accent); color: #06231a; }
+.sheet { padding: 0 14px 14px; display: grid; gap: 14px; }
+.sheet-loading { color: var(--muted); font-size: 13px; margin: 0; }
+.sheet-score { display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  background: var(--panel2); border-radius: 10px; padding: 10px 12px; }
+.sheet-side { display: inline-flex; align-items: center; gap: 7px; font-size: 13.5px; min-width: 0; }
+.sheet-side b { font-variant-numeric: tabular-nums; font-size: 16px; }
+.sheet-status { color: var(--muted); font-size: 11.5px; white-space: nowrap; }
+.sheet-stats { display: grid; gap: 6px; }
+.sheet-statrow { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: center;
+  font-size: 13px; padding: 5px 2px; border-bottom: 1px dashed var(--line); }
+.sheet-statrow:last-child { border-bottom: none; }
+.sheet-statrow span { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; text-align: center; }
+.sheet-statrow b { font-variant-numeric: tabular-nums; }
+.sheet-statrow b:last-child { text-align: right; }
+.sheet-leaders { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sheet-leadercol { min-width: 0; }
+.sheet-team { margin: 0 0 6px; font-size: 11px; font-weight: 800; color: var(--muted);
+  text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sheet-leader { margin: 4px 0; }
+.sheet-statname { display: block; font-size: 10px; color: var(--dim); text-transform: uppercase; letter-spacing: .06em; }
+.sheet-player { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; margin-right: 8px; }
+.sheet-player img { border-radius: 50%; background: var(--panel2); }
+.sheet-player b { font-weight: 700; }
+.sheet-player span { color: var(--muted); font-variant-numeric: tabular-nums; }
+
 /* ── sticky bottom nav on phones ────────────────────────────────────── */
 .bottomnav { display: none; }
 @media (max-width: 720px) {
