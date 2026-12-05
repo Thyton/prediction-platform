@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T06:01:31.790165+00:00",
+ "generatedAt": "2026-12-05T06:32:07.551274+00:00",
  "picks": [],
  "alerts": [
   {
@@ -290,10 +290,11 @@
    "gameId": "ncaaf:401874049",
    "match": "North Dakota State Bison @ New Mexico Lobos",
    "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -829,7 +830,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.95 \u2192 1.74 (+12%) \u2014 market confirming"
+    "Steam: favourite shortened 1.91 \u2192 1.71 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -2999,7 +3000,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.12 \u2192 1.87 (+13%) \u2014 market confirming"
+    "Steam: favourite shortened 2.12 \u2192 1.91 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -3043,6 +3044,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nba:401937097",
+   "match": "Milwaukee Bucks @ Utah Jazz",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -4249,7 +4260,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Price feed on fallback: the odds provider is unreachable, quoting from ESPN's single-book prices (1 games with a two-way market). Picks continue under the stricter thin-market gates until the provider returns."
+    "Price feed on fallback: the odds provider is unreachable, quoting from ESPN's single-book prices (0 games with a two-way market). Picks continue under the stricter thin-market gates until the provider returns."
    ]
   }
  ],
