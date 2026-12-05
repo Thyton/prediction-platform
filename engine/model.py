@@ -44,6 +44,12 @@ MIN_BOOKS = 1
 OVERROUND = 1.075     # typical two-way book margin (7.5%)
 MIN_GAMES = 4         # ratings need this many tracked games before we trust an edge
 BLEND = 0.55          # weight on market prob; model contributes (1-BLEND) via ratings
+# One-book sports: a "market" with a single quote is not a market, it is one
+# bookmaker's opinion. The forward record proved it — every WTA loss (13 picks,
+# −5.86u, the whole drawdown) was priced against one ESPN book. In these sports
+# a one-book quote is rejected outright: tip only from a real two-way market
+# (oddsapi consensus) or from the model-price path with no market at all.
+ONE_BOOK_BAN = {"wta", "atp"}
 
 
 def load():
@@ -190,6 +196,11 @@ def evaluate(g, s):
         return None
     if books < MIN_BOOKS or odds <= 1.01:
         return None
+    # one-book quotes in the ban-listed sports are not prices: the forward
+    # record lost 5.86u on exactly these. Let them fall through to the
+    # model-price path (no market) instead of tipping against a single book.
+    if books < 2 and g.get("sport") in ONE_BOOK_BAN:
+        return evaluate_no_market(g, s)
     if odds > 2.00:
         return None                      # the method page promises 2.00 or shorter
     # a single book quoting is the thinnest possible market, so demand more edge
