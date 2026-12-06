@@ -81,6 +81,13 @@ sees the product working and decides to upgrade:
   `PANDASCORE_TOKEN` + a line in `engine/.env`, and esports picks become
   market-anchored with zero code changes. The Odds API has **no esports** —
   verified against the live /sports list.
+- **Free-plan burn math (measured 2026-12-06):** a full pass spends ~12-16
+  credits (one per sport with games). At 30-48 passes/day that is 500 credits
+  gone in ~a day. `ODDS_SPORTS_LIMIT=6` (set in cycle.yml) caps each pass to
+  the 6 highest-volume sports; the rest ride ESPN fallback. With the limit:
+  ~6 credits/pass x ~40 passes = ~240/mo — comfortable. Remove the limit when
+  the $30/20K plan returns. Current balance is committed daily to
+  `data/.odds_credits.json` and the low-credit alert fires at 40.
 - Note: The Odds API's own Pro tier ($59/5k) is worse value than the $30/20K
   plan was; when upgrading, re-subscribe to the 20K plan specifically.
 - **Esports odds now come from Polymarket** (commit `e379249`, 2026-12-06):
