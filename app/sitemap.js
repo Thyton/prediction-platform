@@ -12,6 +12,7 @@ export default function sitemap() {
     { url: "https://tiplab.io/", changeFrequency: "hourly", priority: 1 },
     { url: "https://tiplab.io/start", changeFrequency: "hourly", priority: 0.9 },
     { url: "https://tiplab.io/record", changeFrequency: "hourly", priority: 0.9 },
+    { url: "https://tiplab.io/markets", changeFrequency: "hourly", priority: 0.7 },
     { url: "https://tiplab.io/games", changeFrequency: "hourly", priority: 0.7 },
     { url: "https://tiplab.io/pricing", changeFrequency: "monthly", priority: 0.7 },
     { url: "https://tiplab.io/method", changeFrequency: "monthly", priority: 0.6 },

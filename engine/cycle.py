@@ -110,6 +110,11 @@ def main():
             # publish an empty board silently for days; now the job fails and
             # the site keeps its last good board until the key is fixed.
             return r.returncode
+        # prediction markets refresh independently of the sports odds feed —
+        # a dead odds key must not blank the /markets section too
+        r = run("markets.py")
+        if r.returncode:
+            print("markets collect failed (non-fatal)", r.stderr, file=sys.stderr)
         r = run("model.py", "--games", gpath, "--out", os.path.join(DATA, "raw_picks.json"))
         if r.returncode:
             print("model failed", r.stderr, file=sys.stderr)
