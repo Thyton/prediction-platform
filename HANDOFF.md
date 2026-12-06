@@ -83,6 +83,16 @@ sees the product working and decides to upgrade:
   verified against the live /sports list.
 - Note: The Odds API's own Pro tier ($59/5k) is worse value than the $30/20K
   plan was; when upgrading, re-subscribe to the 20K plan specifically.
+- **Esports odds now come from Polymarket** (commit `e379249`, 2026-12-06):
+  keyless, free, live two-sided books on PGL Major/VCT/CCT matches. The
+  collector adds tier-1 matches bo3 never surfaces as `polyOnly` rows, and
+  `grade.poly_esports_result()` resolves them from the market's own
+  outcomePrices. bo3's odds feed (`bet_updates`) verified dead — all None on
+  live rows — and its "upcoming" queue carries 2020 slugs; bo3 stays the
+  fixture/results source only. PandaScore was rejected: €250/mo for odds, and
+  its site is DNS-poisoned on Marco's ISP anyway (polymarket.com, kalshi.com
+  and pandascore.co all resolve to a Telkom sinkhole — a DoH pin lives inside
+  `markets.fetch` so the engine is immune).
 
 ## 0c. Shipped 2026-12-06 — prediction markets + the engagement loop
 
