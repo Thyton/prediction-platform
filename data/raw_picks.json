@@ -1,29 +1,6 @@
 {
- "generatedAt": "2026-12-06T23:05:40.243633+00:00",
+ "generatedAt": "2026-12-06T23:36:16.695177+00:00",
  "picks": [
-  {
-   "gameId": "nba:401937100",
-   "match": "LA Clippers @ Minnesota Timberwolves",
-   "league": "NBA",
-   "sport": "nba",
-   "side": "home",
-   "price": 1.43,
-   "modelProb": 0.7467,
-   "marketProb": 0.6878,
-   "edgePct": 0.082,
-   "tier": "HIGH",
-   "bookCount": 9,
-   "startsAt": "2026-12-07T00:00Z",
-   "edgeKind": "market",
-   "why": "Minnesota Timberwolves rated 75% to win; across 37 tracked games per side; with 9 books quoting; a 8.2-point gap to the market price.",
-   "home": "Minnesota Timberwolves",
-   "away": "LA Clippers",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-   "homeAbbr": "MIN",
-   "awayAbbr": "LAC",
-   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401937100/clippers-timberwolves"
-  },
   {
    "gameId": "uel:401915493",
    "match": "Sunderland @ AC Milan",
@@ -49,26 +26,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "eredivisie:401875524",
-   "match": "SC Cambuur @ Heerenveen",
-   "league": "Dutch Eredivisie",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "seriea:401875017",
-   "match": "Torino @ Genoa",
-   "league": "Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "eng2:401880122",
    "match": "Preston North End @ Burnley",
@@ -901,15 +858,35 @@
    ]
   },
   {
+   "gameId": "ncaab:401920800",
+   "match": "Eastern Kentucky Colonels @ Auburn Tigers",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401929364",
    "match": "North Dakota State Bison @ Washington State Cougars",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 1.17 \u2192 5.55 (-79%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401926785",
+   "match": "Louisiana Tech Bulldogs @ Jacksonville State Gamecocks",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -930,16 +907,6 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.21 \u2192 4.40 (-72%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920800",
-   "match": "Eastern Kentucky Colonels @ Auburn Tigers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
@@ -952,18 +919,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.24 \u2192 1.01 (+23%) \u2014 market confirming"
-   ]
-  },
-  {
-   "gameId": "ncaab:401926785",
-   "match": "Louisiana Tech Bulldogs @ Jacksonville State Gamecocks",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -984,7 +940,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -996,7 +952,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.48 \u2192 1.11 (+33%) \u2014 market confirming"
+    "Steam: favourite shortened 1.50 \u2192 1.07 (+40%) \u2014 market confirming"
    ]
   },
   {
@@ -1017,7 +973,18 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.23 \u2192 1.65 (-26%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.26 \u2192 1.89 (-33%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "nba:401937097",
+   "match": "Milwaukee Bucks @ Utah Jazz",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.69 \u2192 1.27 (+33%) \u2014 market confirming"
    ]
   },
   {
@@ -1027,8 +994,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.41 \u2192 1.11 (+27%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1039,7 +1005,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.66 \u2192 1.27 (+31%) \u2014 market confirming"
+    "Steam: favourite shortened 1.65 \u2192 1.30 (+27%) \u2014 market confirming"
    ]
   },
   {
@@ -1049,27 +1015,27 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nba:401937099",
    "match": "Washington Wizards @ New York Knicks",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.23 \u2192 1.36 (-10%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "mls:401937447",
-   "match": "San Jose Earthquakes @ Vancouver Whitecaps",
-   "league": "MLS",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "gameId": "nba:401937100",
+   "match": "LA Clippers @ Minnesota Timberwolves",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Drift against the favourite: 1.32 \u2192 1.51 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1124,27 +1090,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:8237417877",
-   "match": "Shopify Rebellion Black vs YFP Gaming",
-   "league": "Esports \u00b7 Valorant",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:4911680020",
+   "gameId": "esports-poly:5195667195",
    "match": "regain vs Marsborne",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:927102833",
+   "gameId": "esports-poly:3014330034",
    "match": "Without a Roof vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
