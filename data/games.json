@@ -1,66 +1,6 @@
 {
- "generatedAt": "2026-12-06T12:22:37.209751+00:00",
+ "generatedAt": "2026-12-06T12:53:17.037092+00:00",
  "games": [
-  {
-   "id": "nba:401909452",
-   "sport": "nba",
-   "league": "NBA",
-   "match": "Boston Celtics @ Detroit Pistons",
-   "home": "Detroit Pistons",
-   "away": "Boston Celtics",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-   "homeAbbr": "DET",
-   "awayAbbr": "BOS",
-   "homeId": "8",
-   "awayId": "2",
-   "startsAt": "2026-12-06T00:30Z",
-   "state": "post",
-   "_path": "basketball/nba",
-   "_eid": "401909452",
-   "_cid": "401909452",
-   "markets": {
-    "h2h": {
-     "outcome": "Boston Celtics",
-     "bestOdds": 1.508,
-     "otherOdds": 2.65,
-     "bookCount": "1",
-     "favSide": "away"
-    }
-   },
-   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons",
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401929280",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Villanova Wildcats @ Saint Joseph's Hawks",
-   "home": "Saint Joseph's Hawks",
-   "away": "Villanova Wildcats",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
-   "homeAbbr": "JOES",
-   "awayAbbr": "VILL",
-   "homeId": "2603",
-   "awayId": "222",
-   "startsAt": "2026-12-06T00:30Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401929280",
-   "_cid": "401929280",
-   "markets": {
-    "h2h": {
-     "outcome": "Villanova Wildcats",
-     "bestOdds": 1.213,
-     "otherOdds": 4.6,
-     "bookCount": "1",
-     "favSide": "away"
-    }
-   },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929280/villanova-saint-josephs",
-   "drawPossible": false
-  },
   {
    "id": "ncaab:401920985",
    "sport": "ncaab",
@@ -497,42 +437,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:135468",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Desi Boyz vs Iowa Stormboar",
-   "home": "Iowa Stormboar",
-   "away": "Desi Boyz",
-   "startsAt": "2026-12-06T02:00:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    0,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:135466",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Marsborne vs Kodex Esports",
-   "home": "Kodex Esports",
-   "away": "Marsborne",
-   "startsAt": "2026-12-06T02:00:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "ncaab:401917383",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -959,6 +863,60 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135410",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Staqued vs Killzone",
+   "home": "Killzone",
+   "away": "Staqued",
+   "startsAt": "2026-12-06T10:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Killzone",
+     "bestOdds": 1.001,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    2,
+    1
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:135412",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Markandlarry vs Abyssal",
+   "home": "Abyssal",
+   "away": "Markandlarry",
+   "startsAt": "2026-12-06T10:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Abyssal",
+     "bestOdds": 1.001,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    2,
+    1
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:134463",
    "sport": "esports",
    "league": "Esports",
@@ -999,7 +957,7 @@
    "homeId": "19267",
    "awayId": "995",
    "startsAt": "2026-12-06T10:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/tur.1",
    "_eid": "401888229",
    "_cid": "401888229",
@@ -1007,12 +965,12 @@
     "h2h": {
      "outcome": "Erzurum BB",
      "bestOdds": 2.7,
-     "otherOdds": 111.0,
-     "bookCount": "2",
+     "otherOdds": 2.7,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888229/kocaelispor-erzurum-bb",
    "drawPossible": true
   },
   {
@@ -1035,11 +993,11 @@
    "_cid": "401875524",
    "markets": {
     "h2h": {
-     "outcome": "Heerenveen",
-     "bestOdds": 2.1,
-     "otherOdds": 4.6,
+     "outcome": "SC Cambuur",
+     "bestOdds": 4.6,
+     "otherOdds": 10.5,
      "bookCount": "2",
-     "favSide": "home"
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -1066,8 +1024,8 @@
    "markets": {
     "h2h": {
      "outcome": "Genoa",
-     "bestOdds": 2.9,
-     "otherOdds": 3.65,
+     "bestOdds": 2.25,
+     "otherOdds": 18.0,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -1097,7 +1055,7 @@
     "h2h": {
      "outcome": "Burnley",
      "bestOdds": 1.741,
-     "otherOdds": 7.5,
+     "otherOdds": 11.0,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -1127,8 +1085,8 @@
     "h2h": {
      "outcome": "Blackpool",
      "bestOdds": 1.667,
-     "otherOdds": 4.6,
-     "bookCount": "1",
+     "otherOdds": 13.0,
+     "bookCount": "2",
      "favSide": "away"
     }
    },
@@ -1149,20 +1107,20 @@
    "homeId": "270",
    "awayId": "6418",
    "startsAt": "2026-12-06T12:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/ger.2",
    "_eid": "401885037",
    "_cid": "401885037",
    "markets": {
     "h2h": {
      "outcome": "St. Pauli",
-     "bestOdds": 1.833,
+     "bestOdds": 2.25,
      "otherOdds": 3.9,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885037/1-fc-heidenheim-1846-st-pauli",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -1179,7 +1137,7 @@
    "homeId": "3812",
    "awayId": "3067",
    "startsAt": "2026-12-06T12:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/ger.2",
    "_eid": "401885035",
    "_cid": "401885035",
@@ -1187,12 +1145,12 @@
     "h2h": {
      "outcome": "SV Darmstadt 98",
      "bestOdds": 2.35,
-     "otherOdds": 2.9,
-     "bookCount": "1",
+     "otherOdds": 7.0,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885035/tsv-eintracht-braunschweig-sv-darmstadt-98",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -1209,20 +1167,20 @@
    "homeId": "138",
    "awayId": "10382",
    "startsAt": "2026-12-06T12:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/ger.2",
    "_eid": "401885038",
    "_cid": "401885038",
    "markets": {
     "h2h": {
      "outcome": "VfL Wolfsburg",
-     "bestOdds": 1.87,
+     "bestOdds": 2.25,
      "otherOdds": 3.6,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885038/1-fc-magdeburg-vfl-wolfsburg",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -1246,8 +1204,8 @@
    "markets": {
     "h2h": {
      "outcome": "Osasuna",
-     "bestOdds": 1.87,
-     "otherOdds": 4.3,
+     "bestOdds": 1.833,
+     "otherOdds": 4.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1298,8 +1256,8 @@
    "markets": {
     "h2h": {
      "outcome": "Genclerbirligi",
-     "bestOdds": 1.444,
-     "otherOdds": 7.0,
+     "bestOdds": 1.426,
+     "otherOdds": 7.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1350,8 +1308,8 @@
    "markets": {
     "h2h": {
      "outcome": "Ajax Amsterdam",
-     "bestOdds": 1.303,
-     "otherOdds": 7.5,
+     "bestOdds": 1.294,
+     "otherOdds": 8.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1380,8 +1338,8 @@
    "markets": {
     "h2h": {
      "outcome": "FC Twente",
-     "bestOdds": 1.541,
-     "otherOdds": 5.5,
+     "bestOdds": 1.556,
+     "otherOdds": 5.25,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1410,8 +1368,8 @@
    "markets": {
     "h2h": {
      "outcome": "Everton",
-     "bestOdds": 2.42,
-     "otherOdds": 3.18,
+     "bestOdds": 2.31,
+     "otherOdds": 3.45,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -1441,8 +1399,8 @@
    "markets": {
     "h2h": {
      "outcome": "Newcastle United",
-     "bestOdds": 1.8,
-     "otherOdds": 4.95,
+     "bestOdds": 1.76,
+     "otherOdds": 5.18,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -1503,7 +1461,7 @@
     "h2h": {
      "outcome": "Lyon",
      "bestOdds": 2.05,
-     "otherOdds": 3.7,
+     "otherOdds": 3.65,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1827,7 +1785,7 @@
     "h2h": {
      "outcome": "ADO Den Haag",
      "bestOdds": 2.45,
-     "otherOdds": 2.9,
+     "otherOdds": 2.95,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1971,7 +1929,7 @@
     "h2h": {
      "outcome": "Arsenal",
      "bestOdds": 2.0,
-     "otherOdds": 4.1,
+     "otherOdds": 4.2,
      "bookCount": "9",
      "favSide": "away",
      "source": "oddsapi"
@@ -2387,7 +2345,7 @@
    "markets": {
     "h2h": {
      "outcome": "Princeton Tigers",
-     "bestOdds": 1.88,
+     "bestOdds": 1.9,
      "otherOdds": 1.96,
      "bookCount": "9",
      "favSide": "away",
@@ -2532,8 +2490,8 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Lions",
-     "bestOdds": 1.36,
-     "otherOdds": 3.8,
+     "bestOdds": 1.34,
+     "otherOdds": 3.65,
      "bookCount": "9",
      "favSide": "away",
      "source": "oddsapi"
@@ -2563,7 +2521,7 @@
    "markets": {
     "h2h": {
      "outcome": "Chicago Bears",
-     "bestOdds": 1.61,
+     "bestOdds": 1.62,
      "otherOdds": 2.49,
      "bookCount": "9",
      "favSide": "home",
@@ -2625,7 +2583,7 @@
    "markets": {
     "h2h": {
      "outcome": "Washington Commanders",
-     "bestOdds": 1.48,
+     "bestOdds": 1.5,
      "otherOdds": 2.8,
      "bookCount": "9",
      "favSide": "away",
@@ -2657,7 +2615,7 @@
     "h2h": {
      "outcome": "Green Bay Packers",
      "bestOdds": 1.37,
-     "otherOdds": 3.41,
+     "otherOdds": 3.5,
      "bookCount": "9",
      "favSide": "away",
      "source": "oddsapi"
@@ -2759,7 +2717,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:7723681048",
+   "id": "esports-poly:3576746021",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Spirit vs MOUZ",
@@ -2769,11 +2727,11 @@
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "Spirit",
-     "bestOdds": 1.905,
-     "otherOdds": 2.105,
+     "outcome": "MOUZ",
+     "bestOdds": 2.0,
+     "otherOdds": 2.0,
      "bookCount": "1",
-     "favSide": "away",
+     "favSide": "home",
      "source": "polymarket"
     }
    },
@@ -2893,7 +2851,7 @@
    "markets": {
     "h2h": {
      "outcome": "Sacred Heart Pioneers",
-     "bestOdds": 1.88,
+     "bestOdds": 1.91,
      "otherOdds": 1.95,
      "bookCount": "8",
      "favSide": "away",
@@ -2924,8 +2882,8 @@
    "markets": {
     "h2h": {
      "outcome": "Siena Saints",
-     "bestOdds": 1.62,
-     "otherOdds": 2.43,
+     "bestOdds": 1.61,
+     "otherOdds": 2.45,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -3074,8 +3032,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tulane Green Wave",
-     "bestOdds": 1.5,
-     "otherOdds": 2.8,
+     "bestOdds": 1.51,
+     "otherOdds": 2.88,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -3821,7 +3779,7 @@
     "h2h": {
      "outcome": "Minnesota Vikings",
      "bestOdds": 1.33,
-     "otherOdds": 3.75,
+     "otherOdds": 3.66,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -3852,7 +3810,7 @@
     "h2h": {
      "outcome": "Buffalo Bills",
      "bestOdds": 1.24,
-     "otherOdds": 4.73,
+     "otherOdds": 4.85,
      "bookCount": "9",
      "favSide": "away",
      "source": "oddsapi"
@@ -3914,7 +3872,7 @@
     "h2h": {
      "outcome": "Kansas Jayhawks",
      "bestOdds": 1.41,
-     "otherOdds": 3.15,
+     "otherOdds": 3.25,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -3967,7 +3925,7 @@
     "h2h": {
      "outcome": "St. Louis Blues",
      "bestOdds": 1.67,
-     "otherOdds": 2.38,
+     "otherOdds": 2.33,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -4027,8 +3985,8 @@
    "markets": {
     "h2h": {
      "outcome": "Cleveland Cavaliers",
-     "bestOdds": 1.8,
-     "otherOdds": 2.14,
+     "bestOdds": 1.87,
+     "otherOdds": 2.1,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -4235,7 +4193,7 @@
     "h2h": {
      "outcome": "Tulsa Golden Hurricane",
      "bestOdds": 1.16,
-     "otherOdds": 5.75,
+     "otherOdds": 5.8,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -4296,7 +4254,7 @@
    "markets": {
     "h2h": {
      "outcome": "Edmonton Oilers",
-     "bestOdds": 1.46,
+     "bestOdds": 1.47,
      "otherOdds": 2.9,
      "bookCount": "9",
      "favSide": "away",
@@ -4358,8 +4316,8 @@
    "markets": {
     "h2h": {
      "outcome": "Anaheim Ducks",
-     "bestOdds": 1.72,
-     "otherOdds": 2.27,
+     "bestOdds": 1.71,
+     "otherOdds": 2.3,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -4451,7 +4409,7 @@
     "h2h": {
      "outcome": "Houston Texans",
      "bestOdds": 1.79,
-     "otherOdds": 2.17,
+     "otherOdds": 2.21,
      "bookCount": "9",
      "favSide": "away",
      "source": "oddsapi"
@@ -4482,7 +4440,7 @@
     "h2h": {
      "outcome": "Denver Nuggets",
      "bestOdds": 1.13,
-     "otherOdds": 8.0,
+     "otherOdds": 7.83,
      "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
@@ -4522,7 +4480,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:9337805228",
+   "id": "esports-poly:2051799289",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "ShindeN vs DENDELE CS",
@@ -4544,7 +4502,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:83445546",
+   "id": "esports-poly:160203994",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Procyon Gaming vs BARCA",
@@ -4555,8 +4513,8 @@
    "markets": {
     "h2h": {
      "outcome": "BARCA",
-     "bestOdds": 1.923,
-     "otherOdds": 2.083,
+     "bestOdds": 1.887,
+     "otherOdds": 2.128,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -5975,8 +5933,8 @@
    "markets": {
     "h2h": {
      "outcome": "Barcelona",
-     "bestOdds": 1.87,
-     "otherOdds": 3.35,
+     "bestOdds": 1.952,
+     "otherOdds": 3.15,
      "bookCount": "1",
      "favSide": "home"
     }
