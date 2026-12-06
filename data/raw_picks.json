@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T05:07:42.900332+00:00",
+ "generatedAt": "2026-12-06T05:45:40.627642+00:00",
  "picks": [
   {
    "gameId": "nba:401937100",
@@ -49,16 +49,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401911265",
-   "match": "Florida Atlantic Owls @ St. Bonaventure Bonnies",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaab:401909497",
    "match": "Nebraska Cornhuskers @ Creighton Bluejays",
@@ -1224,16 +1214,6 @@
    ]
   },
   {
-   "gameId": "ncaaf:401869532",
-   "match": "North Texas Mean Green @ UTSA Roadrunners",
-   "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 1.61 \u2192 1.90 (-15%) \u2014 money moving the other way"
-   ]
-  },
-  {
    "gameId": "ncaaf:401869534",
    "match": "UCLA Bruins @ Indiana Hoosiers",
    "league": "NCAAF",
@@ -1243,6 +1223,16 @@
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin",
     "Steam: favourite shortened 1.31 \u2192 1.15 (+14%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "ncaaf:401869532",
+   "match": "North Texas Mean Green @ UTSA Roadrunners",
+   "league": "NCAAF",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1358,8 +1348,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.55 \u2192 1.06 (+46%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1387,11 +1376,12 @@
    "gameId": "nhl:401892869",
    "match": "Utah Mammoth @ Los Angeles Kings",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.87 \u2192 1.02 (+83%) \u2014 market confirming"
+    "Steam: favourite shortened 1.91 \u2192 1.01 (+89%) \u2014 market confirming"
    ]
   },
   {
@@ -1402,8 +1392,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.28 \u2192 1.01 (+26%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1414,7 +1403,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.82 \u2192 1.35 (+35%) \u2014 market confirming"
+    "Steam: favourite shortened 1.82 \u2192 1.12 (+62%) \u2014 market confirming"
    ]
   },
   {
@@ -1448,7 +1437,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:806544079",
+   "gameId": "esports-poly:4240994763",
    "match": "Legacy vs NIP",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1549,7 +1538,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6369582355",
+   "gameId": "esports-poly:6529438420",
    "match": "VARREL vs Nongshim RedForce",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1599,7 +1588,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8901332224",
+   "gameId": "esports-poly:2826750739",
    "match": "Aurora Gaming vs Natus Vincere",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1629,7 +1618,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:647029347",
+   "gameId": "esports-poly:956454417",
    "match": "GenOne vs XMETA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1699,7 +1688,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9678567498",
+   "gameId": "esports-poly:8746490382",
    "match": "Bilibili Gaming vs Fnatic",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1749,7 +1738,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4608662953",
+   "gameId": "esports-poly:2932211490",
    "match": "Spirit vs MOUZ",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2318,16 +2307,6 @@
    ]
   },
   {
-   "gameId": "nba:401937079",
-   "match": "Boston Celtics @ Atlanta Hawks",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ita2:401899507",
    "match": "Padova @ Benevento",
    "league": "Serie B",
@@ -2547,6 +2526,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401937080",
+   "match": "San Antonio Spurs @ Memphis Grizzlies",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
