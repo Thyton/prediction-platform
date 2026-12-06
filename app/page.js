@@ -4,6 +4,7 @@ import { getActivity, getActivityDays } from "../lib/activity";
 import { headers } from "next/headers";
 import { currentUser } from "../lib/session";
 import { isFollowing } from "../lib/userstats";
+import { pickemSummary } from "../lib/pickem";
 import { pickGrade } from "../lib/grade";
 import Waitlist from "./waitlist";
 import Tabs from "./tabs";
@@ -140,6 +141,12 @@ export default async function Home() {
   // only advertise a run when there is one, and only from 3 up
   const run = streakOf(getLedger());
   const user = await currentUser();
+  // the member's own pick'em W/L sits in the record row — the "you" hook
+  let myRecord = null;
+  if (user) {
+    const s = pickemSummary(user);
+    if (s.settled > 0) myRecord = { won: s.won, lost: s.settled - s.won };
+  }
   // the previous visit arrives as a header; the cookie has already been stamped
   const hdrs = await headers();
   const since = hdrs.get("x-last-visit") || "";
@@ -203,12 +210,11 @@ export default async function Home() {
   return (
     <>
       <section className="hero">
-        <p className="eyebrow">TIMESTAMPED · EVERY SPORT · PUBLIC RECORD</p>
-        <h1>Every pick locked,<br /><em>before the price moves.</em></h1>
+        <p className="eyebrow">EVERY PICK LOCKED BEFORE THE PRICE MOVES</p>
+        <h1>Beat the desk.<br /><em>Prove it in public.</em></h1>
         <p className="lede">
-          We publish the match, the price, the model probability and the edge — then grade it in public.
-          Market-aware across {Object.keys(SPORT_LABEL).length} competitions: NBA, NFL, NHL, college,
-          the top five European leagues and their cups, South America, tennis and esports.
+          Model picks with the price locked in — graded in the open, wins and losses.
+          Call games yourself and climb the leaderboard.
         </p>
         <p className="pulse-line">
           {signals.length > 0
@@ -225,11 +231,6 @@ export default async function Home() {
         <Waitlist />
       </section>
 
-      <div className="banner">
-        <strong>Free during beta.</strong> Every pick, the alerts and the full graded record are open.
-        Pro ($9/month) unlocks the live in-play signals — founding members keep that price for life.
-      </div>
-
       <ScoreStrip initial={liveSeeds} />
 
       <section id="tips">
@@ -240,8 +241,7 @@ export default async function Home() {
           </div>
           <span className="status">
             {signals.length > 0 && <><span className="live-pulse" /><b>{signals.length}</b> live · </>}
-            ● <b>{picks.length}</b> open · <b>{games.length}</b> games tracked ·{" "}
-            <b>{alerts.total}</b> alerts
+            ● <b>{picks.length}</b> open · <b>{games.length}</b> games tracked
             {age && (
               <span className={"fresh " + (age.min > 120 ? "bad" : age.min > 45 ? "warn" : "")}>
                 {" "}· board {age.label}
@@ -369,47 +369,48 @@ export default async function Home() {
 
       <section>
         <div className="section-head">
-          <div><p className="eyebrow">RECORD</p><h2>Nothing hidden</h2></div>
+          <div><p className="eyebrow">THE RECORD</p><h2>Nothing hidden</h2></div>
           <Link className="btn btn-ghost" href="/record">Full record →</Link>
         </div>
         <div className="stats">
-          <div><strong>{record.forward.graded}</strong><span>graded forward picks</span></div>
+          <div>
+            <strong>{record.forward.graded}</strong>
+            <span>graded picks</span>
+          </div>
           <div>
             <strong className={record.forward.accuracy == null ? "" : record.forward.accuracy >= 0.5 ? "pos" : "neg"}>
               {record.forward.accuracy != null ? (record.forward.accuracy * 100).toFixed(0) + "%" : "—"}
             </strong>
-            <span>forward accuracy</span>
+            <span>hit rate</span>
           </div>
           <div>
             <strong className={record.forward.units >= 0 ? "pos" : "neg"}>
               {record.forward.units >= 0 ? "+" : ""}{record.forward.units}
             </strong>
-            <span>forward units (1u flat)</span>
+            <span>units (1u flat)</span>
           </div>
-          <div><strong>{record.backtest.graded}</strong><span>backtest picks (replay)</span></div>
+          <div>
+            <strong>{myRecord ? `${myRecord.won}–${myRecord.lost}` : "—"}</strong>
+            <span>your record</span>
+          </div>
         </div>
-        <p className="muted-note">
-          Forward picks were released live and graded as games settled — that is the number to judge us on.
-          The backtest is a replay of the same rules over earlier days and is kept separate.
-          {record.forward.graded < 30 && " The forward sample is still small; judge it after ~50 picks."}
-        </p>
+        {record.forward.graded < 30 && (
+          <p className="muted-note">Forward sample still small — judge it after ~50 picks.</p>
+        )}
       </section>
 
       <section id="method" className="cards">
         <article>
-          <p className="eyebrow">METHOD</p>
-          <h3>Market-aware, not opinion</h3>
-          <p>We start from the de-vigged market price, then claim an edge only where our learned team ratings disagree by a real margin.</p>
+          <p className="eyebrow">MARKET-AWARE</p>
+          <h3>Price first, then edge</h3>
         </article>
         <article>
           <p className="eyebrow">INTEGRITY</p>
           <h3>Thin markets flagged</h3>
-          <p>One book quoting, or a lopsided price, means less scrutiny on a match. Those games get a warning instead of a silent tip.</p>
         </article>
         <article>
-          <p className="eyebrow">LEARNING</p>
-          <h3>Ratings move daily</h3>
-          <p>Every settled result nudges the ratings of both teams. The model is retrained on finals each cycle, not left stale.</p>
+          <p className="eyebrow">DAILY</p>
+          <h3>Ratings retrain on finals</h3>
         </article>
       </section>
     </>

@@ -68,8 +68,7 @@ export default async function RecordPage() {
         <p className="eyebrow">THE RECORD</p>
         <h1>Every pick, <em>every result.</em></h1>
         <p className="lede">
-          Locked picks stay listed after they settle — wins and losses, with the closing score.
-          Nothing is deleted or re-dated. The forward record is real; the backtest is a replay, kept apart.
+          Locked before kickoff, graded in public. Nothing deleted, nothing re-dated.
         </p>
       </section>
 
@@ -78,9 +77,9 @@ export default async function RecordPage() {
           <div><p className="eyebrow">FORWARD · LIVE</p><h2>Released and graded in public</h2></div>
         </div>
         <div className="stats">
-          <div><strong>{r.forward.graded}</strong><span>graded forward picks</span></div>
-          <div><strong>{r.forward.rolling != null ? (r.forward.rolling * 100).toFixed(0) + "%" : "—"}</strong><span>last-50 accuracy</span></div>
-          <div><strong className={r.forward.units >= 0 ? "pos" : "neg"}>{r.forward.units >= 0 ? "+" : ""}{r.forward.units}</strong><span>forward units (1u flat)</span></div>
+          <div><strong>{r.forward.graded}</strong><span>graded picks</span></div>
+          <div><strong>{r.forward.rolling != null ? (r.forward.rolling * 100).toFixed(0) + "%" : "—"}</strong><span>last-50 hit rate</span></div>
+          <div><strong className={r.forward.units >= 0 ? "pos" : "neg"}>{r.forward.units >= 0 ? "+" : ""}{r.forward.units}</strong><span>units (1u flat)</span></div>
           <div>
             <strong className={streak.kind === "correct" ? "pos" : streak.kind === "wrong" ? "neg" : ""}>
               {streak.n ? `${streak.n}${streak.kind === "correct" ? "W" : "L"}` : "—"}
@@ -89,10 +88,7 @@ export default async function RecordPage() {
           </div>
         </div>
         {forward.length ? table(forward, true) : <div className="empty">No forward picks graded yet.</div>}
-        <p className="muted-note">
-          This is the honest sample: picks were published before kickoff and locked with a timestamp.
-          {r.forward.graded < 30 && " It is still small — judge it after ~50 picks."}
-        </p>
+        {r.forward.graded < 30 && <p className="muted-note">Small sample — judge it after ~50 picks.</p>}
       </section>
 
       <section style={{ marginTop: 34 }}>
@@ -151,10 +147,7 @@ export default async function RecordPage() {
             )}
           </tbody>
         </table>
-        <p className="muted-note">
-          Splitting by competition is how you spot a sport the model is cold on. A sport running
-          negative here is exactly what raises its gate automatically in the next cycle.
-        </p>
+        <p className="muted-note">A sport running negative here raises its own gate automatically next cycle.</p>
       </section>
 
       <section style={{ marginTop: 34 }}>

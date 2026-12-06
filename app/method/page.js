@@ -1,5 +1,48 @@
 export const metadata = { title: "Method — TipLab" };
 
+// Visual pipeline: 7 steps as a vertical flow, each reduced to its number,
+// a bold claim and a single supporting stat. The long prose moved into
+// details/summary so readers who want depth can open it — the page scans
+// first, reads second.
+const STEPS = [
+  {
+    n: "1", tag: "PRICE", title: "The market is the baseline",
+    stat: "12", statLabel: "books on major US sports",
+    body: "Live prices across every book we can read, margin stripped out. That implied probability is the number the model has to beat.",
+  },
+  {
+    n: "2", tag: "RATINGS", title: "Team strength, learned daily",
+    stat: "500+", statLabel: "teams rated across sports",
+    body: "Every settled result moves both teams' ratings — winner up, loser down, margin scaling the move. Retrained on finals each day.",
+  },
+  {
+    n: "3", tag: "EDGE", title: "Only real agreement ships",
+    stat: "88%", statLabel: "win rate at 70%+ conviction (replay)",
+    body: "A pick exists only when the market favourite clears 70% model probability, is priced 2.00 or shorter, and beats the de-vigged price by 4.5% or more.",
+    more: "Tennis and esports: same 70% floor with a 16–34-point rating gap, price written 7% below our own probability. Tennis is never tipped off a single book's quote.",
+  },
+  {
+    n: "4", tag: "INTEGRITY", title: "Thin markets flagged, not hidden",
+    stat: "1-book", statLabel: "games carry a visible warning",
+    body: "One book quoting, or a lopsided price, means less scrutiny on a match — those games show a warning instead of a silent tip.",
+  },
+  {
+    n: "5", tag: "STAKING", title: "Flat 1u, so accuracy is readable",
+    stat: "1u", statLabel: "per pick, no exceptions",
+    body: "A winning record can't be faked by staking only the long prices.",
+  },
+  {
+    n: "6", tag: "GRADING", title: "Locked, then graded in public",
+    stat: "100%", statLabel: "of picks stay visible, win or lose",
+    body: "Every pick stores its lock time; nothing is published after kickoff. Final score arrives, the grade is permanent.",
+  },
+  {
+    n: "7", tag: "LIVE", title: "In-play signals for members",
+    stat: "20s", statLabel: "score refresh while live",
+    body: "The desk watches the game and calls the moment: get in while the live price beats yours, hold when leading, get out when the window closes.",
+  },
+];
+
 export default function Method() {
   return (
     <>
@@ -7,111 +50,43 @@ export default function Method() {
         <p className="eyebrow">METHOD</p>
         <h1>How a pick is made —<br /><em>and how it can be wrong.</em></h1>
         <p className="lede">
-          TipLab is a market-aware desk. We do not claim every match is predictable, and we do not hide behind a
-          black box. Below is exactly what happens before anything is released.
+          Market-aware, no black box. Seven steps, every pick.
         </p>
       </section>
 
-      <div className="cards">
-        <article>
-          <p className="eyebrow">1 · PRICE FIRST</p>
-          <h3>The market is the baseline</h3>
-          <p>
-            Every candidate starts from the live price across the books we can read (up to 12 books on the
-            major US sports). We strip the bookmaker margin (the vig) to get an implied probability, and that
-            is the number the model has to beat.
-          </p>
-        </article>
-        <article>
-          <p className="eyebrow">2 · RATINGS</p>
-          <h3>Team strength, learned daily</h3>
-          <p>
-            Each team carries an Elo-style rating that moves with every settled result — the winner gains, the
-            loser drops, and margin of victory scales the move. Home advantage is added for team sports.
-          </p>
-        </article>
-        <article>
-          <p className="eyebrow">3 · EDGE</p>
-          <h3>Only real agreement ships</h3>
-          <p>
-            A pick releases only when the market favourite also carries a 70–85% model probability,
-            is priced at odds of 2.00 or shorter, and still beats the de-vigged price by at least 4.5%
-            (7.5% when fewer than three books quote it — a thin market has to argue harder).
-            Conviction does the heavy lifting — in a 14-day replay the 70%+ band won 88% — and the
-            edge test is the tie-breaker against the price.
-          </p>
-          <p>
-            Tennis and esports have no real market depth, so they are held to the same 70% floor
-            with a 16–34-point model disagreement — a smaller gap is noise and a bigger one usually
-            means the ratings are wrong, not the player that good — and the price is written 7%
-            below our own probability so the number is not just our opinion marked up.
-            Tennis is never tipped off a single book's quote.
-          </p>
-        </article>
-        <article>
-          <p className="eyebrow">4 · INTEGRITY</p>
-          <h3>Thin and lopsided markets get flagged</h3>
-          <p>
-            One book quoting, or a price so short it says the match is barely competitive, is surfaced as a
-            warning. Those are the games where a stale or manipulated line does the most damage.
-          </p>
-        </article>
-        <article>
-          <p className="eyebrow">READING THE BOARD</p>
-          <h3>“market” vs “model” edge</h3>
-          <p>
-            A <strong>market</strong> edge is our probability minus the de-vigged price across real books —
-            directly comparable, usually single digits. Tennis and esports carry no book price, so their
-            card shows the <strong>model probability</strong> instead and the price is ours, not a book&apos;s.
-            Same card, different yardstick — read the label, not just the number.
-          </p>
-        </article>
-        <article>
-          <p className="eyebrow">5 · STAKING</p>
-          <h3>Flat, so accuracy is readable</h3>
-          <p>
-            The public record is graded at one unit per pick. That keeps the number honest: a winning record
-            cannot be faked by staking only the long prices.
-          </p>
-        </article>
-        <article>
-          <p className="eyebrow">6 · GRADING</p>
-          <h3>Locked, then graded in public</h3>
-          <p>
-            Each pick stores its lock time, and nothing is ever published after a game has started. When the
-            match finishes it is graded against the final score and stays visible forever, win or lose.
-          </p>
-        </article>
-        <article>
-          <p className="eyebrow">7 · LIVE</p>
-          <h3>In-play signals for members</h3>
-          <p>
-            While a released pick's game is being played, the desk watches the live score and calls the moment:
-            get in while the live price beats your locked one, hold when leading, or get out when the recovery
-            window is closing. Signals are members-only and every one is stamped against the pick it belongs to.
-          </p>
-        </article>
-      </div>
+      <ol className="steps">
+        {STEPS.map((s) => (
+          <li key={s.n} className="step">
+            <span className="step-n">{s.n}</span>
+            <div className="step-main">
+              <p className="eyebrow">{s.tag}</p>
+              <h3>{s.title}</h3>
+              <p className="step-body">{s.body}</p>
+              {s.more && (
+                <details className="step-more">
+                  <summary>The tennis & esports rules</summary>
+                  <p>{s.more}</p>
+                </details>
+              )}
+            </div>
+            <div className="step-stat">
+              <strong>{s.stat}</strong>
+              <span>{s.statLabel}</span>
+            </div>
+          </li>
+        ))}
+      </ol>
 
       <section className="cards" style={{ marginTop: 28 }}>
         <article>
           <p className="eyebrow">HONEST LIMITS</p>
           <h3>What this is not</h3>
-          <p>
-            Not financial advice, not a guarantee, and not a substitute for your own checks. Prediction accuracy
-            is not the same as profit — the price you take still matters, and a 65% record at short prices can
-            still lose money.
-          </p>
+          <p>Not financial advice, not a guarantee. Accuracy isn't profit — the price you take still matters.</p>
         </article>
         <article>
           <p className="eyebrow">DATA</p>
           <h3>Where numbers come from</h3>
-          <p>
-            Fixtures, scores and prices come from public sports feeds (ESPN scoreboards, the bo3 esports API
-            and a multi-book odds aggregator). Ratings are computed by TipLab; nothing is copied from another
-            tipster. TipLab is a research and information service — we do not accept wagers, hold user funds,
-            or operate as a bookmaker, and we are not affiliated with any sportsbook.
-          </p>
+          <p>Public sports feeds (ESPN, bo3, a multi-book odds aggregator) plus our own ratings. Research service — no wagers taken, no bookmaker affiliation.</p>
         </article>
       </section>
     </>
