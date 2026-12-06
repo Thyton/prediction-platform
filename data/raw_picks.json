@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T15:56:52.484964+00:00",
+ "generatedAt": "2026-12-06T16:27:19.411039+00:00",
  "picks": [
   {
    "gameId": "nba:401937100",
@@ -73,28 +73,6 @@
   {
    "gameId": "esports:135411",
    "match": "Ground Zero vs Rooster",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135410",
-   "match": "Staqued vs Killzone",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135412",
-   "match": "Markandlarry vs Abyssal",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -185,6 +163,17 @@
    ]
   },
   {
+   "gameId": "esports:134558",
+   "match": "Luntiki vs Wbt",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ger2:401885037",
    "match": "1. FC Heidenheim 1846 @ St. Pauli",
    "league": "2. Bundesliga",
@@ -257,6 +246,17 @@
    ]
   },
   {
+   "gameId": "esports:135498",
+   "match": "Ex Alter Ego vs Nexvoid",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:135499",
    "match": "Morningstar vs Avengers Cn",
    "league": "Esports",
@@ -271,11 +271,10 @@
    "gameId": "epl:401879212",
    "match": "Fulham @ Everton",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 2.41 \u2192 36.00 (-93%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -285,8 +284,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.80 \u2192 1.12 (+61%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -323,12 +321,10 @@
    "gameId": "ita2:401899519",
    "match": "Sudtirol @ US Avellino",
    "league": "Serie B",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 1.83 \u2192 12.00 (-85%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -338,7 +334,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -348,7 +344,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -359,39 +355,39 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.56 \u2192 3.50 (-56%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.57 \u2192 3.45 (-55%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "esp2:401883099",
    "match": "Almer\u00eda @ Castell\u00f3n",
    "league": "La Liga 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.71 \u2192 2.10 (-18%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "facup:401933794",
    "match": "Plymouth Argyle @ Crewe Alexandra",
    "league": "FA Cup",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.87 \u2192 3.45 (-46%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "ligapt:401885383",
    "match": "Gil Vicente @ Estrela",
    "league": "Portugal Primeira Liga",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 2.52 \u2192 2.30 (+10%) \u2014 market confirming"
+    "Drift against the favourite: 2.45 \u2192 3.15 (-22%) \u2014 money moving the other way"
    ]
   },
   {
@@ -402,11 +398,11 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.25 \u2192 2.75 (-18%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.30 \u2192 2.60 (-12%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "esports-poly:9487146055",
+   "gameId": "esports-poly:2820042227",
    "match": "Staqued vs KZG",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -423,7 +419,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -433,17 +429,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "ita2:401899516",
    "match": "Palermo @ Hellas Verona",
    "league": "Serie B",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.20 \u2192 2.50 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -623,6 +620,16 @@
    ]
   },
   {
+   "gameId": "nfl:401873101",
+   "match": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+   "league": "NFL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ligapt:401885381",
    "match": "Vit\u00f3ria de Guimaraes @ Estoril",
    "league": "Portugal Primeira Liga",
@@ -670,8 +677,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.40 \u2192 1.29 (+8%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -761,11 +767,10 @@
    "gameId": "ligapt:401885380",
    "match": "Acad\u00e9mico de Viseu @ FC Famalicao",
    "league": "Portugal Primeira Liga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.95 \u2192 2.15 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -872,9 +877,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:507254160",
-   "match": "33 vs Nuclear TigeRES",
-   "league": "Esports \u00b7 Counter-Strike",
+   "gameId": "ligaprof:401937453",
+   "match": "Independiente @ River Plate",
+   "league": "Argentina Liga Profesional",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -882,9 +887,9 @@
    ]
   },
   {
-   "gameId": "ligaprof:401937453",
-   "match": "Independiente @ River Plate",
-   "league": "Argentina Liga Profesional",
+   "gameId": "esports-poly:6394209584",
+   "match": "33 vs Nuclear TigeRES",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -983,7 +988,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3011285892",
+   "gameId": "esports-poly:401393900",
    "match": "ShindeN vs DENDELE CS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -993,7 +998,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8512334292",
+   "gameId": "esports-poly:9589755304",
    "match": "Procyon Gaming vs BARCA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
