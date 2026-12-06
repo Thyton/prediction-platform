@@ -16,7 +16,7 @@ Sources (both free, no auth):
   - Kalshi public API: api.elections.kalshi.com/trade-api/v2/markets
     fields: title, yes_bid, yes_ask, last_price, close_time, status
 """
-import argparse, datetime, json, os, sys, urllib.request, urllib.error
+import argparse, datetime, json, os, re, sys, urllib.request, urllib.error
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
@@ -156,6 +156,68 @@ def poly_esports_odds():
     out.sort(key=lambda r: -r["volume24h"])
     return out
 
+def _norm_question(q):
+    """Family key for dedup: lowercase, strip deadlines and filler so
+    'Will Satoshi move any Bitcoin in 2026?' and '...by December 31, 2027?'
+    collapse to one family."""
+    s = (q or "").lower()
+    s = re.sub(r"\b(by|before|after|in|on)\s+(january|february|march|april|may|june|july|august|september|october|november|december)?\s*\d{1,2}(st|nd|rd|th)?,?\s*\d{4}|\b(19|20)\d{2}\b", " ", s)
+    s = re.sub(r"[^a-z0-9 ]", " ", s)
+    words = [w for w in s.split() if w not in ("will", "the", "a", "an", "of", "by", "in", "before", "after", "on", "to")]
+    return " ".join(words[:7])
+
+def dedupe_families(rows, per_event=2):
+    """Two-stage thinning:
+    1. sibling deadline markets collapse to the most-traded row per family;
+    2. per source-event (volume24h+tag identical rows come from one event),
+       keep at most `per_event` so one race/price-range can't flood a tag."""
+    best = {}
+    for r in rows:
+        k = _norm_question(r["question"])
+        if not k:
+            continue
+        cur = best.get(k)
+        if cur is None or (r.get("volume24h") or 0) > (cur.get("volume24h") or 0):
+            best[k] = r
+    rows = list(best.values())
+    # event grouping: same tag + same volume + same endsAt == same event
+    per_ev = {}
+    out = []
+    for r in sorted(rows, key=lambda m: -(m.get("volume24h") or 0)):
+        ek = (r.get("tag") or "", round(r.get("volume24h") or 0, 2), r.get("endsAt") or "")
+        n = per_ev.get(ek, 0)
+        if n >= per_event:
+            continue
+        per_ev[ek] = n + 1
+        out.append(r)
+    return out
+
+# keyword -> tag for Kalshi rows (they arrive uncategorized)
+KALSHI_TAGS = [
+    ("fed", "economics"), ("interest rate", "economics"), ("inflation", "economics"),
+    ("gdp", "economics"), ("recession", "economics"), ("unemployment", "economics"),
+    ("bitcoin", "crypto"), ("btc", "crypto"), ("ethereum", "crypto"), ("crypto", "crypto"),
+    ("president", "politics"), ("election", "politics"), ("senate", "politics"),
+    ("congress", "politics"), ("prime minister", "politics"), ("party", "politics"),
+    ("pope", "world"), ("nobel", "culture"), ("oscar", "culture"), ("grammy", "culture"),
+    ("album", "culture"), ("movie", "culture"), ("box office", "culture"),
+    ("mars", "science"), ("moon", "science"), ("nasa", "science"), ("spacex", "science"),
+    ("factored", "science"), ("prize problem", "science"), ("turing", "science"),
+    ("ai", "tech"), ("gpt", "tech"), ("openai", "tech"), ("grok", "tech"), ("apple", "tech"),
+    ("iphone", "tech"), ("tesla", "tech"), ("chip", "tech"),
+]
+
+def tag_kalshi(rows):
+    for r in rows:
+        if r.get("tag"):
+            continue
+        q = (r.get("question") or "").lower()
+        for kw, tag in KALSHI_TAGS:
+            if kw in q:
+                r["tag"] = tag
+                break
+    return rows
+
 def poly_markets(limit=40):
     """Top open Polymarket events across our non-sports tags, ranked by 24h
     volume. Tag-driven so the section stays about predictions, not bookmaker
@@ -257,6 +319,10 @@ def main():
     except Exception as e:
         print(f"! polymarket: {e}", file=sys.stderr)
     markets += kalshi_markets()
+    tag_kalshi(markets)
+    # sibling deadline markets ("...by Dec 31 2027?" / "...in 2026?") are one
+    # question at many dates: keep only the most-traded row of each family
+    markets = dedupe_families(markets)
     markets.sort(key=lambda m: -m["volume24h"])
     payload = {
         "generatedAt": datetime.datetime.now(datetime.UTC).isoformat(),
@@ -264,9 +330,10 @@ def main():
     }
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     json.dump(payload, open(a.out, "w"), indent=1)
-    print(f"markets: {len(payload['markets'])} kept "
+    print(f"markets: {len(payload['markets'])} kept after dedupe "
           f"(poly={sum(1 for m in markets if m['source']=='polymarket')}, "
-          f"kalshi={sum(1 for m in markets if m['source']=='kalshi')})")
+          f"kalshi={sum(1 for m in markets if m['source']=='kalshi')}, "
+          f"tagged={sum(1 for m in markets if m.get('tag'))})")
     return 0
 
 if __name__ == "__main__":
