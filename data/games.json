@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T03:23:25.411671+00:00",
+ "generatedAt": "2026-12-06T03:53:56.879012+00:00",
  "games": [
   {
    "id": "ncaab:401909745",
@@ -304,33 +304,6 @@
    "mapScore": [
     1,
     2
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:134616",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Saw vs Big",
-   "home": "Big",
-   "away": "Saw",
-   "startsAt": "2026-12-05T18:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Big",
-     "bestOdds": 1.15,
-     "otherOdds": 4.8,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "espn-fallback"
-    }
-   },
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    2,
-    1
    ],
    "drawPossible": false
   },
@@ -748,24 +721,6 @@
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892860/panthers-canadiens",
-   "drawPossible": false
-  },
-  {
-   "id": "esports:134554",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Noir Verse vs Infinite Gaming",
-   "home": "Infinite Gaming",
-   "away": "Noir Verse",
-   "startsAt": "2026-12-05T18:30:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    2,
-    1
-   ],
    "drawPossible": false
   },
   {
@@ -2094,33 +2049,6 @@
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892862/devils-penguins",
-   "drawPossible": false
-  },
-  {
-   "id": "esports:135313",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Kappa Bar 1 vs Sokerorg",
-   "home": "Sokerorg",
-   "away": "Kappa Bar 1",
-   "startsAt": "2026-12-05T20:05:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Sokerorg",
-     "bestOdds": 1.04,
-     "otherOdds": 8.6,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "espn-fallback"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
    "drawPossible": false
   },
   {
@@ -3809,37 +3737,6 @@
    "drawPossible": false
   },
   {
-   "id": "ncaab:401911350",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Santa Clara Broncos @ Grand Canyon Lopes",
-   "home": "Grand Canyon Lopes",
-   "away": "Santa Clara Broncos",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2253.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
-   "homeAbbr": "GCU",
-   "awayAbbr": "SCU",
-   "homeId": "2253",
-   "awayId": "2541",
-   "startsAt": "2026-12-06T01:00Z",
-   "state": "in",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401911350",
-   "_cid": "401911350",
-   "markets": {
-    "h2h": {
-     "outcome": "Grand Canyon Lopes",
-     "bestOdds": 1.29,
-     "otherOdds": 12.8,
-     "bookCount": "2",
-     "favSide": "home",
-     "source": "espn-fallback"
-    }
-   },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
    "id": "ncaab:401920985",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -3964,6 +3861,37 @@
    "drawPossible": false
   },
   {
+   "id": "ncaab:401911350",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Santa Clara Broncos @ Grand Canyon Lopes",
+   "home": "Grand Canyon Lopes",
+   "away": "Santa Clara Broncos",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2253.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
+   "homeAbbr": "GCU",
+   "awayAbbr": "SCU",
+   "homeId": "2253",
+   "awayId": "2541",
+   "startsAt": "2026-12-06T01:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401911350",
+   "_cid": "401911350",
+   "markets": {
+    "h2h": {
+     "outcome": "Grand Canyon Lopes",
+     "bestOdds": 1.29,
+     "otherOdds": 3.75,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911350/santa-clara-grand-canyon",
+   "drawPossible": false
+  },
+  {
    "id": "ncaab:401909777",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -4046,8 +3974,8 @@
    "markets": {
     "h2h": {
      "outcome": "Indiana Hoosiers",
-     "bestOdds": 1.206,
-     "otherOdds": 5.9,
+     "bestOdds": 1.148,
+     "otherOdds": 11.0,
      "bookCount": "2",
      "favSide": "home",
      "source": "espn-fallback"
@@ -4077,9 +4005,9 @@
    "markets": {
     "h2h": {
      "outcome": "UTSA Roadrunners",
-     "bestOdds": 1.488,
+     "bestOdds": 1.787,
      "otherOdds": 2.7,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "home",
      "source": "espn-fallback"
     }
@@ -4101,21 +4029,21 @@
    "homeId": "30",
    "awayId": "15",
    "startsAt": "2026-12-06T01:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "hockey/nhl",
    "_eid": "401892868",
    "_cid": "401892868",
    "markets": {
     "h2h": {
      "outcome": "Minnesota Wild",
-     "bestOdds": 1.625,
+     "bestOdds": 1.505,
      "otherOdds": 2.64,
-     "bookCount": "2",
+     "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892868/flyers-wild",
    "drawPossible": false
   },
   {
@@ -4132,21 +4060,21 @@
    "homeId": "47",
    "awayId": "2261",
    "startsAt": "2026-12-06T01:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401929290",
    "_cid": "401929290",
    "markets": {
     "h2h": {
      "outcome": "Howard Bison",
-     "bestOdds": 2.8,
+     "bestOdds": 1.294,
      "otherOdds": 3.7,
-     "bookCount": "2",
+     "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929290/hampton-howard",
    "drawPossible": false
   },
   {
@@ -4170,7 +4098,7 @@
    "markets": {
     "h2h": {
      "outcome": "Oregon State Beavers",
-     "bestOdds": 1.714,
+     "bestOdds": 1.062,
      "otherOdds": 13.0,
      "bookCount": "2",
      "favSide": "home",
@@ -4194,21 +4122,84 @@
    "homeId": "253",
    "awayId": "2692",
    "startsAt": "2026-12-06T01:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401913425",
    "_cid": "401913425",
    "markets": {
     "h2h": {
-     "outcome": "Weber State Wildcats",
-     "bestOdds": 2.54,
-     "otherOdds": 8.0,
-     "bookCount": "2",
-     "favSide": "away",
+     "outcome": "Southern Utah Thunderbirds",
+     "bestOdds": 1.541,
+     "otherOdds": 2.54,
+     "bookCount": "1",
+     "favSide": "home",
      "source": "espn-fallback"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913425/weber-st-southern-utah",
+   "drawPossible": false
+  },
+  {
+   "id": "esports:135468",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Desi Boyz vs Iowa Stormboar",
+   "home": "Iowa Stormboar",
+   "away": "Desi Boyz",
+   "startsAt": "2026-12-06T02:00:00.000+00:00",
+   "state": "finished",
+   "markets": {},
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:135466",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Marsborne vs Kodex Esports",
+   "home": "Kodex Esports",
+   "away": "Marsborne",
+   "startsAt": "2026-12-06T02:00:00.000+00:00",
+   "state": "finished",
+   "markets": {},
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:134753",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Elusive vs Swole Patrol",
+   "home": "Swole Patrol",
+   "away": "Elusive",
+   "startsAt": "2026-12-06T02:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Swole Patrol",
+     "bestOdds": 1.01,
+     "otherOdds": 14.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
    "drawPossible": false
   },
   {
@@ -4231,11 +4222,11 @@
    "_cid": "401917383",
    "markets": {
     "h2h": {
-     "outcome": "UC Riverside Highlanders",
-     "bestOdds": 1.308,
-     "otherOdds": 3.6,
+     "outcome": "California Baptist Lancers",
+     "bestOdds": 3.6,
+     "otherOdds": 4.8,
      "bookCount": "2",
-     "favSide": "home",
+     "favSide": "away",
      "source": "espn-fallback"
     }
    },
@@ -4256,7 +4247,7 @@
    "homeId": "2540",
    "awayId": "13",
    "startsAt": "2026-12-06T02:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401917380",
    "_cid": "401917380",
@@ -4270,7 +4261,7 @@
      "source": "espn-fallback"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917380/cal-poly-santa-barbara",
    "drawPossible": false
   },
   {
@@ -4326,7 +4317,7 @@
     "h2h": {
      "outcome": "Seattle U Redhawks",
      "bestOdds": 1.704,
-     "otherOdds": 3.31,
+     "otherOdds": 15.0,
      "bookCount": "2",
      "favSide": "away",
      "source": "espn-fallback"
@@ -4356,7 +4347,7 @@
    "markets": {
     "h2h": {
      "outcome": "Portland Trail Blazers",
-     "bestOdds": 1.625,
+     "bestOdds": 1.606,
      "otherOdds": 2.42,
      "bookCount": "2",
      "favSide": "home",
@@ -4388,7 +4379,7 @@
     "h2h": {
      "outcome": "UC Irvine Anteaters",
      "bestOdds": 1.323,
-     "otherOdds": 3.5,
+     "otherOdds": 19.0,
      "bookCount": "2",
      "favSide": "home",
      "source": "espn-fallback"
@@ -4419,7 +4410,7 @@
     "h2h": {
      "outcome": "Colorado Buffaloes",
      "bestOdds": 1.602,
-     "otherOdds": 5.38,
+     "otherOdds": 6.42,
      "bookCount": "2",
      "favSide": "home",
      "source": "espn-fallback"
@@ -4450,7 +4441,7 @@
     "h2h": {
      "outcome": "Los Angeles Kings",
      "bestOdds": 1.952,
-     "otherOdds": 3.9,
+     "otherOdds": 7.0,
      "bookCount": "2",
      "favSide": "home",
      "source": "espn-fallback"
@@ -4480,9 +4471,9 @@
    "markets": {
     "h2h": {
      "outcome": "Dallas Stars",
-     "bestOdds": 1.303,
+     "bestOdds": 1.253,
      "otherOdds": 4.1,
-     "bookCount": "2",
+     "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
     }
@@ -5865,8 +5856,8 @@
    "markets": {
     "h2h": {
      "outcome": "Merrimack Warriors",
-     "bestOdds": 1.377,
-     "otherOdds": 3.15,
+     "bestOdds": 1.351,
+     "otherOdds": 3.3,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -6017,7 +6008,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401918078",
    "_cid": "401918078",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Clemson Tigers",
+     "bestOdds": 1.01,
+     "otherOdds": 31.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918078/le-moyne-clemson",
    "drawPossible": false
   },
@@ -6149,7 +6149,7 @@
     "h2h": {
      "outcome": "Cincinnati Bengals",
      "bestOdds": 1.27,
-     "otherOdds": 3.95,
+     "otherOdds": 3.94,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -6210,8 +6210,8 @@
    "markets": {
     "h2h": {
      "outcome": "Green Bay Packers",
-     "bestOdds": 1.373,
-     "otherOdds": 3.2,
+     "bestOdds": 1.372,
+     "otherOdds": 3.21,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -6241,8 +6241,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Francisco 49ers",
-     "bestOdds": 1.275,
-     "otherOdds": 3.9,
+     "bestOdds": 1.273,
+     "otherOdds": 3.92,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -6362,7 +6362,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401925823",
    "_cid": "401925823",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Charlotte 49ers",
+     "bestOdds": 1.042,
+     "otherOdds": 13.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925823/north-alabama-charlotte",
    "drawPossible": false
   },
@@ -6384,7 +6393,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401925776",
    "_cid": "401925776",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Davidson Wildcats",
+     "bestOdds": 1.8,
+     "otherOdds": 2.05,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925776/davidson-charleston",
    "drawPossible": false
   },
@@ -6406,7 +6424,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401924878",
    "_cid": "401924878",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Sacred Heart Pioneers",
+     "bestOdds": 1.87,
+     "otherOdds": 1.952,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924878/sacred-heart-saint-peters",
    "drawPossible": false
   },
@@ -6428,7 +6455,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401924860",
    "_cid": "401924860",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Siena Saints",
+     "bestOdds": 1.645,
+     "otherOdds": 2.3,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924860/siena-quinnipiac",
    "drawPossible": false
   },
@@ -6450,7 +6486,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401924846",
    "_cid": "401924846",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Niagara Purple Eagles",
+     "bestOdds": 1.42,
+     "otherOdds": 2.95,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924846/rider-niagara",
    "drawPossible": false
   },
@@ -6560,7 +6605,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401919009",
    "_cid": "401919009",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Tulane Green Wave",
+     "bestOdds": 1.459,
+     "otherOdds": 2.8,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919009/louisiana-tulane",
    "drawPossible": false
   },
@@ -6582,7 +6636,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401911340",
    "_cid": "401911340",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Air Force Falcons",
+     "bestOdds": 1.377,
+     "otherOdds": 3.15,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911340/navy-air-force",
    "drawPossible": false
   },
@@ -6604,7 +6667,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401911257",
    "_cid": "401911257",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Saint Louis Billikens",
+     "bestOdds": 1.011,
+     "otherOdds": 26.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911257/se-missouri-saint-louis",
    "drawPossible": false
   },
@@ -6688,7 +6760,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401929382",
    "_cid": "401929382",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Arkansas State Red Wolves",
+     "bestOdds": 1.16,
+     "otherOdds": 5.55,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929382/little-rock-arkansas-st",
    "drawPossible": false
   },
@@ -6887,7 +6968,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401911315",
    "_cid": "401911315",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Brown Bears",
+     "bestOdds": 1.435,
+     "otherOdds": 2.9,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911315/brown-c-connecticut",
    "drawPossible": false
   },
@@ -6971,7 +7061,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401929364",
    "_cid": "401929364",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Washington State Cougars",
+     "bestOdds": 1.154,
+     "otherOdds": 5.7,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929364/n-dakota-st-washington-st",
    "drawPossible": false
   },
@@ -6993,7 +7092,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401926785",
    "_cid": "401926785",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Jacksonville State Gamecocks",
+     "bestOdds": 1.645,
+     "otherOdds": 2.3,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926785/louisiana-tech-jax-state",
    "drawPossible": false
   },
@@ -7015,7 +7123,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401925833",
    "_cid": "401925833",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "North Texas Mean Green",
+     "bestOdds": 1.005,
+     "otherOdds": 36.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925833/miss-valley-st-north-texas",
    "drawPossible": false
   },
@@ -7037,7 +7154,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401922050",
    "_cid": "401922050",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "James Madison Dukes",
+     "bestOdds": 1.206,
+     "otherOdds": 4.7,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922050/longwood-james-madison",
    "drawPossible": false
   },
@@ -7081,7 +7207,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401920800",
    "_cid": "401920800",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Auburn Tigers",
+     "bestOdds": 1.002,
+     "otherOdds": 41.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920800/e-kentucky-auburn",
    "drawPossible": false
   },
@@ -7103,7 +7238,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401920311",
    "_cid": "401920311",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Murray State Racers",
+     "bestOdds": 1.267,
+     "otherOdds": 3.95,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920311/murray-st-georgia-tech",
    "drawPossible": false
   },
@@ -7125,7 +7269,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401917561",
    "_cid": "401917561",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Stanford Cardinal",
+     "bestOdds": 1.143,
+     "otherOdds": 6.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917561/pacific-stanford",
    "drawPossible": false
   },
@@ -7305,8 +7458,8 @@
    "markets": {
     "h2h": {
      "outcome": "Kansas Jayhawks",
-     "bestOdds": 1.336,
-     "otherOdds": 3.4,
+     "bestOdds": 1.37,
+     "otherOdds": 3.2,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -7566,8 +7719,8 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Lakers",
-     "bestOdds": 1.704,
-     "otherOdds": 2.2,
+     "bestOdds": 1.741,
+     "otherOdds": 2.14,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -7625,7 +7778,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401925868",
    "_cid": "401925868",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Tulsa Golden Hurricane",
+     "bestOdds": 1.167,
+     "otherOdds": 5.4,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925868/tulsa-missouri-st",
    "drawPossible": false
   },
@@ -7836,8 +7998,8 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Texans",
-     "bestOdds": 1.769,
-     "otherOdds": 2.1,
+     "bestOdds": 1.763,
+     "otherOdds": 2.11,
      "bookCount": "1",
      "favSide": "away",
      "source": "espn-fallback"
@@ -7867,8 +8029,8 @@
    "markets": {
     "h2h": {
      "outcome": "Denver Nuggets",
-     "bestOdds": 1.106,
-     "otherOdds": 7.3,
+     "bestOdds": 1.102,
+     "otherOdds": 7.5,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -7929,8 +8091,8 @@
    "markets": {
     "h2h": {
      "outcome": "Burgos",
-     "bestOdds": 1.87,
-     "otherOdds": 4.0,
+     "bestOdds": 1.909,
+     "otherOdds": 3.9,
      "bookCount": "1",
      "favSide": "home",
      "source": "espn-fallback"
@@ -8843,7 +9005,16 @@
    "_path": "basketball/nba",
    "_eid": "401937079",
    "_cid": "401937079",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Boston Celtics",
+     "bestOdds": 1.599,
+     "otherOdds": 2.4,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "espn-fallback"
+    }
+   },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks",
    "drawPossible": false
   },
