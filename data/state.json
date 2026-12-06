@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T09:19:22.808687+00:00",
+ "generatedAt": "2026-12-06T09:49:57.820851+00:00",
  "picks": [
   {
    "gameId": "nba:401937100",
@@ -29,49 +29,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401924914",
-   "match": "UNLV Rebels @ San Diego State Aztecs",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401923403",
-   "match": "New Hampshire Wildcats @ Boston University Terriers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920384",
-   "match": "Virginia Tech Hokies @ West Virginia Mountaineers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401929279",
-   "match": "Temple Owls @ Pennsylvania Quakers",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "esports:135436",
    "match": "Isurus Gaming Cs Go vs Barca Br",
@@ -152,16 +109,6 @@
    "gameId": "ncaab:401911042",
    "match": "Miami (OH) RedHawks @ Buffalo Bulls",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports:135435",
-   "match": "Low Cortisol Br vs Procyon Gaming",
-   "league": "Esports",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -706,6 +653,17 @@
    ]
   },
   {
+   "gameId": "esports:134462",
+   "match": "Legacy Br vs Nip",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "superlig:401888229",
    "match": "Kocaelispor @ Erzurum BB",
    "league": "Turkish Super Lig",
@@ -887,7 +845,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:842802144",
+   "gameId": "esports-poly:4810779578",
    "match": "GenOne vs XMETA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -897,7 +855,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6769013856",
+   "gameId": "esports-poly:2573305949",
    "match": "Lunacy Team vs Nice Try",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -937,16 +895,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:9082588200",
-   "match": "Aurora Gaming vs Natus Vincere",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ligapt:401885383",
    "match": "Gil Vicente @ Estrela",
    "league": "Portugal Primeira Liga",
@@ -977,7 +925,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:98397755",
+   "gameId": "esports-poly:4164215936",
+   "match": "Aurora Gaming vs Natus Vincere",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:3680730452",
    "match": "Bilibili Gaming vs Fnatic",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1028,17 +986,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2655813202",
-   "match": "Spirit vs MOUZ",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:8381485671",
+   "gameId": "esports-poly:4154786830",
    "match": "Team Yandex vs Team Liquid",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1048,7 +996,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4188984557",
+   "gameId": "esports-poly:336068716",
    "match": "Team Nemesis vs PlayTime",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1058,8 +1006,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:3868351883",
+   "gameId": "esports-poly:6803962291",
    "match": "Xtreme Gaming vs Natus Vincere",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:3243093355",
+   "match": "Team Tidebound vs RISE",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
@@ -1136,13 +1094,23 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.35 \u2192 2.15 (+9%) \u2014 market confirming"
+    "Steam: favourite shortened 2.35 \u2192 2.10 (+12%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "facup:401933815",
    "match": "Barnet @ Plymouth Parkway",
    "league": "FA Cup",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9582230785",
+   "match": "Spirit vs MOUZ",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1228,7 +1196,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.05 \u2192 2.40 (-15%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.05 \u2192 2.55 (-20%) \u2014 money moving the other way"
    ]
   },
   {
