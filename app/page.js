@@ -221,7 +221,7 @@ export default async function Home() {
             ? <><span className="live-pulse" />{" "}{signals.length} live now — signals are firing</>
             : sinceLast != null && sinceLast < 180
               ? <>Last pick graded <b>{sinceLast}m ago</b> · <Link href="/record">see it</Link></>
-              : <>{picks.length} open picks right now · <Link href="/record">the full record</Link></>}
+              : <>{picks.length} open {picks.length === 1 ? "pick" : "picks"} right now · <Link href="/record">the full record</Link></>}
         </p>
         {!user && picks.length > 0 && (
           <p className="pulse-line">
