@@ -59,6 +59,34 @@ Also landed 2026-12-05, later: WNBA and Europa League sport hubs were 404s
 consumes its token and signs the member in, and the app has branded 404
 (`app/not-found.js`) and error (`app/error.js`) pages.
 
+## 0c. Shipped 2026-12-06 — prediction markets + the engagement loop
+
+Two features landed and are live (commits `1a3cc16`, `8b367c6`):
+
+- **Prediction markets `/markets`** (beyond sports). `engine/markets.py` pulls
+  top questions from Polymarket `/events` (tag-driven: politics, crypto, econ,
+  world, culture, tech, ai) and Kalshi `/events` with nested markets. Ranked
+  by 24h volume, 0.02–0.98 prob band, max 3 markets per event. The page shows
+  the crowd's consensus % — no model claims on it yet. Wired into `cycle.py`
+  as a non-fatal step: a dead sports odds key cannot blank this section.
+  Gotchas learned the hard way: Polymarket's `/markets` endpoint *ignores*
+  `tag_slug` (only `/events` honors it), and Kalshi's bare `/markets` listing
+  is parlay legs at 0 cents — the real questions live on `/events` with
+  `with_nested_markets=true`, prices in `*_dollars` string fields.
+  **Marco's laptop DNS is poisoned** for both domains (ISP sinkhole) — GitHub
+  runners are fine; local testing needs `--resolve` pinning.
+- **Pick'em + leaderboard + grades** (the competitor loop — Action Network's
+  consensus, SportsLine's grades, SharpSide's leaderboard):
+  - `POST /api/pickem` — a member calls any tracked game home/away/draw
+    before kickoff (409 after). `GET /api/pickem/mine` grades calls live from
+    the games snapshot (`hs`/`as_`) with the desk ledger as fallback.
+  - `GET /api/pickem/consensus?ids=` — member split per game; the match sheet
+    shows "X% picked home" before you lock. Public, aggregated only.
+  - Leaderboard on `/record` + `/api/leaderboard` — masked emails, minimum
+    5 graded calls. `lib/pickem.js` is the one grading helper both use.
+  - A/B/C grade badge on open pick cards (`lib/grade.js`): PREMIUM≥.78→A,
+    HIGH≥.70→B, else C — aligned with `model.py`'s tiers, never free-form.
+
 **Everything below is committed and pushed on `main`. Nothing is half-saved.**
 Deploys are current — every ship in this section is live. The `engine/ship.sh`
 retry script is the way to land future changes.
