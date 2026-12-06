@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import PickemButtons from "./pickem-buttons";
 
 // The expandable match sheet. Tap a game row and it opens in place: score,
 // status, team stat comparison and player leaders. One tap closes it again.
@@ -59,6 +60,9 @@ export default function MatchSheet({ game, open, onToggle }) {
   const [loading, setLoading] = useState(false);
   const gid = game?.id;
   const live = game?.state === "in";
+  // the sheet only exists for pre-game and live games; once finished the row
+  // itself shows the score, and a pick call would be pointless
+  const canPick = game && game.state !== "post" && !live;
 
   useEffect(() => {
     if (!open || !gid) return;
@@ -91,6 +95,7 @@ export default function MatchSheet({ game, open, onToggle }) {
       </button>
       {open && (
         <div className="sheet">
+          {canPick && <PickemButtons gameId={gid} drawPossible={game?.drawPossible} />}
           {loading && !d && <p className="sheet-loading">Loading match details…</p>}
           {d && !d.error ? (
             <>

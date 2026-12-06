@@ -1,4 +1,5 @@
 import { getRecord, getLedger, readBacktest, backtestMeta, getBySport, streakOf, fmtTime, SPORT_LABEL } from "../../lib/data";
+import { leaderboardRows } from "../../lib/pickem";
 
 export const dynamic = "force-dynamic";
 
@@ -15,7 +16,7 @@ function TeamPill({ p, side }) {
   );
 }
 
-export default function RecordPage() {
+export default async function RecordPage() {
   const r = getRecord();
   const meta = backtestMeta();
   // each table holds only its own source, so no pick is listed twice
@@ -23,6 +24,7 @@ export default function RecordPage() {
   const forward = getLedger().filter((i) => i.result).reverse();
   const bySport = getBySport();
   const streak = streakOf(getLedger());
+  const board = await leaderboardRows();
   // "last 100" strips: the record is public in full, these are just the
   // windows people actually scan (this week, this month).
   const strip = (n) => getLedger().filter((i) => i.result).slice(-n).reverse();
@@ -91,6 +93,34 @@ export default function RecordPage() {
           This is the honest sample: picks were published before kickoff and locked with a timestamp.
           {r.forward.graded < 30 && " It is still small — judge it after ~50 picks."}
         </p>
+      </section>
+
+      <section style={{ marginTop: 34 }}>
+        <div className="section-head">
+          <div><p className="eyebrow">PICK&apos;EM LEADERBOARD</p><h2>Members beating the desk</h2></div>
+        </div>
+        {board.length ? (
+          <table>
+            <thead>
+              <tr><th>Member</th><th>Record</th><th>Win %</th><th className="hide-sm">Picks graded</th></tr>
+            </thead>
+            <tbody>
+              {board.map((row, i) => (
+                <tr key={row.user}>
+                  <td><span className="league">#{i + 1}</span> {row.user}</td>
+                  <td>{row.won}–{row.settled - row.won}</td>
+                  <td className={row.winPct >= 50 ? "win" : "loss"}>{row.winPct.toFixed(1)}%</td>
+                  <td className="hide-sm">{row.settled}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        ) : (
+          <p className="muted-note">
+            No leaderboard yet — open any game on <a href="/games">All games</a>, tap Details and make your
+            call before kickoff. Five graded calls put you on the board.
+          </p>
+        )}
       </section>
 
       <section style={{ marginTop: 34 }}>

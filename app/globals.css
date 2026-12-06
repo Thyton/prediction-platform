@@ -233,6 +233,23 @@ footer { margin-top: 70px; padding: 26px 0 44px; border-top: 1px solid var(--lin
 .pick-price { font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .pick-tier { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
 .pick-tier.PREMIUM { color: var(--accent); } .pick-tier.HIGH { color: var(--blue); }
+
+/* pick grade badge (A/B/C) — the SportsLine/Action-Network mechanic: a grade
+   a member can scan, derived from the model's own conviction, never free-form */
+.grade { display: inline-flex; align-items: center; justify-content: center;
+  min-width: 22px; height: 22px; padding: 0 6px; border-radius: 6px;
+  font-weight: 800; font-size: 12.5px; margin-right: 8px; vertical-align: middle; }
+.grade.A { background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); border: 1px solid var(--accent); }
+.grade.B { background: color-mix(in srgb, var(--blue) 15%, transparent); color: var(--blue); border: 1px solid var(--blue); }
+.grade.C { background: color-mix(in srgb, var(--dim) 12%, transparent); color: var(--dim); border: 1px solid var(--dim); }
+
+/* pick'em — the member's own call, in the match sheet */
+.pickem { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; }
+.pickem-label { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); margin: 0 0 8px; }
+.pickem-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.pickem-err { color: var(--loss, #c96a6a); font-size: 13px; margin: 8px 0 0; }
+.pickem-ok { color: var(--win, #4ba477); font-size: 13px; margin: 8px 0 0; }
+.pickem-crowd { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
 .pick-result { font-size: 13px; font-weight: 800; }
 .pick-result.win { color: var(--accent); } .pick-result.loss { color: var(--bad); }
 

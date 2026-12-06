@@ -4,6 +4,7 @@ import { getActivity, getActivityDays } from "../lib/activity";
 import { headers } from "next/headers";
 import { currentUser } from "../lib/session";
 import { isFollowing } from "../lib/userstats";
+import { pickGrade } from "../lib/grade";
 import Waitlist from "./waitlist";
 import Tabs from "./tabs";
 import FollowButton from "./follow-button";
@@ -46,11 +47,13 @@ function PickCard({ p, trackable, following, isNew, run }) {
   const picked = p.side === "home" ? p.home : p.away;
   const pickedLogo = p.side === "home" ? p.homeLogo : p.awayLogo;
   const graded = ["correct", "wrong", "push"].includes(p.result);
+  const grade = pickGrade(p);
   return (
     <article className={"pick" + (p.result === "correct" ? " won" : p.result === "wrong" ? " lost" : "")}>
       <div className="pick-main">
         <div className="pick-league">
           <span className="league">{SPORT_LABEL[p.sport] || p.league}</span>
+          {!graded && <span className={"grade " + grade} title={`Model conviction grade ${grade}`}>{grade}</span>}
           {isNew && <span className="newflag">NEW</span>}
           {run && run.n >= 3 && (
             <span className={"runflag " + (run.kind === "correct" ? "hot" : "cold")}>
