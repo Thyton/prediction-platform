@@ -72,6 +72,8 @@ jobs:
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          # free plan = 500 credits/mo; cap how many sports fetch per pass
+          ODDS_SPORTS_LIMIT: "6"
           # esports odds (PandaScore free tier); absent = esports stays model-priced
           PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
           # notify_alerts() posts to /api/alerts, which rejects a call without this

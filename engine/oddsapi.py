@@ -236,6 +236,19 @@ def enrich(games, sport_keys=None):
     wanted = {g["sport"] for g in games}
     if sport_keys:
         wanted &= set(sport_keys)
+    # Free-plan economics: each sport fetched = 1 credit per pass, and dozens
+    # of passes a day burn 500 credits in a day. When ODDS_SPORTS_LIMIT is set,
+    # only the highest-volume sports get market prices; the rest ride ESPN
+    # fallback. Ordered by typical board volume.
+    limit = os.environ.get("ODDS_SPORTS_LIMIT", "")
+    if limit:
+        priority = ["ncaab", "nba", "nhl", "nfl", "epl", "ncaaf", "atp", "wta",
+                    "laliga", "seriea", "bundesliga", "ligue1", "mlb", "wnba", "mls"]
+        keep = [s for s in priority if s in wanted][:int(limit)]
+        if len(wanted) > len(keep):
+            print(f"  oddsapi: budget mode — fetching {len(keep)} of {len(wanted)} "
+                  f"sports ({sorted(wanted - set(keep))} ride ESPN fallback)", file=sys.stderr)
+            wanted = set(keep)
     price_map = {}
     # fetch sports in parallel: serially this alone was ~90s per cycle
     from concurrent.futures import ThreadPoolExecutor
