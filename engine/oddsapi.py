@@ -38,6 +38,9 @@ SPORTS = {
 
 UA = {"User-Agent": "TipLab/1.0 (+https://tiplab.io)", "Accept": "application/json"}
 
+# remaining-balance readings collected during this pass (enrich() persists the min)
+_LAST_REMAINING = []
+
 
 def norm(name):
     """Loose key for team matching across sources."""
@@ -87,6 +90,40 @@ class OddsKeyError(Exception):
     for days. That exact failure ran 2026-12-03 to 2026-12-05 unnoticed."""
 
 
+# ---- credit budget (the free plan is 500/month; the old 20K plan absorbed
+# ~16 credits per full pass dozens of times a day — the free tier cannot) ----
+CREDITS_STATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", ".odds_credits.json")
+CREDIT_FLOOR = int(os.environ.get("ODDS_CREDIT_FLOOR", "40"))  # reserve for live signals
+
+def _load_credits():
+    try:
+        return json.load(open(CREDITS_STATE))
+    except Exception:
+        return {}
+
+def _save_credits(remaining, month):
+    try:
+        json.dump({"remaining": remaining, "month": month}, open(CREDITS_STATE, "w"))
+    except Exception:
+        pass
+
+def credits_available():
+    """Remaining credits this month, as last reported by the API. A new month
+    resets the pot (the provider resets on the 1st 00:00 UTC). Unknown -> assume
+    available so a missing file never starves the board."""
+    import datetime as _dt
+    st = _load_credits()
+    this_month = _dt.datetime.now(_dt.UTC).strftime("%Y-%m")
+    if st.get("month") != this_month:
+        return None                      # fresh month: unknown, spend freely
+    r = st.get("remaining")
+    return None if r is None else int(r)
+
+def credits_low():
+    r = credits_available()
+    return r is not None and r <= CREDIT_FLOOR
+
+
 def fetch_sport(sport, timeout=25):
     """Index complete moneyline quotes by home and away, retaining repeat fixtures."""
     key = os.environ.get("ODDS_API_KEY")
@@ -127,6 +164,10 @@ def fetch_sport(sport, timeout=25):
         print(f"  oddsapi {sport} fetch failed: {e}", file=sys.stderr)
         return {}
     if remaining is not None:
+        try:
+            _LAST_REMAINING.append(int(remaining))
+        except (TypeError, ValueError):
+            pass
         print(f"  odds credits left: {remaining}", flush=True)
 
     out = {}
@@ -181,7 +222,17 @@ def enrich(games, sport_keys=None):
 
     Raises OddsKeyError through fetch_sport when the key is dead: the caller
     (collector main) treats that as a failed collection, so the cycle never
-    publishes a price-less board as if it were a normal one."""
+    publishes a price-less board as if it were a normal one.
+
+    Credit budget: on the free plan (500/month) a full pass spends one credit
+    per active sport, and ~30-48 passes/day would burn the month by lunchtime.
+    When the tracked remaining balance is at or below the floor, skip the spend
+    entirely — ESPN fallback prices keep the board alive and the reserve pays
+    for live-signal refreshes instead."""
+    if credits_low():
+        print(f"  oddsapi: credit floor reached ({credits_available()} left), "
+              f"skipping odds fetch — ESPN fallback carries the board", file=sys.stderr)
+        return 0
     wanted = {g["sport"] for g in games}
     if sport_keys:
         wanted &= set(sport_keys)
@@ -197,6 +248,19 @@ def enrich(games, sport_keys=None):
             if m:
                 price_map[sport] = m
                 print(f"  {sport}: {len(m)} priced events", flush=True)
+
+    # persist the lowest remaining-balance reading this pass so the budget
+    # guard reflects reality even if a later fetch errors out
+    try:
+        import datetime as _dt
+        remaining = [int(r) for r in _LAST_REMAINING if r is not None]
+        if remaining:
+            month = _dt.datetime.now(_dt.UTC).strftime("%Y-%m")
+            cur = _load_credits()
+            if cur.get("month") != month or credits_available() is None or min(remaining) < credits_available():
+                _save_credits(min(remaining), month)
+    except Exception:
+        pass
 
     filled = 0
     for g in games:

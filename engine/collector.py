@@ -510,6 +510,16 @@ def main():
     except Exception as e:
         print(f"  oddsapi error: {e}", file=sys.stderr)
 
+    # esports prices from PandaScore (free tier). Drop-in: no token, no call,
+    # no failure can touch the sports pipeline.
+    try:
+        import espodds
+        es_filled = espodds.enrich(games)
+        if es_filled:
+            print(f"  pandascore filled {es_filled} esports games", file=sys.stderr)
+    except Exception as e:
+        print(f"  pandascore error: {e}", file=sys.stderr)
+
     # yesterday finished and left the board; a TBD placeholder from last week
     # is noise. Keep only today onward — history lives in the ledger, not here.
     cutoff = (datetime.datetime.now(datetime.UTC) - datetime.timedelta(hours=12)).isoformat()

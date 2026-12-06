@@ -216,6 +216,21 @@ def main():
                           "flags": flags}
             if not any(a.get("gameId") == "feed:odds" for a in alerts_out):
                 alerts_out.append(feed_alert)
+        # credits running out is the silent killer that emptied the board for
+        # two days in December. Surface it on the site while there is still
+        # time to top up (import here: oddsapi may be skipped on live passes).
+        try:
+            import oddsapi as _oa
+            cr = _oa.credits_available()
+            if cr is not None and cr <= _oa.CREDIT_FLOOR:
+                alerts_out.append({
+                    "gameId": "feed:credits", "match": "Odds credits low",
+                    "league": "Engine", "severity": 2, "signal": "high_risk_alert",
+                    "flags": [f"Only {cr} odds credits left this month — the board will "
+                              f"fall back to ESPN single-book prices. Top up at the-odds-api.com."],
+                })
+        except Exception:
+            pass
         json.dump({"generatedAt": datetime.datetime.now(datetime.UTC).isoformat(),
                    "picks": state_picks,
                    "alerts": alerts_out,
