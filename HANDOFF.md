@@ -59,6 +59,31 @@ Also landed 2026-12-05, later: WNBA and Europa League sport hubs were 404s
 consumes its token and signs the member in, and the app has branded 404
 (`app/not-found.js`) and error (`app/error.js`) pages.
 
+## 0d. Free-tier setup (2026-12-06, later) — what Marco must click
+
+The $30/20K odds plan died Dec 4 (lapsed/cancelled — check the Stripe receipt
+email). The engine now runs the **free tiers of both providers** until Marco
+sees the product working and decides to upgrade:
+
+- **The Odds API free key** `e7ecf480...` (500 credits/month) is in
+  `engine/.env`. **Marco still must update the GitHub secret `ODDS_API_KEY`**
+  (repo Settings → Secrets and variables → Actions) — the runner uses the
+  secret, not the local file. Until then GitHub runs use the old dead key and
+  fall back to ESPN prices; local runs are fine.
+- **Credit budget guard** (`oddsapi.py`): every response's
+  `x-requests-remaining` is persisted to `data/.odds_credits.json`; at or
+  below `ODDS_CREDIT_FLOOR` (40) the engine stops spending and falls back to
+  ESPN single-book prices, and cycle.py raises a site alert "Odds credits
+  low". The 500-credit month is now survivable and its death is loud.
+- **PandaScore esports odds** (`espodds.py`): drop-in, active only when
+  `PANDASCORE_TOKEN` exists (free tier 10k req/mo, CS2 pre-match moneylines).
+  Marco signs up free at pandascore.co, adds the token as GitHub secret
+  `PANDASCORE_TOKEN` + a line in `engine/.env`, and esports picks become
+  market-anchored with zero code changes. The Odds API has **no esports** —
+  verified against the live /sports list.
+- Note: The Odds API's own Pro tier ($59/5k) is worse value than the $30/20K
+  plan was; when upgrading, re-subscribe to the 20K plan specifically.
+
 ## 0c. Shipped 2026-12-06 — prediction markets + the engagement loop
 
 Two features landed and are live (commits `1a3cc16`, `8b367c6`):
