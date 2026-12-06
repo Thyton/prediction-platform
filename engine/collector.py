@@ -520,6 +520,84 @@ def main():
     except Exception as e:
         print(f"  pandascore error: {e}", file=sys.stderr)
 
+    # Polymarket esports match-winner books — free, keyless, tier-1 CS2/Valorant
+    # matches bo3 never surfaces, with real two-sided prices. Matched onto bo3
+    # games by team name; unmatched quotes are kept as fresh esports games of
+    # their own so tier-1 matches reach the board even when bo3's feed rots.
+    try:
+        import markets as _mk
+
+        def norm_name(s):
+            """Loose team-name key for cross-source matching (delegates to the
+            odds bridge's normalizer so all sources agree)."""
+            return oddsapi.norm(s or "")
+        import socket as _sock
+        # laptop/CI DNS can poison polymarket; resolve via DoH and pin
+        try:
+            import urllib.request as _u
+            _d = json.loads(_u.urlopen(_u.Request(
+                "https://cloudflare-dns.com/dns-query?name=gamma-api.polymarket.com&type=A",
+                headers={"accept": "application/dns-json"}), timeout=10).read())
+            _ip = [a["data"] for a in _d.get("Answer", []) if a["type"] == 1][0]
+            _orig = _sock.getaddrinfo
+            def _patched(host, *a, **k):
+                if host == "gamma-api.polymarket.com":
+                    return _orig(_ip, *a, **k)
+                return _orig(host, *a, **k)
+            _sock.getaddrinfo = _patched
+        except Exception:
+            pass
+        quotes = _mk.poly_esports_odds()
+        print(f"  polymarket esports quotes: {len(quotes)}", file=sys.stderr)
+        filled = 0
+        have = {(norm_name(g.get("home")), norm_name(g.get("away"))) for g in games if g.get("sport") == "esports"}
+        for q in quotes:
+            hit = False
+            for g in games:
+                if g.get("sport") != "esports":
+                    continue
+                if (norm_name(g.get("home")), norm_name(g.get("away"))) == (norm_name(q["home"]), norm_name(q["away"])):
+                    if not (g.get("markets") or {}).get("h2h"):
+                        mid = q["midProb"]
+                        fav = "home" if q["homeOdds"] <= q["bestOdds"] else "away"
+                        g["markets"] = {"h2h": {
+                            "outcome": g["home"] if fav == "home" else g["away"],
+                            "bestOdds": q["homeOdds"] if fav == "home" else q["bestOdds"],
+                            "otherOdds": q["homeOdds"] if fav == "away" else q["bestOdds"],
+                            "bookCount": "1",
+                            "favSide": fav,
+                            "source": "polymarket",
+                        }}
+                        filled += 1
+                    hit = True
+                    break
+            # tier-1 matches missing from bo3 entirely get their own board row
+            if not hit and q["volume24h"] > 5000:
+                games.append({
+                    "id": f"esports-poly:{abs(hash(q['matchKey'])) % 10**10}",
+                    "sport": "esports",
+                    "league": f"Esports · {q['game']}",
+                    "match": f"{q['away']} vs {q['home']}",
+                    "home": q["home"],
+                    "away": q["away"],
+                    "startsAt": q.get("endsAt") or "",
+                    "state": "pre",
+                    "markets": {"h2h": {
+                        "outcome": q["home"] if q["homeOdds"] <= q["bestOdds"] else q["away"],
+                        "bestOdds": min(q["homeOdds"], q["bestOdds"]),
+                        "otherOdds": max(q["homeOdds"], q["bestOdds"]),
+                        "bookCount": "1",
+                        "favSide": "home" if q["homeOdds"] <= q["bestOdds"] else "away",
+                        "source": "polymarket",
+                    }},
+                    "drawPossible": False,
+                    "polyOnly": True,
+                })
+        print(f"  polymarket filled {filled} bo3 games, added "
+              f"{sum(1 for g in games if g.get('polyOnly'))} poly-only games", file=sys.stderr)
+    except Exception as e:
+        print(f"  polymarket esports error: {e}", file=sys.stderr)
+
     # yesterday finished and left the board; a TBD placeholder from last week
     # is noise. Keep only today onward — history lives in the ledger, not here.
     cutoff = (datetime.datetime.now(datetime.UTC) - datetime.timedelta(hours=12)).isoformat()

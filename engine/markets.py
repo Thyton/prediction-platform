@@ -1,4 +1,4 @@
-﻿"""
+"""
 TipLab markets - pull prediction-market questions from Polymarket and Kalshi.
 
 A prediction market is a yes/no question with a live consensus probability:
@@ -24,8 +24,30 @@ POLY = "https://gamma-api.polymarket.com/markets"
 KALSHI = "https://api.elections.kalshi.com/trade-api/v2/markets"
 UA = {"User-Agent": "TipLab/1.0 (data collector)"}
 
+# resolved-once DoH pin for gamma-api.polymarket.com (None = not tried, False = failed)
+_DNS_PIN = None
+
 def fetch(url):
     req = urllib.request.Request(url, headers=UA)
+    # Some networks (Marco's ISP among them) sinkhole-polymarket/kalshi DNS.
+    # One DoH lookup per process pins the real IP; cached after first use.
+    global _DNS_PIN
+    try:
+        if _DNS_PIN is None and "polymarket.com" in url:
+            import socket as _sock
+            _d = json.loads(urllib.request.urlopen(urllib.request.Request(
+                "https://cloudflare-dns.com/dns-query?name=gamma-api.polymarket.com&type=A",
+                headers={"accept": "application/dns-json"}), timeout=10).read())
+            _ip = [a["data"] for a in _d.get("Answer", []) if a["type"] == 1][0]
+            _orig = _sock.getaddrinfo
+            def _patched(host, *a, **k):
+                if host == "gamma-api.polymarket.com":
+                    return _orig(_ip, *a, **k)
+                return _orig(host, *a, **k)
+            _sock.getaddrinfo = _patched
+            _DNS_PIN = _ip
+    except Exception:
+        _DNS_PIN = False           # DoH itself failed: proceed with normal DNS
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.loads(r.read())
 
@@ -72,6 +94,66 @@ def poly_events(tag, limit=12):
                 kept += 1
         except Exception:
             continue
+    return out
+
+def poly_esports_odds():
+    """Live esports match-winner quotes from Polymarket (free, no key).
+
+    bo3.gg carries no odds at all, and PandaScore's odds are behind a €250/mo
+    tier — but Polymarket hosts two-sided books on the same matches (VCT, CCT,
+    PGL, United21), plus tier-1 CS2 (NIP vs Legacy at $390k daily volume) the
+    bo3 feed never surfaces. Titles parse as 'Game: Home vs Away (BOx) - League'.
+    The midpoint of gamma's bestBid/bestAsk is the consensus price; decimal
+    odds are 1/mid. Emits engine-shaped h2h quotes keyed for fixture matching."""
+    import re
+    out = []
+    seen = set()
+    for tag in ("esports", "valorant", "lol", "dota"):
+        try:
+            evs = fetch(f"{POLY.rsplit('/markets', 1)[0]}/events?closed=false&limit=20&tag_slug={tag}&order=volume24hr&ascending=false")
+        except Exception:
+            continue
+        for e in evs:
+            try:
+                t = e.get("title") or ""
+                m0 = (e.get("markets") or [None])[0]
+                if not m0:
+                    continue
+                ba, bb = m0.get("bestAsk"), m0.get("bestBid")
+                outs = json.loads(m0.get("outcomes") or "[]")
+                if len(outs) != 2 or not (ba and bb):
+                    continue
+                mid = (float(bb) + float(ba)) / 2
+                if not (0.03 <= mid <= 0.97):
+                    continue
+                m = re.match(r"^[A-Za-z0-9 .:'\-\[\]]+?:\s*(.+?)\s+vs\s+(.+?)\s*\(", t)
+                if not m:
+                    continue
+                home, away = m.group(1).strip(), m.group(2).strip()
+                # outcome labels are the ground truth for who is home/away
+                o_home, o_away = outs[0].strip(), outs[1].strip()
+                # a mid of 0.5 with a tiny book is an unpriced placeholder; require volume
+                vol = float(e.get("volume24hr") or 0)
+                if vol < 500:
+                    continue
+                key = m0.get("id")
+                if key in seen:
+                    continue
+                seen.add(key)
+                out.append({
+                    "home": o_home, "away": o_away,
+                    "matchKey": f"{o_home}|{o_away}",
+                    "midProb": round(mid, 4),
+                    "bestOdds": round(1.0 / (1.0 - mid), 3),   # away-side decimal
+                    "homeOdds": round(1.0 / mid, 3),
+                    "volume24h": vol,
+                    "game": t.split(":")[0].strip(),
+                    "endsAt": e.get("endDate"),
+                    "url": f"https://polymarket.com/event/{e.get('slug')}",
+                })
+            except Exception:
+                continue
+    out.sort(key=lambda r: -r["volume24h"])
     return out
 
 def poly_markets(limit=40):

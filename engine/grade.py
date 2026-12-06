@@ -77,6 +77,45 @@ def day_results(path, sport, day):
     return out
 
 
+def poly_esports_result(eid, match=None):
+    """'poly-<hash>' -> (1, 0) or (0, 1) once the Polymarket event resolved.
+    The hash is derived from the match key the collector stored; we re-derive
+    it from the live esports events feed and read outcomePrices (0/1 = settled).
+    Returns None while unresolved."""
+    try:
+        import markets as _mk
+        import json as _json
+        for tag in ("esports", "valorant", "lol", "dota"):
+            try:
+                evs = _mk.fetch(f"{_mk.POLY.rsplit('/markets', 1)[0]}/events?closed=false&limit=40&tag_slug={tag}")
+            except Exception:
+                continue
+            for e in evs:
+                ms = e.get("markets") or []
+                if not ms:
+                    continue
+                m0 = ms[0]
+                outs = _json.loads(m0.get("outcomes") or "[]")
+                if len(outs) != 2:
+                    continue
+                key = f"{outs[0].strip()}|{outs[1].strip()}"
+                h = str(abs(hash(key)) % 10**10)
+                if h != eid:
+                    continue
+                prices = _json.loads(m0.get("outcomePrices") or "[]")
+                if not prices or len(prices) < 2:
+                    return None
+                p = float(prices[0])
+                if p == 1:
+                    return (1, 0)
+                if p == 0:
+                    return (0, 1)
+                return None          # still live
+        return None
+    except Exception:
+        return None
+
+
 def bo3_final(match_id):
     try:
         d = C.get(f"{C.BO3}/matches?page=1&per_page=10&sort=-end_date&filter[status][eq]=finished")
@@ -112,6 +151,12 @@ def final_score(game_id, starts_at=None):
     if not eid:
         return None
     if sport == "esports":
+        if eid.startswith("poly-"):
+            # synthetic Polymarket esports game: the market itself is the
+            # resolution source — '0'/'1' outcomePrices on the first market
+            # of the event whose title matches the stored match. Cheap and
+            # public; no bookmaker dependency.
+            return poly_esports_result(eid)
         return bo3_final(eid)
     for path, s, label, _ in C.ESPN_LEAGUES:
         if s != sport:
