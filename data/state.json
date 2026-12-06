@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T08:18:11.614066+00:00",
+ "generatedAt": "2026-12-06T08:48:55.308553+00:00",
  "picks": [
   {
    "gameId": "nba:401937100",
@@ -29,16 +29,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "nhl:401892863",
-   "match": "Washington Capitals @ Calgary Flames",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaab:401920738",
    "match": "Northwestern Wildcats @ BYU Cougars",
@@ -953,17 +943,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:2009687322",
-   "match": "VARREL vs Nongshim RedForce",
-   "league": "Esports \u00b7 Valorant",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "seriea:401875029",
    "match": "Atalanta @ Lazio",
    "league": "Serie A",
@@ -1024,7 +1003,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5500921543",
+   "gameId": "esports-poly:2523009599",
    "match": "Aurora Gaming vs Natus Vincere",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1034,7 +1013,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2259657569",
+   "gameId": "esports-poly:7542185079",
    "match": "GenOne vs XMETA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1104,7 +1083,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5110746714",
+   "gameId": "esports-poly:1181296069",
    "match": "Bilibili Gaming vs Fnatic",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1155,7 +1134,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6503420321",
+   "gameId": "esports-poly:1676838153",
    "match": "Spirit vs MOUZ",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1165,7 +1144,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6904223550",
+   "gameId": "esports-poly:3297713198",
    "match": "Team Nemesis vs PlayTime",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1175,7 +1154,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7627145053",
+   "gameId": "esports-poly:1047106628",
    "match": "Team Yandex vs Team Liquid",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1185,7 +1164,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1365918832",
+   "gameId": "esports-poly:4791013637",
    "match": "Xtreme Gaming vs Natus Vincere",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1351,10 +1330,11 @@
    "gameId": "ligapt:401885381",
    "match": "Vit\u00f3ria de Guimaraes @ Estoril",
    "league": "Portugal Primeira Liga",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.05 \u2192 2.35 (-13%) \u2014 money moving the other way"
    ]
   },
   {
