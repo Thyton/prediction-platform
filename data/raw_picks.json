@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T08:17:03.209321+00:00",
+ "generatedAt": "2026-12-07T08:47:31.247259+00:00",
  "picks": [
   {
    "gameId": "nba:401937100",
@@ -49,27 +49,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "nba:401937096",
-   "match": "Phoenix Suns @ Houston Rockets",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911315",
-   "match": "Brown Bears @ Central Connecticut Blue Devils",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaab:401929364",
    "match": "North Dakota State Bison @ Washington State Cougars",
@@ -441,17 +420,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:5246179305",
-   "match": "Xipto Esports vs Team Secret x BOOM Esports",
-   "league": "Esports \u00b7 Valorant",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esp2:401882293",
    "match": "C\u00e1diz @ Burgos",
    "league": "La Liga 2",
@@ -462,7 +430,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4392590475",
+   "gameId": "esports-poly:8532319808",
    "match": "KZG vs Rooster",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -472,7 +440,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2383176372",
+   "gameId": "esports-poly:8738804236",
    "match": "1win vs Team Yandex",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -482,7 +450,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3361753161",
+   "gameId": "esports-poly:860195544",
    "match": "Team Liquid vs Natus Vincere",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -492,7 +460,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1054025459",
+   "gameId": "esports-poly:6557693672",
    "match": "XMETA vs Nuclear TigeRES",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -502,7 +470,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8377030639",
+   "gameId": "esports-poly:3925165062",
    "match": "GLITCH vs Fire Flux Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -562,6 +530,26 @@
    ]
   },
   {
+   "gameId": "esports-poly:768053876",
+   "match": "Alliance vs Lazer Cats",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9474504924",
+   "match": "Movistar KOI vs QUAZAR",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ligapt:401885384",
    "match": "Moreirense @ Alverca",
    "league": "Portugal Primeira Liga",
@@ -572,7 +560,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:215575023",
+   "gameId": "esports-poly:8994594094",
+   "match": "Team Spirit vs OG",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5513505111",
    "match": "LGD Gaming vs PARIVISION",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -839,11 +837,10 @@
    "gameId": "ucl:401915285",
    "match": "Manchester City @ Barcelona",
    "league": "Champions League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.83 \u2192 2.00 (-8%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
