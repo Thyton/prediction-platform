@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T03:10:49.670591+00:00",
+ "generatedAt": "2026-12-07T03:41:29.015185+00:00",
  "picks": [
   {
    "gameId": "nba:401937100",
@@ -52,17 +52,6 @@
   {
    "gameId": "esports:134555",
    "match": "Tpudcatb Tpu vs Nuclear Tigeres",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135295",
-   "match": "Spirit Academy Green vs Fire Flux",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -709,10 +698,10 @@
    "gameId": "nhl:401892875",
    "match": "Winnipeg Jets @ Anaheim Ducks",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Steam: favourite shortened 1.69 \u2192 1.43 (+18%) \u2014 market confirming"
+    "Drift against the favourite: 1.68 \u2192 2.05 (-18%) \u2014 money moving the other way"
    ]
   },
   {
@@ -723,7 +712,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.61 \u2192 1.15 (+40%) \u2014 market confirming"
+    "Steam: favourite shortened 1.61 \u2192 1.08 (+49%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "nfl:401873107",
+   "match": "Houston Texans @ Pittsburgh Steelers",
+   "league": "NFL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 1.81 \u2192 1.65 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -748,7 +747,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9907016888",
+   "gameId": "esports-poly:9182845241",
    "match": "1win vs Team Yandex",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -758,7 +757,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3963302749",
+   "gameId": "esports-poly:6117165137",
    "match": "Team Liquid vs Natus Vincere",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
