@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T03:41:29.028181+00:00",
+ "generatedAt": "2026-12-07T04:11:56.017760+00:00",
  "picks": [],
  "alerts": [
   {
@@ -651,10 +651,10 @@
    "gameId": "nhl:401892875",
    "match": "Winnipeg Jets @ Anaheim Ducks",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.68 \u2192 2.05 (-18%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -664,8 +664,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.61 \u2192 1.08 (+49%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -675,7 +674,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.81 \u2192 1.65 (+10%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.79 \u2192 1.29 (+39%) \u2014 market confirming"
    ]
   },
   {
@@ -700,7 +700,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9182845241",
+   "gameId": "esports-poly:7140270090",
    "match": "1win vs Team Yandex",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -710,7 +710,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6117165137",
+   "gameId": "esports-poly:5854221409",
    "match": "Team Liquid vs Natus Vincere",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -798,6 +798,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401919832",
+   "match": "Mercyhurst Lakers @ Coppin State Eagles",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.54 \u2192 1.70 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -2097,6 +2107,16 @@
   {
    "gameId": "mls:401938766",
    "match": "Charlotte FC @ New England Revolution",
+   "league": "MLS",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "mls:401938810",
+   "match": "St. Louis CITY SC @ Vancouver Whitecaps",
    "league": "MLS",
    "severity": 1,
    "signal": "integrity_watch",
