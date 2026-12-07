@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T17:58:12.861907+00:00",
+ "generatedAt": "2026-12-07T18:28:53.083432+00:00",
  "games": [
   {
    "id": "esports:135692",
@@ -173,33 +173,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:135681",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Wept Xyloid Melancholy vs Morningstar",
-   "home": "Morningstar",
-   "away": "Wept Xyloid Melancholy",
-   "startsAt": "2026-12-07T14:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Wept Xyloid Melancholy",
-     "bestOdds": 1.38,
-     "otherOdds": 2.8,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    0,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:135697",
    "sport": "esports",
    "league": "Esports",
@@ -241,6 +214,33 @@
    "mapScore": [
     2,
     0
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:135007",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Baks Esports vs Ex Astral",
+   "home": "Ex Astral",
+   "away": "Baks Esports",
+   "startsAt": "2026-12-07T15:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Ex Astral",
+     "bestOdds": 1.25,
+     "otherOdds": 3.5,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    2,
+    1
    ],
    "drawPossible": false
   },
@@ -339,9 +339,9 @@
    "markets": {
     "h2h": {
      "outcome": "Venezia",
-     "bestOdds": 2.2,
-     "otherOdds": 3.1,
-     "bookCount": "1",
+     "bestOdds": 2.4,
+     "otherOdds": 3.2,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
@@ -369,8 +369,8 @@
    "markets": {
     "h2h": {
      "outcome": "Córdoba",
-     "bestOdds": 1.8,
-     "otherOdds": 4.7,
+     "bestOdds": 2.05,
+     "otherOdds": 4.5,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -392,7 +392,7 @@
    "homeId": "12",
    "awayId": "17",
    "startsAt": "2026-12-07T18:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "hockey/nhl",
    "_eid": "401892877",
    "_cid": "401892877",
@@ -405,7 +405,7 @@
      "favSide": "away"
     }
    },
-   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892877/avalanche-islanders",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -601,6 +601,50 @@
    "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401912235/york-ny-army",
    "drawPossible": false
+  },
+  {
+   "id": "esports-poly:5284834546",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "LGD Gaming vs PARIVISION",
+   "home": "PARIVISION",
+   "away": "LGD Gaming",
+   "startsAt": "2026-12-08T00:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "PARIVISION",
+     "bestOdds": 1.342,
+     "otherOdds": 3.922,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:9789603104",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "LEGION vs HULIGANI",
+   "home": "HULIGANI",
+   "away": "LEGION",
+   "startsAt": "2026-12-08T00:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "LEGION",
+     "bestOdds": 1.198,
+     "otherOdds": 6.061,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "nba:401937103",
@@ -825,8 +869,8 @@
    "markets": {
     "h2h": {
      "outcome": "Mercyhurst Lakers",
-     "bestOdds": 1.769,
-     "otherOdds": 2.1,
+     "bestOdds": 1.704,
+     "otherOdds": 2.2,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -975,6 +1019,28 @@
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892879/devils-rangers",
    "drawPossible": false
+  },
+  {
+   "id": "esports-poly:7908243771",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "CyberHero vs Xtreme Gaming",
+   "home": "Xtreme Gaming",
+   "away": "CyberHero",
+   "startsAt": "2026-12-08T00:25:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Xtreme Gaming",
+     "bestOdds": 1.667,
+     "otherOdds": 2.5,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "nba:401937104",
@@ -1139,8 +1205,8 @@
    "markets": {
     "h2h": {
      "outcome": "Chicago Bulls",
-     "bestOdds": 1.621,
-     "otherOdds": 2.36,
+     "bestOdds": 1.676,
+     "otherOdds": 2.25,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1229,8 +1295,8 @@
    "markets": {
     "h2h": {
      "outcome": "Seattle Seahawks",
-     "bestOdds": 1.366,
-     "otherOdds": 3.24,
+     "bestOdds": 1.361,
+     "otherOdds": 3.27,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1321,7 +1387,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:8494100176",
+   "id": "esports-poly:5843583322",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "BARCA vs Turma do Pagode",
@@ -1903,8 +1969,8 @@
    "markets": {
     "h2h": {
      "outcome": "Manchester United",
-     "bestOdds": 2.0,
-     "otherOdds": 3.2,
+     "bestOdds": 1.952,
+     "otherOdds": 3.3,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3686,7 +3752,7 @@
     "h2h": {
      "outcome": "Como",
      "bestOdds": 2.45,
-     "otherOdds": 2.7,
+     "otherOdds": 2.65,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -6117,8 +6183,8 @@
    "markets": {
     "h2h": {
      "outcome": "F.C. København",
-     "bestOdds": 1.769,
-     "otherOdds": 4.5,
+     "bestOdds": 1.833,
+     "otherOdds": 4.2,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -7593,7 +7659,7 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Vikings",
-     "bestOdds": 1.418,
+     "bestOdds": 1.417,
      "otherOdds": 2.98,
      "bookCount": "1",
      "favSide": "away"
@@ -9295,8 +9361,8 @@
    "markets": {
     "h2h": {
      "outcome": "Lecce",
-     "bestOdds": 2.5,
-     "otherOdds": 2.5,
+     "bestOdds": 2.45,
+     "otherOdds": 2.6,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -10587,8 +10653,8 @@
    "markets": {
     "h2h": {
      "outcome": "Casa Pia",
-     "bestOdds": 2.3,
-     "otherOdds": 3.0,
+     "bestOdds": 2.25,
+     "otherOdds": 3.1,
      "bookCount": "1",
      "favSide": "home"
     }
