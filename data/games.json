@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T17:27:30.390937+00:00",
+ "generatedAt": "2026-12-07T17:58:12.861907+00:00",
  "games": [
   {
    "id": "esports:135692",
@@ -9,7 +9,7 @@
    "home": "Quazar",
    "away": "Koi Cs",
    "startsAt": "2026-12-07T14:00:00.000+00:00",
-   "state": "current",
+   "state": "finished",
    "markets": {
     "h2h": {
      "outcome": "Koi Cs",
@@ -288,12 +288,12 @@
    "homeId": "2717",
    "awayId": "2896",
    "startsAt": "2026-12-07T16:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401926209",
    "_cid": "401926209",
    "markets": {},
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926209/s-virginia-w-carolina",
    "drawPossible": false
   },
   {
@@ -332,7 +332,7 @@
    "homeId": "17530",
    "awayId": "3997",
    "startsAt": "2026-12-07T17:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/ita.1",
    "_eid": "401875011",
    "_cid": "401875011",
@@ -345,7 +345,7 @@
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875011/sassuolo-venezia",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -362,20 +362,20 @@
    "homeId": "8447",
    "awayId": "98",
    "startsAt": "2026-12-07T17:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/esp.2",
    "_eid": "401883098",
    "_cid": "401883098",
    "markets": {
     "h2h": {
      "outcome": "Córdoba",
-     "bestOdds": 1.667,
-     "otherOdds": 4.5,
-     "bookCount": "1",
+     "bestOdds": 1.8,
+     "otherOdds": 4.7,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401883098/las-palmas-cordoba",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -399,8 +399,8 @@
    "markets": {
     "h2h": {
      "outcome": "Colorado Avalanche",
-     "bestOdds": 1.676,
-     "otherOdds": 2.24,
+     "bestOdds": 1.617,
+     "otherOdds": 2.36,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -429,8 +429,8 @@
    "markets": {
     "h2h": {
      "outcome": "Notts County",
-     "bestOdds": 1.526,
-     "otherOdds": 5.75,
+     "bestOdds": 1.5,
+     "otherOdds": 6.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -623,8 +623,8 @@
    "markets": {
     "h2h": {
      "outcome": "Indiana Pacers",
-     "bestOdds": 1.8,
-     "otherOdds": 2.05,
+     "bestOdds": 1.769,
+     "otherOdds": 2.1,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -825,8 +825,8 @@
    "markets": {
     "h2h": {
      "outcome": "Mercyhurst Lakers",
-     "bestOdds": 1.741,
-     "otherOdds": 2.14,
+     "bestOdds": 1.769,
+     "otherOdds": 2.1,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1229,8 +1229,8 @@
    "markets": {
     "h2h": {
      "outcome": "Seattle Seahawks",
-     "bestOdds": 1.364,
-     "otherOdds": 3.25,
+     "bestOdds": 1.366,
+     "otherOdds": 3.24,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1321,7 +1321,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:4760916716",
+   "id": "esports-poly:8494100176",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "BARCA vs Turma do Pagode",
@@ -2696,7 +2696,15 @@
    "_path": "hockey/nhl",
    "_eid": "401892882",
    "_cid": "401892882",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Ottawa Senators",
+     "bestOdds": 1.488,
+     "otherOdds": 2.7,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892882/ducks-senators",
    "drawPossible": false
   },
@@ -2778,7 +2786,15 @@
    "_path": "hockey/nhl",
    "_eid": "401892887",
    "_cid": "401892887",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Winnipeg Jets",
+     "bestOdds": 1.741,
+     "otherOdds": 2.14,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892887/flyers-jets",
    "drawPossible": false
   },
@@ -3094,7 +3110,15 @@
    "_path": "hockey/nhl",
    "_eid": "401892886",
    "_cid": "401892886",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "St. Louis Blues",
+     "bestOdds": 1.87,
+     "otherOdds": 1.952,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892886/avalanche-blues",
    "drawPossible": false
   },
@@ -3116,7 +3140,15 @@
    "_path": "hockey/nhl",
    "_eid": "401892888",
    "_cid": "401892888",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Nashville Predators",
+     "bestOdds": 1.741,
+     "otherOdds": 2.14,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892888/predators-flames",
    "drawPossible": false
   },
@@ -3138,7 +3170,15 @@
    "_path": "hockey/nhl",
    "_eid": "401892889",
    "_cid": "401892889",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Minnesota Wild",
+     "bestOdds": 1.617,
+     "otherOdds": 2.36,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892889/oilers-wild",
    "drawPossible": false
   },
@@ -3542,7 +3582,15 @@
    "_path": "hockey/nhl",
    "_eid": "401892890",
    "_cid": "401892890",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "San Jose Sharks",
+     "bestOdds": 1.741,
+     "otherOdds": 2.14,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892890/kraken-sharks",
    "drawPossible": false
   },
@@ -5799,7 +5847,7 @@
    "markets": {
     "h2h": {
      "outcome": "TSG Hoffenheim",
-     "bestOdds": 2.45,
+     "bestOdds": 2.5,
      "otherOdds": 2.6,
      "bookCount": "1",
      "favSide": "away"
@@ -5829,8 +5877,8 @@
    "markets": {
     "h2h": {
      "outcome": "NEC Nijmegen",
-     "bestOdds": 1.4,
-     "otherOdds": 6.0,
+     "bestOdds": 1.408,
+     "otherOdds": 6.5,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -5859,7 +5907,7 @@
    "markets": {
     "h2h": {
      "outcome": "AZ Alkmaar",
-     "bestOdds": 1.4,
+     "bestOdds": 1.408,
      "otherOdds": 7.0,
      "bookCount": "1",
      "favSide": "home"
@@ -5889,8 +5937,8 @@
    "markets": {
     "h2h": {
      "outcome": "Juventus",
-     "bestOdds": 1.294,
-     "otherOdds": 8.0,
+     "bestOdds": 1.303,
+     "otherOdds": 8.5,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -5919,8 +5967,8 @@
    "markets": {
     "h2h": {
      "outcome": "Crystal Palace",
-     "bestOdds": 1.69,
-     "otherOdds": 4.3,
+     "bestOdds": 1.714,
+     "otherOdds": 4.4,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -5950,7 +5998,7 @@
     "h2h": {
      "outcome": "Marseille",
      "bestOdds": 2.4,
-     "otherOdds": 2.9,
+     "otherOdds": 2.95,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -5979,7 +6027,7 @@
    "markets": {
     "h2h": {
      "outcome": "Olympiacos",
-     "bestOdds": 1.556,
+     "bestOdds": 1.571,
      "otherOdds": 5.5,
      "bookCount": "1",
      "favSide": "away"
@@ -6009,8 +6057,8 @@
    "markets": {
     "h2h": {
      "outcome": "Celtic",
-     "bestOdds": 2.15,
-     "otherOdds": 3.05,
+     "bestOdds": 2.2,
+     "otherOdds": 3.1,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -6040,7 +6088,7 @@
     "h2h": {
      "outcome": "Stade Rennais",
      "bestOdds": 1.741,
-     "otherOdds": 4.3,
+     "otherOdds": 4.4,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -6069,8 +6117,8 @@
    "markets": {
     "h2h": {
      "outcome": "F.C. København",
-     "bestOdds": 1.741,
-     "otherOdds": 4.4,
+     "bestOdds": 1.769,
+     "otherOdds": 4.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -6099,8 +6147,8 @@
    "markets": {
     "h2h": {
      "outcome": "Getafe",
-     "bestOdds": 1.19,
-     "otherOdds": 13.0,
+     "bestOdds": 1.2,
+     "otherOdds": 14.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -6159,7 +6207,7 @@
    "markets": {
     "h2h": {
      "outcome": "CSKA Sofia",
-     "bestOdds": 1.833,
+     "bestOdds": 1.87,
      "otherOdds": 4.0,
      "bookCount": "1",
      "favSide": "away"
@@ -6211,7 +6259,7 @@
    "markets": {
     "h2h": {
      "outcome": "Atalanta",
-     "bestOdds": 1.588,
+     "bestOdds": 1.606,
      "otherOdds": 5.0,
      "bookCount": "1",
      "favSide": "away"
@@ -6272,7 +6320,7 @@
     "h2h": {
      "outcome": "Braga",
      "bestOdds": 1.952,
-     "otherOdds": 3.65,
+     "otherOdds": 3.7,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -6301,7 +6349,7 @@
    "markets": {
     "h2h": {
      "outcome": "Trabzonspor",
-     "bestOdds": 1.513,
+     "bestOdds": 1.526,
      "otherOdds": 5.5,
      "bookCount": "1",
      "favSide": "home"
@@ -6331,28 +6379,6 @@
    "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917565/lamar-portland",
    "drawPossible": false
-  },
-  {
-   "id": "ligamx:401938871",
-   "sport": "ligamx",
-   "league": "Liga MX",
-   "match": "Guadalajara @ Cruz Azul",
-   "home": "Cruz Azul",
-   "away": "Guadalajara",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
-   "homeAbbr": "CAZ",
-   "awayAbbr": "GDL",
-   "homeId": "218",
-   "awayId": "219",
-   "startsAt": "2026-12-10T20:00Z",
-   "state": "pre",
-   "_path": "soccer/mex.1",
-   "_eid": "401938871",
-   "_cid": "401938871",
-   "markets": {},
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401938871/guadalajara-cruz-azul",
-   "drawPossible": true
   },
   {
    "id": "uel:401915493",
@@ -7685,6 +7711,28 @@
    "markets": {},
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892903/predators-canucks",
    "drawPossible": false
+  },
+  {
+   "id": "ligamx:401938871",
+   "sport": "ligamx",
+   "league": "Liga MX",
+   "match": "Guadalajara @ Cruz Azul",
+   "home": "Cruz Azul",
+   "away": "Guadalajara",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
+   "homeAbbr": "CAZ",
+   "awayAbbr": "GDL",
+   "homeId": "218",
+   "awayId": "219",
+   "startsAt": "2026-12-11T02:00Z",
+   "state": "pre",
+   "_path": "soccer/mex.1",
+   "_eid": "401938871",
+   "_cid": "401938871",
+   "markets": {},
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401938871/guadalajara-cruz-azul",
+   "drawPossible": true
   },
   {
    "id": "nhl:401892904",
@@ -11071,28 +11119,6 @@
    "drawPossible": true
   },
   {
-   "id": "ligamx:401938872",
-   "sport": "ligamx",
-   "league": "Liga MX",
-   "match": "Cruz Azul @ Guadalajara",
-   "home": "Guadalajara",
-   "away": "Cruz Azul",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
-   "homeAbbr": "GDL",
-   "awayAbbr": "CAZ",
-   "homeId": "219",
-   "awayId": "218",
-   "startsAt": "2026-12-13T20:00Z",
-   "state": "pre",
-   "_path": "soccer/mex.1",
-   "_eid": "401938872",
-   "_cid": "401938872",
-   "markets": {},
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401938872/cruz-azul-guadalajara",
-   "drawPossible": true
-  },
-  {
    "id": "esp2:401883087",
    "sport": "esp2",
    "league": "La Liga 2",
@@ -11145,6 +11171,28 @@
    "drawPossible": true
   },
   {
+   "id": "ligamx:401938872",
+   "sport": "ligamx",
+   "league": "Liga MX",
+   "match": "Cruz Azul @ Guadalajara",
+   "home": "Guadalajara",
+   "away": "Cruz Azul",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+   "homeAbbr": "GDL",
+   "awayAbbr": "CAZ",
+   "homeId": "219",
+   "awayId": "218",
+   "startsAt": "2026-12-14T02:07Z",
+   "state": "pre",
+   "_path": "soccer/mex.1",
+   "_eid": "401938872",
+   "_cid": "401938872",
+   "markets": {},
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401938872/cruz-azul-guadalajara",
+   "drawPossible": true
+  },
+  {
    "id": "superlig:401888228",
    "sport": "superlig",
    "league": "Turkish Super Lig",
@@ -11162,7 +11210,15 @@
    "_path": "soccer/tur.1",
    "_eid": "401888228",
    "_cid": "401888228",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Besiktas",
+     "bestOdds": 1.488,
+     "otherOdds": 5.25,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888228/besiktas-gaziantep-fk",
    "drawPossible": true
   },
