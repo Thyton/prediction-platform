@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T00:07:27.808773+00:00",
+ "generatedAt": "2026-12-07T00:37:52.923150+00:00",
  "picks": [
   {
    "gameId": "nba:401937100",
@@ -30,30 +30,8 @@
  ],
  "alerts": [
   {
-   "gameId": "esports:134558",
-   "match": "Luntiki vs Wbt",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:135497",
    "match": "Blight Nv vs Wept Xyloid Melancholy",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135498",
-   "match": "Ex Alter Ego vs Nexvoid",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -434,17 +412,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401920800",
-   "match": "Eastern Kentucky Colonels @ Auburn Tigers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "ncaab:401929364",
    "match": "North Dakota State Bison @ Washington State Cougars",
    "league": "NCAAB",
@@ -479,6 +446,17 @@
   {
    "gameId": "ncaab:401922050",
    "match": "Longwood Lancers @ James Madison Dukes",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401920800",
+   "match": "Eastern Kentucky Colonels @ Auburn Tigers",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -524,10 +502,10 @@
    "gameId": "nfl:401873104",
    "match": "Philadelphia Eagles @ Arizona Cardinals",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.48 \u2192 1.65 (-10%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -545,10 +523,20 @@
    "gameId": "nfl:401873105",
    "match": "Buffalo Bills @ New England Patriots",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.26 \u2192 1.53 (-18%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135442",
+   "match": "Shinden vs Dendele Cs",
+   "league": "Esports",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -568,7 +556,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -589,17 +577,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.65 \u2192 1.29 (+28%) \u2014 market confirming"
-   ]
-  },
-  {
-   "gameId": "nba:401937098",
-   "match": "Orlando Magic @ Cleveland Cavaliers",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Steam: favourite shortened 1.86 \u2192 1.65 (+13%) \u2014 market confirming"
+    "Steam: favourite shortened 1.69 \u2192 1.12 (+51%) \u2014 market confirming"
    ]
   },
   {
@@ -609,17 +587,38 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.24 \u2192 1.61 (-23%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.24 \u2192 1.82 (-32%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nba:401937100",
    "match": "LA Clippers @ Minnesota Timberwolves",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.35 \u2192 1.50 (-10%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nba:401937101",
+   "match": "Los Angeles Lakers @ Oklahoma City Thunder",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 1.88 \u2192 1.65 (+14%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "ncaab:401906855",
+   "match": "NC State Wolfpack @ Tennessee Volunteers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.49 \u2192 1.25 (+19%) \u2014 market confirming"
    ]
   },
   {
@@ -630,6 +629,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nhl:401892874",
+   "match": "Edmonton Oilers @ Chicago Blackhawks",
+   "league": "NHL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.46 \u2192 2.05 (-29%) \u2014 money moving the other way"
    ]
   },
   {
@@ -653,7 +662,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3770701273",
+   "gameId": "esports-poly:3778047254",
    "match": "Without a Roof vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -666,6 +675,16 @@
    "gameId": "esp2:401882293",
    "match": "C\u00e1diz @ Burgos",
    "league": "La Liga 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:688418421",
+   "match": "1win vs Team Yandex",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
