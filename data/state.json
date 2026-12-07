@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T15:25:13.208477+00:00",
+ "generatedAt": "2026-12-07T15:55:38.438947+00:00",
  "picks": [],
  "alerts": [
   {
@@ -58,6 +58,27 @@
    ]
   },
   {
+   "gameId": "esports:135681",
+   "match": "Wept Xyloid Melancholy vs Morningstar",
+   "league": "Esports",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports:134560",
+   "match": "Unity vs Wbt",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esp2:401882293",
    "match": "C\u00e1diz @ Burgos",
    "league": "La Liga 2",
@@ -65,7 +86,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.87 \u2192 3.85 (-51%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.91 \u2192 3.85 (-50%) \u2014 money moving the other way"
    ]
   },
   {
@@ -136,38 +157,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:6933022028",
-   "match": "Team Nemesis vs GamerLegion",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:151322178",
-   "match": "Yellow Submarine vs Aurora",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:8467613349",
-   "match": "Team Resilience vs Team Tidebound",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
