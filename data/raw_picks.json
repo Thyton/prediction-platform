@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T15:55:38.423813+00:00",
+ "generatedAt": "2026-12-07T16:26:07.096184+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -27,39 +27,6 @@
  ],
  "alerts": [
   {
-   "gameId": "esports:135413",
-   "match": "Zylic Gaming vs Markandlarry",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135414",
-   "match": "Killzone vs Rooster",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:134559",
-   "match": "Xmeta vs Nuclear Tigeres",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:135634",
    "match": "Glitch vs Fire Flux",
    "league": "Esports",
@@ -73,6 +40,38 @@
   {
    "gameId": "esports:135006",
    "match": "Lunacy Team vs Johnny Speeds",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135683",
+   "match": "Tpudcatb Tpu vs Private",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135693",
+   "match": "Inner Circle Academy vs Team Nemesis Cs",
+   "league": "Esports",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports:135682",
+   "match": "Betclic Apogee Esports vs Nice Try CS2",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -103,14 +102,34 @@
    ]
   },
   {
-   "gameId": "esp2:401882293",
-   "match": "C\u00e1diz @ Burgos",
-   "league": "La Liga 2",
+   "gameId": "esports:135698",
+   "match": "Johnny Speeds vs Virtus Pro",
+   "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.91 \u2192 3.85 (-50%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esp2:401882293",
+   "match": "C\u00e1diz @ Burgos",
+   "league": "La Liga 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9840537797",
+   "match": "XMETA vs Nuclear TigeRES",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -157,10 +176,11 @@
    "gameId": "fra2:401876675",
    "match": "Stade de Reims @ Rodez Aveyron",
    "league": "Ligue 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.25 \u2192 2.45 (-8%) \u2014 money moving the other way"
    ]
   },
   {
