@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T18:39:29.420229+00:00",
+ "generatedAt": "2026-12-08T19:10:06.141884+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -172,17 +172,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.17 \u2192 1.67 (-30%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ita2:401899500",
    "match": "Modena @ Sampdoria",
    "league": "Serie B",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.25 \u2192 2.65 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -325,7 +326,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.54 \u2192 1.41 (+9%) \u2014 market confirming"
+    "Steam: favourite shortened 1.54 \u2192 1.42 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -363,16 +364,6 @@
    "gameId": "ncaab:401921012",
    "match": "Denver Pioneers @ Kansas City Roos",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:8194804908",
-   "match": "Donstu Esports vs Butterfly",
-   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -787,8 +778,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.35 \u2192 1.24 (+8%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -846,7 +836,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9701321619",
+   "gameId": "esports-poly:9811675757",
    "match": "paiN vs ShindeN",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -856,7 +846,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:265857068",
+   "gameId": "esports-poly:5623925947",
    "match": "LAG Gaming vs Voca",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -866,7 +856,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4865850255",
+   "gameId": "esports-poly:7980522675",
    "match": "Xtreme Gaming vs 1win",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -932,8 +922,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.30 \u2192 2.10 (+10%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1129,7 +1118,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9225288877",
+   "gameId": "esports-poly:7845517321",
    "match": "NIP vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1322,7 +1311,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6301313169",
+   "gameId": "esports-poly:1126602705",
    "match": "Natus Vincere vs FUT Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1481,7 +1470,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.59 \u2192 1.44 (+10%) \u2014 market confirming"
    ]
   },
   {
