@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T16:06:21.302151+00:00",
+ "generatedAt": "2026-12-08T16:36:53.058343+00:00",
  "games": [
   {
    "id": "esports:135638",
@@ -330,20 +330,20 @@
    "homeId": "3346",
    "awayId": "3975",
    "startsAt": "2026-12-08T16:15Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/ita.2",
    "_eid": "401899508",
    "_cid": "401899508",
    "markets": {
     "h2h": {
      "outcome": "Ascoli",
-     "bestOdds": 1.714,
+     "bestOdds": 1.909,
      "otherOdds": 5.0,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401899508/juve-stabia-ascoli",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -397,8 +397,8 @@
    "markets": {
     "h2h": {
      "outcome": "Villarreal",
-     "bestOdds": 1.182,
-     "otherOdds": 13.0,
+     "bestOdds": 1.2,
+     "otherOdds": 12.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -517,8 +517,8 @@
    "markets": {
     "h2h": {
      "outcome": "Wolverhampton Wanderers",
-     "bestOdds": 2.2,
-     "otherOdds": 3.25,
+     "bestOdds": 2.3,
+     "otherOdds": 3.1,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -887,21 +887,21 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:5686585221",
+   "id": "esports-poly:3094434921",
    "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "Spectre Esports vs Hype Tech",
-   "home": "Hype Tech",
-   "away": "Spectre Esports",
-   "startsAt": "2026-12-08T21:00:00Z",
+   "league": "Esports · Dota 2",
+   "match": "V vs Zero Tenacity",
+   "home": "Zero Tenacity",
+   "away": "V",
+   "startsAt": "2026-12-08T22:00:00Z",
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "Hype Tech",
-     "bestOdds": 1.07,
-     "otherOdds": 15.385,
+     "outcome": "V",
+     "bestOdds": 1.325,
+     "otherOdds": 4.082,
      "bookCount": "1",
-     "favSide": "home",
+     "favSide": "away",
      "source": "polymarket"
     }
    },
@@ -1285,8 +1285,8 @@
    "markets": {
     "h2h": {
      "outcome": "East Tennessee State Buccaneers",
-     "bestOdds": 1.377,
-     "otherOdds": 3.15,
+     "bestOdds": 1.36,
+     "otherOdds": 3.25,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1314,11 +1314,11 @@
    "_cid": "401925815",
    "markets": {
     "h2h": {
-     "outcome": "La Salle Explorers",
+     "outcome": "Monmouth Hawks",
      "bestOdds": 1.893,
      "otherOdds": 1.926,
      "bookCount": "1",
-     "favSide": "away"
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925815/la-salle-monmouth",
@@ -1449,8 +1449,8 @@
    "markets": {
     "h2h": {
      "outcome": "Manhattan Jaspers",
-     "bestOdds": 1.42,
-     "otherOdds": 2.95,
+     "bestOdds": 1.4,
+     "otherOdds": 3.05,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1793,8 +1793,8 @@
    "markets": {
     "h2h": {
      "outcome": "Carolina Hurricanes",
-     "bestOdds": 1.294,
-     "otherOdds": 3.7,
+     "bestOdds": 1.282,
+     "otherOdds": 3.8,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2121,8 +2121,8 @@
    "markets": {
     "h2h": {
      "outcome": "Texas State Bobcats",
-     "bestOdds": 1.095,
-     "otherOdds": 7.75,
+     "bestOdds": 1.1,
+     "otherOdds": 7.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2413,8 +2413,8 @@
    "markets": {
     "h2h": {
      "outcome": "Montana Grizzlies",
-     "bestOdds": 1.521,
-     "otherOdds": 2.6,
+     "bestOdds": 1.459,
+     "otherOdds": 2.8,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2781,7 +2781,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:6133018959",
+   "id": "esports-poly:7836219476",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "paiN vs ShindeN",
@@ -2794,6 +2794,28 @@
      "outcome": "ShindeN",
      "bestOdds": 1.869,
      "otherOdds": 2.151,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:7736267419",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "LAG Gaming vs Voca",
+   "home": "Voca",
+   "away": "LAG Gaming",
+   "startsAt": "2026-12-09T08:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Voca",
+     "bestOdds": 1.493,
+     "otherOdds": 3.03,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2873,7 +2895,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:6818925262",
+   "id": "esports-poly:4323623245",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Xtreme Gaming vs 1win",
@@ -2884,8 +2906,8 @@
    "markets": {
     "h2h": {
      "outcome": "1win",
-     "bestOdds": 1.562,
-     "otherOdds": 2.778,
+     "bestOdds": 1.55,
+     "otherOdds": 2.817,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -3531,7 +3553,7 @@
    "markets": {
     "h2h": {
      "outcome": "Castellón",
-     "bestOdds": 1.588,
+     "bestOdds": 1.606,
      "otherOdds": 5.0,
      "bookCount": "1",
      "favSide": "home"
@@ -4258,7 +4280,15 @@
    "_path": "hockey/nhl",
    "_eid": "401892891",
    "_cid": "401892891",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "New Jersey Devils",
+     "bestOdds": 1.459,
+     "otherOdds": 2.8,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892891/red-wings-devils",
    "drawPossible": false
   },
@@ -5027,7 +5057,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:1176388014",
+   "id": "esports-poly:6577274466",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "NIP vs G2",
@@ -5611,7 +5641,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:2790908150",
+   "id": "esports-poly:9604735059",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Natus Vincere vs FUT Esports",
@@ -5915,8 +5945,8 @@
    "markets": {
     "h2h": {
      "outcome": "Real Sociedad",
-     "bestOdds": 1.19,
-     "otherOdds": 16.0,
+     "bestOdds": 1.167,
+     "otherOdds": 15.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -6867,8 +6897,8 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Vikings",
-     "bestOdds": 1.422,
-     "otherOdds": 2.97,
+     "bestOdds": 1.45,
+     "otherOdds": 2.85,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -10521,7 +10551,7 @@
    "markets": {
     "h2h": {
      "outcome": "Stade Rennais",
-     "bestOdds": 2.4,
+     "bestOdds": 2.45,
      "otherOdds": 2.7,
      "bookCount": "1",
      "favSide": "home"
