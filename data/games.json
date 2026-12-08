@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T04:22:40.755770+00:00",
+ "generatedAt": "2026-12-08T04:53:08.081538+00:00",
  "games": [
   {
    "id": "esports:135689",
@@ -69,33 +69,6 @@
      "outcome": "Tpudcatb Tpu",
      "bestOdds": 1.38,
      "otherOdds": 2.8,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    1
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:135690",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Lazer Cats vs Magic Ru",
-   "home": "Magic Ru",
-   "away": "Lazer Cats",
-   "startsAt": "2026-12-07T18:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Magic Ru",
-     "bestOdds": 1.001,
-     "otherOdds": 12.0,
      "bookCount": "1",
      "favSide": "home",
      "source": "bo3"
@@ -946,6 +919,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135473",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Marsborne vs Without A Roof",
+   "home": "Without A Roof",
+   "away": "Marsborne",
+   "startsAt": "2026-12-08T02:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Marsborne",
+     "bestOdds": 1.01,
+     "otherOdds": 14.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    1,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:135474",
    "sport": "esports",
    "league": "Esports",
@@ -970,6 +970,28 @@
     2,
     0
    ],
+   "drawPossible": false
+  },
+  {
+   "id": "ncaab:401925882",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "West Coast Baptist Eagles @ Montana State Bobcats",
+   "home": "Montana State Bobcats",
+   "away": "West Coast Baptist Eagles",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/147.png",
+   "awayLogo": null,
+   "homeAbbr": "MTST",
+   "awayAbbr": "WCBC",
+   "homeId": "147",
+   "awayId": "110418",
+   "startsAt": "2026-12-08T02:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401925882",
+   "_cid": "401925882",
+   "markets": {},
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925882/west-coast-montana-st",
    "drawPossible": false
   },
   {
@@ -1003,28 +1025,6 @@
    "drawPossible": false
   },
   {
-   "id": "ncaab:401925882",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "West Coast Baptist Eagles @ Montana State Bobcats",
-   "home": "Montana State Bobcats",
-   "away": "West Coast Baptist Eagles",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/147.png",
-   "awayLogo": null,
-   "homeAbbr": "MTST",
-   "awayAbbr": "WCBC",
-   "homeId": "147",
-   "awayId": "110418",
-   "startsAt": "2026-12-08T02:00Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401925882",
-   "_cid": "401925882",
-   "markets": {},
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925882/west-coast-montana-st",
-   "drawPossible": false
-  },
-  {
    "id": "nhl:401892880",
    "sport": "nhl",
    "league": "NHL",
@@ -1038,7 +1038,7 @@
    "homeId": "22",
    "awayId": "23",
    "startsAt": "2026-12-08T02:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "hockey/nhl",
    "_eid": "401892880",
    "_cid": "401892880",
@@ -1046,12 +1046,12 @@
     "h2h": {
      "outcome": "Washington Capitals",
      "bestOdds": 1.336,
-     "otherOdds": 23.0,
-     "bookCount": "2",
+     "otherOdds": 3.4,
+     "bookCount": "1",
      "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892880/capitals-canucks",
    "drawPossible": false
   },
   {
@@ -1075,8 +1075,8 @@
    "markets": {
     "h2h": {
      "outcome": "Benevento",
-     "bestOdds": 1.476,
-     "otherOdds": 6.5,
+     "bestOdds": 1.526,
+     "otherOdds": 6.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1255,8 +1255,8 @@
    "markets": {
     "h2h": {
      "outcome": "Modena",
-     "bestOdds": 2.25,
-     "otherOdds": 3.25,
+     "bestOdds": 2.15,
+     "otherOdds": 3.45,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1445,7 +1445,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:8281498336",
+   "id": "esports-poly:7057192254",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Team Nemesis vs Inner Circle Academy",
@@ -1668,7 +1668,7 @@
     "h2h": {
      "outcome": "Napoli",
      "bestOdds": 1.8,
-     "otherOdds": 3.9,
+     "otherOdds": 3.8,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1883,8 +1883,8 @@
    "markets": {
     "h2h": {
      "outcome": "Kansas City Roos",
-     "bestOdds": 1.704,
-     "otherOdds": 2.2,
+     "bestOdds": 1.741,
+     "otherOdds": 2.14,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1943,8 +1943,8 @@
    "markets": {
     "h2h": {
      "outcome": "Illinois Fighting Illini",
-     "bestOdds": 1.133,
-     "otherOdds": 6.25,
+     "bestOdds": 1.143,
+     "otherOdds": 6.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2083,8 +2083,8 @@
    "markets": {
     "h2h": {
      "outcome": "Ball State Cardinals",
-     "bestOdds": 1.645,
-     "otherOdds": 2.3,
+     "bestOdds": 1.617,
+     "otherOdds": 2.36,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2142,11 +2142,11 @@
    "_cid": "401925815",
    "markets": {
     "h2h": {
-     "outcome": "Monmouth Hawks",
+     "outcome": "La Salle Explorers",
      "bestOdds": 1.893,
      "otherOdds": 1.926,
      "bookCount": "1",
-     "favSide": "home"
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925815/la-salle-monmouth",
@@ -2225,8 +2225,8 @@
    "markets": {
     "h2h": {
      "outcome": "Cornell Big Red",
-     "bestOdds": 1.154,
-     "otherOdds": 5.7,
+     "bestOdds": 1.148,
+     "otherOdds": 5.9,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2733,8 +2733,8 @@
    "markets": {
     "h2h": {
      "outcome": "Binghamton Bearcats",
-     "bestOdds": 1.87,
-     "otherOdds": 1.952,
+     "bestOdds": 1.847,
+     "otherOdds": 1.98,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -3690,11 +3690,11 @@
    "_cid": "401915283",
    "markets": {
     "h2h": {
-     "outcome": "Como",
-     "bestOdds": 2.45,
-     "otherOdds": 2.65,
+     "outcome": "Real Betis",
+     "bestOdds": 2.55,
+     "otherOdds": 2.55,
      "bookCount": "1",
-     "favSide": "away"
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915283/como-real-betis",
@@ -5803,7 +5803,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:6493349088",
+   "id": "esports-poly:4940167905",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "NIP vs G2",
@@ -6387,7 +6387,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:3674481956",
+   "id": "esports-poly:3203989767",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Natus Vincere vs FUT Esports",
