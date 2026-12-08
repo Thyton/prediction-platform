@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T15:35:43.856226+00:00",
+ "generatedAt": "2026-12-08T16:06:24.892927+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -83,14 +83,35 @@
    ]
   },
   {
-   "gameId": "ita2:401899506",
-   "match": "Pisa @ Carrarese",
-   "league": "Serie B",
+   "gameId": "esports:135639",
+   "match": "Prestige vs Natus Vincere Junior",
+   "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.50 \u2192 2.85 (-12%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135686",
+   "match": "Tpudcatb Tpu vs Private",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ita2:401899506",
+   "match": "Pisa @ Carrarese",
+   "league": "Serie B",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -101,6 +122,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports:135504",
+   "match": "Avengers Cn vs Tyloo Cs Go",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -121,7 +153,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.50 \u2192 2.10 (+19%) \u2014 market confirming"
+    "Steam: favourite shortened 2.45 \u2192 2.10 (+17%) \u2014 market confirming"
    ]
   },
   {
@@ -297,6 +329,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5686585221",
+   "match": "Spectre Esports vs Hype Tech",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -795,7 +838,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5282977223",
+   "gameId": "esports-poly:6133018959",
    "match": "paiN vs ShindeN",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -805,7 +848,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4499244327",
+   "gameId": "esports-poly:6818925262",
    "match": "Xtreme Gaming vs 1win",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -871,7 +914,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 2.30 \u2192 2.10 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -1036,7 +1080,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2849926915",
+   "gameId": "esports-poly:1176388014",
    "match": "NIP vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1113,7 +1157,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 2.45 \u2192 2.25 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -1228,7 +1273,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:471937505",
+   "gameId": "esports-poly:2790908150",
    "match": "Natus Vincere vs FUT Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1662,6 +1707,16 @@
    ]
   },
   {
+   "gameId": "ita2:401899495",
+   "match": "Benevento @ Mantova",
+   "league": "Serie B",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "bundesliga:401884709",
    "match": "FC Augsburg @ Borussia Dortmund",
    "league": "Bundesliga",
@@ -1966,6 +2021,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Drift against the favourite: 1.48 \u2192 1.67 (-11%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "ligaprof:401938808",
+   "match": "River Plate @ Rosario Central",
+   "league": "Argentina Liga Profesional",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
