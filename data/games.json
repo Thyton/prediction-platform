@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T04:53:08.081538+00:00",
+ "generatedAt": "2026-12-08T05:23:32.960917+00:00",
  "games": [
   {
    "id": "esports:135689",
@@ -110,24 +110,6 @@
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892877/avalanche-islanders",
-   "drawPossible": false
-  },
-  {
-   "id": "esports:135750",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Red Canids Academy vs Ulotota",
-   "home": "Ulotota",
-   "away": "Red Canids Academy",
-   "startsAt": "2026-12-07T18:15:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    1
-   ],
    "drawPossible": false
   },
   {
@@ -919,6 +901,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:134755",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Detonate vs Swole Patrol",
+   "home": "Swole Patrol",
+   "away": "Detonate",
+   "startsAt": "2026-12-08T02:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Detonate",
+     "bestOdds": 1.27,
+     "otherOdds": 3.48,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    1,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:135473",
    "sport": "esports",
    "league": "Esports",
@@ -1145,6 +1154,28 @@
    "drawPossible": true
   },
   {
+   "id": "esports-poly:1183994706",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Spirit Academy Green vs G2 Ares",
+   "home": "G2 Ares",
+   "away": "Spirit Academy Green",
+   "startsAt": "2026-12-08T15:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "G2 Ares",
+     "bestOdds": 1.739,
+     "otherOdds": 2.353,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
    "id": "ita2:401899508",
    "sport": "ita2",
    "league": "Serie B",
@@ -1165,8 +1196,8 @@
    "markets": {
     "h2h": {
      "outcome": "Ascoli",
-     "bestOdds": 1.741,
-     "otherOdds": 4.4,
+     "bestOdds": 1.769,
+     "otherOdds": 4.3,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1255,8 +1286,8 @@
    "markets": {
     "h2h": {
      "outcome": "Modena",
-     "bestOdds": 2.15,
-     "otherOdds": 3.45,
+     "bestOdds": 2.1,
+     "otherOdds": 3.55,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1445,7 +1476,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:7057192254",
+   "id": "esports-poly:6258479947",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Team Nemesis vs Inner Circle Academy",
@@ -1607,8 +1638,8 @@
    "markets": {
     "h2h": {
      "outcome": "Bayern Munich",
-     "bestOdds": 1.143,
-     "otherOdds": 15.0,
+     "bestOdds": 1.174,
+     "otherOdds": 13.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2225,8 +2256,8 @@
    "markets": {
     "h2h": {
      "outcome": "Cornell Big Red",
-     "bestOdds": 1.148,
-     "otherOdds": 5.9,
+     "bestOdds": 1.16,
+     "otherOdds": 5.55,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2651,8 +2682,8 @@
    "markets": {
     "h2h": {
      "outcome": "Winnipeg Jets",
-     "bestOdds": 1.741,
-     "otherOdds": 2.14,
+     "bestOdds": 1.704,
+     "otherOdds": 2.2,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3263,8 +3294,8 @@
    "markets": {
     "h2h": {
      "outcome": "Wisconsin Badgers",
-     "bestOdds": 1.704,
-     "otherOdds": 2.2,
+     "bestOdds": 1.741,
+     "otherOdds": 2.14,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3561,8 +3592,8 @@
    "markets": {
     "h2h": {
      "outcome": "San José State Spartans",
-     "bestOdds": 1.2,
-     "otherOdds": 4.8,
+     "bestOdds": 1.174,
+     "otherOdds": 5.25,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -5803,7 +5834,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:4940167905",
+   "id": "esports-poly:7279451294",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "NIP vs G2",
@@ -6387,7 +6418,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:3203989767",
+   "id": "esports-poly:80591970",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Natus Vincere vs FUT Esports",
