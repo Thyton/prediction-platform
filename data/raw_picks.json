@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T13:03:17.418047+00:00",
+ "generatedAt": "2026-12-09T13:34:01.818526+00:00",
  "picks": [
   {
    "gameId": "uecl:401915733",
@@ -141,17 +141,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401921884",
-   "match": "Nebraska Cornhuskers @ Penn State Nittany Lions",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "esports:135476",
    "match": "Lag Gaming vs Voca",
@@ -343,7 +332,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.80 \u2192 1.65 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -370,16 +360,6 @@
    "gameId": "ita2:401899503",
    "match": "US Avellino @ Hellas Verona",
    "league": "Serie B",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:4936072458",
-   "match": "old blood vs Team Synapse",
-   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -471,14 +451,15 @@
    "gameId": "eng2:401880102",
    "match": "Portsmouth @ Preston North End",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.40 \u2192 2.65 (-9%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "esports-poly:8108799352",
+   "gameId": "esports-poly:9240163837",
    "match": "Team Nemesis vs WBT Academy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -488,7 +469,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7396492901",
+   "gameId": "esports-poly:398225926",
    "match": "33 vs magic",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -609,7 +590,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8607937085",
+   "gameId": "esports-poly:1861726720",
    "match": "DO KONCA vs Team Yandex",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -680,6 +661,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5289782467",
+   "match": "Team Spirit vs Natus Vincere",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -997,7 +988,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4122260139",
+   "gameId": "esports-poly:9315149535",
    "match": "NIP vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1190,7 +1181,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8057622575",
+   "gameId": "esports-poly:8067055969",
    "match": "Natus Vincere vs FUT Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1446,7 +1437,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:7177099084",
+   "gameId": "esports-poly:1297961949",
+   "match": "Fancy United vs Xipto Esports",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:397288894",
    "match": "Vitality vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1486,7 +1487,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9474935487",
+   "gameId": "esports-poly:6558085049",
    "match": "Spirit vs FURIA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
