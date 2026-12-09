@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T05:24:14.452514+00:00",
+ "generatedAt": "2026-12-09T05:54:40.488267+00:00",
  "games": [
   {
    "id": "esports:135010",
@@ -69,33 +69,6 @@
      "outcome": "Wbt Academy",
      "bestOdds": 1.003,
      "otherOdds": 12.0,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    0,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:135704",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Team Nemesis Cs vs Betclic Apogee Esports",
-   "home": "Betclic Apogee Esports",
-   "away": "Team Nemesis Cs",
-   "startsAt": "2026-12-08T18:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Team Nemesis Cs",
-     "bestOdds": 1.02,
-     "otherOdds": 10.0,
      "bookCount": "1",
      "favSide": "away",
      "source": "bo3"
@@ -1608,6 +1581,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135476",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Lag Gaming vs Voca",
+   "home": "Voca",
+   "away": "Lag Gaming",
+   "startsAt": "2026-12-09T02:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Lag Gaming",
+     "bestOdds": 1.02,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    1,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:135475",
    "sport": "esports",
    "league": "Esports",
@@ -2126,7 +2126,7 @@
    "homeId": "18",
    "awayId": "124292",
    "startsAt": "2026-12-09T03:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "hockey/nhl",
    "_eid": "401892890",
    "_cid": "401892890",
@@ -2139,7 +2139,7 @@
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892890/kraken-sharks",
    "drawPossible": false
   },
   {
@@ -2167,7 +2167,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:6007768301",
+   "id": "esports-poly:17191860",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "GODX vs Team Secret x BOOM Esports",
@@ -2178,8 +2178,8 @@
    "markets": {
     "h2h": {
      "outcome": "Team Secret x BOOM Esports",
-     "bestOdds": 1.923,
-     "otherOdds": 2.083,
+     "bestOdds": 1.942,
+     "otherOdds": 2.062,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2243,7 +2243,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:3696797296",
+   "id": "esports-poly:3833392312",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Xtreme Gaming vs 1win",
@@ -2254,8 +2254,8 @@
    "markets": {
     "h2h": {
      "outcome": "1win",
-     "bestOdds": 1.55,
-     "otherOdds": 2.817,
+     "bestOdds": 1.587,
+     "otherOdds": 2.703,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2649,7 +2649,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:376090665",
+   "id": "esports-poly:6004747646",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Team Nemesis vs WBT Academy",
@@ -2671,7 +2671,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:123105552",
+   "id": "esports-poly:4430632372",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "33 vs magic",
@@ -2682,8 +2682,8 @@
    "markets": {
     "h2h": {
      "outcome": "magic",
-     "bestOdds": 1.639,
-     "otherOdds": 2.564,
+     "bestOdds": 1.626,
+     "otherOdds": 2.597,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -3047,7 +3047,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:8582063705",
+   "id": "esports-poly:4264270838",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "DO KONCA vs Team Yandex",
@@ -3171,8 +3171,8 @@
    "markets": {
     "h2h": {
      "outcome": "Wofford Terriers",
-     "bestOdds": 1.459,
-     "otherOdds": 2.8,
+     "bestOdds": 1.435,
+     "otherOdds": 2.9,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -4751,7 +4751,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:1043137282",
+   "id": "esports-poly:1650045902",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "NIP vs G2",
@@ -5335,7 +5335,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:8957656939",
+   "id": "esports-poly:6415078543",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Natus Vincere vs FUT Esports",
@@ -6873,7 +6873,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:6482023961",
+   "id": "esports-poly:3788439879",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "QT DIG∞ vs Murash",
@@ -6895,7 +6895,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:9693882436",
+   "id": "esports-poly:9474034999",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Vitality vs THE ONE",
@@ -6906,8 +6906,8 @@
    "markets": {
     "h2h": {
      "outcome": "Vitality",
-     "bestOdds": 1.471,
-     "otherOdds": 3.125,
+     "bestOdds": 1.481,
+     "otherOdds": 3.077,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -7051,7 +7051,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:1616825292",
+   "id": "esports-poly:9211400208",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Spirit vs FURIA",
@@ -7648,22 +7648,22 @@
    "id": "nba:401909456",
    "sport": "nba",
    "league": "NBA",
-   "match": "TBD @ TBD",
-   "home": "TBD",
-   "away": "TBD",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": "TBD",
-   "awayAbbr": "TBD",
-   "homeId": "-1",
-   "awayId": "-2",
+   "match": "San Antonio Spurs @ Boston Celtics",
+   "home": "Boston Celtics",
+   "away": "San Antonio Spurs",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+   "homeAbbr": "BOS",
+   "awayAbbr": "SA",
+   "homeId": "2",
+   "awayId": "24",
    "startsAt": "2026-12-12T01:00Z",
    "state": "pre",
    "_path": "basketball/nba",
    "_eid": "401909456",
    "_cid": "401909456",
    "markets": {},
-   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401909456/tbd-tbd",
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401909456/spurs-celtics",
    "drawPossible": false
   },
   {
@@ -13263,8 +13263,8 @@
    "markets": {
     "h2h": {
      "outcome": "Vitória de Guimaraes",
-     "bestOdds": 1.952,
-     "otherOdds": 3.6,
+     "bestOdds": 2.0,
+     "otherOdds": 3.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -15999,8 +15999,8 @@
    "markets": {
     "h2h": {
      "outcome": "Barcelona",
-     "bestOdds": 1.111,
-     "otherOdds": 14.0,
+     "bestOdds": 1.125,
+     "otherOdds": 13.0,
      "bookCount": "1",
      "favSide": "home"
     }
