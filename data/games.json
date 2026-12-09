@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T16:06:49.562922+00:00",
+ "generatedAt": "2026-12-09T16:37:35.316239+00:00",
  "games": [
   {
    "id": "esports:135625",
@@ -110,28 +110,31 @@
    "drawPossible": false
   },
   {
-   "id": "atp:187759",
-   "sport": "atp",
-   "league": "Next Gen ATP Finals",
-   "match": "Jan Kumstat vs Rei Sakamoto",
-   "home": "Rei Sakamoto",
-   "away": "Jan Kumstat",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-09T15:45Z",
-   "state": "in",
-   "_path": "tennis/atp",
-   "_eid": "187759",
-   "_cid": "187759",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Next Gen ATP Finals",
-   "noMarketOk": true
+   "id": "esports:135707",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Team Nemesis Cs vs Wbt Academy",
+   "home": "Wbt Academy",
+   "away": "Team Nemesis Cs",
+   "startsAt": "2026-12-09T14:10:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Team Nemesis Cs",
+     "bestOdds": 1.08,
+     "otherOdds": 6.3,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
+   ],
+   "drawPossible": false
   },
   {
    "id": "ncaab:401923326",
@@ -154,9 +157,9 @@
    "markets": {
     "h2h": {
      "outcome": "UMass Lowell River Hawks",
-     "bestOdds": 1.541,
+     "bestOdds": 1.556,
      "otherOdds": 2.54,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "away"
     }
    },
@@ -184,8 +187,8 @@
    "markets": {
     "h2h": {
      "outcome": "Como",
-     "bestOdds": 2.5,
-     "otherOdds": 2.65,
+     "bestOdds": 2.45,
+     "otherOdds": 2.7,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -214,8 +217,8 @@
    "markets": {
     "h2h": {
      "outcome": "Shakhtar Donetsk",
-     "bestOdds": 1.645,
-     "otherOdds": 5.5,
+     "bestOdds": 1.606,
+     "otherOdds": 5.75,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -448,8 +451,8 @@
    "markets": {
     "h2h": {
      "outcome": "Palermo",
-     "bestOdds": 1.769,
-     "otherOdds": 4.3,
+     "bestOdds": 1.714,
+     "otherOdds": 4.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -718,8 +721,8 @@
    "markets": {
     "h2h": {
      "outcome": "Atlético Madrid",
-     "bestOdds": 1.833,
-     "otherOdds": 3.95,
+     "bestOdds": 1.769,
+     "otherOdds": 4.1,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -900,28 +903,6 @@
    "drawPossible": false,
    "tournament": "Next Gen ATP Finals",
    "noMarketOk": true
-  },
-  {
-   "id": "esports-poly:6754351700",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "Spectre Esports vs Johnny Speeds",
-   "home": "Johnny Speeds",
-   "away": "Spectre Esports",
-   "startsAt": "2026-12-09T21:00:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Johnny Speeds",
-     "bestOdds": 1.77,
-     "otherOdds": 2.299,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
   },
   {
    "id": "ncaab:401926230",
@@ -1130,8 +1111,8 @@
    "markets": {
     "h2h": {
      "outcome": "Kansas City Roos",
-     "bestOdds": 1.167,
-     "otherOdds": 5.4,
+     "bestOdds": 1.16,
+     "otherOdds": 5.55,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1170,7 +1151,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:8809737367",
+   "id": "esports-poly:8776521322",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Team Spirit vs Natus Vincere",
@@ -1181,8 +1162,8 @@
    "markets": {
     "h2h": {
      "outcome": "Team Spirit",
-     "bestOdds": 1.835,
-     "otherOdds": 2.198,
+     "bestOdds": 1.77,
+     "otherOdds": 2.299,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1278,8 +1259,8 @@
    "markets": {
     "h2h": {
      "outcome": "Kennesaw State Owls",
-     "bestOdds": 1.833,
-     "otherOdds": 2.0,
+     "bestOdds": 1.87,
+     "otherOdds": 1.952,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1434,8 +1415,8 @@
    "markets": {
     "h2h": {
      "outcome": "New Haven Chargers",
-     "bestOdds": 1.769,
-     "otherOdds": 2.1,
+     "bestOdds": 1.82,
+     "otherOdds": 2.02,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2076,8 +2057,8 @@
    "markets": {
     "h2h": {
      "outcome": "Michigan State Spartans",
-     "bestOdds": 1.521,
-     "otherOdds": 2.6,
+     "bestOdds": 1.588,
+     "otherOdds": 2.42,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2422,6 +2403,28 @@
    "drawPossible": false
   },
   {
+   "id": "esports-poly:6599209401",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "DENDELE CS vs paiN",
+   "home": "paiN",
+   "away": "DENDELE CS",
+   "startsAt": "2026-12-10T04:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "DENDELE CS",
+     "bestOdds": 1.538,
+     "otherOdds": 2.857,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
    "id": "ncaab:401929006",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -2636,7 +2639,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:1158825351",
+   "id": "esports-poly:2946793993",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "NIP vs G2",
@@ -2649,6 +2652,28 @@
      "outcome": "G2",
      "bestOdds": 1.869,
      "otherOdds": 2.151,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:417334185",
+   "sport": "esports",
+   "league": "Esports · Valorant",
+   "match": "Trace Esports vs Leviatán Esports",
+   "home": "Leviatán Esports",
+   "away": "Trace Esports",
+   "startsAt": "2026-12-10T15:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Leviatán Esports",
+     "bestOdds": 1.22,
+     "otherOdds": 5.556,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -3220,7 +3245,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:8766036308",
+   "id": "esports-poly:7000936681",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Natus Vincere vs FUT Esports",
@@ -3742,7 +3767,7 @@
    "markets": {
     "h2h": {
      "outcome": "Ajax Amsterdam",
-     "bestOdds": 2.05,
+     "bestOdds": 2.0,
      "otherOdds": 3.45,
      "bookCount": "1",
      "favSide": "away"
@@ -3816,8 +3841,8 @@
    "markets": {
     "h2h": {
      "outcome": "New York Knicks",
-     "bestOdds": 1.478,
-     "otherOdds": 2.74,
+     "bestOdds": 1.461,
+     "otherOdds": 2.8,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -4186,8 +4211,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tampa Bay Lightning",
-     "bestOdds": 1.602,
-     "otherOdds": 2.4,
+     "bestOdds": 1.645,
+     "otherOdds": 2.3,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -4335,11 +4360,11 @@
    "_cid": "401937110",
    "markets": {
     "h2h": {
-     "outcome": "New Orleans Pelicans",
-     "bestOdds": 1.84,
-     "otherOdds": 2.01,
+     "outcome": "Brooklyn Nets",
+     "bestOdds": 1.862,
+     "otherOdds": 1.98,
      "bookCount": "1",
-     "favSide": "away"
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401937110/pelicans-nets",
@@ -4758,8 +4783,8 @@
    "markets": {
     "h2h": {
      "outcome": "Washington Capitals",
-     "bestOdds": 1.602,
-     "otherOdds": 2.4,
+     "bestOdds": 1.588,
+     "otherOdds": 2.42,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -4886,7 +4911,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:9134440065",
+   "id": "esports-poly:9809131524",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "Fancy United vs Xipto Esports",
@@ -4897,8 +4922,8 @@
    "markets": {
     "h2h": {
      "outcome": "Fancy United",
-     "bestOdds": 1.835,
-     "otherOdds": 2.198,
+     "bestOdds": 1.869,
+     "otherOdds": 2.151,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -4908,7 +4933,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:2299672653",
+   "id": "esports-poly:8481017589",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Vitality vs THE ONE",
@@ -5064,7 +5089,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:503955229",
+   "id": "esports-poly:8264688795",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Spirit vs FURIA",
@@ -5686,8 +5711,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Antonio Spurs",
-     "bestOdds": 1.752,
-     "otherOdds": 2.12,
+     "bestOdds": 1.704,
+     "otherOdds": 2.2,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -6956,8 +6981,8 @@
    "markets": {
     "h2h": {
      "outcome": "Paris Saint-Germain",
-     "bestOdds": 1.426,
-     "otherOdds": 6.0,
+     "bestOdds": 1.435,
+     "otherOdds": 6.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -7290,8 +7315,8 @@
    "markets": {
     "h2h": {
      "outcome": "Heerenveen",
-     "bestOdds": 1.625,
-     "otherOdds": 4.2,
+     "bestOdds": 1.645,
+     "otherOdds": 4.1,
      "bookCount": "1",
      "favSide": "home"
     }
