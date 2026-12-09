@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T03:52:40.794713+00:00",
+ "generatedAt": "2026-12-09T04:23:15.668330+00:00",
  "picks": [
   {
    "gameId": "uecl:401915733",
@@ -555,7 +555,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -598,18 +598,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.59 \u2192 1.46 (+9%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "ncaab:401921885",
    "match": "Purdue Boilermakers @ Wisconsin Badgers",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.65 \u2192 2.30 (-28%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -619,7 +619,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -653,8 +653,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin",
-    "Drift against the favourite: 1.17 \u2192 1.27 (-8%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.17 \u2192 1.46 (-20%) \u2014 money moving the other way"
    ]
   },
   {
@@ -664,7 +663,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -702,7 +701,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4428629646",
+   "gameId": "esports-poly:9178385837",
    "match": "GODX vs Team Secret x BOOM Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -722,7 +721,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4003266605",
+   "gameId": "esports-poly:5243047654",
    "match": "Xtreme Gaming vs 1win",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -800,7 +799,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.35 \u2192 2.05 (+15%) \u2014 market confirming"
+    "Steam: favourite shortened 2.30 \u2192 2.00 (+15%) \u2014 market confirming"
    ]
   },
   {
@@ -854,7 +853,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4578951104",
+   "gameId": "esports-poly:4543228228",
    "match": "Team Nemesis vs WBT Academy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -975,7 +974,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9854166880",
+   "gameId": "esports-poly:7312462312",
    "match": "DO KONCA vs Team Yandex",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -1091,6 +1090,17 @@
   {
    "gameId": "ncaab:401920312",
    "match": "The Citadel Bulldogs @ Georgia Tech Yellow Jackets",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401918998",
+   "match": "Jacksonville Dolphins @ South Florida Bulls",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -1342,7 +1352,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9929459059",
+   "gameId": "esports-poly:96888354",
    "match": "NIP vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1535,7 +1545,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:758061028",
+   "gameId": "esports-poly:8134522932",
    "match": "Natus Vincere vs FUT Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1741,7 +1751,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:9847908466",
+   "gameId": "esports-poly:4749547403",
+   "match": "QT DIG\u221e vs Murash",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:7326438420",
    "match": "Vitality vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1781,7 +1801,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:749735382",
+   "gameId": "esports-poly:711216677",
    "match": "Spirit vs FURIA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
