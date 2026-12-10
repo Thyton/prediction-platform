@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T19:42:47.530731+00:00",
+ "generatedAt": "2026-12-10T20:13:37.097240+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -8,44 +8,21 @@
    "sport": "uel",
    "side": "home",
    "price": 1.91,
-   "modelProb": 0.7887,
-   "marketProb": 0.6823,
-   "edgePct": 0.1258,
+   "modelProb": 0.8042,
+   "marketProb": 0.7112,
+   "edgePct": 0.1128,
    "tier": "PREMIUM",
-   "bookCount": 1,
+   "bookCount": 2,
    "startsAt": "2026-12-10T20:00Z",
    "edgeKind": "market",
-   "why": "AC Milan rated 79% to win; across 10 tracked games per side; with 1 book quoting; a 12.6-point gap to the market price.",
+   "why": "AC Milan rated 80% to win; across 10 tracked games per side; with 2 books quoting; a 11.3-point gap to the market price.",
    "home": "AC Milan",
    "away": "Sunderland",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
    "homeAbbr": "MIL",
    "awayAbbr": "SUN",
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401915493/sunderland-ac-milan"
-  },
-  {
-   "gameId": "nba:401937116",
-   "match": "Minnesota Timberwolves @ Sacramento Kings",
-   "league": "NBA",
-   "sport": "nba",
-   "side": "away",
-   "price": 1.25,
-   "modelProb": 0.8303,
-   "marketProb": 0.7713,
-   "edgePct": 0.0794,
-   "tier": "PREMIUM",
-   "bookCount": 1,
-   "startsAt": "2026-12-11T03:00Z",
-   "edgeKind": "market",
-   "why": "Minnesota Timberwolves rated 83% to win; across 74 tracked games per side; with 1 book quoting; a 7.9-point gap to the market price.",
-   "home": "Sacramento Kings",
-   "away": "Minnesota Timberwolves",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-   "homeAbbr": "SAC",
-   "awayAbbr": "MIN",
-   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401937116/timberwolves-kings"
+   "espnUrl": null
   },
   {
    "gameId": "ger2:401885024",
@@ -366,7 +343,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -470,7 +447,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -480,18 +457,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.26 \u2192 1.39 (-9%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "uel:401915492",
-   "match": "Besiktas @ Bayer Leverkusen",
-   "league": "Europa League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.26 \u2192 1.44 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -512,7 +479,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -522,18 +489,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "uel:401915485",
    "match": "Union St.-Gilloise @ Lyon",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.20 \u2192 2.45 (-10%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -543,7 +509,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -553,7 +519,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -584,7 +550,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Steam: favourite shortened 1.80 \u2192 1.65 (+9%) \u2014 market confirming"
    ]
   },
@@ -595,8 +561,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.95 \u2192 2.25 (-13%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.95 \u2192 2.35 (-17%) \u2014 money moving the other way"
    ]
   },
   {
@@ -606,8 +572,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.30 \u2192 2.55 (-10%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.30 \u2192 2.65 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -617,7 +583,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -627,7 +593,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -637,8 +603,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.05 \u2192 2.30 (-11%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.15 \u2192 2.45 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -930,17 +896,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:9315150506",
-   "match": "Kalmychata vs Red John",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "nfl:401873109",
    "match": "Minnesota Vikings @ New England Patriots",
    "league": "NFL",
@@ -1012,7 +967,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1162843135",
+   "gameId": "esports-poly:7147124167",
    "match": "Fnatic vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1022,7 +977,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7500509757",
+   "gameId": "esports-poly:1345815019",
    "match": "Sentinels vs ZETA DIVISION",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1085,7 +1040,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5919088793",
+   "gameId": "esports-poly:6592630215",
    "match": "DENDELE CS vs ShindeN",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1095,17 +1050,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:7442027973",
+   "gameId": "esports-poly:8684298540",
    "match": "Detonate vs Marsborne",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:6035350909",
+   "gameId": "esports-poly:2720015454",
    "match": "Voca vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1125,17 +1081,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2635649175",
-   "match": "T1 vs Team Envy",
-   "league": "Esports \u00b7 Valorant",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:3706479523",
+   "gameId": "esports-poly:3142498731",
    "match": "ZETA DIVISION vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1145,7 +1091,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:3310168186",
+   "gameId": "esports-poly:1149853018",
+   "match": "T1 vs Team Envy",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1405211274",
    "match": "Vitality vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1186,7 +1142,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2791032311",
+   "gameId": "esports-poly:1969054188",
    "match": "Spirit vs FURIA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
