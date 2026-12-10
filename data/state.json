@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T20:13:37.113885+00:00",
+ "generatedAt": "2026-12-10T20:44:22.569255+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -430,7 +430,17 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.26 \u2192 1.44 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.27 \u2192 1.44 (-12%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "uel:401915492",
+   "match": "Besiktas @ Bayer Leverkusen",
+   "league": "Europa League",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -440,7 +450,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -468,10 +478,11 @@
    "gameId": "uel:401915485",
    "match": "Union St.-Gilloise @ Lyon",
    "league": "Europa League",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.30 \u2192 2.95 (-22%) \u2014 money moving the other way"
    ]
   },
   {
@@ -481,7 +492,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -502,7 +513,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -512,7 +523,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -522,8 +533,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.80 \u2192 1.65 (+9%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -534,7 +544,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.95 \u2192 2.35 (-17%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.95 \u2192 2.50 (-22%) \u2014 money moving the other way"
    ]
   },
   {
@@ -552,31 +562,32 @@
    "gameId": "uecl:401915793",
    "match": "Borac Banja Luka @ Heart of Midlothian",
    "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.44 \u2192 1.67 (-13%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "uecl:401915628",
    "match": "Pafos @ Mj\u00e4llby AIF",
    "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.60 \u2192 2.95 (-12%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "uecl:401915630",
    "match": "Ajax Amsterdam @ Sint-Truidense",
    "league": "Conference League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.15 \u2192 2.45 (-12%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -939,7 +950,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7147124167",
+   "gameId": "esports-poly:9128799676",
    "match": "Fnatic vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -949,7 +960,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1345815019",
+   "gameId": "esports-poly:3234906402",
    "match": "Sentinels vs ZETA DIVISION",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1012,7 +1023,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6592630215",
+   "gameId": "esports-poly:7227417036",
    "match": "DENDELE CS vs ShindeN",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1022,7 +1033,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8684298540",
+   "gameId": "esports-poly:576849716",
    "match": "Detonate vs Marsborne",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1033,7 +1044,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:2720015454",
+   "gameId": "esports-poly:777891689",
+   "match": "100 Thieves vs LOUD",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:3879631894",
    "match": "Voca vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1053,7 +1074,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3142498731",
+   "gameId": "esports-poly:6052140322",
    "match": "ZETA DIVISION vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1063,7 +1084,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1149853018",
+   "gameId": "esports-poly:9458265811",
    "match": "T1 vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1073,7 +1094,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1405211274",
+   "gameId": "esports-poly:5479047480",
    "match": "Vitality vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1114,7 +1135,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1969054188",
+   "gameId": "esports-poly:3557752969",
    "match": "Spirit vs FURIA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
