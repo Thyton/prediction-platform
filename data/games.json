@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T22:46:49.385859+00:00",
+ "generatedAt": "2026-12-10T23:17:19.027997+00:00",
  "games": [
   {
    "id": "esports:134468",
@@ -1257,12 +1257,39 @@
     "h2h": {
      "outcome": "Portland Pilots",
      "bestOdds": 2.24,
-     "otherOdds": 2.89,
+     "otherOdds": 5.18,
      "bookCount": "2",
      "favSide": "home"
     }
    },
    "espnUrl": null,
+   "drawPossible": false
+  },
+  {
+   "id": "esports:135717",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Rush Gaming vs Ulotota",
+   "home": "Ulotota",
+   "away": "Rush Gaming",
+   "startsAt": "2026-12-10T21:30:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Rush Gaming",
+     "bestOdds": 1.03,
+     "otherOdds": 14.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
+   ],
    "drawPossible": false
   },
   {
@@ -1279,12 +1306,12 @@
    "homeId": "2678",
    "awayId": "495",
    "startsAt": "2026-12-10T23:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401926205",
    "_cid": "401926205",
    "markets": {},
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926205/bluefield-vmi",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -1921,11 +1948,11 @@
    "_cid": "401937111",
    "markets": {
     "h2h": {
-     "outcome": "Cleveland Cavaliers",
-     "bestOdds": 1.87,
-     "otherOdds": 1.971,
+     "outcome": "Miami Heat",
+     "bestOdds": 1.806,
+     "otherOdds": 2.05,
      "bookCount": "1",
-     "favSide": "away"
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401937111/cavaliers-heat",
@@ -2012,8 +2039,8 @@
    "markets": {
     "h2h": {
      "outcome": "Dallas Mavericks",
-     "bestOdds": 1.84,
-     "otherOdds": 2.01,
+     "bestOdds": 1.8,
+     "otherOdds": 2.06,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2184,8 +2211,8 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Vikings",
-     "bestOdds": 1.398,
-     "otherOdds": 3.07,
+     "bestOdds": 1.391,
+     "otherOdds": 3.11,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2296,8 +2323,8 @@
    "markets": {
     "h2h": {
      "outcome": "Utah Mammoth",
-     "bestOdds": 1.676,
-     "otherOdds": 2.24,
+     "bestOdds": 1.645,
+     "otherOdds": 2.3,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2546,29 +2573,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:2757949841",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "DENDELE CS vs ShindeN",
-   "home": "ShindeN",
-   "away": "DENDELE CS",
-   "startsAt": "2026-12-11T04:00:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "ShindeN",
-     "bestOdds": 1.418,
-     "otherOdds": 3.39,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:4734719741",
+   "id": "esports-poly:283046416",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Detonate vs Marsborne",
@@ -2579,8 +2584,8 @@
    "markets": {
     "h2h": {
      "outcome": "Marsborne",
-     "bestOdds": 1.307,
-     "otherOdds": 4.255,
+     "bestOdds": 1.183,
+     "otherOdds": 6.452,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2590,7 +2595,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:1832692836",
+   "id": "esports-poly:1789410572",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "100 Thieves vs LOUD",
@@ -2601,8 +2606,8 @@
    "markets": {
     "h2h": {
      "outcome": "100 Thieves",
-     "bestOdds": 1.527,
-     "otherOdds": 2.899,
+     "bestOdds": 1.575,
+     "otherOdds": 2.74,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -2612,7 +2617,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:6953036207",
+   "id": "esports-poly:6307772442",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "G2 Esports vs T1",
@@ -2634,7 +2639,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:8174299711",
+   "id": "esports-poly:4904007215",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Voca vs LAG Gaming",
@@ -2645,8 +2650,8 @@
    "markets": {
     "h2h": {
      "outcome": "Voca",
-     "bestOdds": 1.493,
-     "otherOdds": 3.03,
+     "bestOdds": 1.316,
+     "otherOdds": 4.167,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -2683,7 +2688,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:3831832943",
+   "id": "esports-poly:5076031085",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "ZETA DIVISION vs Shopify Rebellion Black",
@@ -2694,8 +2699,8 @@
    "markets": {
     "h2h": {
      "outcome": "Shopify Rebellion Black",
-     "bestOdds": 1.961,
-     "otherOdds": 2.041,
+     "bestOdds": 1.852,
+     "otherOdds": 2.174,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2705,7 +2710,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:5489642336",
+   "id": "esports-poly:1940006205",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "T1 vs Team Envy",
@@ -2716,8 +2721,8 @@
    "markets": {
     "h2h": {
      "outcome": "T1",
-     "bestOdds": 1.724,
-     "otherOdds": 2.381,
+     "bestOdds": 1.653,
+     "otherOdds": 2.532,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -2775,7 +2780,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:8060182725",
+   "id": "esports-poly:3832951099",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Vitality vs THE ONE",
@@ -2786,8 +2791,8 @@
    "markets": {
     "h2h": {
      "outcome": "Vitality",
-     "bestOdds": 1.325,
-     "otherOdds": 4.082,
+     "bestOdds": 1.333,
+     "otherOdds": 4.0,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -2939,7 +2944,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:1110336291",
+   "id": "esports-poly:5395270877",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Spirit vs FURIA",
@@ -3156,7 +3161,7 @@
     "h2h": {
      "outcome": "Hamburg SV",
      "bestOdds": 2.25,
-     "otherOdds": 2.85,
+     "otherOdds": 2.95,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3185,8 +3190,8 @@
    "markets": {
     "h2h": {
      "outcome": "Almería",
-     "bestOdds": 1.741,
-     "otherOdds": 4.4,
+     "bestOdds": 1.69,
+     "otherOdds": 4.6,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -4021,7 +4026,7 @@
    "markets": {
     "h2h": {
      "outcome": "Middlesbrough",
-     "bestOdds": 1.488,
+     "bestOdds": 1.476,
      "otherOdds": 6.0,
      "bookCount": "1",
      "favSide": "away"
@@ -9673,8 +9678,8 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Lions",
-     "bestOdds": 1.18,
-     "otherOdds": 5.2,
+     "bestOdds": 1.171,
+     "otherOdds": 5.38,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9704,7 +9709,7 @@
     "h2h": {
      "outcome": "Chicago Bears",
      "bestOdds": 1.079,
-     "otherOdds": 8.7,
+     "otherOdds": 8.8,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -9763,8 +9768,8 @@
    "markets": {
     "h2h": {
      "outcome": "Philadelphia Eagles",
-     "bestOdds": 1.617,
-     "otherOdds": 2.37,
+     "bestOdds": 1.61,
+     "otherOdds": 2.39,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9793,7 +9798,7 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Texans",
-     "bestOdds": 1.633,
+     "bestOdds": 1.637,
      "otherOdds": 2.33,
      "bookCount": "1",
      "favSide": "away"
@@ -10771,8 +10776,8 @@
    "markets": {
     "h2h": {
      "outcome": "Seattle Seahawks",
-     "bestOdds": 1.26,
-     "otherOdds": 4.06,
+     "bestOdds": 1.256,
+     "otherOdds": 4.09,
      "bookCount": "1",
      "favSide": "home"
     }

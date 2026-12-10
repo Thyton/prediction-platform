@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T22:46:52.084296+00:00",
+ "generatedAt": "2026-12-10T23:17:21.252269+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -669,7 +669,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.79 \u2192 2.24 (-20%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.76 \u2192 2.24 (-21%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "esports:135717",
+   "match": "Rush Gaming vs Ulotota",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1075,17 +1086,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2757949841",
-   "match": "DENDELE CS vs ShindeN",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:4734719741",
+   "gameId": "esports-poly:283046416",
    "match": "Detonate vs Marsborne",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1096,7 +1097,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1832692836",
+   "gameId": "esports-poly:1789410572",
    "match": "100 Thieves vs LOUD",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1106,7 +1107,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6953036207",
+   "gameId": "esports-poly:6307772442",
    "match": "G2 Esports vs T1",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1116,13 +1117,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:8174299711",
+   "gameId": "esports-poly:4904007215",
    "match": "Voca vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1136,7 +1138,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3831832943",
+   "gameId": "esports-poly:5076031085",
    "match": "ZETA DIVISION vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1146,7 +1148,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5489642336",
+   "gameId": "esports-poly:1940006205",
    "match": "T1 vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1156,7 +1158,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8060182725",
+   "gameId": "esports-poly:3832951099",
    "match": "Vitality vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1207,7 +1209,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1110336291",
+   "gameId": "esports-poly:5395270877",
    "match": "Spirit vs FURIA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
