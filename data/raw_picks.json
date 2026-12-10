@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T19:12:13.952996+00:00",
+ "generatedAt": "2026-12-10T19:42:47.530731+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -7,15 +7,15 @@
    "league": "Europa League",
    "sport": "uel",
    "side": "home",
-   "price": 2.0,
-   "modelProb": 0.7733,
-   "marketProb": 0.6581,
-   "edgePct": 0.1367,
-   "tier": "HIGH",
+   "price": 1.91,
+   "modelProb": 0.7887,
+   "marketProb": 0.6823,
+   "edgePct": 0.1258,
+   "tier": "PREMIUM",
    "bookCount": 1,
    "startsAt": "2026-12-10T20:00Z",
    "edgeKind": "market",
-   "why": "AC Milan rated 77% to win; across 10 tracked games per side; with 1 book quoting; a 13.7-point gap to the market price.",
+   "why": "AC Milan rated 79% to win; across 10 tracked games per side; with 1 book quoting; a 12.6-point gap to the market price.",
    "home": "AC Milan",
    "away": "Sunderland",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
@@ -31,7 +31,7 @@
    "sport": "nba",
    "side": "away",
    "price": 1.25,
-   "modelProb": 0.8277,
+   "modelProb": 0.8303,
    "marketProb": 0.7713,
    "edgePct": 0.0794,
    "tier": "PREMIUM",
@@ -54,7 +54,7 @@
    "sport": "ger2",
    "side": "home",
    "price": 1.91,
-   "modelProb": 0.7592,
+   "modelProb": 0.7616,
    "marketProb": 0.6535,
    "edgePct": 0.1268,
    "tier": "HIGH",
@@ -77,14 +77,14 @@
    "sport": "eredivisie",
    "side": "home",
    "price": 1.67,
-   "modelProb": 0.7734,
+   "modelProb": 0.7758,
    "marketProb": 0.7159,
    "edgePct": 0.079,
    "tier": "HIGH",
    "bookCount": 1,
    "startsAt": "2026-12-12T17:45Z",
    "edgeKind": "market",
-   "why": "Heerenveen rated 77% to win; across 16 tracked games per side; with 1 book quoting; a 7.9-point gap to the market price.",
+   "why": "Heerenveen rated 78% to win; across 16 tracked games per side; with 1 book quoting; a 7.9-point gap to the market price.",
    "home": "Heerenveen",
    "away": "Go Ahead Eagles",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
@@ -100,7 +100,7 @@
    "sport": "bundesliga",
    "side": "away",
    "price": 1.67,
-   "modelProb": 0.7602,
+   "modelProb": 0.7626,
    "marketProb": 0.7058,
    "edgePct": 0.0755,
    "tier": "HIGH",
@@ -123,7 +123,7 @@
    "sport": "bundesliga",
    "side": "home",
    "price": 1.71,
-   "modelProb": 0.7616,
+   "modelProb": 0.764,
    "marketProb": 0.6834,
    "edgePct": 0.0993,
    "tier": "HIGH",
@@ -146,7 +146,7 @@
    "sport": "epl",
    "side": "home",
    "price": 1.87,
-   "modelProb": 0.7468,
+   "modelProb": 0.7491,
    "marketProb": 0.6759,
    "edgePct": 0.0916,
    "tier": "HIGH",
@@ -169,7 +169,7 @@
    "sport": "laliga",
    "side": "away",
    "price": 1.87,
-   "modelProb": 0.7485,
+   "modelProb": 0.7508,
    "marketProb": 0.6814,
    "edgePct": 0.0879,
    "tier": "HIGH",
@@ -192,7 +192,7 @@
    "sport": "laliga",
    "side": "home",
    "price": 1.74,
-   "modelProb": 0.7864,
+   "modelProb": 0.7889,
    "marketProb": 0.7165,
    "edgePct": 0.0918,
    "tier": "PREMIUM",
@@ -292,7 +292,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Steam: favourite shortened 2.50 \u2192 2.30 (+9%) \u2014 market confirming"
    ]
   },
@@ -300,23 +300,20 @@
    "gameId": "uel:401915500",
    "match": "NEC Nijmegen @ Ararat-Armenia",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 1.46 \u2192 5.75 (-75%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "uel:401915494",
    "match": "SK Sturm Graz @ AZ Alkmaar",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.44 \u2192 4.00 (-64%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -337,7 +334,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Drift against the favourite: 1.71 \u2192 1.91 (-10%) \u2014 money moving the other way"
    ]
   },
@@ -345,55 +342,52 @@
    "gameId": "uel:401915495",
    "match": "Celta Vigo @ Marseille",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.30 \u2192 3.75 (-39%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "uel:401915487",
    "match": "Olympiacos @ NK Celje",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.54 \u2192 1.95 (-21%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.54 \u2192 1.43 (+8%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "uel:401915498",
    "match": "Celtic @ Omonia Nicosia",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.20 \u2192 3.20 (-31%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "uel:401915497",
    "match": "Dinamo Zagreb @ Stade Rennais",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.74 \u2192 2.30 (-24%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "uecl:401915800",
    "match": "FC Lugano @ F.C. K\u00f8benhavn",
    "league": "Conference League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.95 \u2192 2.90 (-33%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.87 \u2192 1.69 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -414,7 +408,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -425,8 +419,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.87 \u2192 1.62 (+15%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.83 \u2192 1.62 (+13%) \u2014 market confirming"
    ]
   },
   {
@@ -446,18 +440,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "uecl:401915797",
    "match": "Braga @ SK Brann",
    "league": "Conference League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.83 \u2192 3.25 (-44%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -467,18 +460,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "uel:401915493",
    "match": "Sunderland @ AC Milan",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.77 \u2192 2.00 (-12%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -541,7 +533,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.20 \u2192 2.50 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.20 \u2192 2.45 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -604,7 +596,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.95 \u2192 2.15 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.95 \u2192 2.25 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -635,8 +627,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.60 \u2192 2.35 (+11%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -654,16 +645,6 @@
    "gameId": "ncaab:401917565",
    "match": "Lamar Cardinals @ Portland Pilots",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:4326873037",
-   "match": "100 Thieves vs Shopify Rebellion Black",
-   "league": "Esports \u00b7 Valorant",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -949,6 +930,17 @@
    ]
   },
   {
+   "gameId": "esports-poly:9315150506",
+   "match": "Kalmychata vs Red John",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "nfl:401873109",
    "match": "Minnesota Vikings @ New England Patriots",
    "league": "NFL",
@@ -1020,7 +1012,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:100330405",
+   "gameId": "esports-poly:1162843135",
    "match": "Fnatic vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1030,7 +1022,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:816813139",
+   "gameId": "esports-poly:7500509757",
    "match": "Sentinels vs ZETA DIVISION",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1093,7 +1085,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4453511054",
+   "gameId": "esports-poly:5919088793",
    "match": "DENDELE CS vs ShindeN",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1103,7 +1095,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5547861693",
+   "gameId": "esports-poly:7442027973",
    "match": "Detonate vs Marsborne",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1113,7 +1105,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1224509840",
+   "gameId": "esports-poly:6035350909",
    "match": "Voca vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1133,7 +1125,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:846490528",
+   "gameId": "esports-poly:2635649175",
    "match": "T1 vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1143,7 +1135,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8177391644",
+   "gameId": "esports-poly:3706479523",
    "match": "ZETA DIVISION vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1153,7 +1145,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2575709308",
+   "gameId": "esports-poly:3310168186",
    "match": "Vitality vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1194,7 +1186,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2012733775",
+   "gameId": "esports-poly:2791032311",
    "match": "Spirit vs FURIA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
