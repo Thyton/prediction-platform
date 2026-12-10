@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T03:23:26.514525+00:00",
+ "generatedAt": "2026-12-10T03:54:08.112123+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -559,7 +559,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.09 \u2192 1.91 (-43%) \u2014 money moving the other way"
+    "Big underdog priced: market implies low confidence",
+    "Drift against the favourite: 1.10 \u2192 8.00 (-86%) \u2014 money moving the other way"
    ]
   },
   {
@@ -569,7 +570,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -612,7 +613,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.44 \u2192 1.62 (-11%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.42 \u2192 1.56 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -633,12 +634,12 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:1057772427",
+   "gameId": "esports-poly:2910848574",
    "match": "NIP vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -648,7 +649,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2579684082",
+   "gameId": "esports-poly:5038780648",
    "match": "Trace Esports vs Leviat\u00e1n Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 2,
@@ -659,7 +660,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7385310642",
+   "gameId": "esports-poly:4725215167",
    "match": "Donstu Esports vs Leo Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -679,7 +680,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1217294564",
+   "gameId": "esports-poly:8968240417",
    "match": "LGD Gaming vs Team Liquid",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -828,8 +829,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.65 \u2192 1.51 (+9%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -864,7 +864,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:959516335",
+   "gameId": "esports-poly:8668166036",
    "match": "Natus Vincere vs FUT Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1050,7 +1050,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5780563100",
+   "gameId": "esports-poly:8661887328",
    "match": "1win vs Team Yandex",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1148,7 +1148,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.91 \u2192 1.74 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -1374,7 +1375,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6610545364",
+   "gameId": "esports-poly:3526861277",
    "match": "Fnatic vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1447,7 +1448,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8416925256",
+   "gameId": "esports-poly:6506459219",
    "match": "T1 vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1457,7 +1458,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7735815136",
+   "gameId": "esports-poly:581378676",
    "match": "Fancy United vs Xipto Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1467,7 +1468,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:764026404",
+   "gameId": "esports-poly:6497782999",
    "match": "Vitality vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1508,7 +1509,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4035910429",
+   "gameId": "esports-poly:7611382024",
    "match": "Spirit vs FURIA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1649,7 +1650,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:674189340",
+   "gameId": "esports-poly:6597396037",
    "match": "M80 Boston vs Houston Empire",
    "league": "Esports \u00b7 Call of Duty",
    "severity": 1,
