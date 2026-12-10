@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T14:05:40.072166+00:00",
+ "generatedAt": "2026-12-10T14:36:06.857718+00:00",
  "picks": [
   {
    "gameId": "uel:401915493",
@@ -7,15 +7,15 @@
    "league": "Europa League",
    "sport": "uel",
    "side": "home",
-   "price": 1.91,
-   "modelProb": 0.7863,
-   "marketProb": 0.6823,
-   "edgePct": 0.1258,
+   "price": 1.87,
+   "modelProb": 0.7941,
+   "marketProb": 0.6969,
+   "edgePct": 0.1192,
    "tier": "PREMIUM",
    "bookCount": 1,
    "startsAt": "2026-12-10T20:00Z",
    "edgeKind": "market",
-   "why": "AC Milan rated 79% to win; across 10 tracked games per side; with 1 book quoting; a 12.6-point gap to the market price.",
+   "why": "AC Milan rated 79% to win; across 10 tracked games per side; with 1 book quoting; a 11.9-point gap to the market price.",
    "home": "AC Milan",
    "away": "Sunderland",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
@@ -188,27 +188,6 @@
  ],
  "alerts": [
   {
-   "gameId": "ncaab:401926120",
-   "match": "Prairie View A&M Panthers @ Pepperdine Waves",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nhl:401892893",
-   "match": "San Jose Sharks @ Los Angeles Kings",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaab:401921743",
    "match": "Utah State Aggies @ BYU Cougars",
    "league": "NCAAB",
@@ -285,14 +264,35 @@
    ]
   },
   {
+   "gameId": "esports:134468",
+   "match": "Natus Vincere vs Fut CS2",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135016",
+   "match": "Ex Rustec vs Genone",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "uecl:401915737",
    "match": "Universitatea Craiova @ Kairat Almaty",
    "league": "Conference League",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.40 \u2192 2.10 (+14%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -473,7 +473,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7428666795",
+   "gameId": "esports-poly:4676455436",
    "match": "Avengers vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -486,11 +486,10 @@
    "gameId": "uel:401915493",
    "match": "Sunderland @ AC Milan",
    "league": "Europa League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.74 \u2192 1.91 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -661,7 +660,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4715579399",
+   "gameId": "esports-poly:7654621596",
    "match": "1win vs Team Yandex",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -671,7 +670,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5576971814",
+   "gameId": "esports-poly:9597868916",
    "match": "Johnny Speeds vs Envy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -770,7 +769,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.91 \u2192 1.70 (+12%) \u2014 market confirming"
+    "Steam: favourite shortened 1.91 \u2192 1.68 (+14%) \u2014 market confirming"
    ]
   },
   {
@@ -1015,7 +1014,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.49 \u2192 1.35 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -1039,7 +1039,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2536303461",
+   "gameId": "esports-poly:5431996521",
    "match": "Fnatic vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1049,7 +1049,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6229795360",
+   "gameId": "esports-poly:1771227598",
    "match": "Sentinels vs ZETA DIVISION",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1122,7 +1122,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9102922673",
+   "gameId": "esports-poly:4901520803",
    "match": "T1 vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1132,7 +1132,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6906741718",
+   "gameId": "esports-poly:8686571806",
    "match": "ZETA DIVISION vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1142,7 +1142,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3961872589",
+   "gameId": "esports-poly:3998546828",
    "match": "Fancy United vs Xipto Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1152,7 +1152,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6026053073",
+   "gameId": "esports-poly:1151078651",
    "match": "Vitality vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1193,7 +1193,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6526998978",
+   "gameId": "esports-poly:2632730550",
    "match": "Spirit vs FURIA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
