@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:05:11.372640+00:00",
+ "generatedAt": "2026-12-11T12:38:09.834806+00:00",
  "picks": [
   {
    "gameId": "nba:401937117",
@@ -145,15 +145,15 @@
    "league": "Bundesliga",
    "sport": "bundesliga",
    "side": "away",
-   "price": 1.69,
-   "modelProb": 0.76,
-   "marketProb": 0.6977,
-   "edgePct": 0.0834,
+   "price": 1.71,
+   "modelProb": 0.7539,
+   "marketProb": 0.6863,
+   "edgePct": 0.0885,
    "tier": "HIGH",
    "bookCount": 1,
    "startsAt": "2026-12-13T16:30Z",
    "edgeKind": "market",
-   "why": "Bayern Munich rated 76% to win; across 30 tracked games per side; with 1 book quoting; a 8.3-point gap to the market price.",
+   "why": "Bayern Munich rated 75% to win; across 30 tracked games per side; with 1 book quoting; a 8.9-point gap to the market price.",
    "home": "TSG Hoffenheim",
    "away": "Bayern Munich",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
@@ -256,37 +256,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "nba:401937110",
-   "match": "New Orleans Pelicans @ Brooklyn Nets",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nba:401937111",
-   "match": "Cleveland Cavaliers @ Miami Heat",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401925034",
-   "match": "Southern Miss Golden Eagles @ McNeese Cowboys",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "nba:401937112",
    "match": "Toronto Raptors @ Milwaukee Bucks",
@@ -507,16 +476,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:4841509873",
-   "match": "Xtreme Gaming vs DO KONCA",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaab:401926231",
    "match": "Denver Pioneers @ UTSA Roadrunners",
    "league": "NCAAB",
@@ -558,17 +517,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:7566478293",
+   "gameId": "esports-poly:5632649186",
    "match": "Phantom vs UNiTY esports",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:4229743427",
+   "gameId": "esports-poly:7229575033",
    "match": "Spirit vs FURIA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -641,11 +601,10 @@
    "gameId": "esp2:401883094",
    "match": "Albacete @ Almer\u00eda",
    "league": "La Liga 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.71 \u2192 1.91 (-10%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -700,7 +659,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1909165402",
+   "gameId": "esports-poly:9311860586",
    "match": "LGD Gaming vs Team Spirit",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -710,7 +669,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1971290591",
+   "gameId": "esports-poly:7833926690",
    "match": "Hype Tech vs Infinite",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -720,7 +679,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7907242563",
+   "gameId": "esports-poly:8042478514",
    "match": "Donstu Esports vs Metizport",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -730,7 +689,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7011410532",
+   "gameId": "esports-poly:2302681242",
    "match": "LOUD vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -855,7 +814,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5284294555",
+   "gameId": "esports-poly:3999139684",
    "match": "Vancouver Surge vs FaZe Vegas",
    "league": "Esports \u00b7 Call of Duty",
    "severity": 2,
@@ -1492,29 +1451,9 @@
    ]
   },
   {
-   "gameId": "mls:401938766",
-   "match": "Charlotte FC @ New England Revolution",
-   "league": "MLS",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaab:401909792",
    "match": "Kansas Jayhawks @ UConn Huskies",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "mls:401938810",
-   "match": "St. Louis CITY SC @ Vancouver Whitecaps",
-   "league": "MLS",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1843,7 +1782,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.49 \u2192 1.69 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.49 \u2192 1.71 (-13%) \u2014 money moving the other way"
    ]
   },
   {
