@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T13:08:47.962290+00:00",
+ "generatedAt": "2026-12-11T13:39:35.826004+00:00",
  "picks": [
   {
    "gameId": "ger2:401885024",
@@ -186,16 +186,6 @@
  ],
  "alerts": [
   {
-   "gameId": "nfl:401873109",
-   "match": "Minnesota Vikings @ New England Patriots",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "nba:401937113",
    "match": "Oklahoma City Thunder @ Phoenix Suns",
    "league": "NBA",
@@ -342,6 +332,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:346086464",
+   "match": "Playing Ducks vs Entropy",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401926231",
    "match": "Denver Pioneers @ UTSA Roadrunners",
    "league": "NCAAB",
@@ -383,16 +383,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:8059972176",
-   "match": "Spirit vs FURIA",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "fra2:401876669",
    "match": "Clermont Foot @ AS Nancy Lorraine",
    "league": "Ligue 2",
@@ -416,10 +406,11 @@
    "gameId": "fra2:401876672",
    "match": "Dijon FCO @ Guingamp",
    "league": "Ligue 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.15 \u2192 2.35 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -514,7 +505,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9557038734",
+   "gameId": "esports-poly:188021325",
    "match": "LGD Gaming vs Team Spirit",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -524,7 +515,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:867034315",
+   "gameId": "esports-poly:36634044",
    "match": "Hype Tech vs Infinite",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -534,7 +525,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8572470202",
+   "gameId": "esports-poly:9479195193",
    "match": "LOUD vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -544,7 +535,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2509648029",
+   "gameId": "esports-poly:1051773965",
    "match": "Donstu Esports vs Metizport",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -669,7 +660,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5663413539",
+   "gameId": "esports-poly:7460627585",
    "match": "Vancouver Surge vs FaZe Vegas",
    "league": "Esports \u00b7 Call of Duty",
    "severity": 2,
@@ -712,7 +703,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3371064415",
+   "gameId": "esports-poly:7675974923",
    "match": "LOUD vs ZETA DIVISION",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,

@@ -1,36 +1,6 @@
 {
- "generatedAt": "2026-12-11T13:08:44.516352+00:00",
+ "generatedAt": "2026-12-11T13:39:32.959998+00:00",
  "games": [
-  {
-   "id": "nfl:401873109",
-   "sport": "nfl",
-   "league": "NFL",
-   "match": "Minnesota Vikings @ New England Patriots",
-   "home": "New England Patriots",
-   "away": "Minnesota Vikings",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-   "homeAbbr": "NE",
-   "awayAbbr": "MIN",
-   "homeId": "17",
-   "awayId": "16",
-   "startsAt": "2026-12-11T01:15Z",
-   "state": "post",
-   "_path": "football/nfl",
-   "_eid": "401873109",
-   "_cid": "401873109",
-   "markets": {
-    "h2h": {
-     "outcome": "Minnesota Vikings",
-     "bestOdds": 1.431,
-     "otherOdds": 2.93,
-     "bookCount": "1",
-     "favSide": "away"
-    }
-   },
-   "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873109/vikings-patriots",
-   "drawPossible": false
-  },
   {
    "id": "nba:401937113",
    "sport": "nba",
@@ -493,7 +463,7 @@
    "homeId": null,
    "awayId": null,
    "startsAt": "2026-12-11T13:10Z",
-   "state": "pre",
+   "state": "in",
    "_path": "tennis/atp",
    "_eid": "187761",
    "_cid": "187761",
@@ -526,6 +496,28 @@
    "drawPossible": false,
    "tournament": "Next Gen ATP Finals",
    "noMarketOk": true
+  },
+  {
+   "id": "esports-poly:346086464",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Playing Ducks vs Entropy",
+   "home": "Entropy",
+   "away": "Playing Ducks",
+   "startsAt": "2026-12-11T16:50:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Playing Ducks",
+     "bestOdds": 1.369,
+     "otherOdds": 3.711,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "ncaab:401927372",
@@ -694,28 +686,6 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:8059972176",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "Spirit vs FURIA",
-   "home": "FURIA",
-   "away": "Spirit",
-   "startsAt": "2026-12-11T18:40:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Spirit",
-     "bestOdds": 1.77,
-     "otherOdds": 2.299,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
    "id": "fra2:401876669",
    "sport": "fra2",
    "league": "Ligue 2",
@@ -796,8 +766,8 @@
    "markets": {
     "h2h": {
      "outcome": "Guingamp",
-     "bestOdds": 2.3,
-     "otherOdds": 2.95,
+     "bestOdds": 2.35,
+     "otherOdds": 2.9,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1036,8 +1006,8 @@
    "markets": {
     "h2h": {
      "outcome": "Wrexham",
-     "bestOdds": 2.55,
-     "otherOdds": 2.9,
+     "bestOdds": 2.65,
+     "otherOdds": 2.8,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1100,7 +1070,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:9557038734",
+   "id": "esports-poly:188021325",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "LGD Gaming vs Team Spirit",
@@ -1122,7 +1092,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:867034315",
+   "id": "esports-poly:36634044",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Hype Tech vs Infinite",
@@ -1133,8 +1103,8 @@
    "markets": {
     "h2h": {
      "outcome": "Hype Tech",
-     "bestOdds": 1.739,
-     "otherOdds": 2.353,
+     "bestOdds": 1.667,
+     "otherOdds": 2.5,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1144,7 +1114,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:8572470202",
+   "id": "esports-poly:9479195193",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "LOUD vs Shopify Rebellion Black",
@@ -1155,8 +1125,8 @@
    "markets": {
     "h2h": {
      "outcome": "LOUD",
-     "bestOdds": 1.724,
-     "otherOdds": 2.381,
+     "bestOdds": 1.709,
+     "otherOdds": 2.41,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1166,7 +1136,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:2509648029",
+   "id": "esports-poly:1051773965",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Donstu Esports vs Metizport",
@@ -1566,8 +1536,8 @@
    "markets": {
     "h2h": {
      "outcome": "Memphis Tigers",
-     "bestOdds": 1.758,
-     "otherOdds": 2.09,
+     "bestOdds": 1.787,
+     "otherOdds": 2.06,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1606,7 +1576,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:5663413539",
+   "id": "esports-poly:7460627585",
    "sport": "esports",
    "league": "Esports · Call of Duty",
    "match": "Vancouver Surge vs FaZe Vegas",
@@ -1617,8 +1587,8 @@
    "markets": {
     "h2h": {
      "outcome": "FaZe Vegas",
-     "bestOdds": 1.205,
-     "otherOdds": 5.882,
+     "bestOdds": 1.235,
+     "otherOdds": 5.263,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1762,7 +1732,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:3371064415",
+   "id": "esports-poly:7675974923",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "LOUD vs ZETA DIVISION",
@@ -1924,7 +1894,7 @@
    "markets": {
     "h2h": {
      "outcome": "Middlesbrough",
-     "bestOdds": 1.455,
+     "bestOdds": 1.465,
      "otherOdds": 6.5,
      "bookCount": "1",
      "favSide": "away"
@@ -2097,7 +2067,7 @@
     "h2h": {
      "outcome": "Saint-Étienne",
      "bestOdds": 1.8,
-     "otherOdds": 4.1,
+     "otherOdds": 4.2,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2126,7 +2096,7 @@
    "markets": {
     "h2h": {
      "outcome": "Red Star FC 93",
-     "bestOdds": 1.606,
+     "bestOdds": 1.645,
      "otherOdds": 5.25,
      "bookCount": "1",
      "favSide": "home"
@@ -2307,7 +2277,7 @@
     "h2h": {
      "outcome": "RB Leipzig",
      "bestOdds": 1.833,
-     "otherOdds": 3.45,
+     "otherOdds": 3.55,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -3227,7 +3197,7 @@
    "home": "Wofford Terriers",
    "away": "Virginia Lynchburg Dragons",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png",
-   "awayLogo": "https://a.espncdn.com/guid/8f1a710b-059e-e163-011f-4accd52cd3dc/logos/default.png",
+   "awayLogo": null,
    "homeAbbr": "WOF",
    "awayAbbr": "VUL",
    "homeId": "2747",
@@ -7516,8 +7486,8 @@
    "markets": {
     "h2h": {
      "outcome": "Kansas City Chiefs",
-     "bestOdds": 1.68,
-     "otherOdds": 2.24,
+     "bestOdds": 1.685,
+     "otherOdds": 2.23,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -7546,7 +7516,7 @@
    "markets": {
     "h2h": {
      "outcome": "Cleveland Browns",
-     "bestOdds": 1.578,
+     "bestOdds": 1.581,
      "otherOdds": 2.46,
      "bookCount": "1",
      "favSide": "home"
@@ -7757,7 +7727,7 @@
     "h2h": {
      "outcome": "Baltimore Ravens",
      "bestOdds": 1.719,
-     "otherOdds": 2.17,
+     "otherOdds": 2.18,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -8644,8 +8614,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Francisco 49ers",
-     "bestOdds": 1.375,
-     "otherOdds": 3.19,
+     "bestOdds": 1.38,
+     "otherOdds": 3.16,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9056,8 +9026,8 @@
    "markets": {
     "h2h": {
      "outcome": "Buffalo Bills",
-     "bestOdds": 1.694,
-     "otherOdds": 2.22,
+     "bestOdds": 1.69,
+     "otherOdds": 2.23,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -11826,8 +11796,8 @@
    "markets": {
     "h2h": {
      "outcome": "Bayern Munich",
-     "bestOdds": 1.222,
-     "otherOdds": 8.0,
+     "bestOdds": 1.263,
+     "otherOdds": 7.5,
      "bookCount": "1",
      "favSide": "home"
     }
