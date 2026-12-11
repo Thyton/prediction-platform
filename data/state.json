@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T17:44:33.877951+00:00",
+ "generatedAt": "2026-12-11T18:15:07.066162+00:00",
  "picks": [
   {
    "gameId": "ger2:401885024",
@@ -212,28 +212,6 @@
  ],
  "alerts": [
   {
-   "gameId": "esports:134466",
-   "match": "Vitality vs 1w Team",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135019",
-   "match": "Butterfly vs Nuclear Tigeres",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:135020",
    "match": "Phantom Esports vs Unity",
    "league": "Esports",
@@ -267,6 +245,28 @@
    ]
   },
   {
+   "gameId": "esports:135021",
+   "match": "Hype Tech vs Infinite Gaming",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135297",
+   "match": "B8 Academy vs Oldboys Pl",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401926231",
    "match": "Denver Pioneers @ UTSA Roadrunners",
    "league": "NCAAB",
@@ -274,7 +274,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.73 \u2192 2.00 (-14%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.70 \u2192 2.00 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -284,7 +284,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -294,8 +294,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.95 \u2192 1.71 (+14%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -306,7 +305,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.95 \u2192 2.15 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.95 \u2192 3.90 (-50%) \u2014 money moving the other way"
    ]
   },
   {
@@ -432,47 +431,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:1944769167",
-   "match": "Donstu Esports vs Metizport",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:3807175754",
-   "match": "LOUD vs Shopify Rebellion Black",
-   "league": "Esports \u00b7 Valorant",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:5345200746",
-   "match": "DO KONCA vs Natus Vincere",
+   "gameId": "esports-poly:1204398037",
+   "match": "Spirit Academy vs Team Synapse",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:5944319274",
-   "match": "Playing Ducks vs BIG Academy",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:412047252",
+   "gameId": "esports-poly:8947818191",
    "match": "G2 Esports vs Fnatic",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -482,9 +452,29 @@
    ]
   },
   {
-   "gameId": "esports-poly:9193605455",
+   "gameId": "esports-poly:4422368092",
+   "match": "LOUD vs Shopify Rebellion Black",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9420565580",
    "match": "YFP Gaming vs Team Envy",
    "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:2017207514",
+   "match": "Playing Ducks vs BIG Academy",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -567,6 +557,26 @@
    ]
   },
   {
+   "gameId": "esports-poly:3174488249",
+   "match": "Donstu Esports vs Metizport",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:899287850",
+   "match": "DO KONCA vs Natus Vincere",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401927355",
    "match": "North Carolina Central Eagles @ Drake Bulldogs",
    "league": "NCAAB",
@@ -578,7 +588,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7412030681",
+   "gameId": "esports-poly:8116357911",
    "match": "Shopify Rebellion vs Vitality",
    "league": "Esports \u00b7 Rocket League",
    "severity": 1,
@@ -660,7 +670,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8210145098",
+   "gameId": "esports-poly:8540612745",
    "match": "Fnatic vs T1",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -702,7 +712,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9308081403",
+   "gameId": "esports-poly:5645299916",
    "match": "M80 Boston vs Houston Empire",
    "league": "Esports \u00b7 Call of Duty",
    "severity": 1,
@@ -712,7 +722,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8908008440",
+   "gameId": "esports-poly:3271393734",
    "match": "LOUD vs ZETA DIVISION",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -722,7 +732,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3608697088",
+   "gameId": "esports-poly:316167745",
    "match": "Sentinels vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -732,7 +742,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6505399349",
+   "gameId": "esports-poly:8708481558",
    "match": "G2 Esports vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -742,7 +752,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2474390786",
+   "gameId": "esports-poly:9636554661",
    "match": "YFP Gaming vs T1",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -943,7 +953,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6453686270",
+   "gameId": "esports-poly:2502838445",
    "match": "Natus Vincere vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1195,7 +1205,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3999951640",
+   "gameId": "esports-poly:9002798508",
    "match": "FURIA vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
