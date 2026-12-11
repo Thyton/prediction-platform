@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T15:11:45.697496+00:00",
+ "generatedAt": "2026-12-11T15:42:12.451403+00:00",
  "picks": [
   {
    "gameId": "ger2:401885024",
@@ -186,17 +186,6 @@
  ],
  "alerts": [
   {
-   "gameId": "nba:401937117",
-   "match": "Houston Rockets @ LA Clippers",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:134466",
    "match": "Vitality vs 1w Team",
    "league": "Esports",
@@ -229,14 +218,24 @@
    ]
   },
   {
-   "gameId": "esports-poly:6347189394",
-   "match": "Playing Ducks vs Entropy",
-   "league": "Esports \u00b7 Counter-Strike",
+   "gameId": "esports:135020",
+   "match": "Phantom Esports vs Unity",
+   "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5522461191",
+   "match": "Playing Ducks vs Entropy",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -403,7 +402,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:604835294",
+   "gameId": "esports-poly:3590734664",
    "match": "LGD Gaming vs Team Spirit",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -414,7 +413,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6054561349",
+   "gameId": "esports-poly:2282830748",
    "match": "Hype Tech vs Infinite",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -424,9 +423,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:8558951864",
-   "match": "LOUD vs Shopify Rebellion Black",
-   "league": "Esports \u00b7 Valorant",
+   "gameId": "esports-poly:3914722968",
+   "match": "Donstu Esports vs Metizport",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -434,9 +433,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:5039440856",
-   "match": "Donstu Esports vs Metizport",
-   "league": "Esports \u00b7 Counter-Strike",
+   "gameId": "esports-poly:4728752283",
+   "match": "LOUD vs Shopify Rebellion Black",
+   "league": "Esports \u00b7 Valorant",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -580,7 +579,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4825825851",
+   "gameId": "esports-poly:3521377072",
    "match": "Vancouver Surge vs FaZe Vegas",
    "league": "Esports \u00b7 Call of Duty",
    "severity": 2,
@@ -645,7 +644,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2648327986",
+   "gameId": "esports-poly:2070238562",
    "match": "M80 Boston vs Houston Empire",
    "league": "Esports \u00b7 Call of Duty",
    "severity": 1,
@@ -655,7 +654,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7521353607",
+   "gameId": "esports-poly:6210457860",
    "match": "LOUD vs ZETA DIVISION",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -665,7 +664,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7348807907",
+   "gameId": "esports-poly:4434532333",
    "match": "Sentinels vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -675,7 +674,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1259770384",
+   "gameId": "esports-poly:8728802756",
    "match": "G2 Esports vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -876,6 +875,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:7473679465",
+   "match": "Natus Vincere vs G2",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "epl:401879206",
    "match": "Brentford @ Fulham",
    "league": "EPL",
@@ -909,11 +918,10 @@
    "gameId": "eng2:401880100",
    "match": "Derby County @ Blackburn Rovers",
    "league": "Championship",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.10 \u2192 2.30 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
