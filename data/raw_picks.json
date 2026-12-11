@@ -1,6 +1,29 @@
 {
- "generatedAt": "2026-12-11T05:58:04.225341+00:00",
+ "generatedAt": "2026-12-11T06:28:46.538680+00:00",
  "picks": [
+  {
+   "gameId": "nba:401937117",
+   "match": "Houston Rockets @ LA Clippers",
+   "league": "NBA",
+   "sport": "nba",
+   "side": "away",
+   "price": 1.25,
+   "modelProb": 0.8264,
+   "marketProb": 0.7706,
+   "edgePct": 0.0787,
+   "tier": "PREMIUM",
+   "bookCount": 1,
+   "startsAt": "2026-12-11T03:30Z",
+   "edgeKind": "market",
+   "why": "Houston Rockets rated 83% to win; across 75 tracked games per side; with 1 book quoting; a 7.9-point gap to the market price.",
+   "home": "LA Clippers",
+   "away": "Houston Rockets",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+   "homeAbbr": "LAC",
+   "awayAbbr": "HOU",
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401937117/rockets-clippers"
+  },
   {
    "gameId": "ger2:401885024",
    "match": "1. FC N\u00fcrnberg @ 1. FC Magdeburg",
@@ -8,7 +31,7 @@
    "sport": "ger2",
    "side": "home",
    "price": 1.77,
-   "modelProb": 0.7863,
+   "modelProb": 0.7871,
    "marketProb": 0.6907,
    "edgePct": 0.1182,
    "tier": "PREMIUM",
@@ -31,7 +54,7 @@
    "sport": "ncaab",
    "side": "away",
    "price": 1.32,
-   "modelProb": 0.7967,
+   "modelProb": 0.7975,
    "marketProb": 0.729,
    "edgePct": 0.0907,
    "tier": "PREMIUM",
@@ -54,7 +77,7 @@
    "sport": "eredivisie",
    "side": "home",
    "price": 1.67,
-   "modelProb": 0.7804,
+   "modelProb": 0.7812,
    "marketProb": 0.7159,
    "edgePct": 0.087,
    "tier": "PREMIUM",
@@ -77,7 +100,7 @@
    "sport": "ligue1",
    "side": "home",
    "price": 1.77,
-   "modelProb": 0.7736,
+   "modelProb": 0.7744,
    "marketProb": 0.7132,
    "edgePct": 0.0827,
    "tier": "HIGH",
@@ -100,7 +123,7 @@
    "sport": "ita2",
    "side": "home",
    "price": 1.74,
-   "modelProb": 0.7783,
+   "modelProb": 0.7791,
    "marketProb": 0.721,
    "edgePct": 0.0796,
    "tier": "HIGH",
@@ -123,7 +146,7 @@
    "sport": "bundesliga",
    "side": "away",
    "price": 1.67,
-   "modelProb": 0.7636,
+   "modelProb": 0.7644,
    "marketProb": 0.7058,
    "edgePct": 0.0797,
    "tier": "HIGH",
@@ -146,7 +169,7 @@
    "sport": "bundesliga",
    "side": "home",
    "price": 1.71,
-   "modelProb": 0.7678,
+   "modelProb": 0.7686,
    "marketProb": 0.6834,
    "edgePct": 0.1065,
    "tier": "HIGH",
@@ -169,7 +192,7 @@
    "sport": "epl",
    "side": "home",
    "price": 1.87,
-   "modelProb": 0.7506,
+   "modelProb": 0.7513,
    "marketProb": 0.6759,
    "edgePct": 0.0963,
    "tier": "HIGH",
@@ -192,7 +215,7 @@
    "sport": "laliga",
    "side": "away",
    "price": 1.87,
-   "modelProb": 0.7506,
+   "modelProb": 0.7514,
    "marketProb": 0.6814,
    "edgePct": 0.0908,
    "tier": "HIGH",
@@ -215,7 +238,7 @@
    "sport": "laliga",
    "side": "home",
    "price": 1.74,
-   "modelProb": 0.7931,
+   "modelProb": 0.7939,
    "marketProb": 0.7165,
    "edgePct": 0.0994,
    "tier": "PREMIUM",
@@ -233,16 +256,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "esports:135018",
-   "match": "Ex Astral vs Betclic Apogee Esports",
-   "league": "Esports",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "esports:135716",
    "match": "Alka vs Meia Noite",
@@ -695,7 +708,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -710,7 +723,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4220348507",
+   "gameId": "esports-poly:9446375748",
    "match": "Vitality vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -721,7 +734,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5734116889",
+   "gameId": "esports-poly:8242929348",
    "match": "Butterfly vs Nuclear TigeRES",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -731,7 +744,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2195038464",
+   "gameId": "esports-poly:1944289510",
    "match": "Team Vitality vs All Gamers",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -741,7 +754,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8847807880",
+   "gameId": "esports-poly:8614451598",
    "match": "Xtreme Gaming vs DO KONCA",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -792,7 +805,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5310411340",
+   "gameId": "esports-poly:9567013100",
    "match": "Spirit vs FURIA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1293,10 +1306,11 @@
    "gameId": "eng2:401880100",
    "match": "Derby County @ Blackburn Rovers",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.10 \u2192 2.30 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1662,9 +1676,29 @@
    ]
   },
   {
+   "gameId": "mls:401938766",
+   "match": "Charlotte FC @ New England Revolution",
+   "league": "MLS",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401909792",
    "match": "Kansas Jayhawks @ UConn Huskies",
    "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "mls:401938810",
+   "match": "St. Louis CITY SC @ Vancouver Whitecaps",
+   "league": "MLS",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
