@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:38:09.849918+00:00",
+ "generatedAt": "2026-12-11T13:08:47.962290+00:00",
  "picks": [
   {
    "gameId": "ger2:401885024",
@@ -185,69 +185,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "nba:401937112",
-   "match": "Toronto Raptors @ Milwaukee Bucks",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nba:401938765",
-   "match": "Portland Trail Blazers @ Dallas Mavericks",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401927394",
-   "match": "Loyola Chicago Ramblers @ Howard Bison",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401921100",
-   "match": "Nicholls Colonels @ Rice Owls",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920852",
-   "match": "UNC Asheville Bulldogs @ St. Thomas Tommies",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911341",
-   "match": "Air Force Falcons @ Austin Peay Governors",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "nfl:401873109",
    "match": "Minnesota Vikings @ New England Patriots",
@@ -446,18 +383,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5632649186",
-   "match": "Phantom vs UNiTY esports",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:7229575033",
+   "gameId": "esports-poly:8059972176",
    "match": "Spirit vs FURIA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -588,7 +514,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9311860586",
+   "gameId": "esports-poly:9557038734",
    "match": "LGD Gaming vs Team Spirit",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -598,7 +524,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7833926690",
+   "gameId": "esports-poly:867034315",
    "match": "Hype Tech vs Infinite",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -608,9 +534,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:8042478514",
-   "match": "Donstu Esports vs Metizport",
-   "league": "Esports \u00b7 Counter-Strike",
+   "gameId": "esports-poly:8572470202",
+   "match": "LOUD vs Shopify Rebellion Black",
+   "league": "Esports \u00b7 Valorant",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -618,9 +544,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:2302681242",
-   "match": "LOUD vs Shopify Rebellion Black",
-   "league": "Esports \u00b7 Valorant",
+   "gameId": "esports-poly:2509648029",
+   "match": "Donstu Esports vs Metizport",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -743,7 +669,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3999139684",
+   "gameId": "esports-poly:5663413539",
    "match": "Vancouver Surge vs FaZe Vegas",
    "league": "Esports \u00b7 Call of Duty",
    "severity": 2,
@@ -779,6 +705,16 @@
    "gameId": "nhl:401892908",
    "match": "Los Angeles Kings @ San Jose Sharks",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:3371064415",
+   "match": "LOUD vs ZETA DIVISION",
+   "league": "Esports \u00b7 Valorant",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1380,9 +1316,29 @@
    ]
   },
   {
+   "gameId": "mls:401938766",
+   "match": "Charlotte FC @ New England Revolution",
+   "league": "MLS",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401909792",
    "match": "Kansas Jayhawks @ UConn Huskies",
    "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "mls:401938810",
+   "match": "St. Louis CITY SC @ Vancouver Whitecaps",
+   "league": "MLS",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1711,7 +1667,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.49 \u2192 1.71 (-13%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.56 \u2192 1.80 (-14%) \u2014 money moving the other way"
    ]
   },
   {
