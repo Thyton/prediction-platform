@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T22:51:01.931345+00:00",
+ "generatedAt": "2026-12-11T23:21:28.820897+00:00",
  "picks": [
   {
    "gameId": "ger2:401885024",
@@ -46,29 +46,6 @@
    "homeAbbr": "KSU",
    "awayAbbr": "WICH",
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909803/wichita-st-kansas-st"
-  },
-  {
-   "gameId": "eredivisie:401875513",
-   "match": "Go Ahead Eagles @ Heerenveen",
-   "league": "Dutch Eredivisie",
-   "sport": "eredivisie",
-   "side": "home",
-   "price": 1.67,
-   "modelProb": 0.7797,
-   "marketProb": 0.7297,
-   "edgePct": 0.0808,
-   "tier": "HIGH",
-   "bookCount": 1,
-   "startsAt": "2026-12-12T17:45Z",
-   "edgeKind": "market",
-   "why": "Heerenveen rated 78% to win; across 19 tracked games per side; with 1 book quoting; a 8.1-point gap to the market price.",
-   "home": "Heerenveen",
-   "away": "Go Ahead Eagles",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-   "homeAbbr": "HEE",
-   "awayAbbr": "GAE",
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875513/go-ahead-eagles-heerenveen"
   },
   {
    "gameId": "ligue1:401876374",
@@ -549,7 +526,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7586957876",
+   "gameId": "esports-poly:9254870960",
    "match": "Vancouver Surge vs FaZe Vegas",
    "league": "Esports \u00b7 Call of Duty",
    "severity": 1,
@@ -613,8 +590,8 @@
    ]
   },
   {
-   "gameId": "esports-poly:5915404536",
-   "match": "LOUD vs ZETA DIVISION",
+   "gameId": "esports-poly:1581239191",
+   "match": "Sentinels vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -624,17 +601,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9622776563",
-   "match": "Sentinels vs Shopify Rebellion Black",
-   "league": "Esports \u00b7 Valorant",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:7107259316",
+   "gameId": "esports-poly:4633343829",
    "match": "G2 Esports vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -644,7 +611,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1512559358",
+   "gameId": "esports-poly:7801502914",
    "match": "YFP Gaming vs T1",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -654,7 +621,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1470706560",
+   "gameId": "esports-poly:365960066",
    "match": "100 Thieves vs ZETA DIVISION",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -855,7 +822,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8504101559",
+   "gameId": "esports-poly:3298182607",
    "match": "Natus Vincere vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1128,7 +1095,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1723602474",
+   "gameId": "esports-poly:1553891804",
    "match": "FURIA vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1414,11 +1381,10 @@
    "gameId": "ncaab:401906765",
    "match": "St. John's Red Storm @ Alabama Crimson Tide",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.40 \u2192 1.53 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1617,8 +1583,28 @@
    ]
   },
   {
+   "gameId": "ncaab:401921690",
+   "match": "Missouri Tigers @ Nebraska Cornhuskers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401920778",
    "match": "Colgate Raiders @ Iona Gaels",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911191",
+   "match": "South Florida Bulls @ Dayton Flyers",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
@@ -1832,6 +1818,16 @@
    "gameId": "nhl:401892921",
    "match": "Nashville Predators @ Seattle Kraken",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401917570",
+   "match": "Santa Clara Broncos @ Murray State Racers",
+   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
