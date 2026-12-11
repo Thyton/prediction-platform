@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:18:55.600336+00:00",
+ "generatedAt": "2026-12-11T21:49:38.463975+00:00",
  "picks": [
   {
    "gameId": "ger2:401885024",
@@ -30,15 +30,15 @@
    "league": "NCAAB",
    "sport": "ncaab",
    "side": "away",
-   "price": 1.37,
-   "modelProb": 0.7782,
-   "marketProb": 0.7004,
-   "edgePct": 0.1035,
-   "tier": "HIGH",
+   "price": 1.36,
+   "modelProb": 0.7816,
+   "marketProb": 0.7067,
+   "edgePct": 0.1007,
+   "tier": "PREMIUM",
    "bookCount": 1,
    "startsAt": "2026-12-12T01:30Z",
    "edgeKind": "market",
-   "why": "Wichita State Shockers rated 78% to win; across 37 tracked games per side; with 1 book quoting; a 10.4-point gap to the market price.",
+   "why": "Wichita State Shockers rated 78% to win; across 37 tracked games per side; with 1 book quoting; a 10.1-point gap to the market price.",
    "home": "Kansas State Wildcats",
    "away": "Wichita State Shockers",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
@@ -138,6 +138,29 @@
    "homeAbbr": "AVE",
    "awayAbbr": "EMP",
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401899499/empoli-us-avellino"
+  },
+  {
+   "gameId": "bundesliga:401884707",
+   "match": "Bayern Munich @ TSG Hoffenheim",
+   "league": "Bundesliga",
+   "sport": "bundesliga",
+   "side": "away",
+   "price": 1.74,
+   "modelProb": 0.7467,
+   "marketProb": 0.68,
+   "edgePct": 0.0914,
+   "tier": "HIGH",
+   "bookCount": 1,
+   "startsAt": "2026-12-13T16:30Z",
+   "edgeKind": "market",
+   "why": "Bayern Munich rated 75% to win; across 30 tracked games per side; with 1 book quoting; a 9.1-point gap to the market price.",
+   "home": "TSG Hoffenheim",
+   "away": "Bayern Munich",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+   "homeAbbr": "TSG",
+   "awayAbbr": "MUN",
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401884707/bayern-munich-tsg-hoffenheim"
   },
   {
    "gameId": "bundesliga:401884696",
@@ -415,23 +438,20 @@
    "gameId": "bundesliga:401884704",
    "match": "Schalke 04 @ Hamburg SV",
    "league": "Bundesliga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.20 \u2192 3.10 (-29%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "esp2:401883094",
    "match": "Albacete @ Almer\u00eda",
    "league": "La Liga 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 1.77 \u2192 5.50 (-68%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -441,7 +461,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -451,7 +471,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -462,7 +482,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.91 \u2192 2.65 (-28%) \u2014 money moving the other way"
+    "Big underdog priced: market implies low confidence",
+    "Drift against the favourite: 1.95 \u2192 7.00 (-72%) \u2014 money moving the other way"
    ]
   },
   {
@@ -676,27 +697,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2710256810",
-   "match": "Fnatic vs T1",
-   "league": "Esports \u00b7 Valorant",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:5884218191",
-   "match": "M80 Boston vs Houston Empire",
-   "league": "Esports \u00b7 Call of Duty",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:6293824950",
+   "gameId": "esports-poly:1892462467",
    "match": "Los Angeles Thieves vs OpTic Texas",
    "league": "Esports \u00b7 Call of Duty",
    "severity": 1,
@@ -706,7 +707,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7627041101",
+   "gameId": "esports-poly:3077594218",
    "match": "LOUD vs ZETA DIVISION",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -716,7 +717,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3490515930",
+   "gameId": "esports-poly:2281125979",
    "match": "Sentinels vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -726,7 +727,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8675612255",
+   "gameId": "esports-poly:1903754064",
    "match": "G2 Esports vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -736,7 +737,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6839575676",
+   "gameId": "esports-poly:2807603378",
    "match": "YFP Gaming vs T1",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -937,7 +938,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5596758285",
+   "gameId": "esports-poly:6665438771",
    "match": "Natus Vincere vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1189,7 +1190,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4268354744",
+   "gameId": "esports-poly:4671879018",
    "match": "FURIA vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1239,9 +1240,29 @@
    ]
   },
   {
+   "gameId": "ncaab:401920465",
+   "match": "Butler Bulldogs @ Providence Friars",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "fra2:401876670",
    "match": "Stade de Reims @ Metz",
    "league": "Ligue 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401916321",
+   "match": "Ohio State Buckeyes @ Notre Dame Fighting Irish",
+   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1353,10 +1374,11 @@
    "gameId": "ncaab:401906765",
    "match": "St. John's Red Storm @ Alabama Crimson Tide",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.40 \u2192 1.53 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1969,11 +1991,10 @@
    "gameId": "bundesliga:401884707",
    "match": "Bayern Munich @ TSG Hoffenheim",
    "league": "Bundesliga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.59 \u2192 1.77 (-10%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
