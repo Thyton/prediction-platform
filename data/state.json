@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T13:39:35.826004+00:00",
+ "generatedAt": "2026-12-11T14:10:18.609368+00:00",
  "picks": [
   {
    "gameId": "ger2:401885024",
@@ -186,46 +186,6 @@
  ],
  "alerts": [
   {
-   "gameId": "nba:401937113",
-   "match": "Oklahoma City Thunder @ Phoenix Suns",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920161",
-   "match": "Cal State Fullerton Titans @ Idaho State Bengals",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401892902",
-   "match": "St. Louis Blues @ Utah Mammoth",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401892903",
-   "match": "Nashville Predators @ Vancouver Canucks",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "esports:135478",
    "match": "Voca vs Lag Gaming",
    "league": "Esports",
@@ -332,13 +292,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:346086464",
+   "gameId": "esports-poly:6256129453",
    "match": "Playing Ducks vs Entropy",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -505,7 +466,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:188021325",
+   "gameId": "esports-poly:2723032456",
    "match": "LGD Gaming vs Team Spirit",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -515,7 +476,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:36634044",
+   "gameId": "esports-poly:4637106169",
    "match": "Hype Tech vs Infinite",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -525,7 +486,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9479195193",
+   "gameId": "esports-poly:443548939",
    "match": "LOUD vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -535,7 +496,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1051773965",
+   "gameId": "esports-poly:3761301839",
    "match": "Donstu Esports vs Metizport",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -609,6 +570,17 @@
    ]
   },
   {
+   "gameId": "ncaab:401927355",
+   "match": "North Carolina Central Eagles @ Drake Bulldogs",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "nba:401909456",
    "match": "San Antonio Spurs @ Boston Celtics",
    "league": "NBA",
@@ -660,9 +632,31 @@
    ]
   },
   {
-   "gameId": "esports-poly:7460627585",
+   "gameId": "esports-poly:8649666192",
    "match": "Vancouver Surge vs FaZe Vegas",
    "league": "Esports \u00b7 Call of Duty",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401925016",
+   "match": "Lamar Cardinals @ Oregon State Beavers",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401917566",
+   "match": "Prairie View A&M Panthers @ San Diego Toreros",
+   "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -703,8 +697,28 @@
    ]
   },
   {
-   "gameId": "esports-poly:7675974923",
+   "gameId": "esports-poly:9737285211",
+   "match": "Sentinels vs Shopify Rebellion Black",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9968343862",
    "match": "LOUD vs ZETA DIVISION",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:456049941",
+   "match": "G2 Esports vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
    "signal": "integrity_watch",
