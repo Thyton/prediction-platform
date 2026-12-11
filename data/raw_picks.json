@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T11:03:45.985698+00:00",
+ "generatedAt": "2026-12-11T11:34:26.903889+00:00",
  "picks": [
   {
    "gameId": "nba:401937117",
@@ -256,17 +256,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "esports:134756",
-   "match": "Detonate vs Marsborne",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "nba:401937107",
    "match": "New York Knicks @ Charlotte Hornets",
@@ -670,6 +659,28 @@
    ]
   },
   {
+   "gameId": "esports:134466",
+   "match": "Vitality vs 1w Team",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135019",
+   "match": "Butterfly vs Nuclear Tigeres",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:135635",
    "match": "Fire Flux vs Walczaki",
    "league": "Esports",
@@ -680,18 +691,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3900076153",
-   "match": "BLUEJAYS.de vs BIG Academy",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:4014092741",
+   "gameId": "esports-poly:9674681128",
    "match": "Xtreme Gaming vs DO KONCA",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -742,8 +742,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:7165570411",
+   "gameId": "esports-poly:3348289260",
    "match": "Spirit vs FURIA",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:4989677164",
+   "match": "Phantom vs UNiTY esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
@@ -874,7 +884,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1601091594",
+   "gameId": "esports-poly:3940078311",
    "match": "LGD Gaming vs Team Spirit",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -884,9 +894,19 @@
    ]
   },
   {
-   "gameId": "esports-poly:3164547715",
+   "gameId": "esports-poly:6679096317",
    "match": "Hype Tech vs Infinite",
    "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9530612525",
+   "match": "LOUD vs Shopify Rebellion Black",
+   "league": "Esports \u00b7 Valorant",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1001,6 +1021,17 @@
    "gameId": "ncaab:401909803",
    "match": "Wichita State Shockers @ Kansas State Wildcats",
    "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:7481612527",
+   "match": "Vancouver Surge vs FaZe Vegas",
+   "league": "Esports \u00b7 Call of Duty",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [

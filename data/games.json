@@ -1,33 +1,6 @@
 {
- "generatedAt": "2026-12-11T11:03:42.403363+00:00",
+ "generatedAt": "2026-12-11T11:34:22.757773+00:00",
  "games": [
-  {
-   "id": "esports:134756",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Detonate vs Marsborne",
-   "home": "Marsborne",
-   "away": "Detonate",
-   "startsAt": "2026-12-10T23:15:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Marsborne",
-     "bestOdds": 1.01,
-     "otherOdds": 14.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    1
-   ],
-   "drawPossible": false
-  },
   {
    "id": "nba:401937107",
    "sport": "nba",
@@ -1284,6 +1257,60 @@
    "drawPossible": false
   },
   {
+   "id": "esports:134466",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Vitality vs 1w Team",
+   "home": "1w Team",
+   "away": "Vitality",
+   "startsAt": "2026-12-11T09:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "1w Team",
+     "bestOdds": 1.05,
+     "otherOdds": 7.5,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "s",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:135019",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Butterfly vs Nuclear Tigeres",
+   "home": "Nuclear Tigeres",
+   "away": "Butterfly",
+   "startsAt": "2026-12-11T09:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Nuclear Tigeres",
+     "bestOdds": 1.02,
+     "otherOdds": 10.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:135635",
    "sport": "esports",
    "league": "Esports",
@@ -1359,29 +1386,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:3900076153",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "BLUEJAYS.de vs BIG Academy",
-   "home": "BIG Academy",
-   "away": "BLUEJAYS.de",
-   "startsAt": "2026-12-11T16:30:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "BIG Academy",
-     "bestOdds": 1.136,
-     "otherOdds": 8.333,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:4014092741",
+   "id": "esports-poly:9674681128",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Xtreme Gaming vs DO KONCA",
@@ -1391,11 +1396,11 @@
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "Xtreme Gaming",
+     "outcome": "DO KONCA",
      "bestOdds": 1.802,
      "otherOdds": 2.247,
      "bookCount": "1",
-     "favSide": "away",
+     "favSide": "home",
      "source": "polymarket"
     }
    },
@@ -1535,8 +1540,8 @@
    "markets": {
     "h2h": {
      "outcome": "Arminia Bielefeld",
-     "bestOdds": 2.0,
-     "otherOdds": 3.65,
+     "bestOdds": 1.952,
+     "otherOdds": 3.8,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1545,7 +1550,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:7165570411",
+   "id": "esports-poly:3348289260",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Spirit vs FURIA",
@@ -1558,6 +1563,28 @@
      "outcome": "Spirit",
      "bestOdds": 1.942,
      "otherOdds": 2.062,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:4989677164",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Phantom vs UNiTY esports",
+   "home": "UNiTY esports",
+   "away": "Phantom",
+   "startsAt": "2026-12-11T18:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Phantom",
+     "bestOdds": 1.709,
+     "otherOdds": 2.41,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1792,7 +1819,7 @@
     "h2h": {
      "outcome": "Almería",
      "bestOdds": 1.909,
-     "otherOdds": 3.8,
+     "otherOdds": 3.65,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1975,7 +2002,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:1601091594",
+   "id": "esports-poly:3940078311",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "LGD Gaming vs Team Spirit",
@@ -1997,7 +2024,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:3164547715",
+   "id": "esports-poly:6679096317",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Hype Tech vs Infinite",
@@ -2010,6 +2037,28 @@
      "outcome": "Hype Tech",
      "bestOdds": 1.724,
      "otherOdds": 2.381,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:9530612525",
+   "sport": "esports",
+   "league": "Esports · Valorant",
+   "match": "LOUD vs Shopify Rebellion Black",
+   "home": "Shopify Rebellion Black",
+   "away": "LOUD",
+   "startsAt": "2026-12-12T00:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "LOUD",
+     "bestOdds": 1.754,
+     "otherOdds": 2.326,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -2435,6 +2484,28 @@
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909803/wichita-st-kansas-st",
    "drawPossible": false
+  },
+  {
+   "id": "esports-poly:7481612527",
+   "sport": "esports",
+   "league": "Esports · Call of Duty",
+   "match": "Vancouver Surge vs FaZe Vegas",
+   "home": "FaZe Vegas",
+   "away": "Vancouver Surge",
+   "startsAt": "2026-12-12T02:30:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "FaZe Vegas",
+     "bestOdds": 1.266,
+     "otherOdds": 4.762,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "ncaab:401925016",
@@ -4014,7 +4085,7 @@
    "home": "Wofford Terriers",
    "away": "Virginia Lynchburg Dragons",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png",
-   "awayLogo": null,
+   "awayLogo": "https://a.espncdn.com/guid/8f1a710b-059e-e163-011f-4accd52cd3dc/logos/default.png",
    "homeAbbr": "WOF",
    "awayAbbr": "VUL",
    "homeId": "2747",
@@ -5251,8 +5322,8 @@
    "markets": {
     "h2h": {
      "outcome": "Real Betis",
-     "bestOdds": 1.408,
-     "otherOdds": 6.5,
+     "bestOdds": 1.435,
+     "otherOdds": 6.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -8453,8 +8524,8 @@
    "markets": {
     "h2h": {
      "outcome": "Philadelphia Eagles",
-     "bestOdds": 1.649,
-     "otherOdds": 2.3,
+     "bestOdds": 1.637,
+     "otherOdds": 2.32,
      "bookCount": "1",
      "favSide": "home"
     }
