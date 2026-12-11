@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T03:23:07.288386+00:00",
+ "generatedAt": "2026-12-11T03:53:42.480942+00:00",
  "games": [
   {
    "id": "esports:135018",
@@ -876,7 +876,7 @@
    "homeId": "15",
    "awayId": "28",
    "startsAt": "2026-12-11T01:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/nba",
    "_eid": "401937112",
    "_cid": "401937112",
@@ -884,12 +884,12 @@
     "h2h": {
      "outcome": "Toronto Raptors",
      "bestOdds": 1.392,
-     "otherOdds": 12.4,
-     "bookCount": "2",
+     "otherOdds": 3.1,
+     "bookCount": "1",
      "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401937112/raptors-bucks",
    "drawPossible": false
   },
   {
@@ -906,7 +906,7 @@
    "homeId": "6",
    "awayId": "22",
    "startsAt": "2026-12-11T01:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/nba",
    "_eid": "401938765",
    "_cid": "401938765",
@@ -914,72 +914,12 @@
     "h2h": {
      "outcome": "Dallas Mavericks",
      "bestOdds": 1.8,
-     "otherOdds": 79.0,
-     "bookCount": "2",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401927394",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Loyola Chicago Ramblers @ Howard Bison",
-   "home": "Howard Bison",
-   "away": "Loyola Chicago Ramblers",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
-   "homeAbbr": "HOW",
-   "awayAbbr": "LUC",
-   "homeId": "47",
-   "awayId": "2350",
-   "startsAt": "2026-12-11T01:00Z",
-   "state": "in",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401927394",
-   "_cid": "401927394",
-   "markets": {
-    "h2h": {
-     "outcome": "Loyola Chicago Ramblers",
-     "bestOdds": 1.8,
-     "otherOdds": 2.04,
-     "bookCount": "1",
-     "favSide": "away"
-    }
-   },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401911341",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Air Force Falcons @ Austin Peay Governors",
-   "home": "Austin Peay Governors",
-   "away": "Air Force Falcons",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
-   "homeAbbr": "APSU",
-   "awayAbbr": "AF",
-   "homeId": "2046",
-   "awayId": "2005",
-   "startsAt": "2026-12-11T01:00Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401911341",
-   "_cid": "401911341",
-   "markets": {
-    "h2h": {
-     "outcome": "Austin Peay Governors",
-     "bestOdds": 1.294,
-     "otherOdds": 3.71,
+     "otherOdds": 2.06,
      "bookCount": "1",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911341/air-force-austin-peay",
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401938765/trail-blazers-mavericks",
    "drawPossible": false
   },
   {
@@ -1002,6 +942,36 @@
    "_cid": "401927868",
    "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927868/nelson-aic-n-arizona",
+   "drawPossible": false
+  },
+  {
+   "id": "ncaab:401927394",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Loyola Chicago Ramblers @ Howard Bison",
+   "home": "Howard Bison",
+   "away": "Loyola Chicago Ramblers",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
+   "homeAbbr": "HOW",
+   "awayAbbr": "LUC",
+   "homeId": "47",
+   "awayId": "2350",
+   "startsAt": "2026-12-11T01:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401927394",
+   "_cid": "401927394",
+   "markets": {
+    "h2h": {
+     "outcome": "Loyola Chicago Ramblers",
+     "bestOdds": 1.8,
+     "otherOdds": 2.04,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927394/loyola-chicago-howard",
    "drawPossible": false
   },
   {
@@ -1065,6 +1035,36 @@
    "drawPossible": false
   },
   {
+   "id": "ncaab:401911341",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Air Force Falcons @ Austin Peay Governors",
+   "home": "Austin Peay Governors",
+   "away": "Air Force Falcons",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+   "homeAbbr": "APSU",
+   "awayAbbr": "AF",
+   "homeId": "2046",
+   "awayId": "2005",
+   "startsAt": "2026-12-11T01:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401911341",
+   "_cid": "401911341",
+   "markets": {
+    "h2h": {
+     "outcome": "Austin Peay Governors",
+     "bestOdds": 1.294,
+     "otherOdds": 3.71,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911341/air-force-austin-peay",
+   "drawPossible": false
+  },
+  {
    "id": "nfl:401873109",
    "sport": "nfl",
    "league": "NFL",
@@ -1086,7 +1086,7 @@
     "h2h": {
      "outcome": "Minnesota Vikings",
      "bestOdds": 1.431,
-     "otherOdds": 4.4,
+     "otherOdds": 3.92,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -1116,7 +1116,7 @@
     "h2h": {
      "outcome": "Oklahoma City Thunder",
      "bestOdds": 1.602,
-     "otherOdds": 2.64,
+     "otherOdds": 3.78,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -1138,12 +1138,12 @@
    "homeId": "3101",
    "awayId": "130183",
    "startsAt": "2026-12-11T02:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401925944",
    "_cid": "401925944",
    "markets": {},
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925944/justice-utah-tech",
    "drawPossible": false
   },
   {
@@ -1168,8 +1168,8 @@
     "h2h": {
      "outcome": "Cal State Fullerton Titans",
      "bestOdds": 1.885,
-     "otherOdds": 5.7,
-     "bookCount": "2",
+     "otherOdds": 1.935,
+     "bookCount": "1",
      "favSide": "away"
     }
    },
@@ -1198,7 +1198,7 @@
     "h2h": {
      "outcome": "Utah Mammoth",
      "bestOdds": 1.588,
-     "otherOdds": 3.7,
+     "otherOdds": 4.1,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -1257,7 +1257,7 @@
    "markets": {
     "h2h": {
      "outcome": "Washington Capitals",
-     "bestOdds": 2.05,
+     "bestOdds": 1.532,
      "otherOdds": 2.6,
      "bookCount": "2",
      "favSide": "away"
@@ -1287,9 +1287,9 @@
    "markets": {
     "h2h": {
      "outcome": "Denver Nuggets",
-     "bestOdds": 1.769,
+     "bestOdds": 1.952,
      "otherOdds": 2.1,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "away"
     }
    },
@@ -1318,8 +1318,8 @@
     "h2h": {
      "outcome": "Los Angeles Lakers",
      "bestOdds": 1.412,
-     "otherOdds": 3.0,
-     "bookCount": "1",
+     "otherOdds": 3.65,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
@@ -1347,9 +1347,9 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Timberwolves",
-     "bestOdds": 1.227,
+     "bestOdds": 1.376,
      "otherOdds": 4.43,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "away"
     }
    },
@@ -1400,7 +1400,7 @@
    "homeId": "12",
    "awayId": "10",
    "startsAt": "2026-12-11T03:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/nba",
    "_eid": "401937117",
    "_cid": "401937117",
@@ -1409,11 +1409,11 @@
      "outcome": "Houston Rockets",
      "bestOdds": 1.247,
      "otherOdds": 4.19,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "away"
     }
    },
-   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401937117/rockets-clippers",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -1444,19 +1444,19 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:1983976121",
+   "id": "esports-poly:1331414",
    "sport": "esports",
    "league": "Esports · Valorant",
-   "match": "T1 vs Team Envy",
-   "home": "Team Envy",
-   "away": "T1",
-   "startsAt": "2026-12-11T09:30:00Z",
+   "match": "ZETA DIVISION vs Shopify Rebellion Black",
+   "home": "Shopify Rebellion Black",
+   "away": "ZETA DIVISION",
+   "startsAt": "2026-12-11T09:20:00Z",
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "Team Envy",
-     "bestOdds": 1.98,
-     "otherOdds": 2.02,
+     "outcome": "Shopify Rebellion Black",
+     "bestOdds": 1.361,
+     "otherOdds": 3.774,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1466,19 +1466,19 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:5583965242",
+   "id": "esports-poly:875344709",
    "sport": "esports",
    "league": "Esports · Valorant",
-   "match": "ZETA DIVISION vs Shopify Rebellion Black",
-   "home": "Shopify Rebellion Black",
-   "away": "ZETA DIVISION",
-   "startsAt": "2026-12-11T09:30:00Z",
+   "match": "T1 vs Team Envy",
+   "home": "Team Envy",
+   "away": "T1",
+   "startsAt": "2026-12-11T09:40:00Z",
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "ZETA DIVISION",
-     "bestOdds": 1.98,
-     "otherOdds": 2.02,
+     "outcome": "T1",
+     "bestOdds": 1.527,
+     "otherOdds": 2.899,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1536,7 +1536,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:4959960936",
+   "id": "esports-poly:9645647665",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Vitality vs THE ONE",
@@ -1547,8 +1547,8 @@
    "markets": {
     "h2h": {
      "outcome": "Vitality",
-     "bestOdds": 1.325,
-     "otherOdds": 4.082,
+     "bestOdds": 1.307,
+     "otherOdds": 4.255,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1558,7 +1558,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:9288157393",
+   "id": "esports-poly:2140378031",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Butterfly vs Nuclear TigeRES",
@@ -1569,8 +1569,8 @@
    "markets": {
     "h2h": {
      "outcome": "Nuclear TigeRES",
-     "bestOdds": 1.55,
-     "otherOdds": 2.817,
+     "bestOdds": 1.538,
+     "otherOdds": 2.857,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1580,7 +1580,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:9537236318",
+   "id": "esports-poly:8923575868",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "Team Vitality vs All Gamers",
@@ -1591,8 +1591,8 @@
    "markets": {
     "h2h": {
      "outcome": "Team Vitality",
-     "bestOdds": 1.46,
-     "otherOdds": 3.175,
+     "bestOdds": 1.449,
+     "otherOdds": 3.226,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1602,7 +1602,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:505821176",
+   "id": "esports-poly:8082604523",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Xtreme Gaming vs DO KONCA",
@@ -1766,7 +1766,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:2882992162",
+   "id": "esports-poly:7154703851",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Spirit vs FURIA",
@@ -2279,7 +2279,15 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401918963",
    "_cid": "401918963",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "NC State Wolfpack",
+     "bestOdds": 1.016,
+     "otherOdds": 26.0,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918963/unc-greensboro-nc-state",
    "drawPossible": false
   },
@@ -2323,7 +2331,15 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401911710",
    "_cid": "401911710",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Tennessee State Tigers",
+     "bestOdds": 1.128,
+     "otherOdds": 6.73,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911710/tennessee-st-w-illinois",
    "drawPossible": false
   },
@@ -2651,7 +2667,15 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401927391",
    "_cid": "401927391",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "UC Irvine Anteaters",
+     "bestOdds": 1.145,
+     "otherOdds": 6.15,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927391/northern-iowa-uc-irvine",
    "drawPossible": false
   },
@@ -2673,7 +2697,15 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401925883",
    "_cid": "401925883",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "San Diego State Aztecs",
+     "bestOdds": 1.083,
+     "otherOdds": 9.1,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925883/montana-st-san-diego-st",
    "drawPossible": false
   },
@@ -4151,7 +4183,7 @@
    "home": "Wofford Terriers",
    "away": "Virginia Lynchburg Dragons",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png",
-   "awayLogo": null,
+   "awayLogo": "https://a.espncdn.com/guid/8f1a710b-059e-e163-011f-4accd52cd3dc/logos/default.png",
    "homeAbbr": "WOF",
    "awayAbbr": "VUL",
    "homeId": "2747",
@@ -6044,8 +6076,8 @@
    "markets": {
     "h2h": {
      "outcome": "River Plate",
-     "bestOdds": 1.952,
-     "otherOdds": 4.2,
+     "bestOdds": 1.909,
+     "otherOdds": 4.4,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -8591,7 +8623,7 @@
     "h2h": {
      "outcome": "Philadelphia Eagles",
      "bestOdds": 1.633,
-     "otherOdds": 2.33,
+     "otherOdds": 2.34,
      "bookCount": "1",
      "favSide": "home"
     }
