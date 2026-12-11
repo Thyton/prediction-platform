@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:49:38.480028+00:00",
+ "generatedAt": "2026-12-11T22:20:22.536001+00:00",
  "picks": [
   {
    "gameId": "eredivisie:401875513",
@@ -76,32 +76,6 @@
    "awayAbbr": "WICH",
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909803/wichita-st-kansas-st",
    "lockTs": "2026-12-10T21:45:47.369630+00:00",
-   "result": null,
-   "profitUnits": null
-  },
-  {
-   "gameId": "laliga:401882773",
-   "match": "Sevilla @ Elche",
-   "league": "La Liga",
-   "sport": "laliga",
-   "side": "away",
-   "price": 1.95,
-   "modelProb": 0.7257,
-   "marketProb": 0.6664,
-   "edgePct": 0.0755,
-   "tier": "HIGH",
-   "bookCount": 1,
-   "startsAt": "2026-12-11T20:00Z",
-   "edgeKind": "market",
-   "why": "Sevilla rated 73% to win; across 28 tracked games per side; with 1 book quoting; a 7.6-point gap to the market price.",
-   "home": "Elche",
-   "away": "Sevilla",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-   "homeAbbr": "ELC",
-   "awayAbbr": "SEV",
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882773/sevilla-elche",
-   "lockTs": "2026-12-10T22:16:23.342795+00:00",
    "result": null,
    "profitUnits": null
   },
@@ -407,12 +381,10 @@
    "gameId": "laliga:401882773",
    "match": "Sevilla @ Elche",
    "league": "La Liga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 1.95 \u2192 7.00 (-72%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -422,7 +394,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -432,7 +404,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -572,6 +544,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:5615037173",
+   "match": "Vancouver Surge vs FaZe Vegas",
+   "league": "Esports \u00b7 Call of Duty",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401925016",
    "match": "Lamar Cardinals @ Oregon State Beavers",
    "league": "NCAAB",
@@ -626,9 +608,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:1892462467",
-   "match": "Los Angeles Thieves vs OpTic Texas",
-   "league": "Esports \u00b7 Call of Duty",
+   "gameId": "esports-poly:8686690392",
+   "match": "Red John vs Inner Circle",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -636,7 +618,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3077594218",
+   "gameId": "esports-poly:8245782859",
    "match": "LOUD vs ZETA DIVISION",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -646,7 +628,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2281125979",
+   "gameId": "esports-poly:3166804409",
    "match": "Sentinels vs Shopify Rebellion Black",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -656,7 +638,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1903754064",
+   "gameId": "esports-poly:6806623430",
    "match": "G2 Esports vs Team Envy",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -666,7 +648,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2807603378",
+   "gameId": "esports-poly:2962494906",
    "match": "YFP Gaming vs T1",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -867,7 +849,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6665438771",
+   "gameId": "esports-poly:5063631045",
    "match": "Natus Vincere vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1119,7 +1101,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4671879018",
+   "gameId": "esports-poly:1242664984",
    "match": "FURIA vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1172,10 +1154,11 @@
    "gameId": "ncaab:401920465",
    "match": "Butler Bulldogs @ Providence Friars",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1375,10 +1358,11 @@
    "gameId": "ncaab:401906872",
    "match": "Miami Hurricanes @ Texas Longhorns",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.71 \u2192 1.88 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1488,7 +1472,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.83 \u2192 1.69 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -2700,13 +2685,41 @@
   }
  ],
  "record": {
-  "graded": 38,
+  "graded": 39,
   "correct": 23,
-  "wrong": 15,
-  "accuracy": 0.6053,
-  "units": -2.65,
-  "rolling": 0.6053,
+  "wrong": 16,
+  "accuracy": 0.5897,
+  "units": -3.65,
+  "rolling": 0.5897,
   "recent": [
+   {
+    "gameId": "laliga:401882773",
+    "match": "Sevilla @ Elche",
+    "league": "La Liga",
+    "sport": "laliga",
+    "side": "away",
+    "price": 1.95,
+    "modelProb": 0.7257,
+    "marketProb": 0.6664,
+    "edgePct": 0.0755,
+    "tier": "HIGH",
+    "bookCount": 1,
+    "startsAt": "2026-12-11T20:00Z",
+    "edgeKind": "market",
+    "why": "Sevilla rated 73% to win; across 28 tracked games per side; with 1 book quoting; a 7.6-point gap to the market price.",
+    "home": "Elche",
+    "away": "Sevilla",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "homeAbbr": "ELC",
+    "awayAbbr": "SEV",
+    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882773/sevilla-elche",
+    "lockTs": "2026-12-10T22:16:23.342795+00:00",
+    "result": "wrong",
+    "profitUnits": -1.0,
+    "final": "0-0",
+    "settledAt": "2026-12-11T22:19:55.276634+00:00"
+   },
    {
     "gameId": "nba:401937116",
     "match": "Minnesota Timberwolves @ Sacramento Kings",
@@ -3366,32 +3379,6 @@
     "profitUnits": 0.41,
     "final": "1-0",
     "settledAt": "2026-11-24T21:14:53.213003+00:00"
-   },
-   {
-    "gameId": "mls:401933724",
-    "match": "San Jose Earthquakes @ Houston Dynamo FC",
-    "league": "MLS",
-    "sport": "mls",
-    "side": "home",
-    "price": 1.83,
-    "modelProb": 0.7019,
-    "marketProb": 0.6778,
-    "edgePct": 0.0241,
-    "tier": "HIGH",
-    "bookCount": 1,
-    "startsAt": "2026-11-28T19:30Z",
-    "home": "Houston Dynamo FC",
-    "away": "San Jose Earthquakes",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/191.png",
-    "homeAbbr": "HOU",
-    "awayAbbr": "SJ",
-    "lockTs": "2026-11-23T20:59:06.229138+00:00",
-    "result": "correct",
-    "profitUnits": 0.83,
-    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401933724/san-jose-earthquakes-houston-dynamo-fc",
-    "final": "3-2",
-    "settledAt": "2026-11-28T22:05:18.114423+00:00"
    }
   ]
  }
