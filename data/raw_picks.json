@@ -1,29 +1,6 @@
 {
- "generatedAt": "2026-12-12T13:08:27.110789+00:00",
+ "generatedAt": "2026-12-12T13:39:05.172411+00:00",
  "picks": [
-  {
-   "gameId": "ncaab:401909803",
-   "match": "Wichita State Shockers @ Kansas State Wildcats",
-   "league": "NCAAB",
-   "sport": "ncaab",
-   "side": "away",
-   "price": 1.36,
-   "modelProb": 0.7675,
-   "marketProb": 0.7067,
-   "edgePct": 0.0961,
-   "tier": "HIGH",
-   "bookCount": 1,
-   "startsAt": "2026-12-12T01:30Z",
-   "edgeKind": "market",
-   "why": "Wichita State Shockers rated 77% to win; across 43 tracked games per side; with 1 book quoting; a 9.6-point gap to the market price.",
-   "home": "Kansas State Wildcats",
-   "away": "Wichita State Shockers",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2724.png",
-   "homeAbbr": "KSU",
-   "awayAbbr": "WICH",
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909803/wichita-st-kansas-st"
-  },
   {
    "gameId": "eredivisie:401875513",
    "match": "Go Ahead Eagles @ Heerenveen",
@@ -53,15 +30,15 @@
    "league": "Ligue 1",
    "sport": "ligue1",
    "side": "home",
-   "price": 1.74,
-   "modelProb": 0.7719,
-   "marketProb": 0.7254,
-   "edgePct": 0.082,
+   "price": 1.8,
+   "modelProb": 0.7611,
+   "marketProb": 0.7049,
+   "edgePct": 0.0912,
    "tier": "HIGH",
    "bookCount": 1,
    "startsAt": "2026-12-12T19:45Z",
    "edgeKind": "market",
-   "why": "Brest rated 77% to win; across 31 tracked games per side; with 1 book quoting; a 8.2-point gap to the market price.",
+   "why": "Brest rated 76% to win; across 31 tracked games per side; with 1 book quoting; a 9.1-point gap to the market price.",
    "home": "Brest",
    "away": "Troyes",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
@@ -141,16 +118,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401909803",
-   "match": "Wichita State Shockers @ Kansas State Wildcats",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaab:401925016",
    "match": "Lamar Cardinals @ Oregon State Beavers",
@@ -264,10 +231,11 @@
    "gameId": "ger2:401885029",
    "match": "SV Darmstadt 98 @ Hertha Berlin",
    "league": "2. Bundesliga",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.31 \u2192 2.35 (-44%) \u2014 money moving the other way"
    ]
   },
   {
@@ -315,10 +283,11 @@
    "gameId": "eng2:401880091",
    "match": "West Bromwich Albion @ Stoke City",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.50 \u2192 2.80 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -348,7 +317,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Drift against the favourite: 1.71 \u2192 1.87 (-8%) \u2014 money moving the other way"
    ]
   },
@@ -356,10 +325,11 @@
    "gameId": "fra2:401876666",
    "match": "Grenoble @ Red Star FC 93",
    "league": "Ligue 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.61 \u2192 1.95 (-18%) \u2014 money moving the other way"
    ]
   },
   {
@@ -437,10 +407,11 @@
    "gameId": "bundesliga:401884708",
    "match": "1. FC Union Berlin @ VfB Stuttgart",
    "league": "Bundesliga",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.34 \u2192 1.50 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -865,9 +836,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:1886961774",
-   "match": "UNiTY esports vs Envy",
-   "league": "Esports \u00b7 Counter-Strike",
+   "gameId": "esports-poly:678583037",
+   "match": "Zero Tenacity vs Inner Circle",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -1193,7 +1164,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.52 \u2192 1.41 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -1227,7 +1199,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7685022253",
+   "gameId": "esports-poly:7905522477",
    "match": "Team Liquid vs Team Yandex",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1290,7 +1262,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:402380437",
+   "gameId": "esports-poly:4024295918",
    "match": "ex-RUSTEC vs Betclic Apogee Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1493,11 +1465,10 @@
    "gameId": "ligaprof:401938808",
    "match": "River Plate @ Rosario Central",
    "league": "Argentina Liga Profesional",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.95 \u2192 2.40 (-19%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1594,7 +1565,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:773233858",
+   "gameId": "esports-poly:5005047140",
    "match": "Infinite vs Metizport",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2548,16 +2519,6 @@
    "gameId": "ligamx:401938872",
    "match": "Cruz Azul @ Guadalajara",
    "league": "Liga MX",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:8507691189",
-   "match": "Marsborne vs regain",
-   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
