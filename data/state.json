@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T10:35:53.630980+00:00",
+ "generatedAt": "2026-12-12T11:06:21.009277+00:00",
  "picks": [
   {
    "gameId": "eredivisie:401875513",
@@ -324,14 +324,36 @@
    ]
   },
   {
+   "gameId": "esports:134470",
+   "match": "Natus Vincere vs G2",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135640",
+   "match": "Natus Vincere Junior vs Spirit Academy Green",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "superlig:401888221",
    "match": "Kasimpasa @ Erzurum BB",
    "league": "Turkish Super Lig",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.50 \u2192 2.30 (+9%) \u2014 market confirming"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.50 \u2192 3.05 (-18%) \u2014 money moving the other way"
    ]
   },
   {
@@ -691,7 +713,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:975987421",
+   "gameId": "esports-poly:902925398",
    "match": "Team Spirit vs 1win",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -763,7 +785,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3466233288",
+   "gameId": "esports-poly:6075109952",
    "match": "Prestige vs G2 Ares",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -773,7 +795,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9291597708",
+   "gameId": "esports-poly:8924695100",
    "match": "OldMix vs Passion Academy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -846,7 +868,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7346961569",
+   "gameId": "esports-poly:4259364214",
    "match": "FURIA vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -856,7 +878,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2684592775",
+   "gameId": "esports-poly:3100309060",
    "match": "UNiTY esports vs Envy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1307,7 +1329,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4005113573",
+   "gameId": "esports-poly:7007335795",
    "match": "Team Liquid vs Team Yandex",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1369,7 +1391,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2337728504",
+   "gameId": "esports-poly:241601565",
    "match": "ex-RUSTEC vs Betclic Apogee Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1673,7 +1695,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7077362845",
+   "gameId": "esports-poly:9758616315",
    "match": "Infinite vs Metizport",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
