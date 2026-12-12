@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T04:59:26.100003+00:00",
+ "generatedAt": "2026-12-12T05:29:59.705233+00:00",
  "picks": [
   {
    "gameId": "eredivisie:401875513",
@@ -133,16 +133,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401926231",
-   "match": "Denver Pioneers @ UTSA Roadrunners",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "esports:128561",
    "match": "Playing Ducks vs Big Academy",
@@ -360,10 +350,11 @@
    "gameId": "nhl:401892908",
    "match": "Los Angeles Kings @ San Jose Sharks",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.80 \u2192 2.00 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -377,7 +368,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2208584140",
+   "gameId": "esports-poly:4441366814",
    "match": "Murash vs QT DIG\u221e",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -569,7 +560,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4963460283",
+   "gameId": "esports-poly:8007691814",
    "match": "Natus Vincere vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -579,7 +570,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:141289037",
+   "gameId": "esports-poly:4645170062",
    "match": "NAVI Junior vs Spirit Academy Green",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -761,7 +752,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8938584492",
+   "gameId": "esports-poly:4378677182",
    "match": "Team Spirit vs 1win",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -833,7 +824,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1188748970",
+   "gameId": "esports-poly:1647928644",
    "match": "Prestige vs G2 Ares",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -905,7 +896,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:438241134",
+   "gameId": "esports-poly:9194181938",
    "match": "FURIA vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -915,7 +906,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8157230880",
+   "gameId": "esports-poly:5310237278",
    "match": "UNiTY esports vs Envy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1349,10 +1340,11 @@
    "gameId": "laliga:401882775",
    "match": "Racing Santander @ Real Betis",
    "league": "La Liga",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.38 \u2192 1.50 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1366,7 +1358,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6998090092",
+   "gameId": "esports-poly:7661203221",
    "match": "Team Liquid vs Team Yandex",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1410,6 +1402,17 @@
    "gameId": "ligapt:401885372",
    "match": "Sporting CP @ Gil Vicente",
    "league": "Portugal Primeira Liga",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.65 \u2192 1.80 (-9%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "ncaab:401924915",
+   "match": "Washington State Cougars @ UNLV Rebels",
+   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1417,9 +1420,9 @@
    ]
   },
   {
-   "gameId": "ncaab:401924915",
-   "match": "Washington State Cougars @ UNLV Rebels",
-   "league": "NCAAB",
+   "gameId": "esports-poly:3246218158",
+   "match": "ex-RUSTEC vs Betclic Apogee Esports",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1870,7 +1873,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.88 \u2192 1.59 (+18%) \u2014 market confirming"
+    "Steam: favourite shortened 1.83 \u2192 1.55 (+18%) \u2014 market confirming"
    ]
   },
   {
@@ -2651,7 +2654,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:925153622",
+   "gameId": "esports-poly:918053754",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
