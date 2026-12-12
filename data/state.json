@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T00:54:38.126647+00:00",
+ "generatedAt": "2026-12-12T01:25:21.379136+00:00",
  "picks": [
   {
    "gameId": "eredivisie:401875513",
@@ -243,7 +243,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.26 \u2192 1.46 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -329,7 +329,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -339,28 +339,29 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.70 \u2192 1.56 (+9%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "ncaab:401924923",
    "match": "Wyoming Cowboys @ Colorado State Rams",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.87 \u2192 2.09 (-10%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ncaab:401911402",
    "match": "Grand Canyon Lopes @ Memphis Tigers",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.65 \u2192 2.08 (-21%) \u2014 money moving the other way"
    ]
   },
   {
@@ -428,24 +429,24 @@
    ]
   },
   {
-   "gameId": "esports-poly:4316599836",
+   "gameId": "esports-poly:6396140573",
    "match": "YFP Gaming vs T1",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1508168320",
+   "match": "100 Thieves vs ZETA DIVISION",
    "league": "Esports \u00b7 Valorant",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:5818946943",
-   "match": "100 Thieves vs ZETA DIVISION",
-   "league": "Esports \u00b7 Valorant",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -640,7 +641,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9515689888",
+   "gameId": "esports-poly:9180607333",
    "match": "Natus Vincere vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -821,7 +822,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2067893572",
+   "gameId": "esports-poly:4205000979",
    "match": "Team Spirit vs 1win",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -882,7 +883,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:271296503",
+   "gameId": "esports-poly:9322943922",
    "match": "Prestige vs G2 Ares",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -954,7 +955,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:277038763",
+   "gameId": "esports-poly:7924360448",
    "match": "FURIA vs THE ONE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1300,7 +1301,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2592843252",
+   "gameId": "esports-poly:5827803245",
    "match": "Team Liquid vs Team Yandex",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
