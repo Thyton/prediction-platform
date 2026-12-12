@@ -1,32 +1,6 @@
 {
- "generatedAt": "2026-12-12T19:15:28.454978+00:00",
+ "generatedAt": "2026-12-12T19:45:56.791996+00:00",
  "picks": [
-  {
-   "gameId": "eredivisie:401875513",
-   "match": "Go Ahead Eagles @ Heerenveen",
-   "league": "Dutch Eredivisie",
-   "sport": "eredivisie",
-   "side": "home",
-   "price": 1.67,
-   "modelProb": 0.7734,
-   "marketProb": 0.7159,
-   "edgePct": 0.079,
-   "tier": "HIGH",
-   "bookCount": 1,
-   "startsAt": "2026-12-12T17:45Z",
-   "edgeKind": "market",
-   "why": "Heerenveen rated 77% to win; across 16 tracked games per side; with 1 book quoting; a 7.9-point gap to the market price.",
-   "home": "Heerenveen",
-   "away": "Go Ahead Eagles",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-   "homeAbbr": "HEE",
-   "awayAbbr": "GAE",
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875513/go-ahead-eagles-heerenveen",
-   "lockTs": "2026-12-10T00:20:01.756327+00:00",
-   "result": null,
-   "profitUnits": null
-  },
   {
    "gameId": "bundesliga:401884707",
    "match": "Bayern Munich @ TSG Hoffenheim",
@@ -584,8 +558,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.10 \u2192 1.77 (-38%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -606,7 +580,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -644,11 +618,10 @@
    "gameId": "epl:401878742",
    "match": "Chelsea @ Manchester City",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.67 \u2192 4.70 (-64%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -666,22 +639,20 @@
    "gameId": "bundesliga:401884705",
    "match": "Eintracht Frankfurt @ Borussia M\u00f6nchengladbach",
    "league": "Bundesliga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.20 \u2192 5.00 (-56%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "esp2:401882288",
    "match": "Real Sociedad II @ Real Oviedo",
    "league": "La Liga 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.95 \u2192 2.15 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -691,7 +662,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -701,8 +672,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.25 \u2192 2.20 (-43%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -712,7 +683,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -743,7 +714,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.41 \u2192 3.14 (-55%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.41 \u2192 1.95 (-28%) \u2014 money moving the other way"
    ]
   },
   {
@@ -764,7 +735,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -796,7 +767,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.00 \u2192 2.40 (-17%) \u2014 money moving the other way"
+    "Big underdog priced: market implies low confidence",
+    "Drift against the favourite: 2.00 \u2192 6.50 (-69%) \u2014 money moving the other way"
    ]
   },
   {
@@ -807,7 +779,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.69 \u2192 2.04 (-17%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.74 \u2192 2.04 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -828,7 +800,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -847,11 +819,10 @@
    "gameId": "ncaab:401925860",
    "match": "St. Bonaventure Bonnies @ Temple Owls",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.60 \u2192 1.88 (-15%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -861,7 +832,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -883,17 +854,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.24 \u2192 1.57 (-21%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.24 \u2192 2.24 (-44%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ncaab:401922051",
    "match": "Longwood Lancers @ Delaware State Hornets",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.44 \u2192 3.01 (-52%) \u2014 money moving the other way"
    ]
   },
   {
@@ -910,12 +882,10 @@
    "gameId": "ncaab:401920465",
    "match": "Butler Bulldogs @ Providence Friars",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.34 \u2192 1.24 (+8%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -926,17 +896,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.21 \u2192 1.53 (-21%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ncaab:401919011",
    "match": "Rhode Island Rams @ Tulane Green Wave",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.50 \u2192 2.45 (-39%) \u2014 money moving the other way"
    ]
   },
   {
@@ -956,7 +927,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -987,7 +958,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -998,7 +969,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1040,7 +1011,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1090,7 +1061,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1175,7 +1146,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.52 \u2192 1.39 (+10%) \u2014 market confirming"
+    "Steam: favourite shortened 1.52 \u2192 1.41 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -1203,10 +1174,11 @@
    "gameId": "eredivisie:401875515",
    "match": "Excelsior @ PEC Zwolle",
    "league": "Dutch Eredivisie",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.15 \u2192 2.40 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1245,11 +1217,10 @@
    "gameId": "ligapt:401885372",
    "match": "Sporting CP @ Gil Vicente",
    "league": "Portugal Primeira Liga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.65 \u2192 1.80 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1691,16 +1662,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:6281894472",
-   "match": "1win vs DO KONCA",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "nba:401910092",
    "match": "Orlando Magic @ Philadelphia 76ers",
    "league": "NBA",
@@ -1782,6 +1743,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9764748618",
+   "match": "PuckChamp vs Team Synapse",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1919,7 +1891,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4415815672",
+   "gameId": "esports-poly:2703559837",
    "match": "Team Envy vs LOUD",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1950,7 +1922,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7401791808",
+   "gameId": "esports-poly:1284333675",
    "match": "ZETA DIVISION vs G2 Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1991,7 +1963,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2574666996",
+   "gameId": "esports-poly:9453489860",
    "match": "THE ONE vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2235,7 +2207,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5144362908",
+   "gameId": "esports-poly:9169818430",
    "match": "FURIA vs Natus Vincere",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2292,7 +2264,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.62 \u2192 1.77 (-8%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.67 \u2192 1.83 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -2623,7 +2595,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:17818563",
+   "gameId": "esports-poly:7658988344",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -3151,12 +3123,12 @@
   }
  ],
  "record": {
-  "graded": 40,
-  "correct": 23,
+  "graded": 41,
+  "correct": 24,
   "wrong": 17,
-  "accuracy": 0.575,
-  "units": -4.65,
-  "rolling": 0.575,
+  "accuracy": 0.5854,
+  "units": -3.98,
+  "rolling": 0.5854,
   "recent": [
    {
     "gameId": "laliga:401882773",
@@ -3241,6 +3213,34 @@
     "profitUnits": -1.0,
     "final": "109-106",
     "settledAt": "2026-12-11T05:55:45.840657+00:00"
+   },
+   {
+    "gameId": "eredivisie:401875513",
+    "match": "Go Ahead Eagles @ Heerenveen",
+    "league": "Dutch Eredivisie",
+    "sport": "eredivisie",
+    "side": "home",
+    "price": 1.67,
+    "modelProb": 0.7734,
+    "marketProb": 0.7159,
+    "edgePct": 0.079,
+    "tier": "HIGH",
+    "bookCount": 1,
+    "startsAt": "2026-12-12T17:45Z",
+    "edgeKind": "market",
+    "why": "Heerenveen rated 77% to win; across 16 tracked games per side; with 1 book quoting; a 7.9-point gap to the market price.",
+    "home": "Heerenveen",
+    "away": "Go Ahead Eagles",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+    "homeAbbr": "HEE",
+    "awayAbbr": "GAE",
+    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875513/go-ahead-eagles-heerenveen",
+    "lockTs": "2026-12-10T00:20:01.756327+00:00",
+    "result": "correct",
+    "profitUnits": 0.67,
+    "final": "3-0",
+    "settledAt": "2026-12-12T19:45:42.379682+00:00"
    },
    {
     "gameId": "nba:401937117",
@@ -3821,32 +3821,6 @@
     "profitUnits": 0.44,
     "final": "0-1",
     "settledAt": "2026-11-24T21:14:53.815275+00:00"
-   },
-   {
-    "gameId": "wta:186825",
-    "match": "Sofia Costoulas vs Polona Hercog",
-    "league": "IEB+ Argentina Open",
-    "sport": "wta",
-    "side": "home",
-    "price": 1.42,
-    "modelProb": 0.6904,
-    "marketProb": null,
-    "edgePct": 0.3808,
-    "tier": "PREMIUM",
-    "bookCount": 0,
-    "startsAt": "2026-11-24T19:30Z",
-    "modelPriced": true,
-    "home": "Polona Hercog",
-    "away": "Sofia Costoulas",
-    "homeLogo": null,
-    "awayLogo": null,
-    "homeAbbr": null,
-    "awayAbbr": null,
-    "lockTs": "2026-11-23T20:59:06.229138+00:00",
-    "result": "wrong",
-    "profitUnits": -1.0,
-    "final": "0-1",
-    "settledAt": "2026-11-24T21:14:53.514679+00:00"
    }
   ]
  }
