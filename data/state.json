@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T17:43:29.140125+00:00",
+ "generatedAt": "2026-12-12T18:14:12.672547+00:00",
  "picks": [
   {
    "gameId": "eredivisie:401875513",
@@ -552,19 +552,18 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.50 \u2192 1.65 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.51 \u2192 1.65 (-8%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ita2:401899498",
    "match": "Palermo @ Cesena",
    "league": "Serie B",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.95 \u2192 3.20 (-39%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -596,7 +595,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -613,10 +612,11 @@
    "gameId": "ncaab:401909520",
    "match": "North Carolina Tar Heels @ Georgetown Hoyas",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.81 \u2192 2.13 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -648,7 +648,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.61 \u2192 1.83 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.62 \u2192 3.50 (-54%) \u2014 money moving the other way"
    ]
   },
   {
@@ -670,7 +670,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.20 \u2192 2.85 (-23%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.20 \u2192 2.45 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -680,7 +680,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Drift against the favourite: 1.91 \u2192 2.15 (-11%) \u2014 money moving the other way"
    ]
   },
@@ -691,7 +691,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -712,7 +712,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -722,17 +722,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "ncaab:401920241",
    "match": "Dartmouth Big Green @ New Hampshire Wildcats",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.76 \u2192 2.10 (-16%) \u2014 money moving the other way"
    ]
   },
   {
@@ -742,7 +743,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -752,8 +753,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.26 \u2192 1.42 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -794,7 +795,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -814,7 +815,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.83 \u2192 1.61 (+14%) \u2014 market confirming"
    ]
   },
   {
@@ -1454,7 +1456,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.70 \u2192 2.30 (+17%) \u2014 market confirming"
+    "Steam: favourite shortened 2.70 \u2192 2.25 (+20%) \u2014 market confirming"
    ]
   },
   {
@@ -1551,7 +1553,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6341087824",
+   "gameId": "esports-poly:5034191950",
    "match": "Infinite vs Metizport",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1687,6 +1689,16 @@
    "gameId": "nhl:401892917",
    "match": "Utah Mammoth @ Chicago Blackhawks",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:2172303722",
+   "match": "1win vs DO KONCA",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1912,7 +1924,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:177218422",
+   "gameId": "esports-poly:7837140731",
    "match": "Team Envy vs LOUD",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1943,7 +1955,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9618602508",
+   "gameId": "esports-poly:9909656774",
    "match": "ZETA DIVISION vs G2 Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1984,7 +1996,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4872983532",
+   "gameId": "esports-poly:7861985972",
    "match": "THE ONE vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2228,7 +2240,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8430512975",
+   "gameId": "esports-poly:1286060756",
    "match": "FURIA vs Natus Vincere",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2616,7 +2628,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2479511322",
+   "gameId": "esports-poly:140573475",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
