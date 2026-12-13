@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T10:02:19.371313+00:00",
+ "generatedAt": "2026-12-13T10:32:45.281679+00:00",
  "picks": [
   {
    "gameId": "ita2:401899499",
@@ -72,26 +72,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401922266",
-   "match": "Idaho Vandals @ South Dakota State Jackrabbits",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920126",
-   "match": "Montana Grizzlies @ Cal Poly Mustangs",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaab:401906872",
    "match": "Miami Hurricanes @ Texas Longhorns",
@@ -565,7 +545,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.83 \u2192 2.20 (-17%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.87 \u2192 2.15 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -742,17 +722,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:5209251053",
-   "match": "WIMOK vs VOIT",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "laliga:401882774",
    "match": "Athletic Club @ Deportivo",
    "league": "La Liga",
@@ -834,6 +803,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:1531785298",
+   "match": "FURIA vs Natus Vincere",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "epl:401879208",
    "match": "Aston Villa @ Coventry City",
    "league": "EPL",
@@ -854,17 +833,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:507460816",
-   "match": "FURIA vs Natus Vincere",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:3225425589",
+   "gameId": "esports-poly:5786800261",
    "match": "1win vs Team Liquid",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -874,7 +843,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7797557445",
+   "gameId": "esports-poly:3259659939",
    "match": "ex-RUSTEC vs Nuclear TigeRES",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -916,7 +885,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9263735966",
+   "gameId": "esports-poly:2547441783",
    "match": "Prestige vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1471,7 +1440,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5761118164",
+   "gameId": "esports-poly:165240901",
    "match": "OLDBOYS- vs ZOTIX",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1532,7 +1501,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2740243828",
+   "gameId": "esports-poly:1964106340",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1622,13 +1591,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:7430582259",
+   "gameId": "esports-poly:269133455",
    "match": "\u00de\u00f3r vs INFURITY Gaming",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
