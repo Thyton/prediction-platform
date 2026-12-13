@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T04:25:49.494596+00:00",
+ "generatedAt": "2026-12-13T04:56:14.163917+00:00",
  "picks": [
   {
    "gameId": "bundesliga:401884707",
@@ -1123,7 +1123,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1186,7 +1186,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1197,7 +1197,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1205,20 +1205,22 @@
    "gameId": "ncaab:401909498",
    "match": "Gonzaga Bulldogs @ Creighton Bluejays",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.81 \u2192 1.98 (-8%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nhl:401892920",
    "match": "Vancouver Canucks @ Los Angeles Kings",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.38 \u2192 1.51 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1229,7 +1231,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.65 \u2192 2.30 (-28%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.68 \u2192 2.60 (-36%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1285,7 +1287,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8834849596",
+   "gameId": "esports-poly:4203949974",
    "match": "THE ONE vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1528,7 +1530,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5994228315",
+   "gameId": "esports-poly:863990554",
    "match": "FURIA vs Natus Vincere",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1589,7 +1591,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:512056050",
+   "gameId": "esports-poly:9550107750",
    "match": "1win vs Team Liquid",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1620,7 +1622,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5222177610",
+   "gameId": "esports-poly:8424782609",
    "match": "Prestige vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2205,7 +2207,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6113605871",
+   "gameId": "esports-poly:6543807776",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2292,6 +2294,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:4386539242",
+   "match": "\u00de\u00f3r vs INFURITY Gaming",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
