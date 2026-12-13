@@ -1,6 +1,29 @@
 {
- "generatedAt": "2026-12-13T03:55:13.567710+00:00",
+ "generatedAt": "2026-12-13T04:25:49.477347+00:00",
  "picks": [
+  {
+   "gameId": "nhl:401892920",
+   "match": "Vancouver Canucks @ Los Angeles Kings",
+   "league": "NHL",
+   "sport": "nhl",
+   "side": "home",
+   "price": 1.39,
+   "modelProb": 0.7636,
+   "marketProb": 0.6907,
+   "edgePct": 0.1114,
+   "tier": "HIGH",
+   "bookCount": 1,
+   "startsAt": "2026-12-13T03:00Z",
+   "edgeKind": "market",
+   "why": "Los Angeles Kings rated 76% to win; across 96 tracked games per side; with 1 book quoting; a 11.1-point gap to the market price.",
+   "home": "Los Angeles Kings",
+   "away": "Vancouver Canucks",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+   "homeAbbr": "LA",
+   "awayAbbr": "VAN",
+   "espnUrl": null
+  },
   {
    "gameId": "ita2:401899499",
    "match": "Empoli @ US Avellino",
@@ -1147,7 +1170,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1178,19 +1201,18 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.16 \u2192 3.50 (-67%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "nhl:401892919",
    "match": "Washington Capitals @ Colorado Avalanche",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.65 \u2192 2.14 (-23%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1207,10 +1229,11 @@
    "gameId": "nba:401910097",
    "match": "Atlanta Hawks @ Portland Trail Blazers",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.78 \u2192 2.02 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1249,11 +1272,10 @@
    "gameId": "nhl:401892920",
    "match": "Vancouver Canucks @ Los Angeles Kings",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.38 \u2192 1.91 (-28%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1264,7 +1286,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.68 \u2192 2.05 (-18%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.65 \u2192 2.30 (-28%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1282,16 +1304,6 @@
    "gameId": "ncaab:401917570",
    "match": "Santa Clara Broncos @ Murray State Racers",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:3221031883",
-   "match": "G2 Esports vs Sentinels",
-   "league": "Esports \u00b7 Valorant",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1330,7 +1342,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:85499786",
+   "gameId": "esports-poly:8834849596",
    "match": "THE ONE vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1573,7 +1585,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9013481346",
+   "gameId": "esports-poly:5994228315",
    "match": "FURIA vs Natus Vincere",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1634,7 +1646,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6805678711",
+   "gameId": "esports-poly:512056050",
    "match": "1win vs Team Liquid",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1665,7 +1677,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6274346758",
+   "gameId": "esports-poly:5222177610",
    "match": "Prestige vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2025,6 +2037,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401920698",
+   "match": "Northeastern Huskies @ Vermont Catamounts",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401917572",
    "match": "Eastern Washington Eagles @ Portland Pilots",
    "league": "NCAAB",
@@ -2108,8 +2130,28 @@
    ]
   },
   {
+   "gameId": "ncaab:401921270",
+   "match": "Central Connecticut Blue Devils @ Loyola Maryland Greyhounds",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401920352",
    "match": "Pepperdine Waves @ Sacramento State Hornets",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401919789",
+   "match": "Le Moyne Dolphins @ Fairfield Stags",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
@@ -2220,7 +2262,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7567176678",
+   "gameId": "esports-poly:6113605871",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
