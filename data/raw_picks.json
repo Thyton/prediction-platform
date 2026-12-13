@@ -1,29 +1,6 @@
 {
- "generatedAt": "2026-12-13T16:40:03.378832+00:00",
+ "generatedAt": "2026-12-13T17:10:39.524197+00:00",
  "picks": [
-  {
-   "gameId": "ita2:401899499",
-   "match": "Empoli @ US Avellino",
-   "league": "Serie B",
-   "sport": "ita2",
-   "side": "home",
-   "price": 1.87,
-   "modelProb": 0.7687,
-   "marketProb": 0.7278,
-   "edgePct": 0.0857,
-   "tier": "HIGH",
-   "bookCount": 2,
-   "startsAt": "2026-12-13T16:15Z",
-   "edgeKind": "market",
-   "why": "US Avellino rated 77% to win; across 33 tracked games per side; with 2 books quoting; a 8.6-point gap to the market price.",
-   "home": "US Avellino",
-   "away": "Empoli",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
-   "homeAbbr": "AVE",
-   "awayAbbr": "EMP",
-   "espnUrl": null
-  },
   {
    "gameId": "nba:401910102",
    "match": "LA Clippers @ San Antonio Spurs",
@@ -95,27 +72,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401929007",
-   "match": "SE Louisiana Lions @ Hawai'i Rainbow Warriors",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401917570",
-   "match": "Santa Clara Broncos @ Murray State Racers",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "esports:134471",
    "match": "1w Team vs G2",
@@ -369,18 +325,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.20 \u2192 3.60 (-39%) \u2014 money moving the other way"
+    "Big underdog priced: market implies low confidence",
+    "Drift against the favourite: 2.15 \u2192 6.50 (-67%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "esp2:401883090",
    "match": "Girona @ Granada",
    "league": "La Liga 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.50 \u2192 3.55 (-30%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -402,7 +358,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.60 \u2192 2.90 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.70 \u2192 5.00 (-46%) \u2014 money moving the other way"
    ]
   },
   {
@@ -413,18 +369,17 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.62 \u2192 4.60 (-65%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.65 \u2192 5.25 (-69%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "superlig:401888223",
    "match": "Trabzonspor @ Fenerbahce",
    "league": "Turkish Super Lig",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.77 \u2192 3.10 (-43%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -441,10 +396,11 @@
    "gameId": "ita2:401899499",
    "match": "Empoli @ US Avellino",
    "league": "Serie B",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.74 \u2192 2.05 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -454,7 +410,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -465,7 +421,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.74 \u2192 2.10 (-17%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.77 \u2192 2.20 (-20%) \u2014 money moving the other way"
    ]
   },
   {
@@ -494,10 +450,11 @@
    "gameId": "seriea:401874761",
    "match": "Fiorentina @ Parma",
    "league": "Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.57 \u2192 1.77 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -779,7 +736,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9682443130",
+   "gameId": "esports-poly:8365593341",
    "match": "Legends Gaming vs Team Synapse",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -955,16 +912,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:9797588617",
-   "match": "The Bandits Prime vs VfB eSports",
-   "league": "Esports \u00b7 LoL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "nba:401910100",
    "match": "Detroit Pistons @ Indiana Pacers",
    "league": "NBA",
@@ -1027,17 +974,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:7518247422",
-   "match": "PuckChamp vs MODUS",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "nba:401910101",
    "match": "Houston Rockets @ Chicago Bulls",
    "league": "NBA",
@@ -1089,7 +1025,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9107101850",
+   "gameId": "esports-poly:1787383751",
    "match": "OLDBOYS- vs ZOTIX",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1099,7 +1035,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:698917946",
+   "gameId": "esports-poly:4742888686",
    "match": "Paris Gentle Mates vs OpTic Texas",
    "league": "Esports \u00b7 Call of Duty",
    "severity": 1,
@@ -1160,7 +1096,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2844548673",
+   "gameId": "esports-poly:2036413442",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1170,7 +1106,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1446786005",
+   "gameId": "esports-poly:1293098020",
    "match": "G2 Esports vs Fnatic",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1260,7 +1196,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7731043554",
+   "gameId": "esports-poly:484851378",
    "match": "\u00de\u00f3r vs INFURITY Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1351,7 +1287,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Drift against the favourite: 1.19 \u2192 1.30 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1612,10 +1549,11 @@
    "gameId": "epl:401878739",
    "match": "Ipswich Town @ Brighton & Hove Albion",
    "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
