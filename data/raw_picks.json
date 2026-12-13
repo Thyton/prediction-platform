@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T13:06:05.004321+00:00",
+ "generatedAt": "2026-12-13T13:36:32.773299+00:00",
  "picks": [
   {
    "gameId": "ita2:401899499",
@@ -72,16 +72,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "nba:401910094",
-   "match": "New York Knicks @ Miami Heat",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "nba:401910095",
    "match": "Minnesota Timberwolves @ Phoenix Suns",
@@ -253,22 +243,20 @@
    "gameId": "seriea:401875007",
    "match": "AS Roma @ Lazio",
    "league": "Serie A",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.05 \u2192 3.15 (-35%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "ger2:401885022",
    "match": "VfL Wolfsburg @ SpVgg Greuther F\u00fcrth",
    "league": "2. Bundesliga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.95 \u2192 2.20 (-11%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -310,17 +298,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "esp2:401883091",
    "match": "Sporting Gij\u00f3n @ Eibar",
    "league": "La Liga 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.91 \u2192 2.25 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -341,7 +330,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.50 \u2192 2.20 (+14%) \u2014 market confirming"
+    "Steam: favourite shortened 2.50 \u2192 2.15 (+16%) \u2014 market confirming"
    ]
   },
   {
@@ -372,7 +361,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.40 \u2192 2.10 (+14%) \u2014 market confirming"
+    "Steam: favourite shortened 2.45 \u2192 2.10 (+17%) \u2014 market confirming"
    ]
   },
   {
@@ -400,20 +389,22 @@
    "gameId": "eng2:401880096",
    "match": "Norwich City @ Lincoln City",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.05 \u2192 2.25 (-9%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ita2:401899497",
    "match": "Carrarese @ Cremonese",
    "league": "Serie B",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.05 \u2192 2.25 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1128,7 +1119,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7746466389",
+   "gameId": "esports-poly:8171673635",
    "match": "OLDBOYS- vs ZOTIX",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1189,7 +1180,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3380750366",
+   "gameId": "esports-poly:5414274234",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1209,7 +1200,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3181457786",
+   "gameId": "esports-poly:739885019",
    "match": "Prestige vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1289,13 +1280,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:8601800561",
+   "gameId": "esports-poly:6796635621",
    "match": "\u00de\u00f3r vs INFURITY Gaming",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
