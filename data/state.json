@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T05:26:51.770070+00:00",
+ "generatedAt": "2026-12-13T05:57:39.041873+00:00",
  "picks": [
   {
    "gameId": "bundesliga:401884707",
@@ -54,32 +54,6 @@
    "profitUnits": null
   },
   {
-   "gameId": "nhl:401892920",
-   "match": "Vancouver Canucks @ Los Angeles Kings",
-   "league": "NHL",
-   "sport": "nhl",
-   "side": "home",
-   "price": 1.38,
-   "modelProb": 0.7701,
-   "marketProb": 0.6958,
-   "edgePct": 0.0957,
-   "tier": "HIGH",
-   "bookCount": 1,
-   "startsAt": "2026-12-13T03:00Z",
-   "edgeKind": "market",
-   "why": "Los Angeles Kings rated 77% to win; across 81 tracked games per side; with 1 book quoting; a 9.6-point gap to the market price.",
-   "home": "Los Angeles Kings",
-   "away": "Vancouver Canucks",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
-   "homeAbbr": "LA",
-   "awayAbbr": "VAN",
-   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892920/canucks-kings",
-   "lockTs": "2026-12-11T16:43:11.319090+00:00",
-   "result": null,
-   "profitUnits": null
-  },
-  {
    "gameId": "nba:401910102",
    "match": "LA Clippers @ San Antonio Spurs",
    "league": "NBA",
@@ -107,17 +81,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401920080",
-   "match": "Old Dominion Monarchs @ George Mason Patriots",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401928627",
    "match": "Missouri State Bears @ Tarleton State Texans",
@@ -1119,21 +1082,10 @@
    "gameId": "nba:401910097",
    "match": "Atlanta Hawks @ Portland Trail Blazers",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.85 \u2192 2.02 (-8%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "ncaab:401909498",
-   "match": "Gonzaga Bulldogs @ Creighton Bluejays",
-   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1159,25 +1111,33 @@
    ]
   },
   {
+   "gameId": "ncaab:401909498",
+   "match": "Gonzaga Bulldogs @ Creighton Bluejays",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nhl:401892920",
    "match": "Vancouver Canucks @ Los Angeles Kings",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.38 \u2192 1.57 (-12%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nhl:401892921",
    "match": "Nashville Predators @ Seattle Kraken",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.65 \u2192 2.64 (-38%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1198,7 +1158,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1233,7 +1193,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9508843108",
+   "gameId": "esports-poly:8410990787",
    "match": "THE ONE vs G2",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1319,7 +1279,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 2.45 \u2192 2.20 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -1476,7 +1437,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3570115673",
+   "gameId": "esports-poly:6095100251",
    "match": "FURIA vs Natus Vincere",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1533,11 +1494,11 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.69 \u2192 1.87 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.71 \u2192 1.91 (-10%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "esports-poly:8139691864",
+   "gameId": "esports-poly:4512583639",
    "match": "1win vs Team Liquid",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1579,7 +1540,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2833096925",
+   "gameId": "esports-poly:9055984236",
    "match": "Prestige vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2185,7 +2146,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1549527303",
+   "gameId": "esports-poly:7063459810",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2275,7 +2236,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5390171576",
+   "gameId": "esports-poly:4112796331",
    "match": "\u00de\u00f3r vs INFURITY Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -2734,13 +2695,41 @@
   }
  ],
  "record": {
-  "graded": 42,
+  "graded": 43,
   "correct": 24,
-  "wrong": 18,
-  "accuracy": 0.5714,
-  "units": -4.98,
-  "rolling": 0.5714,
+  "wrong": 19,
+  "accuracy": 0.5581,
+  "units": -5.98,
+  "rolling": 0.5581,
   "recent": [
+   {
+    "gameId": "nhl:401892920",
+    "match": "Vancouver Canucks @ Los Angeles Kings",
+    "league": "NHL",
+    "sport": "nhl",
+    "side": "home",
+    "price": 1.38,
+    "modelProb": 0.7701,
+    "marketProb": 0.6958,
+    "edgePct": 0.0957,
+    "tier": "HIGH",
+    "bookCount": 1,
+    "startsAt": "2026-12-13T03:00Z",
+    "edgeKind": "market",
+    "why": "Los Angeles Kings rated 77% to win; across 81 tracked games per side; with 1 book quoting; a 9.6-point gap to the market price.",
+    "home": "Los Angeles Kings",
+    "away": "Vancouver Canucks",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+    "homeAbbr": "LA",
+    "awayAbbr": "VAN",
+    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892920/canucks-kings",
+    "lockTs": "2026-12-11T16:43:11.319090+00:00",
+    "result": "wrong",
+    "profitUnits": -1.0,
+    "final": "2-3",
+    "settledAt": "2026-12-13T05:57:06.849363+00:00"
+   },
    {
     "gameId": "ligue1:401876374",
     "match": "Troyes @ Brest",
@@ -3407,33 +3396,6 @@
     "profitUnits": 0.49,
     "final": "0-1",
     "settledAt": "2026-11-25T22:03:38.886483+00:00"
-   },
-   {
-    "gameId": "wta:186836",
-    "match": "Nuria Brancaccio vs Guiomar Maristany Zuleta De Reales",
-    "league": "IEB+ Argentina Open",
-    "sport": "wta",
-    "side": "home",
-    "price": 1.27,
-    "modelProb": 0.7714,
-    "marketProb": null,
-    "edgePct": 0.5427,
-    "tier": "PREMIUM",
-    "bookCount": 0,
-    "startsAt": "2026-11-26T05:00Z",
-    "modelPriced": true,
-    "home": "Guiomar Maristany Zuleta De Reales",
-    "away": "Nuria Brancaccio",
-    "homeLogo": null,
-    "awayLogo": null,
-    "homeAbbr": null,
-    "awayAbbr": null,
-    "lockTs": "2026-11-24T20:40:50.143068+00:00",
-    "result": "correct",
-    "profitUnits": 0.27,
-    "espnUrl": null,
-    "final": "1-0",
-    "settledAt": "2026-11-26T20:22:19.053029+00:00"
    }
   ]
  }
