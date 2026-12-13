@@ -1,58 +1,6 @@
 {
- "generatedAt": "2026-12-13T18:12:01.899761+00:00",
+ "generatedAt": "2026-12-13T18:42:37.776909+00:00",
  "picks": [
-  {
-   "gameId": "bundesliga:401884707",
-   "match": "Bayern Munich @ TSG Hoffenheim",
-   "league": "Bundesliga",
-   "sport": "bundesliga",
-   "side": "away",
-   "price": 1.67,
-   "modelProb": 0.7602,
-   "marketProb": 0.7058,
-   "edgePct": 0.0755,
-   "tier": "HIGH",
-   "bookCount": 1,
-   "startsAt": "2026-12-13T16:30Z",
-   "edgeKind": "market",
-   "why": "Bayern Munich rated 76% to win; across 27 tracked games per side; with 1 book quoting; a 7.5-point gap to the market price.",
-   "home": "TSG Hoffenheim",
-   "away": "Bayern Munich",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-   "homeAbbr": "TSG",
-   "awayAbbr": "MUN",
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401884707/bayern-munich-tsg-hoffenheim",
-   "lockTs": "2026-12-10T18:41:27.156880+00:00",
-   "result": null,
-   "profitUnits": null
-  },
-  {
-   "gameId": "ita2:401899499",
-   "match": "Empoli @ US Avellino",
-   "league": "Serie B",
-   "sport": "ita2",
-   "side": "home",
-   "price": 1.74,
-   "modelProb": 0.7831,
-   "marketProb": 0.721,
-   "edgePct": 0.0796,
-   "tier": "PREMIUM",
-   "bookCount": 1,
-   "startsAt": "2026-12-13T16:15Z",
-   "edgeKind": "market",
-   "why": "US Avellino rated 78% to win; across 25 tracked games per side; with 1 book quoting; a 8.0-point gap to the market price.",
-   "home": "US Avellino",
-   "away": "Empoli",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
-   "homeAbbr": "AVE",
-   "awayAbbr": "EMP",
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401899499/empoli-us-avellino",
-   "lockTs": "2026-12-11T00:19:18.435557+00:00",
-   "result": null,
-   "profitUnits": null
-  },
   {
    "gameId": "nba:401910102",
    "match": "LA Clippers @ San Antonio Spurs",
@@ -81,17 +29,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "esports:134471",
-   "match": "1w Team vs G2",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "superlig:401888222",
    "match": "Genclerbirligi @ Kocaelispor",
@@ -431,11 +368,10 @@
    "gameId": "bundesliga:401884707",
    "match": "Bayern Munich @ TSG Hoffenheim",
    "league": "Bundesliga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.87 \u2192 3.15 (-41%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -468,7 +404,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.62 \u2192 4.60 (-65%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.67 \u2192 5.00 (-67%) \u2014 money moving the other way"
    ]
   },
   {
@@ -529,7 +465,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -570,7 +506,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -611,7 +547,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -632,7 +568,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -643,7 +579,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -653,7 +589,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -663,7 +599,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -751,7 +687,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3401523185",
+   "gameId": "esports-poly:2301709722",
    "match": "Legends Gaming vs Team Synapse",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -982,11 +918,10 @@
    "gameId": "ncaab:401919789",
    "match": "Le Moyne Dolphins @ Fairfield Stags",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1011,13 +946,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:2457858107",
+   "gameId": "esports-poly:8644997045",
    "match": "Envy vs Nuclear TigeRES",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1052,7 +988,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4145791882",
+   "gameId": "esports-poly:4880228591",
    "match": "OLDBOYS- vs ZOTIX",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1062,7 +998,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:927408728",
+   "gameId": "esports-poly:5638335876",
    "match": "Paris Gentle Mates vs OpTic Texas",
    "league": "Esports \u00b7 Call of Duty",
    "severity": 1,
@@ -1072,7 +1008,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4623027576",
+   "gameId": "esports-poly:1617566042",
    "match": "V vs Kalmychata",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1133,7 +1069,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1823093536",
+   "gameId": "esports-poly:9232861297",
    "match": "G2 Esports vs Fnatic",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1143,7 +1079,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6241814942",
+   "gameId": "esports-poly:5470047315",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1156,6 +1092,16 @@
    "gameId": "superlig:401888228",
    "match": "Besiktas @ Gaziantep FK",
    "league": "Turkish Super Lig",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5083824358",
+   "match": "Prestige vs NAVI Junior",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -2119,12 +2065,12 @@
   }
  ],
  "record": {
-  "graded": 43,
-  "correct": 24,
-  "wrong": 19,
-  "accuracy": 0.5581,
-  "units": -5.98,
-  "rolling": 0.5581,
+  "graded": 45,
+  "correct": 25,
+  "wrong": 20,
+  "accuracy": 0.5556,
+  "units": -6.24,
+  "rolling": 0.5556,
   "recent": [
    {
     "gameId": "nhl:401892920",
@@ -2153,6 +2099,34 @@
     "profitUnits": -1.0,
     "final": "2-3",
     "settledAt": "2026-12-13T05:57:06.849363+00:00"
+   },
+   {
+    "gameId": "ita2:401899499",
+    "match": "Empoli @ US Avellino",
+    "league": "Serie B",
+    "sport": "ita2",
+    "side": "home",
+    "price": 1.74,
+    "modelProb": 0.7831,
+    "marketProb": 0.721,
+    "edgePct": 0.0796,
+    "tier": "PREMIUM",
+    "bookCount": 1,
+    "startsAt": "2026-12-13T16:15Z",
+    "edgeKind": "market",
+    "why": "US Avellino rated 78% to win; across 25 tracked games per side; with 1 book quoting; a 8.0-point gap to the market price.",
+    "home": "US Avellino",
+    "away": "Empoli",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
+    "homeAbbr": "AVE",
+    "awayAbbr": "EMP",
+    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401899499/empoli-us-avellino",
+    "lockTs": "2026-12-11T00:19:18.435557+00:00",
+    "result": "correct",
+    "profitUnits": 0.74,
+    "final": "4-3",
+    "settledAt": "2026-12-13T18:42:23.765959+00:00"
    },
    {
     "gameId": "ligue1:401876374",
@@ -2237,6 +2211,34 @@
     "profitUnits": -1.0,
     "final": "75-69",
     "settledAt": "2026-12-12T03:27:13.831791+00:00"
+   },
+   {
+    "gameId": "bundesliga:401884707",
+    "match": "Bayern Munich @ TSG Hoffenheim",
+    "league": "Bundesliga",
+    "sport": "bundesliga",
+    "side": "away",
+    "price": 1.67,
+    "modelProb": 0.7602,
+    "marketProb": 0.7058,
+    "edgePct": 0.0755,
+    "tier": "HIGH",
+    "bookCount": 1,
+    "startsAt": "2026-12-13T16:30Z",
+    "edgeKind": "market",
+    "why": "Bayern Munich rated 76% to win; across 27 tracked games per side; with 1 book quoting; a 7.5-point gap to the market price.",
+    "home": "TSG Hoffenheim",
+    "away": "Bayern Munich",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+    "homeAbbr": "TSG",
+    "awayAbbr": "MUN",
+    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401884707/bayern-munich-tsg-hoffenheim",
+    "lockTs": "2026-12-10T18:41:27.156880+00:00",
+    "result": "wrong",
+    "profitUnits": -1.0,
+    "final": "3-1",
+    "settledAt": "2026-12-13T18:42:23.201606+00:00"
    },
    {
     "gameId": "nba:401937116",
@@ -2768,58 +2770,6 @@
     "profitUnits": -1.0,
     "final": "0-1",
     "settledAt": "2026-11-25T20:03:18.399590+00:00"
-   },
-   {
-    "gameId": "wta:186838",
-    "match": "Ariana Geerlings vs Alicia Herrero Linana",
-    "league": "IEB+ Argentina Open",
-    "sport": "wta",
-    "side": "away",
-    "price": 1.49,
-    "modelProb": 0.6562,
-    "marketProb": null,
-    "edgePct": 0.3123,
-    "tier": "PREMIUM",
-    "bookCount": 0,
-    "startsAt": "2026-11-25T19:30Z",
-    "modelPriced": true,
-    "home": "Alicia Herrero Linana",
-    "away": "Ariana Geerlings",
-    "homeLogo": null,
-    "awayLogo": null,
-    "homeAbbr": null,
-    "awayAbbr": null,
-    "lockTs": "2026-11-24T20:40:50.143068+00:00",
-    "result": "wrong",
-    "profitUnits": -1.0,
-    "final": "1-0",
-    "settledAt": "2026-11-25T21:03:41.982667+00:00"
-   },
-   {
-    "gameId": "wta:186837",
-    "match": "Julia Riera vs Ipek Oz",
-    "league": "IEB+ Argentina Open",
-    "sport": "wta",
-    "side": "away",
-    "price": 1.49,
-    "modelProb": 0.6566,
-    "marketProb": null,
-    "edgePct": 0.3133,
-    "tier": "PREMIUM",
-    "bookCount": 0,
-    "startsAt": "2026-11-25T19:30Z",
-    "modelPriced": true,
-    "home": "Ipek Oz",
-    "away": "Julia Riera",
-    "homeLogo": null,
-    "awayLogo": null,
-    "homeAbbr": null,
-    "awayAbbr": null,
-    "lockTs": "2026-11-24T20:40:50.143068+00:00",
-    "result": "correct",
-    "profitUnits": 0.49,
-    "final": "0-1",
-    "settledAt": "2026-11-25T22:03:38.886483+00:00"
    }
   ]
  }
