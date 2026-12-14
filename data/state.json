@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T06:30:44.994764+00:00",
+ "generatedAt": "2026-12-14T07:01:21.297363+00:00",
  "picks": [
   {
    "gameId": "superlig:401888228",
@@ -29,48 +29,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401921136",
-   "match": "USC Trojans @ Texas Tech Red Raiders",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401926832",
-   "match": "Monmouth Hawks @ Robert Morris Colonials",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401912218",
-   "match": "American University Eagles @ Maryland Eastern Shore Hawks",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401906787",
-   "match": "Alabama A&M Bulldogs @ Georgia Bulldogs",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "esports:135298",
    "match": "Jumbo Team vs Ttg Esports",
@@ -404,7 +362,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2173669469",
+   "gameId": "esports-poly:1070434842",
    "match": "4Pirates vs Level UP",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -474,7 +432,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2730335093",
+   "gameId": "esports-poly:4017454273",
    "match": "Fire Flux Esports vs Metizport",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -487,10 +445,11 @@
    "gameId": "epl:401879205",
    "match": "Tottenham Hotspur @ Hull City",
    "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.74 \u2192 1.91 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -998,6 +957,16 @@
    ]
   },
   {
+   "gameId": "superlig:401888219",
+   "match": "Fenerbahce @ Kasimpasa",
+   "league": "Turkish Super Lig",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "seriea:401875016",
    "match": "Lazio @ Frosinone",
    "league": "Serie A",
@@ -1102,6 +1071,17 @@
    ]
   },
   {
+   "gameId": "superlig:401888217",
+   "match": "Eyupspor @ Konyaspor",
+   "league": "Turkish Super Lig",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ger2:401885013",
    "match": "Dynamo Dresden @ Karlsruher SC",
    "league": "2. Bundesliga",
@@ -1195,6 +1175,16 @@
    "gameId": "laliga:401882758",
    "match": "Racing Santander @ Sevilla",
    "league": "La Liga",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "superlig:401888218",
+   "match": "Erzurum BB @ Istanbul Basaksehir",
+   "league": "Turkish Super Lig",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1364,6 +1354,17 @@
    ]
   },
   {
+   "gameId": "superlig:401888216",
+   "match": "Alanyaspor @ Galatasaray",
+   "league": "Turkish Super Lig",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaaf:401874296",
    "match": "Iowa Hawkeyes @ Tennessee Volunteers",
    "league": "NCAAF",
@@ -1479,6 +1480,16 @@
    "gameId": "ncaaf:401874298",
    "match": "Texas Tech Red Raiders @ Miami Hurricanes",
    "league": "NCAAF",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "superlig:401888362",
+   "match": "\u00c7orum FK @ Genclerbirligi",
+   "league": "Turkish Super Lig",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
