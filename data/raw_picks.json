@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T18:44:44.328639+00:00",
+ "generatedAt": "2026-12-14T19:15:20.529385+00:00",
  "picks": [
   {
    "gameId": "uecl:401915731",
@@ -7,15 +7,15 @@
    "league": "Conference League",
    "sport": "uecl",
    "side": "home",
-   "price": 1.53,
-   "modelProb": 0.8149,
-   "marketProb": 0.7828,
-   "edgePct": 0.0814,
+   "price": 1.5,
+   "modelProb": 0.822,
+   "marketProb": 0.7931,
+   "edgePct": 0.0767,
    "tier": "PREMIUM",
    "bookCount": 1,
    "startsAt": "2026-12-17T20:00Z",
    "edgeKind": "market",
-   "why": "Ajax Amsterdam rated 81% to win; across 13 tracked games per side; with 1 book quoting; a 8.1-point gap to the market price.",
+   "why": "Ajax Amsterdam rated 82% to win; across 13 tracked games per side; with 1 book quoting; a 7.7-point gap to the market price.",
    "home": "Ajax Amsterdam",
    "away": "Getafe",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
@@ -31,7 +31,7 @@
    "sport": "superlig",
    "side": "home",
    "price": 1.56,
-   "modelProb": 0.8029,
+   "modelProb": 0.8046,
    "marketProb": 0.7714,
    "edgePct": 0.08,
    "tier": "PREMIUM",
@@ -54,7 +54,7 @@
    "sport": "bundesliga",
    "side": "home",
    "price": 1.61,
-   "modelProb": 0.7752,
+   "modelProb": 0.7769,
    "marketProb": 0.7281,
    "edgePct": 0.094,
    "tier": "HIGH",
@@ -77,7 +77,7 @@
    "sport": "laliga",
    "side": "home",
    "price": 1.65,
-   "modelProb": 0.7806,
+   "modelProb": 0.7822,
    "marketProb": 0.7487,
    "edgePct": 0.0791,
    "tier": "PREMIUM",
@@ -94,13 +94,36 @@
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882759/malaga-rayo-vallecano"
   },
   {
+   "gameId": "ita2:401899486",
+   "match": "Arezzo @ Catanzaro",
+   "league": "Serie B",
+   "sport": "ita2",
+   "side": "home",
+   "price": 1.74,
+   "modelProb": 0.7606,
+   "marketProb": 0.7118,
+   "edgePct": 0.0931,
+   "tier": "HIGH",
+   "bookCount": 1,
+   "startsAt": "2026-12-20T14:00Z",
+   "edgeKind": "market",
+   "why": "Catanzaro rated 76% to win; across 38 tracked games per side; with 1 book quoting; a 9.3-point gap to the market price.",
+   "home": "Catanzaro",
+   "away": "Arezzo",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
+   "homeAbbr": "CAT",
+   "awayAbbr": "ARE",
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401899486/arezzo-catanzaro"
+  },
+  {
    "gameId": "laliga:401882766",
    "match": "Elche @ Alav\u00e9s",
    "league": "La Liga",
    "sport": "laliga",
    "side": "home",
    "price": 1.77,
-   "modelProb": 0.7773,
+   "modelProb": 0.779,
    "marketProb": 0.7178,
    "edgePct": 0.1065,
    "tier": "HIGH",
@@ -118,16 +141,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "esports-poly:2425490700",
-   "match": "Marsborne vs regain",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "esports:135981",
    "match": "Sokerorg vs Team Nemesis Cs",
@@ -233,7 +246,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -243,7 +256,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -253,7 +266,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -315,27 +328,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:5937777188",
-   "match": "WRAITH PCIFIC vs fnatic",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:2100008496",
-   "match": "magic vs WBT Academy",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -401,7 +393,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2379063296",
+   "gameId": "esports-poly:6060848401",
    "match": "Metizport vs BASEMENT BOYS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -443,24 +435,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:2350114933",
-   "match": "MODUS vs Spirit Academy",
+   "gameId": "esports-poly:2892232265",
+   "match": "4ikibamboni vs Legends Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:1916814252",
-   "match": "4ikibamboni vs Legends Gaming",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -488,6 +470,16 @@
    "gameId": "nba:401910110",
    "match": "Golden State Warriors @ Memphis Grizzlies",
    "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5668815577",
+   "match": "MODUS vs Spirit Academy",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
