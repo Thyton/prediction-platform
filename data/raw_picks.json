@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T17:13:13.197628+00:00",
+ "generatedAt": "2026-12-14T17:43:48.869136+00:00",
  "picks": [
   {
    "gameId": "uecl:401915731",
@@ -7,15 +7,15 @@
    "league": "Conference League",
    "sport": "uecl",
    "side": "home",
-   "price": 1.56,
-   "modelProb": 0.8132,
-   "marketProb": 0.7795,
-   "edgePct": 0.0829,
+   "price": 1.53,
+   "modelProb": 0.8149,
+   "marketProb": 0.7828,
+   "edgePct": 0.0814,
    "tier": "PREMIUM",
    "bookCount": 1,
    "startsAt": "2026-12-17T20:00Z",
    "edgeKind": "market",
-   "why": "Ajax Amsterdam rated 81% to win; across 13 tracked games per side; with 1 book quoting; a 8.3-point gap to the market price.",
+   "why": "Ajax Amsterdam rated 81% to win; across 13 tracked games per side; with 1 book quoting; a 8.1-point gap to the market price.",
    "home": "Ajax Amsterdam",
    "away": "Getafe",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
@@ -119,7 +119,7 @@
  ],
  "alerts": [
   {
-   "gameId": "esports-poly:7511869539",
+   "gameId": "esports-poly:1011226805",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -131,6 +131,17 @@
   {
    "gameId": "esports:135642",
    "match": "Prestige vs Natus Vincere Junior",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135982",
+   "match": "Fire Flux vs Metizport",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -190,18 +201,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.53 \u2192 1.35 (+13%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "superlig:401888228",
    "match": "Besiktas @ Gaziantep FK",
    "league": "Turkish Super Lig",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.48 \u2192 1.61 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -211,7 +222,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -228,10 +239,11 @@
    "gameId": "esp2:401882289",
    "match": "FC Andorra @ Eldense",
    "league": "La Liga 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.40 \u2192 2.65 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -278,16 +290,6 @@
    "gameId": "ligapt:401885368",
    "match": "Braga @ Benfica",
    "league": "Portugal Primeira Liga",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:4485509906",
-   "match": "Level UP vs 7Hope eSports",
-   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -364,7 +366,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Drift against the favourite: 1.20 \u2192 1.34 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -388,13 +391,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:3068605150",
+   "gameId": "esports-poly:3924692029",
    "match": "MODUS vs Spirit Academy",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -432,10 +436,11 @@
    "gameId": "nfl:401873123",
    "match": "Pittsburgh Steelers @ Jacksonville Jaguars",
    "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -622,6 +627,96 @@
    ]
   },
   {
+   "gameId": "nhl:401892931",
+   "match": "Florida Panthers @ Boston Bruins",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892932",
+   "match": "Calgary Flames @ Buffalo Sabres",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892934",
+   "match": "New York Rangers @ New Jersey Devils",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892935",
+   "match": "Tampa Bay Lightning @ Pittsburgh Penguins",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892936",
+   "match": "Carolina Hurricanes @ Columbus Blue Jackets",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892933",
+   "match": "Los Angeles Kings @ Detroit Red Wings",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892937",
+   "match": "Winnipeg Jets @ St. Louis Blues",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892938",
+   "match": "Seattle Kraken @ Nashville Predators",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892939",
+   "match": "Toronto Maple Leafs @ Minnesota Wild",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaaf:401874404",
    "match": "Buffalo Bulls @ North Texas Mean Green",
    "league": "NCAAF",
@@ -630,6 +725,26 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nhl:401892940",
+   "match": "New York Islanders @ Utah Mammoth",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892941",
+   "match": "Washington Capitals @ Dallas Stars",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
