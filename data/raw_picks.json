@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T10:35:58.068776+00:00",
+ "generatedAt": "2026-12-14T11:06:35.636284+00:00",
  "picks": [
   {
    "gameId": "superlig:401888228",
@@ -142,27 +142,6 @@
  ],
  "alerts": [
   {
-   "gameId": "nba:401910101",
-   "match": "Houston Rockets @ Chicago Bulls",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nhl:401892923",
-   "match": "Columbus Blue Jackets @ New York Rangers",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "nba:401910102",
    "match": "LA Clippers @ San Antonio Spurs",
    "league": "NBA",
@@ -256,23 +235,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:3198613882",
+   "gameId": "esports-poly:9907631608",
    "match": "Red John vs InterActive Philippines",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:328811158",
-   "match": "4Pirates vs Level UP",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -286,7 +256,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:5200710259",
+   "gameId": "esports-poly:8915083418",
+   "match": "4Pirates vs Level UP",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9026018646",
    "match": "Prestige vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -346,7 +326,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1649224787",
+   "gameId": "esports-poly:4422675631",
    "match": "MOUZ NXT vs BASEMENT BOYS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -356,9 +336,19 @@
    ]
   },
   {
-   "gameId": "esports-poly:7163616205",
+   "gameId": "esports-poly:1221691247",
    "match": "Fire Flux Esports vs Metizport",
    "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:8168853228",
+   "match": "MODUS vs Spirit Academy",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
