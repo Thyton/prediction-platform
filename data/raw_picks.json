@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T04:59:26.543479+00:00",
+ "generatedAt": "2026-12-14T05:29:52.766982+00:00",
  "picks": [
   {
    "gameId": "superlig:401888228",
@@ -118,28 +118,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401920432",
-   "match": "Western Carolina Catamounts @ Virginia Cavaliers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401922214",
-   "match": "Alcorn State Braves @ Florida Gulf Coast Eagles",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "esports:135029",
    "match": "Envyus vs Nuclear Tigeres",
@@ -661,7 +639,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1815773713",
+   "gameId": "esports-poly:4901924437",
    "match": "4Pirates vs Level UP",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -731,7 +709,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:627774525",
+   "gameId": "esports-poly:2729981960",
    "match": "Fire Flux Esports vs Metizport",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -778,6 +756,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910105",
+   "match": "Brooklyn Nets @ Detroit Pistons",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -876,11 +865,10 @@
    "gameId": "nfl:401873123",
    "match": "Pittsburgh Steelers @ Jacksonville Jaguars",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -907,6 +895,16 @@
   {
    "gameId": "nba:401910112",
    "match": "Atlanta Hawks @ Phoenix Suns",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910113",
+   "match": "Minnesota Timberwolves @ Utah Jazz",
    "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
@@ -948,6 +946,16 @@
    "gameId": "nhl:401892929",
    "match": "Utah Mammoth @ Colorado Avalanche",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910114",
+   "match": "New Orleans Pelicans @ Los Angeles Lakers",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
