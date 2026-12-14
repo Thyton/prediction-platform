@@ -1,29 +1,6 @@
 {
- "generatedAt": "2026-12-14T02:26:07.898066+00:00",
+ "generatedAt": "2026-12-14T02:56:34.386151+00:00",
  "picks": [
-  {
-   "gameId": "nba:401910102",
-   "match": "LA Clippers @ San Antonio Spurs",
-   "league": "NBA",
-   "sport": "nba",
-   "side": "home",
-   "price": 1.62,
-   "modelProb": 0.7733,
-   "marketProb": 0.7267,
-   "edgePct": 0.0951,
-   "tier": "HIGH",
-   "bookCount": 2,
-   "startsAt": "2026-12-14T00:00Z",
-   "edgeKind": "market",
-   "why": "San Antonio Spurs rated 77% to win; across 105 tracked games per side; with 2 books quoting; a 9.5-point gap to the market price.",
-   "home": "San Antonio Spurs",
-   "away": "LA Clippers",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-   "homeAbbr": "SA",
-   "awayAbbr": "LAC",
-   "espnUrl": null
-  },
   {
    "gameId": "superlig:401888228",
    "match": "Besiktas @ Gaziantep FK",
@@ -31,7 +8,7 @@
    "sport": "superlig",
    "side": "away",
    "price": 1.51,
-   "modelProb": 0.8108,
+   "modelProb": 0.8125,
    "marketProb": 0.7843,
    "edgePct": 0.0774,
    "tier": "PREMIUM",
@@ -54,7 +31,7 @@
    "sport": "uecl",
    "side": "home",
    "price": 1.56,
-   "modelProb": 0.8115,
+   "modelProb": 0.8132,
    "marketProb": 0.7795,
    "edgePct": 0.0829,
    "tier": "PREMIUM",
@@ -77,14 +54,14 @@
    "sport": "bundesliga",
    "side": "home",
    "price": 1.59,
-   "modelProb": 0.7747,
+   "modelProb": 0.7764,
    "marketProb": 0.7303,
    "edgePct": 0.093,
    "tier": "HIGH",
    "bookCount": 1,
    "startsAt": "2026-12-19T14:30Z",
    "edgeKind": "market",
-   "why": "FC Augsburg rated 77% to win; across 39 tracked games per side; with 1 book quoting; a 9.3-point gap to the market price.",
+   "why": "FC Augsburg rated 78% to win; across 39 tracked games per side; with 1 book quoting; a 9.3-point gap to the market price.",
    "home": "FC Augsburg",
    "away": "SC Paderborn 07",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
@@ -100,10 +77,10 @@
    "sport": "laliga",
    "side": "home",
    "price": 1.65,
-   "modelProb": 0.7789,
+   "modelProb": 0.7806,
    "marketProb": 0.7487,
    "edgePct": 0.0791,
-   "tier": "HIGH",
+   "tier": "PREMIUM",
    "bookCount": 1,
    "startsAt": "2026-12-20T13:00Z",
    "edgeKind": "market",
@@ -123,7 +100,7 @@
    "sport": "laliga",
    "side": "home",
    "price": 1.77,
-   "modelProb": 0.7779,
+   "modelProb": 0.7796,
    "marketProb": 0.7222,
    "edgePct": 0.1045,
    "tier": "HIGH",
@@ -515,7 +492,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.74 \u2192 1.98 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.74 \u2192 1.96 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -608,8 +585,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.41 \u2192 1.62 (-13%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -626,11 +603,10 @@
    "gameId": "nhl:401892924",
    "match": "Anaheim Ducks @ Toronto Maple Leafs",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.77 \u2192 2.14 (-17%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -640,7 +616,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -651,7 +627,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -662,33 +638,21 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.69 \u2192 2.24 (-25%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.67 \u2192 2.25 (-26%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nba:401910103",
    "match": "New Orleans Pelicans @ Sacramento Kings",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.58 \u2192 1.74 (-9%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
-   "gameId": "esports-poly:8350711952",
-   "match": "Paris Gentle Mates vs FaZe Vegas",
-   "league": "Esports \u00b7 Call of Duty",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:76815529",
+   "gameId": "esports-poly:9195371707",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -708,7 +672,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:562139556",
+   "gameId": "esports-poly:8331756218",
    "match": "4Pirates vs Level UP",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -778,6 +742,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:7902716743",
+   "match": "Fire Flux Esports vs Metizport",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "epl:401879205",
    "match": "Tottenham Hotspur @ Hull City",
    "league": "EPL",
@@ -801,6 +775,16 @@
    "gameId": "ligapt:401885368",
    "match": "Braga @ Benfica",
    "league": "Portugal Primeira Liga",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910104",
+   "match": "Toronto Raptors @ Charlotte Hornets",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
