@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T11:37:20.816082+00:00",
+ "generatedAt": "2026-12-14T12:07:45.815255+00:00",
  "picks": [
   {
    "gameId": "superlig:401888228",
@@ -29,37 +29,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "nba:401910102",
-   "match": "LA Clippers @ San Antonio Spurs",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401917571",
-   "match": "McNeese Cowboys @ Loyola Marymount Lions",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401892924",
-   "match": "Anaheim Ducks @ Toronto Maple Leafs",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "esports:134757",
    "match": "Marsborne vs Regain",
@@ -119,7 +88,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.53 \u2192 1.41 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -133,13 +103,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:658523852",
+   "gameId": "esports-poly:1432434107",
    "match": "Prestige vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -153,7 +124,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2308184782",
+   "gameId": "esports-poly:2269429056",
    "match": "4Pirates vs Level UP",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -203,27 +174,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1859324900",
-   "match": "Fire Flux Esports vs Metizport",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:7819912844",
-   "match": "MOUZ NXT vs BASEMENT BOYS",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:3927771185",
+   "gameId": "esports-poly:2828422090",
    "match": "VELQOR vs fnatic",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -234,9 +185,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:8052015784",
-   "match": "MODUS vs Spirit Academy",
-   "league": "Esports \u00b7 Dota 2",
+   "gameId": "esports-poly:583839651",
+   "match": "Fire Flux Esports vs Metizport",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -244,9 +195,29 @@
    ]
   },
   {
-   "gameId": "esports-poly:8869941506",
+   "gameId": "esports-poly:1004223167",
+   "match": "MOUZ NXT vs BASEMENT BOYS",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:4428330745",
    "match": "XMETA vs WRAITH PCIFIC",
    "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5497710687",
+   "match": "MODUS vs Spirit Academy",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
