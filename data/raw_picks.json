@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T03:27:14.361154+00:00",
+ "generatedAt": "2026-12-14T03:57:43.628214+00:00",
  "picks": [
   {
    "gameId": "superlig:401888228",
@@ -30,15 +30,15 @@
    "league": "Conference League",
    "sport": "uecl",
    "side": "home",
-   "price": 1.56,
-   "modelProb": 0.8132,
-   "marketProb": 0.7795,
-   "edgePct": 0.0829,
+   "price": 1.62,
+   "modelProb": 0.8003,
+   "marketProb": 0.7547,
+   "edgePct": 0.094,
    "tier": "PREMIUM",
    "bookCount": 1,
    "startsAt": "2026-12-17T20:00Z",
    "edgeKind": "market",
-   "why": "Ajax Amsterdam rated 81% to win; across 13 tracked games per side; with 1 book quoting; a 8.3-point gap to the market price.",
+   "why": "Ajax Amsterdam rated 80% to win; across 13 tracked games per side; with 1 book quoting; a 9.4-point gap to the market price.",
    "home": "Ajax Amsterdam",
    "away": "Getafe",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
@@ -627,7 +627,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.66 \u2192 2.25 (-26%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.65 \u2192 2.19 (-24%) \u2014 money moving the other way"
    ]
   },
   {
@@ -641,7 +641,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9128780079",
+   "gameId": "esports-poly:3502738203",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -661,7 +661,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8108361193",
+   "gameId": "esports-poly:5825234585",
    "match": "4Pirates vs Level UP",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -731,7 +731,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5217369350",
+   "gameId": "esports-poly:8867156772",
    "match": "Fire Flux Esports vs Metizport",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -842,6 +842,27 @@
    ]
   },
   {
+   "gameId": "nba:401910108",
+   "match": "Miami Heat @ Chicago Bulls",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nba:401910109",
+   "match": "Milwaukee Bucks @ Dallas Mavericks",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nba:401910110",
    "match": "Golden State Warriors @ Memphis Grizzlies",
    "league": "NBA",
@@ -855,10 +876,11 @@
    "gameId": "nfl:401873123",
    "match": "Pittsburgh Steelers @ Jacksonville Jaguars",
    "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -870,6 +892,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nba:401910112",
+   "match": "Atlanta Hawks @ Phoenix Suns",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
