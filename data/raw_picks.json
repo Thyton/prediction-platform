@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T00:54:35.914378+00:00",
+ "generatedAt": "2026-12-14T01:25:06.276205+00:00",
  "picks": [
   {
    "gameId": "superlig:401888228",
@@ -565,7 +565,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.24 \u2192 4.29 (-71%) \u2014 money moving the other way"
    ]
   },
   {
@@ -586,7 +586,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.42 \u2192 1.90 (-25%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.40 \u2192 2.83 (-50%) \u2014 money moving the other way"
    ]
   },
   {
@@ -596,18 +596,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.69 \u2192 1.54 (+9%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "nhl:401892924",
    "match": "Anaheim Ducks @ Toronto Maple Leafs",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.77 \u2192 2.14 (-17%) \u2014 money moving the other way"
    ]
   },
   {
@@ -617,7 +617,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -628,7 +628,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -652,7 +652,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1951719014",
+   "gameId": "esports-poly:8361956122",
    "match": "Paris Gentle Mates vs FaZe Vegas",
    "league": "Esports \u00b7 Call of Duty",
    "severity": 1,
@@ -662,7 +662,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3163662276",
+   "gameId": "esports-poly:8019380609",
    "match": "G2 Esports vs Fnatic",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -672,7 +672,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3119320135",
+   "gameId": "esports-poly:4037489378",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -692,7 +692,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6145300161",
+   "gameId": "esports-poly:1288633619",
    "match": "4Pirates vs Level UP",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -712,7 +712,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8118087926",
+   "gameId": "esports-poly:7123722557",
    "match": "Prestige vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -812,6 +812,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401926860",
+   "match": "Towson Tigers @ Howard Bison",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nhl:401892927",
    "match": "Florida Panthers @ Philadelphia Flyers",
    "league": "NHL",
@@ -835,6 +845,16 @@
    "gameId": "nhl:401892928",
    "match": "Edmonton Oilers @ Montreal Canadiens",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910110",
+   "match": "Golden State Warriors @ Memphis Grizzlies",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
