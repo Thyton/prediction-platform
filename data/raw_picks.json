@@ -1,29 +1,6 @@
 {
- "generatedAt": "2026-12-14T00:23:52.208633+00:00",
+ "generatedAt": "2026-12-14T00:54:35.914378+00:00",
  "picks": [
-  {
-   "gameId": "nba:401910102",
-   "match": "LA Clippers @ San Antonio Spurs",
-   "league": "NBA",
-   "sport": "nba",
-   "side": "home",
-   "price": 1.37,
-   "modelProb": 0.7896,
-   "marketProb": 0.7581,
-   "edgePct": 0.081,
-   "tier": "PREMIUM",
-   "bookCount": 2,
-   "startsAt": "2026-12-14T00:00Z",
-   "edgeKind": "market",
-   "why": "San Antonio Spurs rated 79% to win; across 105 tracked games per side; with 2 books quoting; a 8.1-point gap to the market price.",
-   "home": "San Antonio Spurs",
-   "away": "LA Clippers",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-   "homeAbbr": "SA",
-   "awayAbbr": "LAC",
-   "espnUrl": null
-  },
   {
    "gameId": "superlig:401888228",
    "match": "Besiktas @ Gaziantep FK",
@@ -511,10 +488,11 @@
    "gameId": "esports:136017",
    "match": "Young27 vs Boysband",
    "league": "Esports",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.74 \u2192 1.98 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -524,7 +502,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -587,28 +565,28 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.22 \u2192 1.38 (-11%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "nhl:401892923",
    "match": "Columbus Blue Jackets @ New York Rangers",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.68 \u2192 2.10 (-20%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "nba:401910102",
    "match": "LA Clippers @ San Antonio Spurs",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.42 \u2192 1.90 (-25%) \u2014 money moving the other way"
    ]
   },
   {
@@ -629,7 +607,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -674,7 +652,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:2059703479",
+   "gameId": "esports-poly:1951719014",
+   "match": "Paris Gentle Mates vs FaZe Vegas",
+   "league": "Esports \u00b7 Call of Duty",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:3163662276",
    "match": "G2 Esports vs Fnatic",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -684,7 +672,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3586910209",
+   "gameId": "esports-poly:3119320135",
    "match": "Marsborne vs regain",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -704,7 +692,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8611084039",
+   "gameId": "esports-poly:6145300161",
    "match": "4Pirates vs Level UP",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -724,7 +712,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:568129985",
+   "gameId": "esports-poly:8118087926",
    "match": "Prestige vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
