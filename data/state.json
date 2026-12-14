@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T08:02:31.714260+00:00",
+ "generatedAt": "2026-12-14T08:33:31.398296+00:00",
  "picks": [
   {
    "gameId": "superlig:401888228",
@@ -29,27 +29,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "nba:401910099",
-   "match": "Toronto Raptors @ Oklahoma City Thunder",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401921705",
-   "match": "LSU Tigers @ Houston Cougars",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401920873",
    "match": "Drexel Dragons @ NJIT Highlanders",
@@ -319,7 +298,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1908005200",
+   "gameId": "esports-poly:6615997167",
    "match": "4Pirates vs Level UP",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -332,6 +311,16 @@
    "gameId": "superlig:401888228",
    "match": "Besiktas @ Gaziantep FK",
    "league": "Turkish Super Lig",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:4429102796",
+   "match": "Prestige vs NAVI Junior",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -389,8 +378,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:3456851876",
+   "gameId": "esports-poly:194001698",
    "match": "Fire Flux Esports vs Metizport",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5223658777",
+   "match": "MOUZ NXT vs BASEMENT BOYS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
