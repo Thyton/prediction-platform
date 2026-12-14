@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T19:15:16.215101+00:00",
+ "generatedAt": "2026-12-14T19:45:58.193681+00:00",
  "games": [
   {
    "id": "esports:135981",
@@ -114,33 +114,6 @@
      "outcome": "Magic Ru",
      "bestOdds": 1.05,
      "otherOdds": 7.5,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:135985",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Velqor vs Fnatic",
-   "home": "Fnatic",
-   "away": "Velqor",
-   "startsAt": "2026-12-14T14:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Fnatic",
-     "bestOdds": 1.04,
-     "otherOdds": 8.0,
      "bookCount": "1",
      "favSide": "home",
      "source": "bo3"
@@ -371,7 +344,7 @@
    "homeId": "105",
    "awayId": "3263",
    "startsAt": "2026-12-14T17:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/ita.1",
    "_eid": "401875032",
    "_cid": "401875032",
@@ -379,37 +352,13 @@
     "h2h": {
      "outcome": "Atalanta",
      "bestOdds": 1.741,
-     "otherOdds": 451.0,
-     "bookCount": "2",
+     "otherOdds": 4.2,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875032/genoa-atalanta",
    "drawPossible": true
-  },
-  {
-   "id": "wta:187602",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Aneta Kucmova vs Berfu Cengiz",
-   "home": "Berfu Cengiz",
-   "away": "Aneta Kucmova",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-14T18:30Z",
-   "state": "in",
-   "_path": "tennis/wta",
-   "_eid": "187602",
-   "_cid": "187602",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
   },
   {
    "id": "nhl:401892926",
@@ -433,12 +382,39 @@
     "h2h": {
      "outcome": "Ottawa Senators",
      "bestOdds": 1.676,
-     "otherOdds": 2.24,
+     "otherOdds": 5.2,
      "bookCount": "2",
      "favSide": "home"
     }
    },
    "espnUrl": null,
+   "drawPossible": false
+  },
+  {
+   "id": "esports:136018",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Travamonaco vs Rise Al",
+   "home": "Rise Al",
+   "away": "Travamonaco",
+   "startsAt": "2026-12-14T19:10:00.000+00:00",
+   "state": "defwin",
+   "markets": {
+    "h2h": {
+     "outcome": "Travamonaco",
+     "bestOdds": 1.24,
+     "otherOdds": 3.5,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 1,
+   "mapScore": [
+    0,
+    1
+   ],
    "drawPossible": false
   },
   {
@@ -455,7 +431,7 @@
    "homeId": "7320",
    "awayId": "20179",
    "startsAt": "2026-12-14T19:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/esp.2",
    "_eid": "401882289",
    "_cid": "401882289",
@@ -463,12 +439,12 @@
     "h2h": {
      "outcome": "Eldense",
      "bestOdds": 2.65,
-     "otherOdds": 2.7,
-     "bookCount": "1",
+     "otherOdds": 6.0,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401882289/fc-andorra-eldense",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -492,8 +468,8 @@
    "markets": {
     "h2h": {
      "outcome": "Juventus",
-     "bestOdds": 1.377,
-     "otherOdds": 7.0,
+     "bestOdds": 1.408,
+     "otherOdds": 8.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -552,8 +528,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tottenham Hotspur",
-     "bestOdds": 1.909,
-     "otherOdds": 4.2,
+     "bestOdds": 1.8,
+     "otherOdds": 4.7,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -612,8 +588,8 @@
    "markets": {
     "h2h": {
      "outcome": "Benfica",
-     "bestOdds": 1.377,
-     "otherOdds": 7.0,
+     "bestOdds": 1.364,
+     "otherOdds": 7.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -641,11 +617,11 @@
    "_cid": "401910104",
    "markets": {
     "h2h": {
-     "outcome": "Charlotte Hornets",
-     "bestOdds": 1.885,
-     "otherOdds": 1.952,
+     "outcome": "Toronto Raptors",
+     "bestOdds": 1.909,
+     "otherOdds": 1.926,
      "bookCount": "1",
-     "favSide": "home"
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910104/raptors-hornets",
@@ -672,8 +648,8 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Pistons",
-     "bestOdds": 1.292,
-     "otherOdds": 3.75,
+     "bestOdds": 1.28,
+     "otherOdds": 3.85,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -824,28 +800,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:6060848401",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "Metizport vs BASEMENT BOYS",
-   "home": "BASEMENT BOYS",
-   "away": "Metizport",
-   "startsAt": "2026-12-15T00:10:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Metizport",
-     "bestOdds": 1.681,
-     "otherOdds": 2.469,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
    "id": "nba:401910107",
    "sport": "nba",
    "league": "NBA",
@@ -958,7 +912,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:2892232265",
+   "id": "esports-poly:6118933712",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "4ikibamboni vs Legends Gaming",
@@ -968,9 +922,31 @@
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "Legends Gaming",
-     "bestOdds": 1.307,
-     "otherOdds": 4.255,
+     "outcome": "4ikibamboni",
+     "bestOdds": 1.869,
+     "otherOdds": 2.151,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:1239227708",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Borealis vs Fortress",
+   "home": "Fortress",
+   "away": "Borealis",
+   "startsAt": "2026-12-15T01:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Fortress",
+     "bestOdds": 1.19,
+     "otherOdds": 6.25,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1114,21 +1090,21 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:5668815577",
+   "id": "esports-poly:5822499542",
    "sport": "esports",
-   "league": "Esports · Dota 2",
-   "match": "MODUS vs Spirit Academy",
-   "home": "Spirit Academy",
-   "away": "MODUS",
+   "league": "Esports · Counter-Strike",
+   "match": "TravaMonaco vs Rise Esports",
+   "home": "Rise Esports",
+   "away": "TravaMonaco",
    "startsAt": "2026-12-15T01:10:00Z",
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "MODUS",
-     "bestOdds": 1.361,
-     "otherOdds": 3.774,
+     "outcome": "Rise Esports",
+     "bestOdds": 1.471,
+     "otherOdds": 3.125,
      "bookCount": "1",
-     "favSide": "away",
+     "favSide": "home",
      "source": "polymarket"
     }
    },
@@ -1186,8 +1162,8 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Rockets",
-     "bestOdds": 1.654,
-     "otherOdds": 2.29,
+     "bestOdds": 1.667,
+     "otherOdds": 2.27,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1396,8 +1372,8 @@
    "markets": {
     "h2h": {
      "outcome": "Colorado Avalanche",
-     "bestOdds": 1.676,
-     "otherOdds": 2.24,
+     "bestOdds": 1.645,
+     "otherOdds": 2.3,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1808,8 +1784,8 @@
    "markets": {
     "h2h": {
      "outcome": "Real Betis",
-     "bestOdds": 1.417,
-     "otherOdds": 7.0,
+     "bestOdds": 1.4,
+     "otherOdds": 7.5,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1868,7 +1844,7 @@
    "markets": {
     "h2h": {
      "outcome": "Sevilla",
-     "bestOdds": 1.556,
+     "bestOdds": 1.571,
      "otherOdds": 5.25,
      "bookCount": "1",
      "favSide": "away"
@@ -2458,8 +2434,8 @@
    "markets": {
     "h2h": {
      "outcome": "New Jersey Devils",
-     "bestOdds": 1.488,
-     "otherOdds": 2.7,
+     "bestOdds": 1.459,
+     "otherOdds": 2.8,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2636,8 +2612,8 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Kings",
-     "bestOdds": 1.847,
-     "otherOdds": 1.98,
+     "bestOdds": 1.893,
+     "otherOdds": 1.926,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2916,8 +2892,8 @@
    "markets": {
     "h2h": {
      "outcome": "Nashville Predators",
-     "bestOdds": 1.541,
-     "otherOdds": 2.54,
+     "bestOdds": 1.488,
+     "otherOdds": 2.7,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3247,8 +3223,8 @@
    "id": "wta:187610",
    "sport": "wta",
    "league": "Open BLS de Limoges",
-   "match": "Liv Boulard vs TBD",
-   "home": "TBD",
+   "match": "Liv Boulard vs Lisa Pigato",
+   "home": "Lisa Pigato",
    "away": "Liv Boulard",
    "homeLogo": null,
    "awayLogo": null,
@@ -3463,8 +3439,8 @@
    "id": "wta:187606",
    "sport": "wta",
    "league": "Open BLS de Limoges",
-   "match": "Jenny Lim vs TBD",
-   "home": "TBD",
+   "match": "Jenny Lim vs Aneta Kucmova",
+   "home": "Aneta Kucmova",
    "away": "Jenny Lim",
    "homeLogo": null,
    "awayLogo": null,
@@ -5342,8 +5318,8 @@
    "markets": {
     "h2h": {
      "outcome": "Ajax Amsterdam",
-     "bestOdds": 1.5,
-     "otherOdds": 5.75,
+     "bestOdds": 1.455,
+     "otherOdds": 6.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -6314,8 +6290,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Francisco 49ers",
-     "bestOdds": 1.152,
-     "otherOdds": 5.8,
+     "bestOdds": 1.147,
+     "otherOdds": 5.93,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -9239,7 +9215,15 @@
    "_path": "soccer/tur.1",
    "_eid": "401888215",
    "_cid": "401888215",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Besiktas",
+     "bestOdds": 1.37,
+     "otherOdds": 6.5,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888215/caykur-rizespor-besiktas",
    "drawPossible": true
   },
@@ -9586,8 +9570,8 @@
    "markets": {
     "h2h": {
      "outcome": "Napoli",
-     "bestOdds": 2.2,
-     "otherOdds": 2.75,
+     "bestOdds": 2.25,
+     "otherOdds": 2.7,
      "bookCount": "1",
      "favSide": "away"
     }

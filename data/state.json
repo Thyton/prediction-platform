@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T19:15:20.539696+00:00",
+ "generatedAt": "2026-12-14T19:46:01.688972+00:00",
  "picks": [],
  "alerts": [
   {
@@ -38,17 +38,6 @@
   {
    "gameId": "esports:135978",
    "match": "Young Tigeres vs Magic Ru",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135985",
-   "match": "Velqor vs Fnatic",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -117,7 +106,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -131,14 +120,24 @@
    ]
   },
   {
-   "gameId": "esp2:401882289",
-   "match": "FC Andorra @ Eldense",
-   "league": "La Liga 2",
+   "gameId": "esports:136018",
+   "match": "Travamonaco vs Rise Al",
+   "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.40 \u2192 2.65 (-9%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esp2:401882289",
+   "match": "FC Andorra @ Eldense",
+   "league": "La Liga 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -254,16 +253,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:6060848401",
-   "match": "Metizport vs BASEMENT BOYS",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "nba:401910107",
    "match": "Washington Wizards @ Boston Celtics",
    "league": "NBA",
@@ -296,9 +285,19 @@
    ]
   },
   {
-   "gameId": "esports-poly:2892232265",
+   "gameId": "esports-poly:6118933712",
    "match": "4ikibamboni vs Legends Gaming",
    "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1239227708",
+   "match": "Borealis vs Fortress",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -338,9 +337,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:5668815577",
-   "match": "MODUS vs Spirit Academy",
-   "league": "Esports \u00b7 Dota 2",
+   "gameId": "esports-poly:5822499542",
+   "match": "TravaMonaco vs Rise Esports",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -678,7 +677,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.62 \u2192 1.46 (+12%) \u2014 market confirming"
    ]
   },
   {
@@ -1694,6 +1694,16 @@
    "gameId": "eredivisie:401875507",
    "match": "Ajax Amsterdam @ Go Ahead Eagles",
    "league": "Dutch Eredivisie",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "superlig:401888215",
+   "match": "Caykur Rizespor @ Besiktas",
+   "league": "Turkish Super Lig",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
