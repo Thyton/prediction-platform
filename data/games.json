@@ -1,36 +1,6 @@
 {
- "generatedAt": "2026-12-14T13:08:37.782891+00:00",
+ "generatedAt": "2026-12-14T13:39:15.341813+00:00",
  "games": [
-  {
-   "id": "nfl:401873122",
-   "sport": "nfl",
-   "league": "NFL",
-   "match": "Buffalo Bills @ Green Bay Packers",
-   "home": "Green Bay Packers",
-   "away": "Buffalo Bills",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-   "homeAbbr": "GB",
-   "awayAbbr": "BUF",
-   "homeId": "9",
-   "awayId": "2",
-   "startsAt": "2026-12-14T01:20Z",
-   "state": "post",
-   "_path": "football/nfl",
-   "_eid": "401873122",
-   "_cid": "401873122",
-   "markets": {
-    "h2h": {
-     "outcome": "Buffalo Bills",
-     "bestOdds": 1.676,
-     "otherOdds": 2.25,
-     "bookCount": "1",
-     "favSide": "away"
-    }
-   },
-   "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
-   "drawPossible": false
-  },
   {
    "id": "nba:401910103",
    "sport": "nba",
@@ -116,6 +86,24 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135959",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Next Se vs Esport Academy Copenhagen",
+   "home": "Esport Academy Copenhagen",
+   "away": "Next Se",
+   "startsAt": "2026-12-14T12:00:00.000+00:00",
+   "state": "finished",
+   "markets": {},
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "wta:187601",
    "sport": "wta",
    "league": "Open BLS de Limoges",
@@ -176,7 +164,7 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-14T15:15Z",
+   "startsAt": "2026-12-14T15:30Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "187597",
@@ -346,28 +334,6 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:442562260",
-   "sport": "esports",
-   "league": "Esports · Dota 2",
-   "match": "old blood vs 4ikibamboni",
-   "home": "4ikibamboni",
-   "away": "old blood",
-   "startsAt": "2026-12-14T18:10:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "4ikibamboni",
-     "bestOdds": 1.46,
-     "otherOdds": 3.175,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
    "id": "wta:187602",
    "sport": "wta",
    "league": "Open BLS de Limoges",
@@ -412,8 +378,8 @@
    "markets": {
     "h2h": {
      "outcome": "Ottawa Senators",
-     "bestOdds": 1.571,
-     "otherOdds": 2.45,
+     "bestOdds": 1.556,
+     "otherOdds": 2.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -472,7 +438,7 @@
    "markets": {
     "h2h": {
      "outcome": "Juventus",
-     "bestOdds": 1.364,
+     "bestOdds": 1.37,
      "otherOdds": 7.5,
      "bookCount": "1",
      "favSide": "home"
@@ -512,7 +478,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:3246240862",
+   "id": "esports-poly:5486511888",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Fire Flux Esports vs Metizport",
@@ -523,8 +489,8 @@
    "markets": {
     "h2h": {
      "outcome": "Metizport",
-     "bestOdds": 1.493,
-     "otherOdds": 3.03,
+     "bestOdds": 1.481,
+     "otherOdds": 3.077,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -534,7 +500,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:4694148552",
+   "id": "esports-poly:1111604520",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "VELQOR vs fnatic",
@@ -545,8 +511,8 @@
    "markets": {
     "h2h": {
      "outcome": "fnatic",
-     "bestOdds": 1.143,
-     "otherOdds": 8.0,
+     "bestOdds": 1.163,
+     "otherOdds": 7.143,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -556,7 +522,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:910076873",
+   "id": "esports-poly:2663151838",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "MOUZ NXT vs BASEMENT BOYS",
@@ -567,8 +533,8 @@
    "markets": {
     "h2h": {
      "outcome": "BASEMENT BOYS",
-     "bestOdds": 1.709,
-     "otherOdds": 2.41,
+     "bestOdds": 1.695,
+     "otherOdds": 2.439,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -578,7 +544,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:3132855612",
+   "id": "esports-poly:7362270863",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "XMETA vs WRAITH PCIFIC",
@@ -589,8 +555,8 @@
    "markets": {
     "h2h": {
      "outcome": "WRAITH PCIFIC",
-     "bestOdds": 1.961,
-     "otherOdds": 2.041,
+     "bestOdds": 1.98,
+     "otherOdds": 2.02,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -600,7 +566,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:5104462861",
+   "id": "esports-poly:269572408",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "MODUS vs Spirit Academy",
@@ -611,8 +577,8 @@
    "markets": {
     "h2h": {
      "outcome": "MODUS",
-     "bestOdds": 1.905,
-     "otherOdds": 2.105,
+     "bestOdds": 1.818,
+     "otherOdds": 2.222,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -643,7 +609,7 @@
     "h2h": {
      "outcome": "Tottenham Hotspur",
      "bestOdds": 1.87,
-     "otherOdds": 4.2,
+     "otherOdds": 4.3,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -712,7 +678,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:6231489608",
+   "id": "esports-poly:7280199247",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Þór vs INFURITY Gaming",
@@ -723,8 +689,8 @@
    "markets": {
     "h2h": {
      "outcome": "INFURITY Gaming",
-     "bestOdds": 1.149,
-     "otherOdds": 7.692,
+     "bestOdds": 1.19,
+     "otherOdds": 6.25,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -754,8 +720,8 @@
    "markets": {
     "h2h": {
      "outcome": "Toronto Raptors",
-     "bestOdds": 1.833,
-     "otherOdds": 2.01,
+     "bestOdds": 1.893,
+     "otherOdds": 1.952,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1202,8 +1168,8 @@
    "markets": {
     "h2h": {
      "outcome": "Jacksonville Jaguars",
-     "bestOdds": 1.37,
-     "otherOdds": 3.22,
+     "bestOdds": 1.351,
+     "otherOdds": 3.34,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1292,8 +1258,8 @@
    "markets": {
     "h2h": {
      "outcome": "Phoenix Suns",
-     "bestOdds": 1.847,
-     "otherOdds": 2.0,
+     "bestOdds": 1.806,
+     "otherOdds": 2.05,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1920,8 +1886,8 @@
    "markets": {
     "h2h": {
      "outcome": "Málaga",
-     "bestOdds": 2.15,
-     "otherOdds": 3.1,
+     "bestOdds": 2.2,
+     "otherOdds": 3.25,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1980,8 +1946,8 @@
    "markets": {
     "h2h": {
      "outcome": "Villarreal",
-     "bestOdds": 1.465,
-     "otherOdds": 6.0,
+     "bestOdds": 1.455,
+     "otherOdds": 6.5,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2010,7 +1976,7 @@
    "markets": {
     "h2h": {
      "outcome": "Sevilla",
-     "bestOdds": 1.476,
+     "bestOdds": 1.465,
      "otherOdds": 6.0,
      "bookCount": "1",
      "favSide": "away"
@@ -2040,7 +2006,7 @@
    "markets": {
     "h2h": {
      "outcome": "Barcelona",
-     "bestOdds": 1.143,
+     "bestOdds": 1.133,
      "otherOdds": 15.0,
      "bookCount": "1",
      "favSide": "away"
@@ -6273,7 +6239,7 @@
     "h2h": {
      "outcome": "San Francisco 49ers",
      "bestOdds": 1.119,
-     "otherOdds": 6.81,
+     "otherOdds": 6.83,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -6874,8 +6840,8 @@
    "markets": {
     "h2h": {
      "outcome": "Bayern Munich",
-     "bestOdds": 1.339,
-     "otherOdds": 6.0,
+     "bestOdds": 1.323,
+     "otherOdds": 6.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -7414,8 +7380,8 @@
    "markets": {
     "h2h": {
      "outcome": "CD Sabadell",
-     "bestOdds": 1.909,
-     "otherOdds": 3.75,
+     "bestOdds": 1.87,
+     "otherOdds": 3.95,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -7535,7 +7501,7 @@
     "h2h": {
      "outcome": "Mantova",
      "bestOdds": 2.25,
-     "otherOdds": 2.85,
+     "otherOdds": 2.9,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -7804,7 +7770,7 @@
    "markets": {
     "h2h": {
      "outcome": "Manchester City",
-     "bestOdds": 1.211,
+     "bestOdds": 1.2,
      "otherOdds": 11.0,
      "bookCount": "1",
      "favSide": "home"
@@ -8045,7 +8011,7 @@
     "h2h": {
      "outcome": "Eibar",
      "bestOdds": 2.15,
-     "otherOdds": 3.0,
+     "otherOdds": 3.1,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -8075,7 +8041,7 @@
     "h2h": {
      "outcome": "AZ Alkmaar",
      "bestOdds": 1.8,
-     "otherOdds": 3.7,
+     "otherOdds": 3.65,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -8135,7 +8101,7 @@
     "h2h": {
      "outcome": "Sampdoria",
      "bestOdds": 2.15,
-     "otherOdds": 3.3,
+     "otherOdds": 3.35,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -8314,8 +8280,8 @@
    "markets": {
     "h2h": {
      "outcome": "Girona",
-     "bestOdds": 2.35,
-     "otherOdds": 2.85,
+     "bestOdds": 2.45,
+     "otherOdds": 2.8,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -8344,8 +8310,8 @@
    "markets": {
     "h2h": {
      "outcome": "Córdoba",
-     "bestOdds": 2.2,
-     "otherOdds": 2.75,
+     "bestOdds": 2.25,
+     "otherOdds": 2.7,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -8427,7 +8393,7 @@
     "h2h": {
      "outcome": "Modena",
      "bestOdds": 2.25,
-     "otherOdds": 2.9,
+     "otherOdds": 3.05,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -8786,8 +8752,8 @@
    "markets": {
     "h2h": {
      "outcome": "NEC Nijmegen",
-     "bestOdds": 1.455,
-     "otherOdds": 5.25,
+     "bestOdds": 1.444,
+     "otherOdds": 5.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -8847,7 +8813,7 @@
     "h2h": {
      "outcome": "1. FC Heidenheim 1846",
      "bestOdds": 1.667,
-     "otherOdds": 4.1,
+     "otherOdds": 4.2,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9048,8 +9014,8 @@
    "markets": {
     "h2h": {
      "outcome": "FC Groningen",
-     "bestOdds": 2.35,
-     "otherOdds": 2.5,
+     "bestOdds": 2.4,
+     "otherOdds": 2.55,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -9169,7 +9135,7 @@
     "h2h": {
      "outcome": "Torino",
      "bestOdds": 2.0,
-     "otherOdds": 3.65,
+     "otherOdds": 3.8,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9228,8 +9194,8 @@
    "markets": {
     "h2h": {
      "outcome": "Catanzaro",
-     "bestOdds": 1.8,
-     "otherOdds": 4.0,
+     "bestOdds": 1.741,
+     "otherOdds": 4.2,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9319,7 +9285,7 @@
     "h2h": {
      "outcome": "Tenerife",
      "bestOdds": 2.05,
-     "otherOdds": 3.5,
+     "otherOdds": 3.65,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9370,8 +9336,8 @@
    "markets": {
     "h2h": {
      "outcome": "Ajax Amsterdam",
-     "bestOdds": 1.606,
-     "otherOdds": 4.3,
+     "bestOdds": 1.588,
+     "otherOdds": 4.5,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -9422,7 +9388,7 @@
    "markets": {
     "h2h": {
      "outcome": "Palermo",
-     "bestOdds": 1.476,
+     "bestOdds": 1.444,
      "otherOdds": 6.0,
      "bookCount": "1",
      "favSide": "home"
@@ -9625,7 +9591,7 @@
     "h2h": {
      "outcome": "Sporting Gijón",
      "bestOdds": 1.952,
-     "otherOdds": 3.65,
+     "otherOdds": 3.8,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9796,8 +9762,8 @@
    "markets": {
     "h2h": {
      "outcome": "Castellón",
-     "bestOdds": 1.4,
-     "otherOdds": 6.5,
+     "bestOdds": 1.392,
+     "otherOdds": 7.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -11006,8 +10972,8 @@
    "markets": {
     "h2h": {
      "outcome": "North Dakota State Bison",
-     "bestOdds": 1.263,
-     "otherOdds": 4.0,
+     "bestOdds": 1.253,
+     "otherOdds": 4.1,
      "bookCount": "1",
      "favSide": "home"
     }
