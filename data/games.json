@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:05:31.483622+00:00",
+ "generatedAt": "2026-12-15T10:36:15.173544+00:00",
  "games": [
   {
    "id": "nba:401910104",
@@ -872,6 +872,33 @@
    "noMarketOk": true
   },
   {
+   "id": "esports:135834",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Aimclub Academy vs Bbl",
+   "home": "Bbl",
+   "away": "Aimclub Academy",
+   "startsAt": "2026-12-15T10:00:00.000+00:00",
+   "state": "current",
+   "markets": {
+    "h2h": {
+     "outcome": "Bbl",
+     "bestOdds": 1.001,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 1,
+   "mapScore": [
+    1,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "wta:187589",
    "sport": "wta",
    "league": "Open BLS de Limoges",
@@ -884,7 +911,7 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-15T10:30Z",
+   "startsAt": "2026-12-15T10:45Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "187589",
@@ -908,7 +935,7 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-15T11:30Z",
+   "startsAt": "2026-12-15T12:15Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "187596",
@@ -932,7 +959,7 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-15T14:30Z",
+   "startsAt": "2026-12-15T15:15Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "187592",
@@ -944,51 +971,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:1853428701",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "ex-Alter Ego vs Ground Zero",
-   "home": "Ground Zero",
-   "away": "ex-Alter Ego",
-   "startsAt": "2026-12-15T16:00:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "ex-Alter Ego",
-     "bestOdds": 1.361,
-     "otherOdds": 3.774,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:8078484290",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "TYLOO vs MARKandLARRY",
-   "home": "MARKandLARRY",
-   "away": "TYLOO",
-   "startsAt": "2026-12-15T16:00:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "TYLOO",
-     "bestOdds": 1.112,
-     "otherOdds": 9.901,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:6267957278",
+   "id": "esports-poly:1434868930",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "InterActive Philippines vs Zero Tenacity",
@@ -999,32 +982,10 @@
    "markets": {
     "h2h": {
      "outcome": "Zero Tenacity",
-     "bestOdds": 1.316,
-     "otherOdds": 4.167,
+     "bestOdds": 1.07,
+     "otherOdds": 15.385,
      "bookCount": "1",
      "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:1170378661",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "Avengers vs NEXVOID",
-   "home": "NEXVOID",
-   "away": "Avengers",
-   "startsAt": "2026-12-15T16:00:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Avengers",
-     "bestOdds": 1.887,
-     "otherOdds": 2.128,
-     "bookCount": "1",
-     "favSide": "away",
      "source": "polymarket"
     }
    },
@@ -1054,6 +1015,28 @@
    "drawPossible": false
   },
   {
+   "id": "esports-poly:3467876983",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "ex-Alter Ego vs Ground Zero",
+   "home": "Ground Zero",
+   "away": "ex-Alter Ego",
+   "startsAt": "2026-12-15T16:15:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "ex-Alter Ego",
+     "bestOdds": 1.031,
+     "otherOdds": 33.333,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
    "id": "wta:187593",
    "sport": "wta",
    "league": "Open BLS de Limoges",
@@ -1066,7 +1049,7 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-15T16:00Z",
+   "startsAt": "2026-12-15T16:45Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "187593",
@@ -1144,31 +1127,7 @@
    "drawPossible": false
   },
   {
-   "id": "wta:187595",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Gina Feistel vs Greet Minnen",
-   "home": "Greet Minnen",
-   "away": "Gina Feistel",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-15T17:30Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187595",
-   "_cid": "187595",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
-   "id": "esports-poly:7501564340",
+   "id": "esports-poly:8873421645",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Monte vs Luminosity",
@@ -1240,8 +1199,8 @@
    "markets": {
     "h2h": {
      "outcome": "Real Betis",
-     "bestOdds": 1.377,
-     "otherOdds": 8.0,
+     "bestOdds": 1.385,
+     "otherOdds": 7.5,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1250,29 +1209,31 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:5026054059",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "Fire Flux Esports vs MOUZ NXT",
-   "home": "MOUZ NXT",
-   "away": "Fire Flux Esports",
-   "startsAt": "2026-12-15T20:00:00Z",
+   "id": "wta:187595",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "Gina Feistel vs Greet Minnen",
+   "home": "Greet Minnen",
+   "away": "Gina Feistel",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-15T18:15Z",
    "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Fire Flux Esports",
-     "bestOdds": 1.695,
-     "otherOdds": 2.439,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
+   "_path": "tennis/wta",
+   "_eid": "187595",
+   "_cid": "187595",
+   "markets": {},
+   "espnUrl": null,
    "drawPossible": false,
-   "polyOnly": true
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
   },
   {
-   "id": "esports-poly:6854156148",
+   "id": "esports-poly:1412890722",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "XMETA vs VELQOR",
@@ -1285,6 +1246,28 @@
      "outcome": "XMETA",
      "bestOdds": 1.439,
      "otherOdds": 3.279,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:9039973492",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Fire Flux Esports vs MOUZ NXT",
+   "home": "MOUZ NXT",
+   "away": "Fire Flux Esports",
+   "startsAt": "2026-12-15T20:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Fire Flux Esports",
+     "bestOdds": 1.695,
+     "otherOdds": 2.439,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1344,7 +1327,7 @@
    "markets": {
     "h2h": {
      "outcome": "Sevilla",
-     "bestOdds": 1.606,
+     "bestOdds": 1.625,
      "otherOdds": 5.0,
      "bookCount": "1",
      "favSide": "away"
@@ -1374,14 +1357,36 @@
    "markets": {
     "h2h": {
      "outcome": "Barcelona",
-     "bestOdds": 1.1,
-     "otherOdds": 19.0,
+     "bestOdds": 1.111,
+     "otherOdds": 17.0,
      "bookCount": "1",
      "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401938080/barcelona-real-zaragoza",
    "drawPossible": true
+  },
+  {
+   "id": "esports-poly:5106901201",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Infinite vs Monte",
+   "home": "Monte",
+   "away": "Infinite",
+   "startsAt": "2026-12-15T21:15:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Monte",
+     "bestOdds": 1.739,
+     "otherOdds": 2.353,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "ncaab:401926121",
@@ -1496,7 +1501,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:6530301296",
+   "id": "esports-poly:5640091367",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Level UP vs Spirit Academy",
@@ -1507,8 +1512,8 @@
    "markets": {
     "h2h": {
      "outcome": "Spirit Academy",
-     "bestOdds": 1.439,
-     "otherOdds": 3.279,
+     "bestOdds": 1.399,
+     "otherOdds": 3.509,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -3288,7 +3293,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:7978302084",
+   "id": "esports-poly:4884042197",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "NEXT vs Lazer Cats",
@@ -3299,8 +3304,8 @@
    "markets": {
     "h2h": {
      "outcome": "Lazer Cats",
-     "bestOdds": 1.163,
-     "otherOdds": 7.143,
+     "bestOdds": 1.143,
+     "otherOdds": 8.0,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -3400,7 +3405,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:3689021790",
+   "id": "esports-poly:2148087760",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "magic vs Team Nemesis",
@@ -3411,8 +3416,8 @@
    "markets": {
     "h2h": {
      "outcome": "magic",
-     "bestOdds": 1.681,
-     "otherOdds": 2.469,
+     "bestOdds": 1.667,
+     "otherOdds": 2.5,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -8408,8 +8413,8 @@
    "markets": {
     "h2h": {
      "outcome": "Bristol City",
-     "bestOdds": 2.4,
-     "otherOdds": 2.7,
+     "bestOdds": 2.45,
+     "otherOdds": 2.65,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9872,8 +9877,8 @@
    "markets": {
     "h2h": {
      "outcome": "Fiorentina",
-     "bestOdds": 2.25,
-     "otherOdds": 3.0,
+     "bestOdds": 2.2,
+     "otherOdds": 3.1,
      "bookCount": "1",
      "favSide": "home"
     }
