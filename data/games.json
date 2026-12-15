@@ -1,50 +1,6 @@
 {
- "generatedAt": "2026-12-15T05:00:16.036359+00:00",
+ "generatedAt": "2026-12-15T05:30:46.895144+00:00",
  "games": [
-  {
-   "id": "ncaab:401927869",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Justice Lions @ Northern Arizona Lumberjacks",
-   "home": "Northern Arizona Lumberjacks",
-   "away": "Justice Lions",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
-   "awayLogo": "https://a.espncdn.com/guid/593f7eb2-a40e-34c5-9f07-a4e8d4da61b7/logos/default.png",
-   "homeAbbr": "NAU",
-   "awayAbbr": "JUS",
-   "homeId": "2464",
-   "awayId": "130183",
-   "startsAt": "2026-12-14T17:00Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401927869",
-   "_cid": "401927869",
-   "markets": {},
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927869/justice-n-arizona",
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401919833",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Mount Aloysius Mounties @ Mercyhurst Lakers",
-   "home": "Mercyhurst Lakers",
-   "away": "Mount Aloysius Mounties",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png",
-   "awayLogo": null,
-   "homeAbbr": "MERC",
-   "awayAbbr": "MTAL",
-   "homeId": "2385",
-   "awayId": "111943",
-   "startsAt": "2026-12-14T17:00Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401919833",
-   "_cid": "401919833",
-   "markets": {},
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919833/mt-aloysius-mercyhurst",
-   "drawPossible": false
-  },
   {
    "id": "esports:135987",
    "sport": "esports",
@@ -1049,7 +1005,7 @@
    "homeId": "13",
    "awayId": "3",
    "startsAt": "2026-12-15T03:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/nba",
    "_eid": "401910114",
    "_cid": "401910114",
@@ -1057,12 +1013,12 @@
     "h2h": {
      "outcome": "Los Angeles Lakers",
      "bestOdds": 1.332,
-     "otherOdds": 3.45,
+     "otherOdds": 18.6,
      "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910114/pelicans-lakers",
    "drawPossible": false
   },
   {
@@ -1079,20 +1035,20 @@
    "homeId": "204",
    "awayId": "9",
    "startsAt": "2026-12-15T03:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401921737",
    "_cid": "401921737",
    "markets": {
     "h2h": {
-     "outcome": "Oregon State Beavers",
-     "bestOdds": 1.962,
-     "otherOdds": 8.3,
-     "bookCount": "2",
-     "favSide": "home"
+     "outcome": "Arizona State Sun Devils",
+     "bestOdds": 1.862,
+     "otherOdds": 1.962,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921737/arizona-st-oregon-st",
    "drawPossible": false
   },
   {
@@ -1147,8 +1103,8 @@
     "h2h": {
      "outcome": "San Jose Sharks",
      "bestOdds": 1.459,
-     "otherOdds": 9.5,
-     "bookCount": "2",
+     "otherOdds": 2.8,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
@@ -1252,7 +1208,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:4787983281",
+   "id": "esports-poly:1917428079",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "G2 Ares vs GenOne",
@@ -1265,6 +1221,28 @@
      "outcome": "G2 Ares",
      "bestOdds": 1.942,
      "otherOdds": 2.062,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:4285448799",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "ex-Alter Ego vs Ground Zero",
+   "home": "Ground Zero",
+   "away": "ex-Alter Ego",
+   "startsAt": "2026-12-15T16:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "ex-Alter Ego",
+     "bestOdds": 1.439,
+     "otherOdds": 3.279,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1410,7 +1388,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:3764546157",
+   "id": "esports-poly:8045277751",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Monte vs Luminosity",
@@ -1421,8 +1399,8 @@
    "markets": {
     "h2h": {
      "outcome": "Luminosity",
-     "bestOdds": 1.527,
-     "otherOdds": 2.899,
+     "bestOdds": 1.55,
+     "otherOdds": 2.817,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1492,7 +1470,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:5494397180",
+   "id": "esports-poly:1271129537",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "XMETA vs VELQOR",
@@ -1503,8 +1481,8 @@
    "markets": {
     "h2h": {
      "outcome": "XMETA",
-     "bestOdds": 1.46,
-     "otherOdds": 3.175,
+     "bestOdds": 1.471,
+     "otherOdds": 3.125,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1714,6 +1692,28 @@
    },
    "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401874403/kennesaw-st-tulsa",
    "drawPossible": false
+  },
+  {
+   "id": "esports-poly:4092947380",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "WBT vs BBL",
+   "home": "BBL",
+   "away": "WBT",
+   "startsAt": "2026-12-15T23:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "BBL",
+     "bestOdds": 1.439,
+     "otherOdds": 3.279,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "ncaab:401916322",
@@ -2122,8 +2122,8 @@
    "markets": {
     "h2h": {
      "outcome": "Dayton Flyers",
-     "bestOdds": 1.132,
-     "otherOdds": 6.59,
+     "bestOdds": 1.127,
+     "otherOdds": 6.76,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2242,8 +2242,8 @@
    "markets": {
     "h2h": {
      "outcome": "New Jersey Devils",
-     "bestOdds": 1.459,
-     "otherOdds": 2.8,
+     "bestOdds": 1.444,
+     "otherOdds": 2.85,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3486,7 +3486,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:3229219165",
+   "id": "esports-poly:8549132819",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "NEXT vs Lazer Cats",
