@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T18:14:40.911302+00:00",
+ "generatedAt": "2026-12-15T18:45:16.750741+00:00",
  "picks": [
   {
    "gameId": "ncaab:401924885",
@@ -32,17 +32,6 @@
   {
    "gameId": "esports:136188",
    "match": "Argentina vs Australia",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:136187",
-   "match": "South Africa vs Iran CS2",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -107,6 +96,17 @@
    ]
   },
   {
+   "gameId": "esports:135942",
+   "match": "Leo Se vs Thor",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:135836",
    "match": "Wbt vs Bbl",
    "league": "Esports",
@@ -125,18 +125,17 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.15 \u2192 2.40 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.20 \u2192 2.50 (-12%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "copadelrey:401938071",
    "match": "Real Betis @ Zamora CF",
    "league": "Copa del Rey",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.39 \u2192 1.51 (-8%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -208,17 +207,6 @@
    "gameId": "ncaab:401916322",
    "match": "Stony Brook Seawolves @ Ohio State Buckeyes",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:4737247743",
-   "match": "Fire Flux Esports vs Inner Circle Academy",
-   "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -386,14 +374,13 @@
    ]
   },
   {
-   "gameId": "esports-poly:6568016814",
+   "gameId": "esports-poly:7925446166",
    "match": "Spectre Esports vs WRAITH PCIFIC",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -418,7 +405,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9024842169",
+   "gameId": "esports-poly:9253163329",
    "match": "Infinite vs Luminosity",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -428,13 +415,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:8265235702",
+   "gameId": "esports-poly:9540535306",
    "match": "casinOK vs Red John",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -674,16 +662,6 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:8314562105",
-   "match": "magic vs Team Nemesis",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {

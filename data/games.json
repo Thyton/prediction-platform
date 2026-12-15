@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T18:14:39.115414+00:00",
+ "generatedAt": "2026-12-15T18:45:14.063753+00:00",
  "games": [
   {
    "id": "esports:136188",
@@ -25,33 +25,6 @@
    "mapScore": [
     0,
     1
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:136187",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "South Africa vs Iran CS2",
-   "home": "Iran CS2",
-   "away": "South Africa",
-   "startsAt": "2026-12-15T12:30:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Iran CS2",
-     "bestOdds": 1.001,
-     "otherOdds": 12.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "b",
-   "boType": 1,
-   "mapScore": [
-    1,
-    0
    ],
    "drawPossible": false
   },
@@ -249,6 +222,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135942",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Leo Se vs Thor",
+   "home": "Thor",
+   "away": "Leo Se",
+   "startsAt": "2026-12-15T17:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Leo Se",
+     "bestOdds": 1.001,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:135836",
    "sport": "esports",
    "league": "Esports",
@@ -333,37 +333,13 @@
    "homeId": "2535",
    "awayId": "2081",
    "startsAt": "2026-12-15T17:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401926119",
    "_cid": "401926119",
    "markets": {},
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926119/bryan-samford",
    "drawPossible": false
-  },
-  {
-   "id": "wta:187592",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Weronika Falkowska vs Ekaterina Alexandrova",
-   "home": "Ekaterina Alexandrova",
-   "away": "Weronika Falkowska",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-15T17:15Z",
-   "state": "in",
-   "_path": "tennis/wta",
-   "_eid": "187592",
-   "_cid": "187592",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
   },
   {
    "id": "copadelrey:401938086",
@@ -386,8 +362,8 @@
    "markets": {
     "h2h": {
      "outcome": "Málaga",
-     "bestOdds": 2.4,
-     "otherOdds": 3.25,
+     "bestOdds": 2.5,
+     "otherOdds": 3.45,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -416,8 +392,8 @@
    "markets": {
     "h2h": {
      "outcome": "Real Betis",
-     "bestOdds": 1.513,
-     "otherOdds": 7.0,
+     "bestOdds": 1.444,
+     "otherOdds": 21.0,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -438,7 +414,7 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-15T18:45Z",
+   "startsAt": "2026-12-15T18:50Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "187593",
@@ -706,28 +682,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:4737247743",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "Fire Flux Esports vs Inner Circle Academy",
-   "home": "Inner Circle Academy",
-   "away": "Fire Flux Esports",
-   "startsAt": "2026-12-16T00:00:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Fire Flux Esports",
-     "bestOdds": 1.156,
-     "otherOdds": 7.407,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
    "id": "ncaab:401909570",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -978,8 +932,8 @@
    "markets": {
     "h2h": {
      "outcome": "Duquesne Dukes",
-     "bestOdds": 1.28,
-     "otherOdds": 3.84,
+     "bestOdds": 1.271,
+     "otherOdds": 3.93,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1060,8 +1014,8 @@
    "markets": {
     "h2h": {
      "outcome": "VCU Rams",
-     "bestOdds": 1.014,
-     "otherOdds": 27.0,
+     "bestOdds": 1.017,
+     "otherOdds": 25.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1310,7 +1264,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:6568016814",
+   "id": "esports-poly:7925446166",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Spectre Esports vs WRAITH PCIFIC",
@@ -1320,11 +1274,11 @@
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "WRAITH PCIFIC",
-     "bestOdds": 1.227,
-     "otherOdds": 5.405,
+     "outcome": "Spectre Esports",
+     "bestOdds": 1.709,
+     "otherOdds": 2.41,
      "bookCount": "1",
-     "favSide": "home",
+     "favSide": "away",
      "source": "polymarket"
     }
    },
@@ -1458,7 +1412,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:9024842169",
+   "id": "esports-poly:9253163329",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Infinite vs Luminosity",
@@ -1469,8 +1423,8 @@
    "markets": {
     "h2h": {
      "outcome": "Luminosity",
-     "bestOdds": 1.418,
-     "otherOdds": 3.39,
+     "bestOdds": 1.439,
+     "otherOdds": 3.279,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1480,7 +1434,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:8265235702",
+   "id": "esports-poly:9540535306",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "casinOK vs Red John",
@@ -1491,8 +1445,8 @@
    "markets": {
     "h2h": {
      "outcome": "casinOK",
-     "bestOdds": 1.37,
-     "otherOdds": 3.704,
+     "bestOdds": 1.325,
+     "otherOdds": 4.082,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1552,8 +1506,8 @@
    "markets": {
     "h2h": {
      "outcome": "Little Rock Trojans",
-     "bestOdds": 1.461,
-     "otherOdds": 2.78,
+     "bestOdds": 1.478,
+     "otherOdds": 2.71,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2510,28 +2464,6 @@
    "drawPossible": false,
    "tournament": "Open BLS de Limoges",
    "noMarketOk": true
-  },
-  {
-   "id": "esports-poly:8314562105",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "magic vs Team Nemesis",
-   "home": "Team Nemesis",
-   "away": "magic",
-   "startsAt": "2026-12-16T20:00:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "magic",
-     "bestOdds": 1.695,
-     "otherOdds": 2.439,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
   },
   {
    "id": "copadelrey:401938081",
@@ -4076,8 +4008,8 @@
    "markets": {
     "h2h": {
      "outcome": "Colorado Avalanche",
-     "bestOdds": 1.42,
-     "otherOdds": 2.95,
+     "bestOdds": 1.408,
+     "otherOdds": 3.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -4265,8 +4197,8 @@
    "id": "wta:187613",
    "sport": "wta",
    "league": "Open BLS de Limoges",
-   "match": "Mia Ristic vs TBD",
-   "home": "TBD",
+   "match": "Mia Ristic vs Ekaterina Alexandrova",
+   "home": "Ekaterina Alexandrova",
    "away": "Mia Ristic",
    "homeLogo": null,
    "awayLogo": null,
@@ -5392,8 +5324,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Francisco 49ers",
-     "bestOdds": 1.149,
-     "otherOdds": 5.86,
+     "bestOdds": 1.152,
+     "otherOdds": 5.8,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -6102,8 +6034,8 @@
    "markets": {
     "h2h": {
      "outcome": "Bayern Munich",
-     "bestOdds": 1.312,
-     "otherOdds": 6.5,
+     "bestOdds": 1.303,
+     "otherOdds": 7.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -10208,7 +10140,7 @@
    "markets": {
     "h2h": {
      "outcome": "Trabzonspor",
-     "bestOdds": 1.426,
+     "bestOdds": 1.444,
      "otherOdds": 6.0,
      "bookCount": "1",
      "favSide": "home"
