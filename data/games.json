@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:47:41.937807+00:00",
+ "generatedAt": "2026-12-15T21:18:20.040481+00:00",
  "games": [
   {
    "id": "ncaab:401919854",
@@ -97,7 +97,7 @@
    "home": "Inner Circle Academy",
    "away": "Fire Flux",
    "startsAt": "2026-12-15T18:00:00.000+00:00",
-   "state": "current",
+   "state": "finished",
    "markets": {
     "h2h": {
      "outcome": "Inner Circle Academy",
@@ -124,7 +124,7 @@
    "home": "Basement Boys",
    "away": "Sokerorg",
    "startsAt": "2026-12-15T18:00:00.000+00:00",
-   "state": "current",
+   "state": "finished",
    "markets": {
     "h2h": {
      "outcome": "Sokerorg",
@@ -229,6 +229,24 @@
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401938071/real-betis-zamora-cf",
    "drawPossible": true
+  },
+  {
+   "id": "esports:135994",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Spectre Esports vs Pcific Esport",
+   "home": "Pcific Esport",
+   "away": "Spectre Esports",
+   "startsAt": "2026-12-15T18:10:00.000+00:00",
+   "state": "current",
+   "markets": {},
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    2,
+    1
+   ],
+   "drawPossible": false
   },
   {
    "id": "esports:135996",
@@ -384,33 +402,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:136120",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Y23 vs Encelade",
-   "home": "Encelade",
-   "away": "Y23",
-   "startsAt": "2026-12-15T19:15:00.000+00:00",
-   "state": "defwin",
-   "markets": {
-    "h2h": {
-     "outcome": "Encelade",
-     "bestOdds": 1.47,
-     "otherOdds": 2.45,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 1,
-   "mapScore": [
-    1,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "copadelrey:401938087",
    "sport": "copadelrey",
    "league": "Copa del Rey",
@@ -431,8 +422,8 @@
    "markets": {
     "h2h": {
      "outcome": "Villarreal",
-     "bestOdds": 1.27,
-     "otherOdds": 23.0,
+     "bestOdds": 1.8,
+     "otherOdds": 10.0,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -462,7 +453,7 @@
     "h2h": {
      "outcome": "Sevilla",
      "bestOdds": 1.556,
-     "otherOdds": 13.0,
+     "otherOdds": 20.0,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -1029,8 +1020,8 @@
    "markets": {
     "h2h": {
      "outcome": "NC State Wolfpack",
-     "bestOdds": 1.781,
-     "otherOdds": 2.06,
+     "bestOdds": 1.752,
+     "otherOdds": 2.1,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1507,8 +1498,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tulsa Golden Hurricane",
-     "bestOdds": 1.014,
-     "otherOdds": 27.0,
+     "bestOdds": 1.017,
+     "otherOdds": 24.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2385,7 +2376,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:1801260415",
+   "id": "esports-poly:1393491105",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "magic vs Team Nemesis",
@@ -2396,8 +2387,8 @@
    "markets": {
     "h2h": {
      "outcome": "magic",
-     "bestOdds": 1.695,
-     "otherOdds": 2.439,
+     "bestOdds": 1.681,
+     "otherOdds": 2.469,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
