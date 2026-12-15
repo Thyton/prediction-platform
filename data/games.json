@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T14:10:18.698486+00:00",
+ "generatedAt": "2026-12-15T14:40:51.908839+00:00",
  "games": [
   {
    "id": "nba:401910114",
@@ -144,24 +144,6 @@
    "boType": 3,
    "mapScore": [
     2,
-    1
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:136174",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "United States vs Iraq CS2",
-   "home": "Iraq CS2",
-   "away": "United States",
-   "startsAt": "2026-12-15T10:00:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "b",
-   "boType": 1,
-   "mapScore": [
-    0,
     1
    ],
    "drawPossible": false
@@ -362,6 +344,33 @@
    "noMarketOk": true
   },
   {
+   "id": "esports:135835",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Wbt vs Aimclub Academy",
+   "home": "Aimclub Academy",
+   "away": "Wbt",
+   "startsAt": "2026-12-15T13:30:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Wbt",
+     "bestOdds": 1.001,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 1,
+   "mapScore": [
+    0,
+    1
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:135990",
    "sport": "esports",
    "league": "Esports",
@@ -414,7 +423,7 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-15T16:10Z",
+   "startsAt": "2026-12-15T16:30Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "187592",
@@ -492,30 +501,6 @@
    "drawPossible": false
   },
   {
-   "id": "wta:187593",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Tamara Korpatsch vs Anna-Lena Friedsam",
-   "home": "Anna-Lena Friedsam",
-   "away": "Tamara Korpatsch",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-15T17:40Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187593",
-   "_cid": "187593",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
    "id": "copadelrey:401938086",
    "sport": "copadelrey",
    "league": "Copa del Rey",
@@ -576,6 +561,30 @@
    "drawPossible": true
   },
   {
+   "id": "wta:187593",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "Tamara Korpatsch vs Anna-Lena Friedsam",
+   "home": "Anna-Lena Friedsam",
+   "away": "Tamara Korpatsch",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-15T18:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187593",
+   "_cid": "187593",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
    "id": "wta:187595",
    "sport": "wta",
    "league": "Open BLS de Limoges",
@@ -588,7 +597,7 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-15T19:10Z",
+   "startsAt": "2026-12-15T19:30Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "187595",
@@ -600,7 +609,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:7013995756",
+   "id": "esports-poly:5339853090",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "XMETA vs VELQOR",
@@ -611,8 +620,8 @@
    "markets": {
     "h2h": {
      "outcome": "XMETA",
-     "bestOdds": 1.29,
-     "otherOdds": 4.444,
+     "bestOdds": 1.17,
+     "otherOdds": 6.897,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -622,29 +631,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:1794396931",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "Fire Flux Esports vs MOUZ NXT",
-   "home": "MOUZ NXT",
-   "away": "Fire Flux Esports",
-   "startsAt": "2026-12-15T20:00:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Fire Flux Esports",
-     "bestOdds": 1.227,
-     "otherOdds": 5.405,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:7102868008",
+   "id": "esports-poly:1865376966",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Young TigeRES vs Spectre Esports",
@@ -655,8 +642,8 @@
    "markets": {
     "h2h": {
      "outcome": "Spectre Esports",
-     "bestOdds": 1.527,
-     "otherOdds": 2.899,
+     "bestOdds": 1.047,
+     "otherOdds": 22.222,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -686,7 +673,7 @@
    "markets": {
     "h2h": {
      "outcome": "Villarreal",
-     "bestOdds": 1.333,
+     "bestOdds": 1.312,
      "otherOdds": 8.5,
      "bookCount": "1",
      "favSide": "away"
@@ -716,8 +703,8 @@
    "markets": {
     "h2h": {
      "outcome": "Sevilla",
-     "bestOdds": 1.588,
-     "otherOdds": 5.25,
+     "bestOdds": 1.606,
+     "otherOdds": 5.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -746,8 +733,8 @@
    "markets": {
     "h2h": {
      "outcome": "Barcelona",
-     "bestOdds": 1.111,
-     "otherOdds": 17.0,
+     "bestOdds": 1.1,
+     "otherOdds": 18.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -756,7 +743,51 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:9504760109",
+   "id": "esports-poly:6446979071",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "4Pirates vs MODUS",
+   "home": "MODUS",
+   "away": "4Pirates",
+   "startsAt": "2026-12-15T20:10:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "MODUS",
+     "bestOdds": 1.149,
+     "otherOdds": 7.692,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:1385164668",
+   "sport": "esports",
+   "league": "Esports · Valorant",
+   "match": "Boston Nine vs Eternal Fire",
+   "home": "Eternal Fire",
+   "away": "Boston Nine",
+   "startsAt": "2026-12-15T21:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Eternal Fire",
+     "bestOdds": 1.29,
+     "otherOdds": 4.444,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:471920142",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Infinite vs Monte",
@@ -820,8 +851,8 @@
    "markets": {
     "h2h": {
      "outcome": "Siena Saints",
-     "bestOdds": 1.365,
-     "otherOdds": 3.22,
+     "bestOdds": 1.352,
+     "otherOdds": 3.29,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -850,8 +881,8 @@
    "markets": {
     "h2h": {
      "outcome": "North Alabama Lions",
-     "bestOdds": 1.82,
-     "otherOdds": 2.01,
+     "bestOdds": 1.87,
+     "otherOdds": 1.952,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -890,7 +921,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:1815893234",
+   "id": "esports-poly:4386839431",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "WBT vs BBL",
@@ -901,8 +932,8 @@
    "markets": {
     "h2h": {
      "outcome": "BBL",
-     "bestOdds": 1.46,
-     "otherOdds": 3.175,
+     "bestOdds": 1.504,
+     "otherOdds": 2.985,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -912,7 +943,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:1101459642",
+   "id": "esports-poly:1655051969",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Level UP vs Spirit Academy",
@@ -923,8 +954,8 @@
    "markets": {
     "h2h": {
      "outcome": "Spirit Academy",
-     "bestOdds": 1.361,
-     "otherOdds": 3.774,
+     "bestOdds": 1.351,
+     "otherOdds": 3.846,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1028,8 +1059,8 @@
    "markets": {
     "h2h": {
      "outcome": "Ole Miss Rebels",
-     "bestOdds": 1.01,
-     "otherOdds": 37.0,
+     "bestOdds": 1.014,
+     "otherOdds": 27.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1244,8 +1275,8 @@
    "markets": {
     "h2h": {
      "outcome": "Seton Hall Pirates",
-     "bestOdds": 1.022,
-     "otherOdds": 21.0,
+     "bestOdds": 1.025,
+     "otherOdds": 20.2,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1297,7 +1328,7 @@
     "h2h": {
      "outcome": "VCU Rams",
      "bestOdds": 1.01,
-     "otherOdds": 31.0,
+     "otherOdds": 36.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1416,8 +1447,8 @@
    "markets": {
     "h2h": {
      "outcome": "Boston Bruins",
-     "bestOdds": 1.87,
-     "otherOdds": 1.952,
+     "bestOdds": 1.909,
+     "otherOdds": 1.909,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1610,8 +1641,8 @@
    "markets": {
     "h2h": {
      "outcome": "Central Arkansas Bears",
-     "bestOdds": 1.119,
-     "otherOdds": 7.1,
+     "bestOdds": 1.114,
+     "otherOdds": 7.3,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1774,8 +1805,8 @@
    "markets": {
     "h2h": {
      "outcome": "Drake Bulldogs",
-     "bestOdds": 1.606,
-     "otherOdds": 2.36,
+     "bestOdds": 1.581,
+     "otherOdds": 2.42,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2192,8 +2223,8 @@
    "markets": {
     "h2h": {
      "outcome": "Colorado Buffaloes",
-     "bestOdds": 1.056,
-     "otherOdds": 12.0,
+     "bestOdds": 1.06,
+     "otherOdds": 11.6,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2219,15 +2250,7 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401909734",
    "_cid": "401909734",
-   "markets": {
-    "h2h": {
-     "outcome": "Wake Forest Demon Deacons",
-     "bestOdds": 1.01,
-     "otherOdds": 41.0,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
+   "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909734/gardner-webb-wake-forest",
    "drawPossible": false
   },
@@ -2382,126 +2405,6 @@
    "drawPossible": false
   },
   {
-   "id": "wta:187610",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Liv Boulard vs Lisa Pigato",
-   "home": "Lisa Pigato",
-   "away": "Liv Boulard",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-16T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187610",
-   "_cid": "187610",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:187594",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Elsa Jacquemot vs Sara Sorribes Tormo",
-   "home": "Sara Sorribes Tormo",
-   "away": "Elsa Jacquemot",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-16T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187594",
-   "_cid": "187594",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:187615",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "TBD vs TBD",
-   "home": "TBD",
-   "away": "TBD",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-16T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187615",
-   "_cid": "187615",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:187614",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "TBD vs TBD",
-   "home": "TBD",
-   "away": "TBD",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-16T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187614",
-   "_cid": "187614",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:187613",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Mia Ristic vs TBD",
-   "home": "TBD",
-   "away": "Mia Ristic",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-16T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187613",
-   "_cid": "187613",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
    "id": "wta:187598",
    "sport": "wta",
    "league": "Open BLS de Limoges",
@@ -2514,131 +2417,11 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-16T05:00Z",
+   "startsAt": "2026-12-16T09:00Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "187598",
    "_cid": "187598",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:187609",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Maria Timofeeva vs TBD",
-   "home": "TBD",
-   "away": "Maria Timofeeva",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-16T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187609",
-   "_cid": "187609",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:187608",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Ekaterine Gorgodze vs Joanna Garland",
-   "home": "Joanna Garland",
-   "away": "Ekaterine Gorgodze",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-16T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187608",
-   "_cid": "187608",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:187607",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "TBD vs TBD",
-   "home": "TBD",
-   "away": "TBD",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-16T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187607",
-   "_cid": "187607",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:187606",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Jenny Lim vs Aneta Kucmova",
-   "home": "Aneta Kucmova",
-   "away": "Jenny Lim",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-16T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187606",
-   "_cid": "187606",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:187588",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Jessika Ponchet vs Amandine Monnot",
-   "home": "Amandine Monnot",
-   "away": "Jessika Ponchet",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-16T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187588",
-   "_cid": "187588",
    "markets": {},
    "espnUrl": null,
    "drawPossible": false,
@@ -2658,11 +2441,83 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-16T05:00Z",
+   "startsAt": "2026-12-16T10:30Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "187599",
    "_cid": "187599",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:187594",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "Elsa Jacquemot vs Sara Sorribes Tormo",
+   "home": "Sara Sorribes Tormo",
+   "away": "Elsa Jacquemot",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-16T12:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187594",
+   "_cid": "187594",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:187588",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "Jessika Ponchet vs Amandine Monnot",
+   "home": "Amandine Monnot",
+   "away": "Jessika Ponchet",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-16T13:30Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187588",
+   "_cid": "187588",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:187610",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "Liv Boulard vs Lisa Pigato",
+   "home": "Lisa Pigato",
+   "away": "Liv Boulard",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-16T16:30Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187610",
+   "_cid": "187610",
    "markets": {},
    "espnUrl": null,
    "drawPossible": false,
@@ -2826,6 +2681,30 @@
    "drawPossible": true
   },
   {
+   "id": "wta:187609",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "Maria Timofeeva vs TBD",
+   "home": "TBD",
+   "away": "Maria Timofeeva",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-16T18:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187609",
+   "_cid": "187609",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
    "id": "copadelrey:401938081",
    "sport": "copadelrey",
    "league": "Copa del Rey",
@@ -2846,8 +2725,8 @@
    "markets": {
     "h2h": {
      "outcome": "Atlético Madrid",
-     "bestOdds": 1.125,
-     "otherOdds": 17.0,
+     "bestOdds": 1.143,
+     "otherOdds": 16.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -4450,6 +4329,150 @@
    "drawPossible": false
   },
   {
+   "id": "wta:187606",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "Jenny Lim vs Aneta Kucmova",
+   "home": "Aneta Kucmova",
+   "away": "Jenny Lim",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-17T05:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187606",
+   "_cid": "187606",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:187607",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "TBD vs TBD",
+   "home": "TBD",
+   "away": "TBD",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-17T05:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187607",
+   "_cid": "187607",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:187608",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "Ekaterine Gorgodze vs Joanna Garland",
+   "home": "Joanna Garland",
+   "away": "Ekaterine Gorgodze",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-17T05:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187608",
+   "_cid": "187608",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:187613",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "Mia Ristic vs TBD",
+   "home": "TBD",
+   "away": "Mia Ristic",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-17T05:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187613",
+   "_cid": "187613",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:187614",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "TBD vs TBD",
+   "home": "TBD",
+   "away": "TBD",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-17T05:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187614",
+   "_cid": "187614",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:187615",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "TBD vs TBD",
+   "home": "TBD",
+   "away": "TBD",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-17T05:00Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187615",
+   "_cid": "187615",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
    "id": "copadelrey:401938068",
    "sport": "copadelrey",
    "league": "Copa del Rey",
@@ -4536,7 +4559,7 @@
    "markets": {
     "h2h": {
      "outcome": "Ajax Amsterdam",
-     "bestOdds": 1.444,
+     "bestOdds": 1.465,
      "otherOdds": 6.5,
      "bookCount": "1",
      "favSide": "home"
@@ -5508,8 +5531,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Francisco 49ers",
-     "bestOdds": 1.143,
-     "otherOdds": 6.04,
+     "bestOdds": 1.149,
+     "otherOdds": 5.87,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -5738,7 +5761,7 @@
    "drawPossible": false
   },
   {
-   "id": "wta:187605",
+   "id": "wta:187612",
    "sport": "wta",
    "league": "Open BLS de Limoges",
    "match": "TBD vs TBD",
@@ -5753,8 +5776,8 @@
    "startsAt": "2026-12-18T05:00Z",
    "state": "pre",
    "_path": "tennis/wta",
-   "_eid": "187605",
-   "_cid": "187605",
+   "_eid": "187612",
+   "_cid": "187612",
    "markets": {},
    "espnUrl": null,
    "drawPossible": false,
@@ -5786,7 +5809,7 @@
    "noMarketOk": true
   },
   {
-   "id": "wta:187612",
+   "id": "wta:187605",
    "sport": "wta",
    "league": "Open BLS de Limoges",
    "match": "TBD vs TBD",
@@ -5801,8 +5824,8 @@
    "startsAt": "2026-12-18T05:00Z",
    "state": "pre",
    "_path": "tennis/wta",
-   "_eid": "187612",
-   "_cid": "187612",
+   "_eid": "187605",
+   "_cid": "187605",
    "markets": {},
    "espnUrl": null,
    "drawPossible": false,
@@ -9508,8 +9531,8 @@
    "markets": {
     "h2h": {
      "outcome": "FC Groningen",
-     "bestOdds": 2.4,
-     "otherOdds": 2.55,
+     "bestOdds": 2.35,
+     "otherOdds": 2.6,
      "bookCount": "1",
      "favSide": "away"
     }
