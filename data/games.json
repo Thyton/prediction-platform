@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T21:48:51.625040+00:00",
+ "generatedAt": "2026-12-15T22:19:19.469950+00:00",
  "games": [
   {
    "id": "ncaab:401919854",
@@ -452,9 +452,9 @@
    "markets": {
     "h2h": {
      "outcome": "Sevilla",
-     "bestOdds": 6.0,
-     "otherOdds": 14.0,
-     "bookCount": "2",
+     "bestOdds": 1.556,
+     "otherOdds": 5.25,
+     "bookCount": "1",
      "favSide": "away"
     }
    },
@@ -475,7 +475,7 @@
    "homeId": "91",
    "awayId": "83",
    "startsAt": "2026-12-15T20:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/esp.copa_del_rey",
    "_eid": "401938080",
    "_cid": "401938080",
@@ -488,7 +488,7 @@
      "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401938080/barcelona-real-zaragoza",
    "drawPossible": true
   },
   {
@@ -505,12 +505,12 @@
    "homeId": "2504",
    "awayId": "2637",
    "startsAt": "2026-12-15T22:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401926121",
    "_cid": "401926121",
    "markets": {},
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926121/texas-college-prairie-view",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -527,20 +527,20 @@
    "homeId": "2405",
    "awayId": "2561",
    "startsAt": "2026-12-15T22:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401924885",
    "_cid": "401924885",
    "markets": {
     "h2h": {
      "outcome": "Siena Saints",
-     "bestOdds": 1.326,
-     "otherOdds": 3.47,
-     "bookCount": "1",
+     "bestOdds": 1.385,
+     "otherOdds": 3.2,
+     "bookCount": "2",
      "favSide": "away"
     }
    },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924885/siena-monmouth",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -557,20 +557,20 @@
    "homeId": "2413",
    "awayId": "2453",
    "startsAt": "2026-12-15T22:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401920968",
    "_cid": "401920968",
    "markets": {
     "h2h": {
      "outcome": "North Alabama Lions",
-     "bestOdds": 1.862,
-     "otherOdds": 1.962,
-     "bookCount": "1",
+     "bestOdds": 1.833,
+     "otherOdds": 2.0,
+     "bookCount": "2",
      "favSide": "away"
     }
    },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920968/north-alabama-morehead-st",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -966,8 +966,8 @@
    "markets": {
     "h2h": {
      "outcome": "VCU Rams",
-     "bestOdds": 1.015,
-     "otherOdds": 25.0,
+     "bestOdds": 1.018,
+     "otherOdds": 24.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1116,8 +1116,8 @@
    "markets": {
     "h2h": {
      "outcome": "Buffalo Sabres",
-     "bestOdds": 1.645,
-     "otherOdds": 2.3,
+     "bestOdds": 1.741,
+     "otherOdds": 2.14,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1146,8 +1146,8 @@
    "markets": {
     "h2h": {
      "outcome": "New Jersey Devils",
-     "bestOdds": 1.42,
-     "otherOdds": 2.95,
+     "bestOdds": 1.4,
+     "otherOdds": 3.05,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1392,8 +1392,8 @@
    "markets": {
     "h2h": {
      "outcome": "Little Rock Trojans",
-     "bestOdds": 1.478,
-     "otherOdds": 2.71,
+     "bestOdds": 1.513,
+     "otherOdds": 2.6,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2022,6 +2022,28 @@
    "drawPossible": false
   },
   {
+   "id": "esports-poly:9939064071",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "TravaMonaco vs POOHANK",
+   "home": "POOHANK",
+   "away": "TravaMonaco",
+   "startsAt": "2026-12-16T03:45:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "TravaMonaco",
+     "bestOdds": 1.136,
+     "otherOdds": 8.333,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
    "id": "nba:401910116",
    "sport": "nba",
    "league": "NBA",
@@ -2148,7 +2170,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:9818626444",
+   "id": "esports-poly:9955404659",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "ZOTIX vs ASTRAL",
@@ -2159,8 +2181,8 @@
    "markets": {
     "h2h": {
      "outcome": "ASTRAL",
-     "bestOdds": 1.274,
-     "otherOdds": 4.651,
+     "bestOdds": 1.258,
+     "otherOdds": 4.878,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2374,7 +2396,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:2009014555",
+   "id": "esports-poly:6948557899",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "magic vs Team Nemesis",
@@ -2516,7 +2538,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:8404872817",
+   "id": "esports-poly:1758621493",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "STATE vs Eternal Fire",
@@ -2527,8 +2549,8 @@
    "markets": {
     "h2h": {
      "outcome": "Eternal Fire",
-     "bestOdds": 1.575,
-     "otherOdds": 2.74,
+     "bestOdds": 1.626,
+     "otherOdds": 2.597,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2756,8 +2778,8 @@
    "markets": {
     "h2h": {
      "outcome": "Boston Celtics",
-     "bestOdds": 1.172,
-     "otherOdds": 5.34,
+     "bestOdds": 1.171,
+     "otherOdds": 5.35,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2813,7 +2835,15 @@
    "_path": "basketball/nba",
    "_eid": "401910119",
    "_cid": "401910119",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Detroit Pistons",
+     "bestOdds": 1.532,
+     "otherOdds": 2.57,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910119/suns-pistons",
    "drawPossible": false
   },
@@ -3533,7 +3563,15 @@
    "_path": "basketball/nba",
    "_eid": "401910125",
    "_cid": "401910125",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Miami Heat",
+     "bestOdds": 1.794,
+     "otherOdds": 2.06,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910125/heat-grizzlies",
    "drawPossible": false
   },
@@ -5293,7 +5331,7 @@
     "h2h": {
      "outcome": "San Francisco 49ers",
      "bestOdds": 1.147,
-     "otherOdds": 5.92,
+     "otherOdds": 5.94,
      "bookCount": "1",
      "favSide": "away"
     }
