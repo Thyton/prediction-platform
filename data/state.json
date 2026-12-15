@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T22:19:21.665597+00:00",
+ "generatedAt": "2026-12-15T22:49:52.068179+00:00",
  "picks": [
   {
    "gameId": "ncaab:401924885",
@@ -116,17 +116,6 @@
    ]
   },
   {
-   "gameId": "esports:135832",
-   "match": "Infinite Gaming vs Luminosity Cs Go",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:136153",
    "match": "Whynot Fr vs Fever Squad",
    "league": "Esports",
@@ -170,6 +159,17 @@
    ]
   },
   {
+   "gameId": "esports:135943",
+   "match": "Leo Se vs Komanda Cs",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401924885",
    "match": "Siena Saints @ Monmouth Hawks",
    "league": "NCAAB",
@@ -186,17 +186,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "ncaaf:401874403",
    "match": "Kennesaw State Owls @ Tulsa Golden Hurricane",
    "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.40 \u2192 1.56 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -521,7 +522,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.86 \u2192 1.70 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -589,17 +591,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:9939064071",
-   "match": "TravaMonaco vs POOHANK",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "nba:401910116",
    "match": "Denver Nuggets @ Portland Trail Blazers",
    "league": "NBA",
@@ -610,7 +601,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9955404659",
+   "gameId": "esports-poly:118361662",
    "match": "ZOTIX vs ASTRAL",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -652,7 +643,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6948557899",
+   "gameId": "esports-poly:7408179434",
    "match": "magic vs Team Nemesis",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -703,7 +694,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1758621493",
+   "gameId": "esports-poly:9761564645",
    "match": "STATE vs Eternal Fire",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
