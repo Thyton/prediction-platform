@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T13:09:11.517725+00:00",
+ "generatedAt": "2026-12-15T13:39:52.558999+00:00",
  "picks": [
   {
    "gameId": "ncaab:401924885",
@@ -29,37 +29,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "nfl:401873123",
-   "match": "Pittsburgh Steelers @ Jacksonville Jaguars",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nba:401910111",
-   "match": "New York Knicks @ Houston Rockets",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401924924",
-   "match": "Winthrop Eagles @ Wyoming Cowboys",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "nba:401910112",
    "match": "Atlanta Hawks @ Phoenix Suns",
@@ -185,8 +154,8 @@
    ]
   },
   {
-   "gameId": "esports:136108",
-   "match": "Tyloo Cs Go vs Markandlarry",
+   "gameId": "esports:135662",
+   "match": "Drama Esports vs Nice Try CS2",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -198,6 +167,28 @@
   {
    "gameId": "esports:135830",
    "match": "Monte vs Luminosity Cs Go",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:136187",
+   "match": "South Africa vs Iran CS2",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:136189",
+   "match": "Mongolia vs Romania",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -227,17 +218,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:8348127978",
-   "match": "South Africa vs Iran",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "gameId": "esports-poly:1309021471",
+   "match": "Zero Tenacity vs casinOK",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:3510057378",
+   "gameId": "esports-poly:4572398132",
    "match": "WBT vs Aimclub Academy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -248,7 +240,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9503871799",
+   "gameId": "esports-poly:2293163133",
    "match": "XMETA vs VELQOR",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -258,7 +250,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9946914456",
+   "gameId": "esports-poly:8447307947",
    "match": "Fire Flux Esports vs MOUZ NXT",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -301,7 +293,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8887773670",
+   "gameId": "esports-poly:4071742083",
    "match": "Infinite vs Monte",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -342,7 +334,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9283359290",
+   "gameId": "esports-poly:7235052119",
    "match": "WBT vs BBL",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -352,13 +344,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:2875244949",
+   "gameId": "esports-poly:2073917120",
    "match": "Level UP vs Spirit Academy",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1813,11 +1806,10 @@
    "gameId": "epl:401878738",
    "match": "Crystal Palace @ Sunderland",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.10 \u2192 2.30 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
