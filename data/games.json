@@ -1,33 +1,6 @@
 {
- "generatedAt": "2026-12-15T17:44:15.955723+00:00",
+ "generatedAt": "2026-12-15T18:14:39.115414+00:00",
  "games": [
-  {
-   "id": "esports:135662",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Drama Esports vs Nice Try CS2",
-   "home": "Nice Try CS2",
-   "away": "Drama Esports",
-   "startsAt": "2026-12-15T11:30:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Nice Try CS2",
-     "bestOdds": 1.003,
-     "otherOdds": 12.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
-   "drawPossible": false
-  },
   {
    "id": "esports:136188",
    "sport": "esports",
@@ -267,12 +240,39 @@
    "homeId": "284",
    "awayId": "2517",
    "startsAt": "2026-12-15T16:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401919854",
    "_cid": "401919854",
    "markets": {},
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919854/regis-college-stonehill",
+   "drawPossible": false
+  },
+  {
+   "id": "esports:135836",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Wbt vs Bbl",
+   "home": "Bbl",
+   "away": "Wbt",
+   "startsAt": "2026-12-15T17:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Bbl",
+     "bestOdds": 1.003,
+     "otherOdds": 9.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 1,
+   "mapScore": [
+    1,
+    0
+   ],
    "drawPossible": false
   },
   {
@@ -379,20 +379,20 @@
    "homeId": "21290",
    "awayId": "99",
    "startsAt": "2026-12-15T18:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/esp.copa_del_rey",
    "_eid": "401938086",
    "_cid": "401938086",
    "markets": {
     "h2h": {
      "outcome": "Málaga",
-     "bestOdds": 2.25,
-     "otherOdds": 3.1,
-     "bookCount": "1",
+     "bestOdds": 2.4,
+     "otherOdds": 3.25,
+     "bookCount": "2",
      "favSide": "away"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401938086/malaga-ce-europa",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -409,20 +409,20 @@
    "homeId": "17565",
    "awayId": "244",
    "startsAt": "2026-12-15T18:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/esp.copa_del_rey",
    "_eid": "401938071",
    "_cid": "401938071",
    "markets": {
     "h2h": {
      "outcome": "Real Betis",
-     "bestOdds": 1.444,
+     "bestOdds": 1.513,
      "otherOdds": 7.0,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "away"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401938071/real-betis-zamora-cf",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -676,50 +676,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:3682416901",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "WBT vs BBL",
-   "home": "BBL",
-   "away": "WBT",
-   "startsAt": "2026-12-15T23:00:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "BBL",
-     "bestOdds": 1.067,
-     "otherOdds": 16.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:7591961536",
-   "sport": "esports",
-   "league": "Esports · Dota 2",
-   "match": "Level UP vs Spirit Academy",
-   "home": "Spirit Academy",
-   "away": "Level UP",
-   "startsAt": "2026-12-15T23:00:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Spirit Academy",
-     "bestOdds": 1.064,
-     "otherOdds": 16.667,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
    "id": "ncaab:401916322",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -748,6 +704,28 @@
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401916322/stony-brook-ohio-state",
    "drawPossible": false
+  },
+  {
+   "id": "esports-poly:4737247743",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Fire Flux Esports vs Inner Circle Academy",
+   "home": "Inner Circle Academy",
+   "away": "Fire Flux Esports",
+   "startsAt": "2026-12-16T00:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Fire Flux Esports",
+     "bestOdds": 1.156,
+     "otherOdds": 7.407,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "ncaab:401909570",
@@ -1112,8 +1090,8 @@
    "markets": {
     "h2h": {
      "outcome": "NC State Wolfpack",
-     "bestOdds": 1.82,
-     "otherOdds": 2.01,
+     "bestOdds": 1.781,
+     "otherOdds": 2.06,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1292,8 +1270,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tampa Bay Lightning",
-     "bestOdds": 1.769,
-     "otherOdds": 2.1,
+     "bestOdds": 1.704,
+     "otherOdds": 2.2,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1330,6 +1308,28 @@
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892936/hurricanes-blue-jackets",
    "drawPossible": false
+  },
+  {
+   "id": "esports-poly:6568016814",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Spectre Esports vs WRAITH PCIFIC",
+   "home": "WRAITH PCIFIC",
+   "away": "Spectre Esports",
+   "startsAt": "2026-12-16T00:10:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "WRAITH PCIFIC",
+     "bestOdds": 1.227,
+     "otherOdds": 5.405,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "ncaab:401921137",
@@ -1458,7 +1458,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:5903971017",
+   "id": "esports-poly:9024842169",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Infinite vs Luminosity",
@@ -1480,7 +1480,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:7668329416",
+   "id": "esports-poly:8265235702",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "casinOK vs Red John",
@@ -1491,8 +1491,8 @@
    "markets": {
     "h2h": {
      "outcome": "casinOK",
-     "bestOdds": 1.399,
-     "otherOdds": 3.509,
+     "bestOdds": 1.37,
+     "otherOdds": 3.704,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1522,8 +1522,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Antonio Spurs",
-     "bestOdds": 1.515,
-     "otherOdds": 2.62,
+     "bestOdds": 1.476,
+     "otherOdds": 2.75,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1552,8 +1552,8 @@
    "markets": {
     "h2h": {
      "outcome": "Little Rock Trojans",
-     "bestOdds": 1.5,
-     "otherOdds": 2.64,
+     "bestOdds": 1.461,
+     "otherOdds": 2.78,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1604,8 +1604,8 @@
    "markets": {
     "h2h": {
      "outcome": "Drake Bulldogs",
-     "bestOdds": 1.581,
-     "otherOdds": 2.42,
+     "bestOdds": 1.562,
+     "otherOdds": 2.47,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1694,8 +1694,8 @@
    "markets": {
     "h2h": {
      "outcome": "St. Thomas Tommies",
-     "bestOdds": 1.368,
-     "otherOdds": 3.2,
+     "bestOdds": 1.394,
+     "otherOdds": 3.07,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1880,8 +1880,8 @@
    "markets": {
     "h2h": {
      "outcome": "Sam Houston Bearkats",
-     "bestOdds": 1.427,
-     "otherOdds": 2.91,
+     "bestOdds": 1.377,
+     "otherOdds": 3.15,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1992,8 +1992,8 @@
    "markets": {
     "h2h": {
      "outcome": "New Mexico State Aggies",
-     "bestOdds": 1.775,
-     "otherOdds": 2.07,
+     "bestOdds": 1.73,
+     "otherOdds": 2.13,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2512,7 +2512,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:9857102786",
+   "id": "esports-poly:8314562105",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "magic vs Team Nemesis",
@@ -2584,8 +2584,8 @@
    "markets": {
     "h2h": {
      "outcome": "Deportivo",
-     "bestOdds": 2.05,
-     "otherOdds": 3.35,
+     "bestOdds": 2.0,
+     "otherOdds": 3.55,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -7671,11 +7671,11 @@
    "_cid": "401880087",
    "markets": {
     "h2h": {
-     "outcome": "Bristol City",
-     "bestOdds": 2.45,
-     "otherOdds": 2.65,
+     "outcome": "Cardiff City",
+     "bestOdds": 2.5,
+     "otherOdds": 2.6,
      "bookCount": "1",
-     "favSide": "home"
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401880087/cardiff-city-bristol-city",
@@ -10377,7 +10377,15 @@
    "_path": "soccer/por.1",
    "_eid": "401885363",
    "_cid": "401885363",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Braga",
+     "bestOdds": 1.323,
+     "otherOdds": 8.0,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885363/academico-de-viseu-braga",
    "drawPossible": true
   },
@@ -10399,7 +10407,15 @@
    "_path": "soccer/por.1",
    "_eid": "401885358",
    "_cid": "401885358",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Sporting CP",
+     "bestOdds": 1.174,
+     "otherOdds": 11.0,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885358/estoril-sporting-cp",
    "drawPossible": true
   }

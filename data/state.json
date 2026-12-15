@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T17:44:18.166873+00:00",
+ "generatedAt": "2026-12-15T18:14:40.911302+00:00",
  "picks": [
   {
    "gameId": "ncaab:401924885",
@@ -29,17 +29,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "esports:135662",
-   "match": "Drama Esports vs Nice Try CS2",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "esports:136188",
    "match": "Argentina vs Australia",
@@ -118,23 +107,36 @@
    ]
   },
   {
+   "gameId": "esports:135836",
+   "match": "Wbt vs Bbl",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "copadelrey:401938086",
    "match": "M\u00e1laga @ CE Europa",
    "league": "Copa del Rey",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.15 \u2192 2.40 (-10%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "copadelrey:401938071",
    "match": "Real Betis @ Zamora CF",
    "league": "Copa del Rey",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.39 \u2192 1.51 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -203,31 +205,20 @@
    ]
   },
   {
-   "gameId": "esports-poly:3682416901",
-   "match": "WBT vs BBL",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:7591961536",
-   "match": "Level UP vs Spirit Academy",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "ncaab:401916322",
    "match": "Stony Brook Seawolves @ Ohio State Buckeyes",
    "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:4737247743",
+   "match": "Fire Flux Esports vs Inner Circle Academy",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -395,6 +386,17 @@
    ]
   },
   {
+   "gameId": "esports-poly:6568016814",
+   "match": "Spectre Esports vs WRAITH PCIFIC",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401917943",
    "match": "East Texas A&M Lions @ Central Arkansas Bears",
    "league": "NCAAB",
@@ -416,7 +418,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5903971017",
+   "gameId": "esports-poly:9024842169",
    "match": "Infinite vs Luminosity",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -426,7 +428,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7668329416",
+   "gameId": "esports-poly:8265235702",
    "match": "casinOK vs Red John",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -534,7 +536,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.52 \u2192 1.38 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -674,7 +677,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9857102786",
+   "gameId": "esports-poly:8314562105",
    "match": "magic vs Team Nemesis",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2044,6 +2047,28 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ligapt:401885363",
+   "match": "Acad\u00e9mico de Viseu @ Braga",
+   "league": "Portugal Primeira Liga",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ligapt:401885358",
+   "match": "Estoril @ Sporting CP",
+   "league": "Portugal Primeira Liga",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
