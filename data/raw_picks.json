@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T03:59:08.857467+00:00",
+ "generatedAt": "2026-12-15T04:29:43.274960+00:00",
  "picks": [
   {
    "gameId": "ncaab:401924885",
@@ -118,16 +118,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401922235",
-   "match": "Queens University Royals @ Sacred Heart Pioneers",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "esports:135987",
    "match": "Magic Ru vs Wbt Academy",
@@ -374,11 +364,10 @@
    "gameId": "nba:401910111",
    "match": "New York Knicks @ Houston Rockets",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.76 \u2192 1.98 (-11%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -399,7 +388,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -409,23 +398,22 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
-   "gameId": "ncaab:401917573",
-   "match": "Santa Clara Broncos @ McNeese Cowboys",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.62 \u2192 2.28 (-29%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "ncaab:401925945",
    "match": "Denver Pioneers @ Utah Tech Trailblazers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401917573",
+   "match": "Santa Clara Broncos @ McNeese Cowboys",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
@@ -451,7 +439,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.65 \u2192 2.30 (-28%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.68 \u2192 2.30 (-27%) \u2014 money moving the other way"
    ]
   },
   {
@@ -462,18 +450,17 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.40 \u2192 1.60 (-13%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ncaab:401921737",
    "match": "Arizona State Sun Devils @ Oregon State Beavers",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.80 \u2192 1.96 (-8%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -498,7 +485,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4655844084",
+   "gameId": "esports-poly:3792161328",
    "match": "G2 Ares vs GenOne",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -508,7 +495,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6996279760",
+   "gameId": "esports-poly:1640599345",
    "match": "Monte vs Luminosity",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -953,13 +940,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:5542132245",
+   "gameId": "esports-poly:5098445269",
    "match": "NEXT vs Lazer Cats",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -2157,10 +2145,11 @@
    "gameId": "seriea:401874777",
    "match": "Napoli @ Atalanta",
    "league": "Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.10 \u2192 2.30 (-9%) \u2014 money moving the other way"
    ]
   },
   {
