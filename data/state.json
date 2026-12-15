@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T22:49:52.068179+00:00",
+ "generatedAt": "2026-12-15T23:20:20.165629+00:00",
  "picks": [
   {
    "gameId": "ncaab:401924885",
@@ -43,17 +43,6 @@
   {
    "gameId": "esports:135995",
    "match": "Sokerorg vs Basement Boys",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:136156",
-   "match": "Jobmens vs Galaxy Gaming",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -183,10 +172,11 @@
    "gameId": "ncaab:401920968",
    "match": "North Alabama Lions @ Morehead State Eagles",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.79 \u2192 2.00 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -197,7 +187,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.40 \u2192 1.56 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.40 \u2192 1.81 (-23%) \u2014 money moving the other way"
    ]
   },
   {
@@ -207,7 +197,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -601,8 +591,19 @@
    ]
   },
   {
-   "gameId": "esports-poly:118361662",
+   "gameId": "esports-poly:6333044402",
    "match": "ZOTIX vs ASTRAL",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:667518596",
+   "match": "NEXT vs Lazer Cats",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -643,7 +644,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7408179434",
+   "gameId": "esports-poly:4839826506",
    "match": "magic vs Team Nemesis",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -694,7 +695,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9761564645",
+   "gameId": "esports-poly:7160214470",
    "match": "STATE vs Eternal Fire",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
