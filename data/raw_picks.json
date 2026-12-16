@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T21:18:10.307468+00:00",
+ "generatedAt": "2026-12-16T21:49:03.857980+00:00",
  "picks": [
   {
    "gameId": "superlig:401888218",
@@ -96,17 +96,6 @@
  ],
  "alerts": [
   {
-   "gameId": "esports:136003",
-   "match": "Inner Circle Academy vs Metizport",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "copadelrey:401938088",
    "match": "Albacete @ Castell\u00f3n",
    "league": "Copa del Rey",
@@ -141,6 +130,17 @@
   {
    "gameId": "esports:136157",
    "match": "Against All Authority vs Ex Noscope Esports",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:136160",
+   "match": "Galaxy Gaming vs Bad Beavers",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -215,17 +215,6 @@
    ]
   },
   {
-   "gameId": "esports:135891",
-   "match": "Big Academy vs Abt Esports",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:135892",
    "match": "Semperfi Esports vs Rebels Gaming Cs",
    "league": "Esports",
@@ -237,7 +226,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9138122440",
+   "gameId": "esports-poly:5458638189",
    "match": "Inner Circle Academy vs WBT Academy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -266,7 +255,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.95 \u2192 2.30 (-15%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.91 \u2192 5.00 (-62%) \u2014 money moving the other way"
    ]
   },
   {
@@ -285,22 +274,33 @@
    "gameId": "copadelrey:401938069",
    "match": "Valencia @ Sant Andreu",
    "league": "Copa del Rey",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.83 \u2192 1.67 (+10%) \u2014 market confirming"
+    "Thin market: only 2 books quoting",
+    "Big underdog priced: market implies low confidence",
+    "Drift against the favourite: 1.80 \u2192 8.50 (-79%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "esports-poly:4979829413",
-   "match": "CyberHero vs Team Synapse",
-   "league": "Esports \u00b7 Dota 2",
+   "gameId": "esports:135893",
+   "match": "Big Academy vs Famalicao",
+   "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:8007018848",
+   "match": "CyberHero vs Team Synapse",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -418,7 +418,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.89 \u2192 1.56 (+21%) \u2014 market confirming"
+    "Steam: favourite shortened 1.89 \u2192 1.47 (+29%) \u2014 market confirming"
    ]
   },
   {
@@ -641,7 +641,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.81 \u2192 1.62 (+12%) \u2014 market confirming"
+    "Steam: favourite shortened 1.81 \u2192 1.60 (+13%) \u2014 market confirming"
    ]
   },
   {
@@ -891,6 +891,17 @@
    ]
   },
   {
+   "gameId": "esports-poly:4123394776",
+   "match": "ABT Esports vs Rebels Gaming",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "nhl:401892945",
    "match": "San Jose Sharks @ Vegas Golden Knights",
    "league": "NHL",
@@ -912,17 +923,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:3219288885",
+   "gameId": "esports-poly:5080908445",
    "match": "Turma do Pagode vs DENDELE CS",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:8086655073",
+   "gameId": "esports-poly:9575552320",
    "match": "North Macedonia vs Indonesia",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
