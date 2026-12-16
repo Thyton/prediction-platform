@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T22:50:30.118573+00:00",
+ "generatedAt": "2026-12-16T23:21:02.197053+00:00",
  "games": [
   {
    "id": "ncaab:401928400",
@@ -158,6 +158,33 @@
    "drawPossible": true
   },
   {
+   "id": "esports:136002",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Sokerorg vs Team Nemesis Cs",
+   "home": "Team Nemesis Cs",
+   "away": "Sokerorg",
+   "startsAt": "2026-12-16T18:40:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Team Nemesis Cs",
+     "bestOdds": 1.06,
+     "otherOdds": 7.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    1,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:136159",
    "sport": "esports",
    "league": "Esports",
@@ -198,33 +225,6 @@
      "outcome": "Galaxy Gaming",
      "bestOdds": 1.3,
      "otherOdds": 3.24,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    1,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:136158",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Fever Squad vs Defeaters Fi",
-   "home": "Defeaters Fi",
-   "away": "Fever Squad",
-   "startsAt": "2026-12-16T18:45:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Fever Squad",
-     "bestOdds": 1.37,
-     "otherOdds": 2.83,
      "bookCount": "1",
      "favSide": "away",
      "source": "bo3"
@@ -293,60 +293,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:136116",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "1wing Lab vs Masq",
-   "home": "Masq",
-   "away": "1wing Lab",
-   "startsAt": "2026-12-16T19:15:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "1wing Lab",
-     "bestOdds": 1.04,
-     "otherOdds": 9.2,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    0,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:136115",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Boysband vs Borealis",
-   "home": "Borealis",
-   "away": "Boysband",
-   "startsAt": "2026-12-16T19:15:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Boysband",
-     "bestOdds": 1.01,
-     "otherOdds": 12.0,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    0,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "esports:135844",
    "sport": "esports",
    "league": "Esports",
@@ -374,7 +320,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:7992954169",
+   "id": "esports-poly:3644443984",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Inner Circle Academy vs WBT Academy",
@@ -570,7 +516,61 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:5644241797",
+   "id": "esports:135895",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Semperfi Esports vs Big Academy",
+   "home": "Big Academy",
+   "away": "Semperfi Esports",
+   "startsAt": "2026-12-16T22:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Big Academy",
+     "bestOdds": 1.03,
+     "otherOdds": 10.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 1,
+   "mapScore": [
+    1,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:135896",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Abt Esports vs Famalicao",
+   "home": "Famalicao",
+   "away": "Abt Esports",
+   "startsAt": "2026-12-16T22:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Famalicao",
+     "bestOdds": 1.008,
+     "otherOdds": 11.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 1,
+   "mapScore": [
+    1,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports-poly:1327842279",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "CyberHero vs Team Synapse",
@@ -605,20 +605,20 @@
    "homeId": "171",
    "awayId": "2450",
    "startsAt": "2026-12-16T23:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401924708",
    "_cid": "401924708",
    "markets": {
     "h2h": {
      "outcome": "Columbia Lions",
-     "bestOdds": 1.156,
+     "bestOdds": 1.225,
      "otherOdds": 5.79,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924708/norfolk-st-columbia",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -635,12 +635,12 @@
    "homeId": "2349",
    "awayId": "524",
    "startsAt": "2026-12-16T23:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401923450",
    "_cid": "401923450",
    "markets": {},
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401923450/fisher-umass-lowell",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -657,7 +657,7 @@
    "homeId": "61",
    "awayId": "2698",
    "startsAt": "2026-12-16T23:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401906788",
    "_cid": "401906788",
@@ -666,11 +666,11 @@
      "outcome": "Georgia Bulldogs",
      "bestOdds": 1.01,
      "otherOdds": 40.0,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906788/west-georgia-georgia",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -896,8 +896,8 @@
    "markets": {
     "h2h": {
      "outcome": "Charlotte Hornets",
-     "bestOdds": 1.625,
-     "otherOdds": 2.35,
+     "bestOdds": 1.602,
+     "otherOdds": 2.39,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -926,8 +926,8 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Pistons",
-     "bestOdds": 1.495,
-     "otherOdds": 2.68,
+     "bestOdds": 1.49,
+     "otherOdds": 2.7,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1139,15 +1139,7 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401922256",
    "_cid": "401922256",
-   "markets": {
-    "h2h": {
-     "outcome": "West Florida Argonauts",
-     "bestOdds": 1.483,
-     "otherOdds": 2.7,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
+   "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922256/alabama-st-west-florida",
    "drawPossible": false
   },
@@ -1262,8 +1254,8 @@
    "markets": {
     "h2h": {
      "outcome": "Elon Phoenix",
-     "bestOdds": 1.45,
-     "otherOdds": 2.81,
+     "bestOdds": 1.433,
+     "otherOdds": 2.89,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1412,8 +1404,8 @@
    "markets": {
     "h2h": {
      "outcome": "North Florida Ospreys",
-     "bestOdds": 1.69,
-     "otherOdds": 2.2,
+     "bestOdds": 1.735,
+     "otherOdds": 2.13,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1442,8 +1434,8 @@
    "markets": {
     "h2h": {
      "outcome": "St. Bonaventure Bonnies",
-     "bestOdds": 1.045,
-     "otherOdds": 14.0,
+     "bestOdds": 1.048,
+     "otherOdds": 13.2,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1671,15 +1663,7 @@
    "_path": "basketball/nba",
    "_eid": "401910123",
    "_cid": "401910123",
-   "markets": {
-    "h2h": {
-     "outcome": "Toronto Raptors",
-     "bestOdds": 1.578,
-     "otherOdds": 2.45,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
+   "markets": {},
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors",
    "drawPossible": false
   },
@@ -1764,8 +1748,8 @@
    "markets": {
     "h2h": {
      "outcome": "Fresno State Bulldogs",
-     "bestOdds": 1.645,
-     "otherOdds": 2.3,
+     "bestOdds": 1.676,
+     "otherOdds": 2.24,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1823,11 +1807,11 @@
    "_cid": "401910124",
    "markets": {
     "h2h": {
-     "outcome": "Utah Jazz",
-     "bestOdds": 1.909,
-     "otherOdds": 1.926,
+     "outcome": "Chicago Bulls",
+     "bestOdds": 1.917,
+     "otherOdds": 1.917,
      "bookCount": "1",
-     "favSide": "away"
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910124/jazz-bulls",
@@ -1854,8 +1838,8 @@
    "markets": {
     "h2h": {
      "outcome": "Miami Heat",
-     "bestOdds": 1.862,
-     "otherOdds": 1.98,
+     "bestOdds": 1.833,
+     "otherOdds": 2.01,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1884,8 +1868,8 @@
    "markets": {
     "h2h": {
      "outcome": "New York Knicks",
-     "bestOdds": 1.413,
-     "otherOdds": 2.99,
+     "bestOdds": 1.394,
+     "otherOdds": 3.09,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1914,8 +1898,8 @@
    "markets": {
     "h2h": {
      "outcome": "Oklahoma City Thunder",
-     "bestOdds": 1.143,
-     "otherOdds": 6.03,
+     "bestOdds": 1.141,
+     "otherOdds": 6.06,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2444,8 +2428,8 @@
    "markets": {
     "h2h": {
      "outcome": "Anaheim Ducks",
-     "bestOdds": 1.36,
-     "otherOdds": 3.25,
+     "bestOdds": 1.377,
+     "otherOdds": 3.15,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2504,8 +2488,8 @@
    "markets": {
     "h2h": {
      "outcome": "Vegas Golden Knights",
-     "bestOdds": 1.42,
-     "otherOdds": 2.95,
+     "bestOdds": 1.4,
+     "otherOdds": 3.05,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2544,17 +2528,17 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:4121500887",
+   "id": "esports-poly:9178865733",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
-   "match": "Turma do Pagode vs DENDELE CS",
-   "home": "DENDELE CS",
-   "away": "Turma do Pagode",
-   "startsAt": "2026-12-17T04:00:00Z",
+   "match": "FC Famalicão Esports vs Rebels Gaming",
+   "home": "Rebels Gaming",
+   "away": "FC Famalicão Esports",
+   "startsAt": "2026-12-17T05:15:00Z",
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "DENDELE CS",
+     "outcome": "Rebels Gaming",
      "bestOdds": 1.6,
      "otherOdds": 2.667,
      "bookCount": "1",
@@ -2566,21 +2550,21 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:2224673736",
+   "id": "esports-poly:8297305677",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
-   "match": "SemperFi Esports vs BIG Academy",
-   "home": "BIG Academy",
+   "match": "SemperFi Esports vs ABT Esports",
+   "home": "ABT Esports",
    "away": "SemperFi Esports",
-   "startsAt": "2026-12-17T04:00:00Z",
+   "startsAt": "2026-12-17T05:20:00Z",
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "BIG Academy",
-     "bestOdds": 1.087,
-     "otherOdds": 12.5,
+     "outcome": "SemperFi Esports",
+     "bestOdds": 1.802,
+     "otherOdds": 2.247,
      "bookCount": "1",
-     "favSide": "home",
+     "favSide": "away",
      "source": "polymarket"
     }
    },
@@ -2588,7 +2572,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:1201419860",
+   "id": "esports-poly:4147774476",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "North Macedonia vs Indonesia",
@@ -2599,8 +2583,8 @@
    "markets": {
     "h2h": {
      "outcome": "Indonesia",
-     "bestOdds": 1.17,
-     "otherOdds": 6.897,
+     "bestOdds": 1.143,
+     "otherOdds": 8.0,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -3900,8 +3884,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Francisco 49ers",
-     "bestOdds": 1.147,
-     "otherOdds": 5.91,
+     "bestOdds": 1.154,
+     "otherOdds": 5.76,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -8649,7 +8633,7 @@
    "home": "Yale Bulldogs",
    "away": "St. Joseph's Brooklyn Bears",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png",
-   "awayLogo": null,
+   "awayLogo": "https://a.espncdn.com/guid/551b5ad3-f40b-3861-8449-5ab70abbe563/logos/default.png",
    "homeAbbr": "YALE",
    "awayAbbr": "SJBK",
    "homeId": "43",
@@ -9646,8 +9630,8 @@
    "markets": {
     "h2h": {
      "outcome": "Miami Hurricanes",
-     "bestOdds": 1.308,
-     "otherOdds": 3.6,
+     "bestOdds": 1.29,
+     "otherOdds": 3.75,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -11390,7 +11374,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:4003225580",
+   "id": "esports-poly:2561311413",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Team Synapse vs HULIGANI",

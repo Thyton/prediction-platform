@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T22:50:33.145882+00:00",
+ "generatedAt": "2026-12-16T23:21:04.989094+00:00",
  "picks": [
   {
    "gameId": "superlig:401888218",
@@ -128,6 +128,17 @@
    ]
   },
   {
+   "gameId": "esports:136002",
+   "match": "Sokerorg vs Team Nemesis Cs",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:136159",
    "match": "Sparx Ru vs Ryba67",
    "league": "Esports",
@@ -146,16 +157,6 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:136158",
-   "match": "Fever Squad vs Defeaters Fi",
-   "league": "Esports",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -180,28 +181,6 @@
    ]
   },
   {
-   "gameId": "esports:136116",
-   "match": "1wing Lab vs Masq",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:136115",
-   "match": "Boysband vs Borealis",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:135844",
    "match": "9ine vs Bbl",
    "league": "Esports",
@@ -213,7 +192,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7992954169",
+   "gameId": "esports-poly:3644443984",
    "match": "Inner Circle Academy vs WBT Academy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -287,7 +266,29 @@
    ]
   },
   {
-   "gameId": "esports-poly:5644241797",
+   "gameId": "esports:135895",
+   "match": "Semperfi Esports vs Big Academy",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports:135896",
+   "match": "Abt Esports vs Famalicao",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1327842279",
    "match": "CyberHero vs Team Synapse",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -303,7 +304,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -314,7 +315,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -446,16 +447,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401922256",
-   "match": "Alabama State Hornets @ West Florida Argonauts",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaab:401922243",
    "match": "Stetson Hatters @ Wright State Raiders",
    "league": "NCAAB",
@@ -496,7 +487,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.73 \u2192 1.45 (+19%) \u2014 market confirming"
+    "Steam: favourite shortened 1.69 \u2192 1.43 (+18%) \u2014 market confirming"
    ]
   },
   {
@@ -627,17 +618,6 @@
    ]
   },
   {
-   "gameId": "nba:401910123",
-   "match": "San Antonio Spurs @ Toronto Raptors",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.84 \u2192 1.58 (+17%) \u2014 market confirming"
-   ]
-  },
-  {
    "gameId": "ncaab:401920981",
    "match": "South Carolina State Bulldogs @ Chattanooga Mocs",
    "league": "NCAAB",
@@ -687,7 +667,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.74 \u2192 1.91 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.74 \u2192 1.92 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -905,8 +885,8 @@
    ]
   },
   {
-   "gameId": "esports-poly:4121500887",
-   "match": "Turma do Pagode vs DENDELE CS",
+   "gameId": "esports-poly:9178865733",
+   "match": "FC Famalic\u00e3o Esports vs Rebels Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
@@ -915,18 +895,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:2224673736",
-   "match": "SemperFi Esports vs BIG Academy",
+   "gameId": "esports-poly:8297305677",
+   "match": "SemperFi Esports vs ABT Esports",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
-   "gameId": "esports-poly:1201419860",
+   "gameId": "esports-poly:4147774476",
    "match": "North Macedonia vs Indonesia",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -2426,7 +2405,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4003225580",
+   "gameId": "esports-poly:2561311413",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
