@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T18:45:06.657112+00:00",
+ "generatedAt": "2026-12-16T19:15:40.727694+00:00",
  "picks": [
   {
    "gameId": "superlig:401888218",
@@ -107,6 +107,17 @@
    ]
   },
   {
+   "gameId": "esports:135839",
+   "match": "Hype Tech vs B8",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "esports:135833",
    "match": "Infinite Gaming vs Monte",
    "league": "Esports",
@@ -198,10 +209,11 @@
    "gameId": "copadelrey:401938088",
    "match": "Albacete @ Castell\u00f3n",
    "league": "Copa del Rey",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.56 \u2192 1.77 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -211,7 +223,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Steam: favourite shortened 2.50 \u2192 2.20 (+14%) \u2014 market confirming"
    ]
   },
@@ -223,11 +235,11 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.29 \u2192 2.35 (-45%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.28 \u2192 1.57 (-19%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "esports-poly:2754643587",
+   "gameId": "esports-poly:1860103225",
    "match": "Inner Circle Academy vs WBT Academy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -255,8 +267,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.05 \u2192 1.83 (+12%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -267,7 +278,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.83 \u2192 1.67 (+10%) \u2014 market confirming"
+    "Steam: favourite shortened 1.83 \u2192 1.65 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -278,11 +289,11 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.95 \u2192 1.74 (+12%) \u2014 market confirming"
+    "Steam: favourite shortened 1.95 \u2192 1.69 (+16%) \u2014 market confirming"
    ]
   },
   {
-   "gameId": "esports-poly:5379804644",
+   "gameId": "esports-poly:9391276850",
    "match": "CyberHero vs Team Synapse",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -361,28 +372,6 @@
    "gameId": "ncaab:401909521",
    "match": "Sacred Heart Pioneers @ Georgetown Hoyas",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:8896714497",
-   "match": "Team Lynx vs Team Synapse",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:2468586223",
-   "match": "Inner Circle Academy vs Metizport",
-   "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -514,7 +503,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.79 \u2192 1.54 (+16%) \u2014 market confirming"
+    "Steam: favourite shortened 1.75 \u2192 1.49 (+17%) \u2014 market confirming"
    ]
   },
   {
@@ -634,8 +623,19 @@
    ]
   },
   {
-   "gameId": "esports-poly:9468440053",
+   "gameId": "esports-poly:2404260775",
    "match": "SemperFi Esports vs FC Famalic\u00e3o Esports",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:2766946139",
+   "match": "BIG Academy vs Rebels Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
@@ -661,7 +661,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.81 \u2192 1.65 (+10%) \u2014 market confirming"
+    "Steam: favourite shortened 1.81 \u2192 1.62 (+12%) \u2014 market confirming"
    ]
   },
   {
@@ -707,7 +707,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8474895404",
+   "gameId": "esports-poly:6941197790",
    "match": "PURE vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -717,7 +717,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4898788246",
+   "gameId": "esports-poly:3303874955",
    "match": "MODUS vs Dawn Bulls",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -834,6 +834,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:3715878928",
+   "match": "9INE vs BBL",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nba:401910128",
    "match": "Milwaukee Bucks @ Houston Rockets",
    "league": "NBA",
@@ -867,7 +877,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3497286156",
+   "gameId": "esports-poly:5114671009",
    "match": "Leones vs 9z Team",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -962,7 +972,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9957007067",
+   "gameId": "esports-poly:8905392310",
    "match": "North Macedonia vs Indonesia",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
