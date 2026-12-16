@@ -1,36 +1,6 @@
 {
- "generatedAt": "2026-12-16T10:34:45.864339+00:00",
+ "generatedAt": "2026-12-16T11:05:19.356973+00:00",
  "games": [
-  {
-   "id": "ncaab:401916322",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Stony Brook Seawolves @ Ohio State Buckeyes",
-   "home": "Ohio State Buckeyes",
-   "away": "Stony Brook Seawolves",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png",
-   "homeAbbr": "OSU",
-   "awayAbbr": "STBK",
-   "homeId": "194",
-   "awayId": "2619",
-   "startsAt": "2026-12-15T23:00Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401916322",
-   "_cid": "401916322",
-   "markets": {
-    "h2h": {
-     "outcome": "Ohio State Buckeyes",
-     "bestOdds": 1.034,
-     "otherOdds": 16.6,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401916322/stony-brook-ohio-state",
-   "drawPossible": false
-  },
   {
    "id": "ncaab:401909570",
    "sport": "ncaab",
@@ -1098,51 +1068,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:136288",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Empire vs Marsborne",
-   "home": "Marsborne",
-   "away": "Empire",
-   "startsAt": "2026-12-16T01:10:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Marsborne",
-     "bestOdds": 1.13,
-     "otherOdds": 5.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:136291",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Nutorious vs Team Villainous",
-   "home": "Team Villainous",
-   "away": "Nutorious",
-   "startsAt": "2026-12-16T01:30:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    1,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "ncaab:401928798",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -1405,24 +1330,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports:136289",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Chicken Coop Esports vs Iowa Stormboar",
-   "home": "Iowa Stormboar",
-   "away": "Chicken Coop Esports",
-   "startsAt": "2026-12-16T02:10:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
-   "drawPossible": false
-  },
-  {
    "id": "nhl:401892941",
    "sport": "nhl",
    "league": "NHL",
@@ -1576,6 +1483,60 @@
    "drawPossible": false
   },
   {
+   "id": "esports:136337",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Diamond Dogs vs Oasis Gaming Cs",
+   "home": "Oasis Gaming Cs",
+   "away": "Diamond Dogs",
+   "startsAt": "2026-12-16T09:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Diamond Dogs",
+     "bestOdds": 1.01,
+     "otherOdds": 11.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "a",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:135817",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Coinstep United vs Alliance Cs",
+   "home": "Alliance Cs",
+   "away": "Coinstep United",
+   "startsAt": "2026-12-16T09:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Alliance Cs",
+     "bestOdds": 1.01,
+     "otherOdds": 14.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "wta:187598",
    "sport": "wta",
    "league": "Open BLS de Limoges",
@@ -1598,6 +1559,33 @@
    "drawPossible": false,
    "tournament": "Open BLS de Limoges",
    "noMarketOk": true
+  },
+  {
+   "id": "esports:136190",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Iran CS2 vs Romania",
+   "home": "Romania",
+   "away": "Iran CS2",
+   "startsAt": "2026-12-16T09:30:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Romania",
+     "bestOdds": 1.06,
+     "otherOdds": 7.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "b",
+   "boType": 1,
+   "mapScore": [
+    1,
+    0
+   ],
+   "drawPossible": false
   },
   {
    "id": "esports:136192",
@@ -1654,6 +1642,24 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135874",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Wbt Academy vs Next Se",
+   "home": "Next Se",
+   "away": "Wbt Academy",
+   "startsAt": "2026-12-16T10:20:00.000+00:00",
+   "state": "finished",
+   "markets": {},
+   "tier": "b",
+   "boType": 1,
+   "mapScore": [
+    0,
+    1
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "wta:187599",
    "sport": "wta",
    "league": "Open BLS de Limoges",
@@ -1666,7 +1672,7 @@
    "awayAbbr": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2026-12-16T11:00Z",
+   "startsAt": "2026-12-16T11:20Z",
    "state": "pre",
    "_path": "tennis/wta",
    "_eid": "187599",
@@ -1744,41 +1750,19 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:9151116831",
+   "id": "esports-poly:3322541660",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "ZOTIX vs ASTRAL",
    "home": "ASTRAL",
    "away": "ZOTIX",
-   "startsAt": "2026-12-16T16:10:00Z",
+   "startsAt": "2026-12-16T16:25:00Z",
    "state": "pre",
    "markets": {
     "h2h": {
      "outcome": "ASTRAL",
-     "bestOdds": 1.299,
-     "otherOdds": 4.348,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:5218408117",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "ex-Alter Ego vs Lynn Vision",
-   "home": "Lynn Vision",
-   "away": "ex-Alter Ego",
-   "startsAt": "2026-12-16T16:20:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Lynn Vision",
-     "bestOdds": 1.13,
-     "otherOdds": 8.696,
+     "bestOdds": 1.429,
+     "otherOdds": 3.333,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1810,6 +1794,28 @@
    "drawPossible": false,
    "tournament": "Open BLS de Limoges",
    "noMarketOk": true
+  },
+  {
+   "id": "esports-poly:1103640372",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "MODUS vs 7Hope eSports",
+   "home": "7Hope eSports",
+   "away": "MODUS",
+   "startsAt": "2026-12-16T17:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "MODUS",
+     "bestOdds": 1.143,
+     "otherOdds": 8.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "ncaab:401928400",
@@ -1878,13 +1884,13 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:7265743010",
+   "id": "esports-poly:3337127077",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "ASTRAL vs WBT Academy",
    "home": "WBT Academy",
    "away": "ASTRAL",
-   "startsAt": "2026-12-16T17:30:00Z",
+   "startsAt": "2026-12-16T17:45:00Z",
    "state": "pre",
    "markets": {
     "h2h": {
@@ -1900,7 +1906,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:9606151645",
+   "id": "esports-poly:4710554297",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "9INE vs HOTU",
@@ -1922,7 +1928,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:5994047549",
+   "id": "esports-poly:5910098780",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "PURE vs Heroic",
@@ -1944,7 +1950,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:6160885471",
+   "id": "esports-poly:1542576053",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "ILLYRIANS vs Inner Circle Esports",
@@ -1955,8 +1961,8 @@
    "markets": {
     "h2h": {
      "outcome": "Inner Circle Esports",
-     "bestOdds": 1.333,
-     "otherOdds": 4.0,
+     "bestOdds": 1.316,
+     "otherOdds": 4.167,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2080,29 +2086,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:7441648541",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "ZOTIX vs Lazer Cats",
-   "home": "Lazer Cats",
-   "away": "ZOTIX",
-   "startsAt": "2026-12-16T18:45:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Lazer Cats",
-     "bestOdds": 1.361,
-     "otherOdds": 3.774,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:5252836339",
+   "id": "esports-poly:1655982162",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "magic vs Team Nemesis",
@@ -2112,33 +2096,11 @@
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "magic",
-     "bestOdds": 1.852,
-     "otherOdds": 2.174,
+     "outcome": "Team Nemesis",
+     "bestOdds": 1.961,
+     "otherOdds": 2.041,
      "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:3872087834",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "fnatic vs Metizport",
-   "home": "Metizport",
-   "away": "fnatic",
-   "startsAt": "2026-12-16T20:00:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "fnatic",
-     "bestOdds": 1.6,
-     "otherOdds": 2.667,
-     "bookCount": "1",
-     "favSide": "away",
+     "favSide": "home",
      "source": "polymarket"
     }
    },
@@ -2167,7 +2129,7 @@
     "h2h": {
      "outcome": "Atlético Madrid",
      "bestOdds": 1.1,
-     "otherOdds": 21.0,
+     "otherOdds": 23.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2256,8 +2218,8 @@
    "markets": {
     "h2h": {
      "outcome": "Valencia",
-     "bestOdds": 1.87,
-     "otherOdds": 4.1,
+     "bestOdds": 1.833,
+     "otherOdds": 4.2,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2266,7 +2228,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:5627433629",
+   "id": "esports-poly:2259604347",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "Boston Nine vs Eternal Fire",
@@ -2277,8 +2239,8 @@
    "markets": {
     "h2h": {
      "outcome": "Eternal Fire",
-     "bestOdds": 1.504,
-     "otherOdds": 2.985,
+     "bestOdds": 1.481,
+     "otherOdds": 3.077,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2288,7 +2250,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:2814156642",
+   "id": "esports-poly:3458545765",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Infinite vs Monte",
@@ -2310,29 +2272,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:2229005390",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "Hype Tech vs B8",
-   "home": "B8",
-   "away": "Hype Tech",
-   "startsAt": "2026-12-16T21:30:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "B8",
-     "bestOdds": 1.6,
-     "otherOdds": 2.667,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:3896568203",
+   "id": "esports-poly:7251099337",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "STATE vs Eternal Fire",
@@ -2345,6 +2285,28 @@
      "outcome": "Eternal Fire",
      "bestOdds": 1.361,
      "otherOdds": 3.774,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:6970472105",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Hype Tech vs B8",
+   "home": "B8",
+   "away": "Hype Tech",
+   "startsAt": "2026-12-16T21:30:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "B8",
+     "bestOdds": 1.613,
+     "otherOdds": 2.632,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -4434,7 +4396,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:3593580170",
+   "id": "esports-poly:2858255197",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "North Macedonia vs Indonesia",
@@ -4632,8 +4594,8 @@
    "markets": {
     "h2h": {
      "outcome": "Borac Banja Luka",
-     "bestOdds": 2.0,
-     "otherOdds": 3.5,
+     "bestOdds": 1.952,
+     "otherOdds": 3.65,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -4834,8 +4796,8 @@
    "markets": {
     "h2h": {
      "outcome": "AGF",
-     "bestOdds": 1.571,
-     "otherOdds": 5.25,
+     "bestOdds": 1.526,
+     "otherOdds": 5.5,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -4985,7 +4947,7 @@
     "h2h": {
      "outcome": "Brighton & Hove Albion",
      "bestOdds": 1.833,
-     "otherOdds": 4.1,
+     "otherOdds": 4.2,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -5014,8 +4976,8 @@
    "markets": {
     "h2h": {
      "outcome": "Red Star Belgrade",
-     "bestOdds": 2.4,
-     "otherOdds": 2.8,
+     "bestOdds": 2.3,
+     "otherOdds": 2.9,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9758,8 +9720,8 @@
    "markets": {
     "h2h": {
      "outcome": "AS Roma",
-     "bestOdds": 1.87,
-     "otherOdds": 3.75,
+     "bestOdds": 1.833,
+     "otherOdds": 3.85,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -12994,6 +12956,28 @@
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885358/estoril-sporting-cp",
    "drawPossible": true
+  },
+  {
+   "id": "esports-poly:5193962215",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "Team Synapse vs HULIGANI",
+   "home": "HULIGANI",
+   "away": "Team Synapse",
+   "startsAt": "2026-12-23T22:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "HULIGANI",
+     "bestOdds": 1.471,
+     "otherOdds": 3.125,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "epl:401878737",
