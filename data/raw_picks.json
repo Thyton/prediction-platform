@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T20:45:56.816632+00:00",
+ "generatedAt": "2026-12-17T21:16:34.120714+00:00",
  "picks": [
   {
    "gameId": "superlig:401888218",
@@ -119,18 +119,7 @@
  ],
  "alerts": [
   {
-   "gameId": "esports:135903",
-   "match": "Lazer Cats vs Saw",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:9045708002",
+   "gameId": "esports-poly:1486594952",
    "match": "ZOTIX vs M80",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -205,6 +194,16 @@
    ]
   },
   {
+   "gameId": "esports:136164",
+   "match": "Galaxy Gaming vs Borealis",
+   "league": "Esports",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "esports:136161",
    "match": "Fever Squad vs Fish123 Cs",
    "league": "Esports",
@@ -265,7 +264,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -277,7 +276,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.95 \u2192 3.70 (-47%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.87 \u2192 3.70 (-50%) \u2014 money moving the other way"
    ]
   },
   {
@@ -288,7 +287,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.22 \u2192 1.39 (-12%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -298,8 +297,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.65 \u2192 1.51 (+9%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -338,20 +336,22 @@
    "gameId": "uecl:401915619",
    "match": "AGF @ Inter D'Escaldes",
    "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.49 \u2192 1.62 (-8%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "uecl:401915621",
    "match": "Iberia 1999 @ Jablonec",
    "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.44 \u2192 1.69 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -361,8 +361,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 2.10 \u2192 1.87 (+12%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 2.20 \u2192 1.87 (+18%) \u2014 market confirming"
    ]
   },
   {
@@ -373,8 +373,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin",
-    "Drift against the favourite: 1.19 \u2192 1.31 (-9%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -405,18 +404,17 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.05 \u2192 3.45 (-41%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.10 \u2192 3.45 (-39%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "uecl:401915613",
    "match": "F.C. K\u00f8benhavn @ Universitatea Craiova",
    "league": "Conference League",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.45 \u2192 2.70 (-9%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -567,7 +565,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8299337030",
+   "gameId": "esports-poly:6987753660",
    "match": "Yellow Submarine vs Dawn Bulls",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -694,7 +692,27 @@
    ]
   },
   {
-   "gameId": "esports-poly:9555526537",
+   "gameId": "esports-poly:6858582079",
+   "match": "YFP Gaming vs Leones",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:7711564978",
+   "match": "Imperial vs BARCA",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:4763233789",
    "match": "Marsborne vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -881,6 +899,16 @@
    "gameId": "nhl:401892954",
    "match": "Montreal Canadiens @ Buffalo Sabres",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910140",
+   "match": "Houston Rockets @ Memphis Grizzlies",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
