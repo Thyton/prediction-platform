@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T16:10:30.595059+00:00",
+ "generatedAt": "2026-12-17T16:40:56.056206+00:00",
  "picks": [
   {
    "gameId": "superlig:401888218",
@@ -179,7 +179,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6799471173",
+   "gameId": "esports-poly:2352300030",
    "match": "ZOTIX vs M80",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -336,7 +336,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.71 \u2192 2.05 (-16%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.74 \u2192 2.05 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -414,29 +414,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3313069433",
-   "match": "9INE vs ILLYRIANS",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:2241983146",
-   "match": "Hype Tech vs Balkan Outlaws",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:3141434108",
+   "gameId": "esports-poly:9014096774",
    "match": "HOTU vs PURE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -446,9 +424,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:7492382506",
-   "match": "Monaspa vs MODUS",
-   "league": "Esports \u00b7 Dota 2",
+   "gameId": "esports-poly:3438504987",
+   "match": "Monte vs Eternal Fire",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -467,13 +445,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:3460443888",
+   "gameId": "esports-poly:5637078759",
    "match": "Pcific Esports vs BBL Esports",
    "league": "Esports \u00b7 Valorant",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -495,7 +474,7 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.45 \u2192 1.33 (+8%) \u2014 market confirming"
+    "Steam: favourite shortened 1.45 \u2192 1.31 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -591,7 +570,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4366825111",
+   "gameId": "esports-poly:9068803793",
    "match": "Yellow Submarine vs Dawn Bulls",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -601,7 +580,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3763681205",
+   "gameId": "esports-poly:611828959",
    "match": "BBL vs Heroic",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -611,7 +590,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7434311146",
+   "gameId": "esports-poly:3766042764",
    "match": "WBT vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -738,7 +717,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3028746936",
+   "gameId": "esports-poly:8958528465",
    "match": "Marsborne vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -864,6 +843,46 @@
    "gameId": "eng2:401880078",
    "match": "Sheffield United @ West Bromwich Albion",
    "league": "Championship",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892955",
+   "match": "Nashville Predators @ New York Rangers",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892956",
+   "match": "Detroit Red Wings @ Philadelphia Flyers",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892957",
+   "match": "Seattle Kraken @ Pittsburgh Penguins",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892954",
+   "match": "Montreal Canadiens @ Buffalo Sabres",
+   "league": "NHL",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
