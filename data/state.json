@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T04:27:23.880894+00:00",
+ "generatedAt": "2026-12-17T04:58:05.177167+00:00",
  "picks": [
   {
    "gameId": "superlig:401888218",
@@ -55,28 +55,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "esports:136121",
-   "match": "Haze vs Jouluposti2005",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:136008",
-   "match": "Turma Do Pagode vs Dendele Cs",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401924708",
    "match": "Norfolk State Spartans @ Columbia Lions",
@@ -619,16 +597,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401911950",
-   "match": "Louisiana Tech Bulldogs @ Troy Trojans",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaab:401920437",
    "match": "Utah Valley Wolverines @ Boise State Broncos",
    "league": "NCAAB",
@@ -651,6 +619,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401911950",
+   "match": "Louisiana Tech Bulldogs @ Troy Trojans",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nhl:401892943",
    "match": "New York Islanders @ Colorado Avalanche",
    "league": "NHL",
@@ -667,7 +645,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -688,7 +666,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -696,11 +674,10 @@
    "gameId": "nba:401910129",
    "match": "Los Angeles Lakers @ Minnesota Timberwolves",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.65 \u2192 1.84 (-10%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -720,14 +697,14 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:8915551934",
-   "match": "North Macedonia vs Indonesia",
-   "league": "Esports \u00b7 Dota 2",
+   "gameId": "esports:136339",
+   "match": "Maestro vs 6yubojlbl",
+   "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -736,7 +713,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:877543479",
+   "gameId": "esports-poly:3894670757",
    "match": "Venezuela vs Indonesia",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -747,7 +724,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3439224162",
+   "gameId": "esports-poly:3139196437",
    "match": "TYLOO vs NEXVOID",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -758,7 +735,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1597053978",
+   "gameId": "esports-poly:4185463696",
    "match": "Inner Circle vs Kalmychata",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -768,7 +745,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9043615710",
+   "gameId": "esports-poly:3356740794",
    "match": "Eternal Fire vs Envy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -778,7 +755,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8947406519",
+   "gameId": "esports-poly:1091242215",
    "match": "Hype Tech vs Luminosity",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -788,8 +765,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:1335790885",
+   "gameId": "esports-poly:1899380941",
    "match": "Balkan Outlaws vs STATE",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1568375071",
+   "match": "Monte vs B8",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
@@ -818,7 +805,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5415143364",
+   "gameId": "esports-poly:6147149102",
    "match": "magic vs fnatic",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1037,6 +1024,16 @@
    ]
   },
   {
+   "gameId": "nba:401910130",
+   "match": "Portland Trail Blazers @ Indiana Pacers",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nba:401910131",
    "match": "Dallas Mavericks @ Philadelphia 76ers",
    "league": "NBA",
@@ -1139,6 +1136,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:9204489704",
+   "match": "Yellow Submarine vs Dawn Bulls",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401928809",
    "match": "Green Bay Phoenix @ North Dakota Fighting Hawks",
    "league": "NCAAB",
@@ -1180,6 +1187,17 @@
    ]
   },
   {
+   "gameId": "ncaab:401924957",
+   "match": "Nicholls Colonels @ Houston Christian Huskies",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "nba:401910132",
    "match": "Atlanta Hawks @ Denver Nuggets",
    "league": "NBA",
@@ -1190,6 +1208,17 @@
    ]
   },
   {
+   "gameId": "ncaab:401920730",
+   "match": "Bethune-Cookman Wildcats @ Iowa Hawkeyes",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401911528",
    "match": "Idaho State Bengals @ UC Davis Aggies",
    "league": "NCAAB",
@@ -1197,6 +1226,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401906812",
+   "match": "Jackson State Tigers @ Oklahoma Sooners",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -2357,7 +2397,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3263433085",
+   "gameId": "esports-poly:6032934533",
    "match": "Team Lynx vs casinOK",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -2536,7 +2576,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3898230791",
+   "gameId": "esports-poly:7559881062",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,

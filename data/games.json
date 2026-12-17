@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T04:27:21.707321+00:00",
+ "generatedAt": "2026-12-17T04:58:01.669287+00:00",
  "games": [
   {
    "id": "ncaab:401928400",
@@ -82,60 +82,6 @@
    "mapScore": [
     2,
     1
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:136121",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Haze vs Jouluposti2005",
-   "home": "Jouluposti2005",
-   "away": "Haze",
-   "startsAt": "2026-12-16T21:45:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Haze",
-     "bestOdds": 1.01,
-     "otherOdds": 14.0,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    0,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "esports:136008",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Turma Do Pagode vs Dendele Cs",
-   "home": "Dendele Cs",
-   "away": "Turma Do Pagode",
-   "startsAt": "2026-12-16T22:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Dendele Cs",
-     "bestOdds": 1.01,
-     "otherOdds": 14.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "b",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
    ],
    "drawPossible": false
   },
@@ -1891,36 +1837,6 @@
    "drawPossible": false
   },
   {
-   "id": "ncaab:401911950",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Louisiana Tech Bulldogs @ Troy Trojans",
-   "home": "Troy Trojans",
-   "away": "Louisiana Tech Bulldogs",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
-   "homeAbbr": "TROY",
-   "awayAbbr": "LT",
-   "homeId": "2653",
-   "awayId": "2348",
-   "startsAt": "2026-12-17T02:00Z",
-   "state": "in",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401911950",
-   "_cid": "401911950",
-   "markets": {
-    "h2h": {
-     "outcome": "Louisiana Tech Bulldogs",
-     "bestOdds": 1.585,
-     "otherOdds": 2.41,
-     "bookCount": "1",
-     "favSide": "away"
-    }
-   },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
    "id": "ncaab:401930159",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -2047,6 +1963,36 @@
    "drawPossible": false
   },
   {
+   "id": "ncaab:401911950",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Louisiana Tech Bulldogs @ Troy Trojans",
+   "home": "Troy Trojans",
+   "away": "Louisiana Tech Bulldogs",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+   "homeAbbr": "TROY",
+   "awayAbbr": "LT",
+   "homeId": "2653",
+   "awayId": "2348",
+   "startsAt": "2026-12-17T02:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401911950",
+   "_cid": "401911950",
+   "markets": {
+    "h2h": {
+     "outcome": "Louisiana Tech Bulldogs",
+     "bestOdds": 1.585,
+     "otherOdds": 2.41,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911950/louisiana-tech-troy",
+   "drawPossible": false
+  },
+  {
    "id": "nhl:401892943",
    "sport": "nhl",
    "league": "NHL",
@@ -2060,7 +2006,7 @@
    "homeId": "17",
    "awayId": "12",
    "startsAt": "2026-12-17T02:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "hockey/nhl",
    "_eid": "401892943",
    "_cid": "401892943",
@@ -2073,7 +2019,7 @@
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892943/islanders-avalanche",
    "drawPossible": false
   },
   {
@@ -2090,7 +2036,7 @@
    "homeId": "25",
    "awayId": "22",
    "startsAt": "2026-12-17T02:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "hockey/nhl",
    "_eid": "401892944",
    "_cid": "401892944",
@@ -2098,12 +2044,12 @@
     "h2h": {
      "outcome": "Anaheim Ducks",
      "bestOdds": 1.408,
-     "otherOdds": 5.2,
-     "bookCount": "2",
+     "otherOdds": 3.0,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892944/canucks-ducks",
    "drawPossible": false
   },
   {
@@ -2155,8 +2101,8 @@
     "h2h": {
      "outcome": "Texas Longhorns",
      "bestOdds": 1.078,
-     "otherOdds": 30.0,
-     "bookCount": "2",
+     "otherOdds": 9.5,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
@@ -2185,7 +2131,7 @@
     "h2h": {
      "outcome": "Los Angeles Lakers",
      "bestOdds": 1.84,
-     "otherOdds": 4.13,
+     "otherOdds": 6.19,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -2214,13 +2160,31 @@
    "markets": {
     "h2h": {
      "outcome": "Vegas Golden Knights",
-     "bestOdds": 1.5,
-     "otherOdds": 3.05,
+     "bestOdds": 1.4,
+     "otherOdds": 4.25,
      "bookCount": "2",
      "favSide": "home"
     }
    },
    "espnUrl": null,
+   "drawPossible": false
+  },
+  {
+   "id": "esports:136410",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "The Milkmen vs The Esea Clout Tokens",
+   "home": "The Esea Clout Tokens",
+   "away": "The Milkmen",
+   "startsAt": "2026-12-17T03:15:00.000+00:00",
+   "state": "finished",
+   "markets": {},
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
+   ],
    "drawPossible": false
   },
   {
@@ -2245,12 +2209,39 @@
     "h2h": {
      "outcome": "Oregon Ducks",
      "bestOdds": 1.01,
-     "otherOdds": 33.0,
-     "bookCount": "1",
+     "otherOdds": 36.0,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
    "espnUrl": null,
+   "drawPossible": false
+  },
+  {
+   "id": "esports:136339",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Maestro vs 6yubojlbl",
+   "home": "6yubojlbl",
+   "away": "Maestro",
+   "startsAt": "2026-12-17T04:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "6yubojlbl",
+     "bestOdds": 1.001,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "a",
+   "boType": 1,
+   "mapScore": [
+    1,
+    0
+   ],
    "drawPossible": false
   },
   {
@@ -2278,28 +2269,6 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:8915551934",
-   "sport": "esports",
-   "league": "Esports · Dota 2",
-   "match": "North Macedonia vs Indonesia",
-   "home": "Indonesia",
-   "away": "North Macedonia",
-   "startsAt": "2026-12-17T09:30:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "North Macedonia",
-     "bestOdds": 1.136,
-     "otherOdds": 8.333,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
    "id": "wta:187614",
    "sport": "wta",
    "league": "Open BLS de Limoges",
@@ -2324,7 +2293,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:877543479",
+   "id": "esports-poly:3894670757",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Venezuela vs Indonesia",
@@ -2335,8 +2304,8 @@
    "markets": {
     "h2h": {
      "outcome": "Indonesia",
-     "bestOdds": 1.047,
-     "otherOdds": 22.472,
+     "bestOdds": 1.037,
+     "otherOdds": 27.778,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2418,7 +2387,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:3439224162",
+   "id": "esports-poly:3139196437",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "TYLOO vs NEXVOID",
@@ -2440,7 +2409,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:1597053978",
+   "id": "esports-poly:4185463696",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Inner Circle vs Kalmychata",
@@ -2451,8 +2420,8 @@
    "markets": {
     "h2h": {
      "outcome": "Kalmychata",
-     "bestOdds": 1.724,
-     "otherOdds": 2.381,
+     "bestOdds": 1.739,
+     "otherOdds": 2.353,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2486,7 +2455,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:9043615710",
+   "id": "esports-poly:3356740794",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Eternal Fire vs Envy",
@@ -2508,7 +2477,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:8947406519",
+   "id": "esports-poly:1091242215",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Hype Tech vs Luminosity",
@@ -2530,7 +2499,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:1335790885",
+   "id": "esports-poly:1899380941",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Balkan Outlaws vs STATE",
@@ -2543,6 +2512,28 @@
      "outcome": "STATE",
      "bestOdds": 1.351,
      "otherOdds": 3.846,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:1568375071",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Monte vs B8",
+   "home": "B8",
+   "away": "Monte",
+   "startsAt": "2026-12-17T18:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "B8",
+     "bestOdds": 1.739,
+     "otherOdds": 2.353,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2634,7 +2625,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:5415143364",
+   "id": "esports-poly:6147149102",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "magic vs fnatic",
@@ -3238,8 +3229,8 @@
    "markets": {
     "h2h": {
      "outcome": "Real Madrid",
-     "bestOdds": 1.033,
-     "otherOdds": 36.0,
+     "bestOdds": 1.04,
+     "otherOdds": 31.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -3295,7 +3286,15 @@
    "_path": "basketball/nba",
    "_eid": "401910130",
    "_cid": "401910130",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Portland Trail Blazers",
+     "bestOdds": 1.893,
+     "otherOdds": 1.943,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910130/trail-blazers-pacers",
    "drawPossible": false
   },
@@ -3644,6 +3643,28 @@
    "drawPossible": false
   },
   {
+   "id": "esports-poly:9204489704",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "Yellow Submarine vs Dawn Bulls",
+   "home": "Dawn Bulls",
+   "away": "Yellow Submarine",
+   "startsAt": "2026-12-18T01:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Yellow Submarine",
+     "bestOdds": 1.6,
+     "otherOdds": 2.667,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
    "id": "ncaab:401909691",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -3825,7 +3846,15 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401924957",
    "_cid": "401924957",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Houston Christian Huskies",
+     "bestOdds": 1.226,
+     "otherOdds": 4.46,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924957/nicholls-hou-christian",
    "drawPossible": false
   },
@@ -3899,7 +3928,15 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401920730",
    "_cid": "401920730",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Iowa Hawkeyes",
+     "bestOdds": 1.01,
+     "otherOdds": 44.0,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920730/bethune-iowa",
    "drawPossible": false
   },
@@ -3973,7 +4010,15 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401906812",
    "_cid": "401906812",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Oklahoma Sooners",
+     "bestOdds": 1.01,
+     "otherOdds": 49.0,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906812/jackson-st-oklahoma",
    "drawPossible": false
   },
@@ -11208,8 +11253,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tampa Bay Buccaneers",
-     "bestOdds": 1.31,
-     "otherOdds": 3.61,
+     "bestOdds": 1.311,
+     "otherOdds": 3.6,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -11238,8 +11283,8 @@
    "markets": {
     "h2h": {
      "outcome": "Washington Commanders",
-     "bestOdds": 1.412,
-     "otherOdds": 3.01,
+     "bestOdds": 1.41,
+     "otherOdds": 3.02,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -11390,7 +11435,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:3263433085",
+   "id": "esports-poly:6032934533",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Team Lynx vs casinOK",
@@ -11401,8 +11446,8 @@
    "markets": {
     "h2h": {
      "outcome": "Team Lynx",
-     "bestOdds": 1.282,
-     "otherOdds": 4.545,
+     "bestOdds": 1.274,
+     "otherOdds": 4.651,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -12904,7 +12949,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:3898230791",
+   "id": "esports-poly:7559881062",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Team Synapse vs HULIGANI",
