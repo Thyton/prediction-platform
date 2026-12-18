@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T23:49:19.547448+00:00",
+ "generatedAt": "2026-12-18T00:20:46.608063+00:00",
  "picks": [
   {
    "gameId": "superlig:401888218",
@@ -104,11 +104,37 @@
    "lockTs": "2026-12-17T17:42:02.402260+00:00",
    "result": null,
    "profitUnits": null
+  },
+  {
+   "gameId": "epl:401879201",
+   "match": "Fulham @ Leeds United",
+   "league": "EPL",
+   "sport": "epl",
+   "side": "home",
+   "price": 1.8,
+   "modelProb": 0.7606,
+   "marketProb": 0.7097,
+   "edgePct": 0.0935,
+   "tier": "HIGH",
+   "bookCount": 1,
+   "startsAt": "2026-12-19T15:00Z",
+   "edgeKind": "market",
+   "why": "Leeds United rated 76% to win; across 64 tracked games per side; with 1 book quoting; a 9.3-point gap to the market price.",
+   "home": "Leeds United",
+   "away": "Fulham",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+   "homeAbbr": "LEE",
+   "awayAbbr": "FUL",
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879201/fulham-leeds-united",
+   "lockTs": "2026-12-18T00:20:46.601615+00:00",
+   "result": null,
+   "profitUnits": null
   }
  ],
  "alerts": [
   {
-   "gameId": "esports-poly:4359225885",
+   "gameId": "esports-poly:1520302240",
    "match": "ZOTIX vs M80",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -116,48 +142,6 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135947",
-   "match": "Vasteras vs Kuusamogg",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135825",
-   "match": "Lilmix vs Eyeballers",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "copadelrey:401938068",
-   "match": "Sporting Gij\u00f3n @ C\u00e1diz",
-   "league": "Copa del Rey",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "copadelrey:401938073",
-   "match": "Tenerife @ FC Andorra",
-   "league": "Copa del Rey",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -173,17 +157,6 @@
   {
    "gameId": "esports:135856",
    "match": "Luminosity Cs Go vs State",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:135859",
-   "match": "Wbt vs Inner Circle Esports",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -225,19 +198,9 @@
    ]
   },
   {
-   "gameId": "uecl:401915731",
-   "match": "Getafe @ Ajax Amsterdam",
-   "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "uecl:401915627",
-   "match": "Lincoln Red Imps @ AS Monaco",
-   "league": "Conference League",
+   "gameId": "esports:135948",
+   "match": "Vasteras vs Dusty Cs Go",
+   "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -246,179 +209,9 @@
    ]
   },
   {
-   "gameId": "uecl:401915626",
-   "match": "Mj\u00e4llby AIF @ Atalanta",
-   "league": "Conference League",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "uecl:401915623",
-   "match": "Riga FC @ Borac Banja Luka",
-   "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "uecl:401915614",
-   "match": "Egnatia @ Braga",
-   "league": "Conference League",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "uecl:401915615",
-   "match": "FC Thun @ CSKA Sofia",
-   "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "uecl:401915625",
-   "match": "Sint-Truidense @ FC Lugano",
-   "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "uecl:401915729",
-   "match": "KuPS Kuopio @ FC Nordsj\u00e6lland",
-   "league": "Conference League",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "uecl:401915624",
-   "match": "Kairat Almaty @ FC Twente",
-   "league": "Conference League",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "uecl:401915619",
-   "match": "AGF @ Inter D'Escaldes",
-   "league": "Conference League",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "uecl:401915621",
-   "match": "Iberia 1999 @ Jablonec",
-   "league": "Conference League",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "uecl:401915618",
-   "match": "SK Brann @ KAA Gent",
-   "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.20 \u2192 1.87 (+18%) \u2014 market confirming"
-   ]
-  },
-  {
-   "gameId": "uecl:401915620",
-   "match": "SC Freiburg @ Kauno Zalgiris",
-   "league": "Conference League",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "uecl:401915617",
-   "match": "Heart of Midlothian @ Pafos",
-   "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "uecl:401915616",
-   "match": "Brighton & Hove Albion @ Panathinaikos",
-   "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "uecl:401915622",
-   "match": "Trabzonspor @ Red Star Belgrade",
-   "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.25 \u2192 2.00 (+12%) \u2014 market confirming"
-   ]
-  },
-  {
-   "gameId": "uecl:401915613",
-   "match": "F.C. K\u00f8benhavn @ Universitatea Craiova",
-   "league": "Conference League",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "copadelrey:401938070",
-   "match": "Athletic Club @ Granada",
-   "league": "Copa del Rey",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.67 \u2192 1.42 (+18%) \u2014 market confirming"
-   ]
-  },
-  {
-   "gameId": "copadelrey:401938083",
-   "match": "Real Madrid @ Real \u00c1vila",
-   "league": "Copa del Rey",
+   "gameId": "esports:136009",
+   "match": "Imperial vs Barca Br",
+   "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -444,7 +237,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -454,7 +247,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -465,7 +258,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -473,21 +266,22 @@
    "gameId": "ncaab:401924782",
    "match": "Manhattan Jaspers @ Wagner Seahawks",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.81 \u2192 1.68 (+8%) \u2014 market confirming"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.89 \u2192 2.23 (-16%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nhl:401892946",
    "match": "St. Louis Blues @ Boston Bruins",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.74 \u2192 2.20 (-21%) \u2014 money moving the other way"
    ]
   },
   {
@@ -497,7 +291,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -507,17 +301,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "nhl:401892950",
    "match": "Detroit Red Wings @ Washington Capitals",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.46 \u2192 2.05 (-29%) \u2014 money moving the other way"
    ]
   },
   {
@@ -527,7 +322,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -551,7 +346,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9950470441",
+   "gameId": "esports-poly:5361681817",
    "match": "Yellow Submarine vs Dawn Bulls",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -678,7 +473,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:783373750",
+   "gameId": "esports-poly:3283724709",
    "match": "Elevate vs Leones",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -688,7 +483,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:607571113",
+   "gameId": "esports-poly:7362545875",
    "match": "Marsborne vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -696,6 +491,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:6094031999",
+   "match": "TYLOO vs ex-Alter Ego",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -977,6 +782,17 @@
    ]
   },
   {
+   "gameId": "nba:401910136",
+   "match": "Utah Jazz @ Boston Celtics",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "nba:401910137",
    "match": "Orlando Magic @ Brooklyn Nets",
    "league": "NBA",
@@ -1028,6 +844,16 @@
    ]
   },
   {
+   "gameId": "nba:401910141",
+   "match": "Phoenix Suns @ Milwaukee Bucks",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nba:401910142",
    "match": "Los Angeles Lakers @ Minnesota Timberwolves",
    "league": "NBA",
@@ -1035,6 +861,28 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910143",
+   "match": "Sacramento Kings @ New Orleans Pelicans",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nba:401910144",
+   "match": "Chicago Bulls @ San Antonio Spurs",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -2280,6 +2128,16 @@
    ]
   },
   {
+   "gameId": "ncaaf:401874407",
+   "match": "App State Mountaineers @ Middle Tennessee Blue Raiders",
+   "league": "NCAAF",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "superlig:401888220",
    "match": "Kocaelispor @ Trabzonspor",
    "league": "Turkish Super Lig",
@@ -2293,6 +2151,17 @@
    "gameId": "ligapt:401885360",
    "match": "Benfica @ Rio Ave",
    "league": "Portugal Primeira Liga",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaaf:401874408",
+   "match": "Western Michigan Broncos @ Texas State Bobcats",
+   "league": "NCAAF",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -2328,6 +2197,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nfl:401873139",
+   "match": "New England Patriots @ Kansas City Chiefs",
+   "league": "NFL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
