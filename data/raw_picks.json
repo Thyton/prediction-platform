@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:20:46.594224+00:00",
+ "generatedAt": "2026-12-18T00:51:29.258355+00:00",
  "picks": [
   {
    "gameId": "superlig:401888218",
@@ -142,17 +142,6 @@
  ],
  "alerts": [
   {
-   "gameId": "esports-poly:1520302240",
-   "match": "ZOTIX vs M80",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "esports:136164",
    "match": "Galaxy Gaming vs Borealis",
    "league": "Esports",
@@ -234,7 +223,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -256,7 +245,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.31 \u2192 1.54 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -278,7 +267,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.89 \u2192 2.23 (-16%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.81 \u2192 2.23 (-19%) \u2014 money moving the other way"
    ]
   },
   {
@@ -320,7 +309,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.46 \u2192 2.05 (-29%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.46 \u2192 2.45 (-40%) \u2014 money moving the other way"
    ]
   },
   {
@@ -337,10 +326,11 @@
    "gameId": "ncaab:401919026",
    "match": "Middle Tennessee Blue Raiders @ UAB Blazers",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.45 \u2192 1.69 (-14%) \u2014 money moving the other way"
    ]
   },
   {
@@ -354,7 +344,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5361681817",
+   "gameId": "esports-poly:8883464402",
    "match": "Yellow Submarine vs Dawn Bulls",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -481,17 +471,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:3283724709",
+   "gameId": "esports-poly:4642086083",
    "match": "Elevate vs Leones",
    "league": "Esports \u00b7 Valorant",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:7362545875",
+   "gameId": "esports-poly:2036226125",
    "match": "Marsborne vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -502,13 +493,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:6094031999",
+   "gameId": "esports-poly:5092779082",
    "match": "TYLOO vs ex-Alter Ego",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -689,6 +681,16 @@
   {
    "gameId": "nba:401910135",
    "match": "New York Knicks @ Washington Wizards",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910139",
+   "match": "Golden State Warriors @ Toronto Raptors",
    "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
