@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T16:41:26.898782+00:00",
+ "generatedAt": "2026-12-18T17:12:00.547001+00:00",
  "games": [
   {
    "id": "esports:136348",
@@ -254,30 +254,6 @@
    "drawPossible": false
   },
   {
-   "id": "wta:187612",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Alice Tubello vs Ekaterina Alexandrova",
-   "home": "Ekaterina Alexandrova",
-   "away": "Alice Tubello",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-18T15:35Z",
-   "state": "in",
-   "_path": "tennis/wta",
-   "_eid": "187612",
-   "_cid": "187612",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
    "id": "ncaab:401920755",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -321,13 +297,35 @@
     "h2h": {
      "outcome": "UConn Huskies",
      "bestOdds": 1.847,
-     "otherOdds": 3.26,
+     "otherOdds": 6.37,
      "bookCount": "2",
      "favSide": "away"
     }
    },
    "espnUrl": null,
    "drawPossible": false
+  },
+  {
+   "id": "esports-poly:4700409100",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "casinOK vs Team Synapse",
+   "home": "Team Synapse",
+   "away": "casinOK",
+   "startsAt": "2026-12-18T16:30:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "casinOK",
+     "bestOdds": 1.709,
+     "otherOdds": 2.41,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "ncaab:401928401",
@@ -343,12 +341,12 @@
    "homeId": "2029",
    "awayId": "3134",
    "startsAt": "2026-12-18T17:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401928401",
    "_cid": "401928401",
    "markets": {},
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928401/champ-chrstn-ar-pine-bluff",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -365,7 +363,7 @@
    "homeId": "82",
    "awayId": "2429",
    "startsAt": "2026-12-18T17:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401925825",
    "_cid": "401925825",
@@ -373,12 +371,12 @@
     "h2h": {
      "outcome": "UIC Flames",
      "bestOdds": 1.794,
-     "otherOdds": 2.04,
-     "bookCount": "1",
+     "otherOdds": 2.21,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925825/charlotte-uic",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -395,12 +393,12 @@
    "homeId": "132335",
    "awayId": "789",
    "startsAt": "2026-12-18T17:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/tur.1",
    "_eid": "401888363",
    "_cid": "401888363",
    "markets": {},
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888363/goztepe-amed-sfk",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -417,20 +415,20 @@
    "homeId": "6870",
    "awayId": "436",
    "startsAt": "2026-12-18T17:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/tur.1",
    "_eid": "401888219",
    "_cid": "401888219",
    "markets": {
     "h2h": {
      "outcome": "Fenerbahce",
-     "bestOdds": 1.385,
+     "bestOdds": 1.417,
      "otherOdds": 7.0,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "away"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888219/fenerbahce-kasimpasa",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -455,7 +453,7 @@
     "h2h": {
      "outcome": "Lazio",
      "bestOdds": 2.2,
-     "otherOdds": 2.8,
+     "otherOdds": 2.75,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -484,8 +482,8 @@
    "markets": {
     "h2h": {
      "outcome": "1. FC Nürnberg",
-     "bestOdds": 1.833,
-     "otherOdds": 3.95,
+     "bestOdds": 1.909,
+     "otherOdds": 3.75,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -514,8 +512,8 @@
    "markets": {
     "h2h": {
      "outcome": "Holstein Kiel",
-     "bestOdds": 1.741,
-     "otherOdds": 4.1,
+     "bestOdds": 1.769,
+     "otherOdds": 3.95,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -656,8 +654,8 @@
    "markets": {
     "h2h": {
      "outcome": "Alabama Crimson Tide",
-     "bestOdds": 1.154,
-     "otherOdds": 5.7,
+     "bestOdds": 1.174,
+     "otherOdds": 5.25,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -686,7 +684,7 @@
    "markets": {
     "h2h": {
      "outcome": "Bayern Munich",
-     "bestOdds": 1.303,
+     "bestOdds": 1.323,
      "otherOdds": 7.0,
      "bookCount": "1",
      "favSide": "home"
@@ -806,8 +804,8 @@
    "markets": {
     "h2h": {
      "outcome": "Nevada Wolf Pack",
-     "bestOdds": 1.474,
-     "otherOdds": 2.73,
+     "bestOdds": 1.457,
+     "otherOdds": 2.79,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -868,28 +866,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:4198539449",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "SAW vs WBT Academy",
-   "home": "WBT Academy",
-   "away": "SAW",
-   "startsAt": "2026-12-18T23:00:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "WBT Academy",
-     "bestOdds": 1.905,
-     "otherOdds": 2.105,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
    "id": "ncaab:401911353",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -942,6 +918,72 @@
    "drawPossible": false
   },
   {
+   "id": "esports-poly:3803206736",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "Team Synapse vs Monaspa",
+   "home": "Monaspa",
+   "away": "Team Synapse",
+   "startsAt": "2026-12-18T23:10:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Monaspa",
+     "bestOdds": 1.538,
+     "otherOdds": 2.857,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:194242626",
+   "sport": "esports",
+   "league": "Esports · Valorant",
+   "match": "Gentle Mates vs BBL Esports",
+   "home": "BBL Esports",
+   "away": "Gentle Mates",
+   "startsAt": "2026-12-18T23:20:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "BBL Esports",
+     "bestOdds": 1.923,
+     "otherOdds": 2.083,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:8187287185",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "SAW vs WBT Academy",
+   "home": "WBT Academy",
+   "away": "SAW",
+   "startsAt": "2026-12-18T23:30:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "WBT Academy",
+     "bestOdds": 1.818,
+     "otherOdds": 2.222,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
    "id": "ncaab:401926837",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -992,8 +1034,8 @@
    "markets": {
     "h2h": {
      "outcome": "Niagara Purple Eagles",
-     "bestOdds": 1.704,
-     "otherOdds": 2.18,
+     "bestOdds": 1.633,
+     "otherOdds": 2.3,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1002,7 +1044,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:4963286583",
+   "id": "esports-poly:5864760896",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "fnatic vs magic",
@@ -1103,11 +1145,11 @@
    "_cid": "401910139",
    "markets": {
     "h2h": {
-     "outcome": "Toronto Raptors",
-     "bestOdds": 1.893,
-     "otherOdds": 1.952,
+     "outcome": "Golden State Warriors",
+     "bestOdds": 1.746,
+     "otherOdds": 2.14,
      "bookCount": "1",
-     "favSide": "home"
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910139/warriors-raptors",
@@ -1402,8 +1444,8 @@
    "markets": {
     "h2h": {
      "outcome": "Campbell Fighting Camels",
-     "bestOdds": 1.826,
-     "otherOdds": 2.0,
+     "bestOdds": 1.781,
+     "otherOdds": 2.06,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1562,7 +1604,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:3750388667",
+   "id": "esports-poly:2695254115",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "fish123 vs TTG Esports",
@@ -1573,8 +1615,8 @@
    "markets": {
     "h2h": {
      "outcome": "fish123",
-     "bestOdds": 1.527,
-     "otherOdds": 2.899,
+     "bestOdds": 1.538,
+     "otherOdds": 2.857,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -1694,8 +1736,8 @@
    "markets": {
     "h2h": {
      "outcome": "Wichita State Shockers",
-     "bestOdds": 1.01,
-     "otherOdds": 34.0,
+     "bestOdds": 1.011,
+     "otherOdds": 30.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1724,8 +1766,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tulane Green Wave",
-     "bestOdds": 1.089,
-     "otherOdds": 8.7,
+     "bestOdds": 1.094,
+     "otherOdds": 8.3,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1764,21 +1806,43 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:7094007991",
+   "id": "esports-poly:6097608071",
    "sport": "esports",
-   "league": "Esports · Valorant",
-   "match": "Gentle Mates vs BBL Esports",
-   "home": "BBL Esports",
-   "away": "Gentle Mates",
+   "league": "Esports · Counter-Strike",
+   "match": "WBT vs Envy",
+   "home": "Envy",
+   "away": "WBT",
    "startsAt": "2026-12-19T01:00:00Z",
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "BBL Esports",
-     "bestOdds": 1.887,
-     "otherOdds": 2.128,
+     "outcome": "Envy",
+     "bestOdds": 1.538,
+     "otherOdds": 2.857,
      "bookCount": "1",
      "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:5981477686",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "BBL vs HOTU",
+   "home": "HOTU",
+   "away": "BBL",
+   "startsAt": "2026-12-19T01:00:00Z",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "BBL",
+     "bestOdds": 1.802,
+     "otherOdds": 2.247,
+     "bookCount": "1",
+     "favSide": "away",
      "source": "polymarket"
     }
    },
@@ -2046,8 +2110,8 @@
    "markets": {
     "h2h": {
      "outcome": "Southern Illinois Salukis",
-     "bestOdds": 1.28,
-     "otherOdds": 3.84,
+     "bestOdds": 1.297,
+     "otherOdds": 3.69,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2176,7 +2240,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:3240321567",
+   "id": "esports-poly:6962998260",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "EYEBALLERS vs Alliance",
@@ -2187,8 +2251,8 @@
    "markets": {
     "h2h": {
      "outcome": "Alliance",
-     "bestOdds": 1.818,
-     "otherOdds": 2.222,
+     "bestOdds": 1.786,
+     "otherOdds": 2.273,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2218,8 +2282,8 @@
    "markets": {
     "h2h": {
      "outcome": "Air Force Falcons",
-     "bestOdds": 1.217,
-     "otherOdds": 4.59,
+     "bestOdds": 1.207,
+     "otherOdds": 4.74,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2512,7 +2576,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:673654356",
+   "id": "esports-poly:2555806028",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "BARCA vs DENDELE CS",
@@ -2564,55 +2628,7 @@
    "drawPossible": false
   },
   {
-   "id": "wta:187617",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Zhang Shuai vs TBD",
-   "home": "TBD",
-   "away": "Zhang Shuai",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-19T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187617",
-   "_cid": "187617",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:187616",
-   "sport": "wta",
-   "league": "Open BLS de Limoges",
-   "match": "Greet Minnen vs Joanna Garland",
-   "home": "Joanna Garland",
-   "away": "Greet Minnen",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2026-12-19T05:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "187616",
-   "_cid": "187616",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Open BLS de Limoges",
-   "noMarketOk": true
-  },
-  {
-   "id": "esports-poly:730415537",
+   "id": "esports-poly:4131028048",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Marsborne vs Without a Roof",
@@ -2623,8 +2639,8 @@
    "markets": {
     "h2h": {
      "outcome": "Marsborne",
-     "bestOdds": 1.471,
-     "otherOdds": 3.125,
+     "bestOdds": 1.418,
+     "otherOdds": 3.39,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -2634,7 +2650,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:5033737467",
+   "id": "esports-poly:8296599167",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "LOUD vs Sentinels",
@@ -2645,8 +2661,8 @@
    "markets": {
     "h2h": {
      "outcome": "Sentinels",
-     "bestOdds": 1.77,
-     "otherOdds": 2.299,
+     "bestOdds": 1.695,
+     "otherOdds": 2.439,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2976,8 +2992,8 @@
    "markets": {
     "h2h": {
      "outcome": "Sevilla",
-     "bestOdds": 1.556,
-     "otherOdds": 5.25,
+     "bestOdds": 1.526,
+     "otherOdds": 5.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3706,6 +3722,30 @@
    "drawPossible": true
   },
   {
+   "id": "wta:187617",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "Zhang Shuai vs Ekaterina Alexandrova",
+   "home": "Ekaterina Alexandrova",
+   "away": "Zhang Shuai",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-19T15:30Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187617",
+   "_cid": "187617",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
    "id": "superlig:401888216",
    "sport": "superlig",
    "league": "Turkish Super Lig",
@@ -4116,6 +4156,30 @@
    "drawPossible": true
   },
   {
+   "id": "wta:187616",
+   "sport": "wta",
+   "league": "Open BLS de Limoges",
+   "match": "Greet Minnen vs Joanna Garland",
+   "home": "Joanna Garland",
+   "away": "Greet Minnen",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2026-12-19T17:30Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "187616",
+   "_cid": "187616",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Open BLS de Limoges",
+   "noMarketOk": true
+  },
+  {
    "id": "eredivisie:401875508",
    "sport": "eredivisie",
    "league": "Dutch Eredivisie",
@@ -4254,8 +4318,8 @@
    "markets": {
     "h2h": {
      "outcome": "Maryland Terrapins",
-     "bestOdds": 1.5,
-     "otherOdds": 2.64,
+     "bestOdds": 1.526,
+     "otherOdds": 2.57,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -8064,7 +8128,7 @@
    "markets": {
     "h2h": {
      "outcome": "Tampa Bay Buccaneers",
-     "bestOdds": 1.331,
+     "bestOdds": 1.33,
      "otherOdds": 3.46,
      "bookCount": "1",
      "favSide": "home"
@@ -8124,7 +8188,7 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bengals",
-     "bestOdds": 1.529,
+     "bestOdds": 1.532,
      "otherOdds": 2.58,
      "bookCount": "1",
      "favSide": "away"
@@ -8154,8 +8218,8 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Texans",
-     "bestOdds": 1.498,
-     "otherOdds": 2.68,
+     "bestOdds": 1.5,
+     "otherOdds": 2.67,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -8938,8 +9002,8 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Rams",
-     "bestOdds": 1.472,
-     "otherOdds": 2.77,
+     "bestOdds": 1.474,
+     "otherOdds": 2.76,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -9644,7 +9708,7 @@
    "markets": {
     "h2h": {
      "outcome": "Trabzonspor",
-     "bestOdds": 1.444,
+     "bestOdds": 1.455,
      "otherOdds": 6.0,
      "bookCount": "1",
      "favSide": "home"
@@ -11321,7 +11385,7 @@
     "h2h": {
      "outcome": "Kansas City Chiefs",
      "bestOdds": 1.167,
-     "otherOdds": 5.45,
+     "otherOdds": 5.47,
      "bookCount": "1",
      "favSide": "home"
     }
