@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T01:52:45.278793+00:00",
+ "generatedAt": "2026-12-18T02:23:29.200938+00:00",
  "picks": [
   {
    "gameId": "superlig:401888218",
@@ -242,11 +242,11 @@
    "gameId": "ncaab:401924782",
    "match": "Manhattan Jaspers @ Wagner Seahawks",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.81 \u2192 1.68 (+8%) \u2014 market confirming"
+    "Drift against the favourite: 1.79 \u2192 2.23 (-20%) \u2014 money moving the other way"
    ]
   },
   {
@@ -268,7 +268,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.74 \u2192 2.20 (-21%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.65 \u2192 2.20 (-25%) \u2014 money moving the other way"
    ]
   },
   {
@@ -296,10 +296,11 @@
    "gameId": "nhl:401892950",
    "match": "Detroit Red Wings @ Washington Capitals",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.54 \u2192 2.45 (-37%) \u2014 money moving the other way"
    ]
   },
   {
@@ -316,11 +317,10 @@
    "gameId": "ncaab:401919026",
    "match": "Middle Tennessee Blue Raiders @ UAB Blazers",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.45 \u2192 2.81 (-48%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -334,7 +334,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4455690570",
+   "gameId": "esports-poly:5055244629",
    "match": "Yellow Submarine vs Dawn Bulls",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -425,7 +425,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -446,7 +446,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -461,18 +461,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:5430630390",
+   "gameId": "esports-poly:2743446096",
    "match": "Marsborne vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
-   "gameId": "esports-poly:2021872588",
+   "gameId": "esports-poly:4151624626",
    "match": "TYLOO vs ex-Alter Ego",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -613,6 +612,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:7801983431",
+   "match": "BIG Academy vs Lazer Cats",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
