@@ -1,29 +1,6 @@
 {
- "generatedAt": "2026-12-18T01:22:01.344835+00:00",
+ "generatedAt": "2026-12-18T01:52:45.278793+00:00",
  "picks": [
-  {
-   "gameId": "nhl:401892948",
-   "match": "Toronto Maple Leafs @ New Jersey Devils",
-   "league": "NHL",
-   "sport": "nhl",
-   "side": "home",
-   "price": 1.5,
-   "modelProb": 0.7644,
-   "marketProb": 0.7163,
-   "edgePct": 0.0909,
-   "tier": "HIGH",
-   "bookCount": 2,
-   "startsAt": "2026-12-18T00:30Z",
-   "edgeKind": "market",
-   "why": "New Jersey Devils rated 76% to win; across 139 tracked games per side; with 2 books quoting; a 9.1-point gap to the market price.",
-   "home": "New Jersey Devils",
-   "away": "Toronto Maple Leafs",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
-   "homeAbbr": "NJ",
-   "awayAbbr": "TOR",
-   "espnUrl": null
-  },
   {
    "gameId": "superlig:401888218",
    "match": "Erzurum BB @ Istanbul Basaksehir",
@@ -165,16 +142,6 @@
  ],
  "alerts": [
   {
-   "gameId": "esports:136164",
-   "match": "Galaxy Gaming vs Borealis",
-   "league": "Esports",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "esports:135856",
    "match": "Luminosity Cs Go vs State",
    "league": "Esports",
@@ -272,6 +239,17 @@
    ]
   },
   {
+   "gameId": "ncaab:401924782",
+   "match": "Manhattan Jaspers @ Wagner Seahawks",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Steam: favourite shortened 1.81 \u2192 1.68 (+8%) \u2014 market confirming"
+   ]
+  },
+  {
    "gameId": "ncaab:401925634",
    "match": "Coppin State Eagles @ Liberty Flames",
    "league": "NCAAB",
@@ -283,34 +261,25 @@
    ]
   },
   {
-   "gameId": "ncaab:401924782",
-   "match": "Manhattan Jaspers @ Wagner Seahawks",
-   "league": "NCAAB",
+   "gameId": "nhl:401892946",
+   "match": "St. Louis Blues @ Boston Bruins",
+   "league": "NHL",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.76 \u2192 2.23 (-21%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "nhl:401892946",
-   "match": "St. Louis Blues @ Boston Bruins",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Drift against the favourite: 1.74 \u2192 2.20 (-21%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nhl:401892947",
    "match": "Calgary Flames @ Tampa Bay Lightning",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.44 \u2192 3.05 (-53%) \u2014 money moving the other way"
    ]
   },
   {
@@ -327,11 +296,10 @@
    "gameId": "nhl:401892950",
    "match": "Detroit Red Wings @ Washington Capitals",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.46 \u2192 2.45 (-40%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -352,7 +320,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.45 \u2192 2.80 (-48%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.45 \u2192 2.81 (-48%) \u2014 money moving the other way"
    ]
   },
   {
@@ -366,7 +334,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2668583806",
+   "gameId": "esports-poly:4455690570",
    "match": "Yellow Submarine vs Dawn Bulls",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -379,21 +347,21 @@
    "gameId": "ncaab:401928809",
    "match": "Green Bay Phoenix @ North Dakota Fighting Hawks",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.79 \u2192 1.97 (-9%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "ncaab:401921163",
    "match": "North Carolina A&T Aggies @ Howard Bison",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -424,7 +392,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -436,7 +404,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.41 \u2192 1.56 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.41 \u2192 1.58 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -493,7 +461,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1528925583",
+   "gameId": "esports-poly:5430630390",
    "match": "Marsborne vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -504,14 +472,13 @@
    ]
   },
   {
-   "gameId": "esports-poly:7910509014",
+   "gameId": "esports-poly:2021872588",
    "match": "TYLOO vs ex-Alter Ego",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1472,7 +1439,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 2.15 \u2192 1.95 (+10%) \u2014 market confirming"
    ]
   },
   {
