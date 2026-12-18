@@ -1,6 +1,29 @@
 {
- "generatedAt": "2026-12-18T00:51:29.258355+00:00",
+ "generatedAt": "2026-12-18T01:22:01.344835+00:00",
  "picks": [
+  {
+   "gameId": "nhl:401892948",
+   "match": "Toronto Maple Leafs @ New Jersey Devils",
+   "league": "NHL",
+   "sport": "nhl",
+   "side": "home",
+   "price": 1.5,
+   "modelProb": 0.7644,
+   "marketProb": 0.7163,
+   "edgePct": 0.0909,
+   "tier": "HIGH",
+   "bookCount": 2,
+   "startsAt": "2026-12-18T00:30Z",
+   "edgeKind": "market",
+   "why": "New Jersey Devils rated 76% to win; across 139 tracked games per side; with 2 books quoting; a 9.1-point gap to the market price.",
+   "home": "New Jersey Devils",
+   "away": "Toronto Maple Leafs",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+   "homeAbbr": "NJ",
+   "awayAbbr": "TOR",
+   "espnUrl": null
+  },
   {
    "gameId": "superlig:401888218",
    "match": "Erzurum BB @ Istanbul Basaksehir",
@@ -245,7 +268,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.31 \u2192 1.54 (-15%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -255,7 +278,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -267,18 +290,17 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.81 \u2192 2.23 (-19%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.76 \u2192 2.23 (-21%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nhl:401892946",
    "match": "St. Louis Blues @ Boston Bruins",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.74 \u2192 2.20 (-21%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -288,7 +310,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -330,7 +352,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.45 \u2192 1.69 (-14%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.45 \u2192 2.80 (-48%) \u2014 money moving the other way"
    ]
   },
   {
@@ -340,11 +362,11 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
-   "gameId": "esports-poly:8883464402",
+   "gameId": "esports-poly:2668583806",
    "match": "Yellow Submarine vs Dawn Bulls",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -357,21 +379,21 @@
    "gameId": "ncaab:401928809",
    "match": "Green Bay Phoenix @ North Dakota Fighting Hawks",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.79 \u2192 1.97 (-9%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ncaab:401921163",
    "match": "North Carolina A&T Aggies @ Howard Bison",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -381,7 +403,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -391,7 +413,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -471,18 +493,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4642086083",
-   "match": "Elevate vs Leones",
-   "league": "Esports \u00b7 Valorant",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:2036226125",
+   "gameId": "esports-poly:1528925583",
    "match": "Marsborne vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -493,7 +504,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5092779082",
+   "gameId": "esports-poly:7910509014",
    "match": "TYLOO vs ex-Alter Ego",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
