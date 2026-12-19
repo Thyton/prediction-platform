@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { currentUser } from "../../../lib/session";
+import { canSeePick } from "../../../lib/access";
 import { notFound } from "next/navigation";
 import { getStandings, LEAGUE_PATH } from "../../../lib/team";
 import { getLive, getLedger, fmtTime, SPORT_LABEL } from "../../../lib/data";
@@ -36,6 +38,7 @@ export default async function SportPage({ params }) {
   const label = SPORT_LABEL[sport];
   if (!label || !LEAGUE_PATH[sport]) notFound();
 
+  const user = await currentUser();
   const live = getLive();
   const ledger = getLedger();
   const inSport = (p) => p.sport === sport;
@@ -85,7 +88,7 @@ export default async function SportPage({ params }) {
             <Link key={p.gameId} href={`/p/${encodeURIComponent(p.gameId)}`} className="pick-row">
               <span className="league">{fmtTime(p.startsAt)}</span>
               <span className="pick-row-teams">{p.away} at {p.home}</span>
-              <span className="pick-row-side">→ {p.side === "home" ? p.home : p.away} @ {Number(p.price).toFixed(2)}</span>
+              <span className="pick-row-side">{canSeePick(user, p) ? `→ ${p.side === "home" ? p.home : p.away} @ ${Number(p.price).toFixed(2)}` : "Pro pick: unlocks at kickoff"}</span>
             </Link>
           ))}
         </div>

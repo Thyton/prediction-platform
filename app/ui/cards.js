@@ -2,101 +2,124 @@ import Link from "next/link";
 import { LocalTime } from "./client";
 import { CATEGORY_LABEL } from "../../lib/labels";
 
-// The board's cards. A card shows the question, one number per outcome and
-// the gap to the market. Everything else waits on the detail page.
+// Market cards, built to read like Polymarket and Kalshi: the question, one
+// number per outcome, one line of meta. Everything else is on the detail page.
+// Safe in server and client components (no server imports).
 
 export const pct = (v) => (v == null || Number.isNaN(Number(v)) ? "–" : `${Math.round(Number(v) * 100)}%`);
 
-const IC = { width: 22, height: 22, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.9, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true };
+export function money(v) {
+  if (v == null) return null;
+  if (v >= 1e6) return `$${(v / 1e6).toFixed(v >= 1e7 ? 0 : 1)}M`;
+  if (v >= 1e3) return `$${Math.round(v / 1e3)}K`;
+  return `$${Math.round(v)}`;
+}
+
+const IC = { width: 20, height: 20, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.9, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true };
 const CAT_ICON = {
   politics: <svg {...IC}><path d="M3 10h18L12 4z" /><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18" /></svg>,
   world: <svg {...IC}><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" /></svg>,
   economy: <svg {...IC}><path d="M3 19h18" /><path d="M5 15l4-4 3 3 6-7" /><path d="M14 7h4v4" /></svg>,
-  crypto: <svg {...IC}><circle cx="12" cy="12" r="9" /><path d="M9.5 7.5v9M9.5 8h4a2 2 0 0 1 0 4h-4h4.5a2 2 0 0 1 0 4H9.5M11 6v2M11 16v2" /></svg>,
+  crypto: <svg {...IC}><circle cx="12" cy="12" r="9" /><path d="M9.5 7.5v9M9.5 8h4a2 2 0 0 1 0 4h-4h4.5a2 2 0 0 1 0 4H9.5" /></svg>,
   tech: <svg {...IC}><rect x="6" y="6" width="12" height="12" rx="2" /><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" /></svg>,
   culture: <svg {...IC}><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" /></svg>,
-  science: <svg {...IC}><circle cx="12" cy="12" r="1.6" /><ellipse cx="12" cy="12" rx="9.5" ry="4" /><ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(60 12 12)" /><ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(120 12 12)" /></svg>,
+  science: <svg {...IC}><circle cx="12" cy="12" r="1.6" /><ellipse cx="12" cy="12" rx="9.5" ry="4" /><ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(60 12 12)" /></svg>,
 };
 
-export function CatIcon({ category }) {
-  return <span className={`eico cat-${category}`}>{CAT_ICON[category] || CAT_ICON.world}</span>;
+export function LockIcon({ size = 14 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" />
+    </svg>
+  );
 }
 
-export function Crest({ logo, abbr, label }) {
-  if (logo) return <img src={logo} alt="" width={22} height={22} loading="lazy" />;
+export function CatIcon({ category, big }) {
+  return <span className={`mc-ico cat-${category}${big ? " big" : ""}`}>{CAT_ICON[category] || CAT_ICON.world}</span>;
+}
+
+export function Crest({ logo, abbr, label, size = 24 }) {
+  if (logo) return <img className="crest-img" src={logo} alt="" width={size} height={size} loading="lazy" />;
   const txt = String(abbr || label || "?").replace(/[^A-Za-z0-9]/g, "").slice(0, 3).toUpperCase();
-  return <span className="crest" aria-hidden="true">{txt}</span>;
+  return <span className="crest" style={{ width: size, height: size }} aria-hidden="true">{txt}</span>;
 }
 
-// Half-circle gauge: the arc is TipLab AI, the white tick is the crowd.
-export function Gauge({ ai, mk }) {
+// Half-circle gauge like Polymarket's: the arc is TipLab AI, the tick is the crowd.
+export function Gauge({ ai, mk, size = 64 }) {
   const v = ai ?? mk;
   if (v == null) return null;
-  const point = (x, r) => {
+  const pt = (x, r) => {
     const t = Math.PI - Math.max(0, Math.min(1, x)) * Math.PI;
-    return [39 + r * Math.cos(t), 42 - r * Math.sin(t)];
+    return [32 + r * Math.cos(t), 34 - r * Math.sin(t)];
   };
-  const arc = "M7 42 A32 32 0 0 1 71 42";
-  const [x1, y1] = mk != null && ai != null ? point(mk, 25) : [0, 0];
-  const [x2, y2] = mk != null && ai != null ? point(mk, 39) : [0, 0];
+  const arc = "M6 34 A26 26 0 0 1 58 34";
+  const tick = ai != null && mk != null;
+  const [x1, y1] = tick ? pt(mk, 20) : [0, 0];
+  const [x2, y2] = tick ? pt(mk, 31) : [0, 0];
   return (
-    <div className="gauge" role="img" aria-label={`${ai != null ? `TipLab AI ${pct(ai)}` : ""}${ai != null && mk != null ? ", " : ""}${mk != null ? `crowd ${pct(mk)}` : ""}`}>
-      <svg viewBox="0 0 78 52" aria-hidden="true">
-        <path d={arc} className="g-bg" fill="none" strokeWidth="7" strokeLinecap="round" />
-        <path d={arc} className="g-ai" fill="none" strokeWidth="7" strokeLinecap="round" pathLength="100" strokeDasharray={`${Math.max(0.5, Math.round(v * 100))} 100`} style={ai == null ? { stroke: "#d7deea" } : undefined} />
-        {ai != null && mk != null && <line x1={x1} y1={y1} x2={x2} y2={y2} className="g-mk" strokeWidth="2.4" strokeLinecap="round" />}
-        <text x="39" y="40" textAnchor="middle" className="g-pc">{pct(v)}</text>
-        <text x="39" y="51" textAnchor="middle" className="g-lb">{ai != null ? "AI chance" : "crowd"}</text>
+    <div className="gauge" style={{ width: size }} role="img" aria-label={`TipLab AI ${pct(ai)}, crowd ${pct(mk)}`}>
+      <svg viewBox="0 0 64 44" aria-hidden="true">
+        <path d={arc} className="g-bg" fill="none" strokeWidth="5" strokeLinecap="round" />
+        <path d={arc} className={v >= 0.5 ? "g-hi" : "g-lo"} fill="none" strokeWidth="5" strokeLinecap="round" pathLength="100" strokeDasharray={`${Math.max(0.5, Math.round(v * 100))} 100`} />
+        {tick && <line x1={x1} y1={y1} x2={x2} y2={y2} className="g-mk" strokeWidth="2" strokeLinecap="round" />}
+        <text x="32" y="33" textAnchor="middle" className="g-pc">{pct(v)}</text>
       </svg>
+      <span className="g-lb">chance</span>
     </div>
   );
 }
 
-export function Edge({ gap }) {
+export function Edge({ gap, word = "market" }) {
   if (gap == null) return null;
   const pts = Math.round(gap * 100);
-  if (pts === 0) return <span className="edge">AI = market</span>;
-  return <span className={"edge" + (Math.abs(pts) >= 5 ? " big" : "")}>AI {pts > 0 ? "+" : "−"}{Math.abs(pts)}</span>;
+  if (Math.abs(pts) < 1) return <span className="edge" title={`TipLab AI agrees with the ${word}`}>AI = {word}</span>;
+  return (
+    <span className={"edge" + (Math.abs(pts) >= 5 ? " big" : "")} title={`TipLab AI is ${Math.abs(pts)} points ${pts > 0 ? "above" : "below"} the ${word}`}>
+      AI {pts > 0 ? "+" : "−"}{Math.abs(pts)}
+    </span>
+  );
 }
 
-function Rows({ rows, small }) {
-  return (
-    <div className={"orows" + (small ? " sm" : "")}>
-      {rows.map((r) => (
-        <div key={r.key ?? r.id} className={"orow" + (r.top ? " top" : "")}>
-          <span className="fill" style={{ width: `${Math.round((r.ai ?? r.mk ?? 0) * 100)}%` }} />
-          {r.logo !== undefined && <Crest logo={r.logo} abbr={r.abbr} label={r.label} />}
-          <span className="nm">{r.label}</span>
-          <span className="pc">{pct(r.ai ?? r.mk)}</span>
-        </div>
-      ))}
-    </div>
-  );
+function Status({ c }) {
+  if (c.result === "correct") return <span className="st won">Won</span>;
+  if (c.result === "wrong") return <span className="st lost">Lost</span>;
+  if (c.result === "push") return <span className="st">Push</span>;
+  if (c.state === "in") return <span className="st live"><i />Live</span>;
+  if (c.locked) return <span className="st pro"><LockIcon size={11} />Pro pick</span>;
+  if (c.kind === "pick" && c.free) return <span className="st pick">Free pick</span>;
+  if (c.kind === "pick") return <span className="st pick">TipLab pick</span>;
+  return null;
 }
 
 /** A sports or esports game: a published pick or TipLab AI's number on it. */
 export function GameCard({ c }) {
   if (!c) return null;
-  const badge = c.result === "correct" ? <span className="badge won">Won</span>
-    : c.result === "wrong" ? <span className="badge lost">Lost</span>
-      : c.result === "push" ? <span className="badge soft">Push</span>
-        : c.state === "in" ? <span className="badge live">Live</span>
-          : c.kind === "pick" ? <span className="badge">TipLab pick</span> : null;
   return (
-    <Link className="card" href={c.href} prefetch={false}>
-      <div className="card-meta">
+    <Link className={"mc" + (c.locked ? " is-locked" : "")} href={c.href} prefetch={false}>
+      <div className="mc-meta">
         <span className="lg">{c.league}</span>
+        <span className="dot" />
         <LocalTime iso={c.startsAt} mode="short" />
-        {badge}
+        <Status c={c} />
       </div>
-      <Rows rows={c.rows} />
-      <div className="card-foot">
-        {c.result ? (
-          <span>Final <b>{c.final}</b> · <b>{c.units > 0 ? "+" : ""}{Number(c.units).toFixed(2)}</b> units</span>
+      <div className={"mc-rows" + (c.rows.length > 2 ? " r3" : "")}>
+        {c.rows.map((r) => (
+          <div key={r.key} className={"mc-team" + (r.top ? " top" : "")}>
+            {r.key === "draw" ? <span className="crest draw" aria-hidden="true">=</span> : <Crest logo={r.logo} abbr={r.abbr} label={r.label} />}
+            <span className="nm">{r.label}</span>
+            {c.locked ? <span className="pc lockpc"><LockIcon /></span> : <span className="pc">{pct(r.ai ?? r.mk)}</span>}
+          </div>
+        ))}
+      </div>
+      <div className="mc-foot">
+        {c.locked ? (
+          <span className="unlock">Unlock this pick</span>
+        ) : c.result ? (
+          <span>Final {c.final} · <b>{c.units > 0 ? "+" : ""}{Number(c.units).toFixed(2)}u</b></span>
         ) : (
-          <span>Market <b>{pct(c.mk)}</b>{c.noDraw ? " · draw not counted" : ""}</span>
+          <span>Market <b>{pct(c.mk)}</b></span>
         )}
-        {!c.result && !c.blind && <Edge gap={c.gap} />}
+        {!c.locked && !c.result && !c.blind && <Edge gap={c.gap} />}
       </div>
     </Link>
   );
@@ -104,30 +127,35 @@ export function GameCard({ c }) {
 
 /** A world-event question. */
 export function EventCard({ c }) {
-  const shown = c.binary ? [] : c.outcomes.slice(0, 3).map((o, i) => ({ ...o, key: o.id, top: i === 0, mk: o.crowd }));
-  const more = c.binary ? 0 : c.outcomes.length - shown.length;
+  const shown = c.binary ? [] : c.outcomes.slice(0, 2);
+  const vol = money(c.volume);
   return (
-    <Link className="card" href={c.href} prefetch={false}>
-      <div className="card-meta">
-        <span className="lg">{CATEGORY_LABEL[c.category] || c.category}</span>
-        <span className="when">Ends <LocalTime iso={c.endsAt} mode="date" /></span>
-        {!c.locked && <span className="badge soft">AI soon</span>}
-      </div>
-      <div className="ehead">
+    <Link className="mc" href={c.href} prefetch={false}>
+      <div className="mc-head">
         <CatIcon category={c.category} />
-        <h3 className="eq">{c.title}</h3>
+        <h3 className="mc-q">{c.title}</h3>
         {c.binary && <Gauge ai={c.ai} mk={c.mk} />}
       </div>
-      {!c.binary && <Rows rows={shown} small />}
-      {c.binary && (
-        <div className="yn">
-          <span className="y">Yes <b>{pct(c.ai ?? c.mk)}</b></span>
-          <span className="n">No <b>{100 - Math.round((c.ai ?? c.mk) * 100)}%</b></span>
+      {c.binary ? (
+        <div className="mc-yn">
+          <span className="yes">Yes</span>
+          <span className="no">No</span>
+        </div>
+      ) : (
+        <div className="mc-list">
+          {shown.map((o) => (
+            <div key={o.id} className="mc-line">
+              <span className="nm">{o.label}</span>
+              <b>{pct(o.ai ?? o.crowd)}</b>
+              <span className="y">Yes</span>
+              <span className="n">No</span>
+            </div>
+          ))}
         </div>
       )}
-      <div className="card-foot">
-        <span>Crowd <b>{pct(c.mk)}</b>{more > 0 ? ` · ${more} more` : ""}</span>
-        <Edge gap={c.gap} />
+      <div className="mc-foot">
+        <span>{vol ? `${vol} vol · ` : ""}{CATEGORY_LABEL[c.category] || c.category}</span>
+        {c.locked ? <Edge gap={c.gap} word="crowd" /> : <span className="edge">AI soon</span>}
       </div>
     </Link>
   );
@@ -135,5 +163,18 @@ export function EventCard({ c }) {
 
 export function AnyCard({ c }) {
   if (!c) return null;
+  if (c.kind === "pro") return <ProCard />;
   return c.kind === "event" ? <EventCard c={c} /> : <GameCard c={c} />;
+}
+
+/** The upgrade card that sits in the grid among the forecasts. */
+export function ProCard() {
+  return (
+    <Link className="mc procard" href="/pricing" prefetch={false}>
+      <div className="pro-tag"><LockIcon size={12} /> TipLab Pro</div>
+      <h3>Every pick the moment it locks</h3>
+      <p>Free members see one pick a day. Pro sees all of them hours before kickoff, plus live signals and alerts.</p>
+      <span className="pro-cta">Get Pro · $9 a month</span>
+    </Link>
+  );
 }

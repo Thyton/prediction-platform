@@ -2,6 +2,7 @@ import Link from "next/link";
 import { topPicks, getRecord, getLive, fmtTime, SPORT_LABEL } from "../../lib/data";
 import { recordLine } from "../../lib/labels";
 import { currentUser } from "../../lib/session";
+import { canSeePick } from "../../lib/access";
 import { isFollowing } from "../../lib/userstats";
 import FollowButton from "../follow-button";
 import CopyDesk from "../copy-desk";
@@ -17,9 +18,10 @@ export const metadata = {
 };
 
 export default async function Start() {
-  const picks = topPicks(3);
-  const fwd = getRecord().forward;
   const user = await currentUser();
+  // free members start with the picks they may see; the rest are Pro until kickoff
+  const picks = topPicks(8).filter((p) => canSeePick(user, p)).slice(0, 3);
+  const fwd = getRecord().forward;
   const tracked = picks.filter((p) => isFollowing(user, p.gameId)).length;
   const deskOpen = (getLive().picks || []).filter((p) => !p.result && new Date(p.startsAt).getTime() > Date.now());
 

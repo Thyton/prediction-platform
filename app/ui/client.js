@@ -1,29 +1,69 @@
 "use client";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { IconHome, IconGames, IconWorld, IconRecord, IconYou } from "./kit";
 import { trackEvent } from "./pixels";
 
-// ── from app/ui/top-nav.js ──
-const LINKS = [
-  ["/", "Top"],
+// ── header: search and the category row ──
+// One row of categories under the top bar, like Polymarket and Kalshi. Each
+// is a plain link, so every view has its own address and can be shared.
+export const CATS = [
+  ["/", "Trending"],
+  ["/?c=picks", "Picks"],
+  ["/?c=live", "Live"],
+  null,
   ["/games", "Sports"],
-  ["/markets", "World"],
+  ["/games?l=Esports", "Esports"],
+  ["/markets?c=politics", "Politics"],
+  ["/markets?c=world", "World"],
+  ["/markets?c=economy", "Economy"],
+  ["/markets?c=crypto", "Crypto"],
+  ["/markets?c=tech", "Tech"],
+  ["/markets?c=culture", "Culture"],
+  ["/markets?c=science", "Science"],
+  null,
   ["/record", "Record"],
-  ["/method", "How it works"],
-  ["/pricing", "Pricing"],
 ];
 
-export function TopNav() {
+export function CatNav() {
   const path = usePathname() || "/";
+  const params = useSearchParams();
+  const isOn = (href) => {
+    const [p, query = ""] = href.split("?");
+    if (p !== path) return false;
+    const want = new URLSearchParams(query);
+    const have = params || new URLSearchParams();
+    for (const k of ["c", "l"]) if ((want.get(k) || "") !== (have.get(k) || "")) return false;
+    return true;
+  };
   return (
-    <nav aria-label="Main">
-      {LINKS.map(([href, label]) => {
-        const on = href === "/" ? path === "/" : path.startsWith(href);
-        return <Link key={href} href={href} aria-current={on ? "page" : undefined}>{label}</Link>;
-      })}
+    <nav className="catnav" aria-label="Categories">
+      {CATS.map((it, i) => it === null
+        ? <span key={"s" + i} className="catnav-sep" aria-hidden="true" />
+        : <Link key={it[0]} href={it[0]} className={isOn(it[0]) ? "on" : ""} aria-current={isOn(it[0]) ? "page" : undefined}>{it[1]}</Link>)}
     </nav>
+  );
+}
+
+export function SearchBox() {
+  const ref = useRef(null);
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === "/" && document.activeElement?.tagName !== "INPUT" && document.activeElement?.tagName !== "TEXTAREA") {
+        e.preventDefault();
+        ref.current?.focus();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+  return (
+    <form className="search" action="/search" role="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
+      <input ref={ref} name="q" type="search" placeholder="Search" aria-label="Search teams, leagues and questions" autoComplete="off" />
+      <kbd>/</kbd>
+    </form>
   );
 }
 

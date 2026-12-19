@@ -1,8 +1,7 @@
 import Link from "next/link";
-import { getWorld, getWorldRecord, CATEGORY_LABEL, CATEGORY_ORDER } from "../../lib/world";
+import { getWorldRecord, CATEGORY_LABEL, CATEGORY_ORDER } from "../../lib/world";
 import { eventCards } from "../../lib/board";
-import { EventCard } from "../ui/cards";
-import { Board } from "../ui/client";
+import CardGrid from "../ui/card-grid";
 
 // World events: politics, world affairs, the economy, crypto, tech, culture,
 // science. The crowd's price comes from Polymarket; TipLab AI's number is a
@@ -15,31 +14,24 @@ export const metadata = {
     "Politics, the economy, crypto, tech and culture. TipLab AI's chance next to the prediction-market crowd, locked with a timestamp and graded in public.",
 };
 
-export default function MarketsPage() {
-  const world = getWorld();
+export default async function MarketsPage({ searchParams }) {
+  const sp = await searchParams;
+  const all = eventCards();
+  const cats = CATEGORY_ORDER.filter((c) => all.some((x) => x.category === c));
+  const cat = cats.includes(sp?.c) ? sp.c : "all";
+  const cards = cat === "all" ? all : all.filter((c) => c.category === cat);
   const rec = getWorldRecord();
-  const cards = eventCards();
-  const items = cards.map((c) => ({ key: c.id, cat: c.category, node: <EventCard c={c} /> }));
-  const cats = [["all", "All"], ...CATEGORY_ORDER.filter((c) => cards.some((x) => x.category === c)).map((c) => [c, CATEGORY_LABEL[c]])];
-  const withAi = cards.filter((c) => c.locked).length;
-
   return (
     <>
-      <section className="intro">
-        <div>
-          <h1>World events</h1>
-          <p>TipLab AI reads the news and gives its own chance, next to what the Polymarket crowd is paying.</p>
-        </div>
-        <div className="pstats">
-          <span className="pstat"><b>{world.rows.length}</b> questions</span>
-          <span className="pstat"><b>{withAi}</b> with an AI forecast</span>
-          <span className="pstat"><b>{rec.graded}</b> graded</span>
-        </div>
-      </section>
-      <Board items={items} cats={cats} page={30} />
-      <p className="muted-note" style={{ marginTop: 18, textAlign: "center" }}>
-        Crowd prices from Polymarket. TipLab offers no trading. <Link href="/record#world">World-events scorecard</Link>
-      </p>
+      <div className="page-head">
+        <h1>{cat === "all" ? "World events" : CATEGORY_LABEL[cat]}</h1>
+        <p>TipLab AI reads the news and gives its own chance, next to the Polymarket crowd. {rec.graded ? `${rec.graded} graded so far.` : "Graded when each question resolves."}</p>
+      </div>
+      <div className="chips">
+        <Link href="/markets" className={cat === "all" ? "on" : ""}>All</Link>
+        {cats.map((c) => <Link key={c} href={`/markets?c=${c}`} className={cat === c ? "on" : ""}>{CATEGORY_LABEL[c]}</Link>)}
+      </div>
+      <CardGrid key={cat} cards={cards} page={30} />
     </>
   );
 }
