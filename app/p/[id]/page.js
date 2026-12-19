@@ -1,116 +1,241 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getLive, getLedger, fmtTime, SPORT_LABEL } from "../../../lib/data";
+import { findForecast, gameCards } from "../../../lib/board";
+import { SPORT_LABEL, DRAW_SPORTS, whyLine } from "../../../lib/labels";
+import { CATEGORY_LABEL } from "../../../lib/world";
 import { currentUser } from "../../../lib/session";
 import { isFollowing } from "../../../lib/userstats";
+import { LocalTime } from "../../ui/client";
+import { IconLock } from "../../ui/kit";
+import { Crest, CatIcon, GameCard, pct } from "../../ui/cards";
 import FollowButton from "../../follow-button";
+import ShareButton from "../../share-button";
 import Watch from "../../watch";
+import PickemButtons from "../../pickem-buttons";
 
-// A single pick, public — the landing page for a shared link. It has to stand
-// alone for a stranger: what was picked, at what price, when it locked, and
-// what happened. No sign-in wall.
+// One forecast, public: the landing page for a shared link and for every card
+// on the board. A pick, TipLab AI's number on a game, or a world question.
 export const dynamic = "force-dynamic";
 
-function find(id) {
-  const open = (getLive().picks || []).find((p) => p.gameId === id);
-  if (open) return { pick: open, open: true };
-  const done = getLedger().find((p) => p.gameId === id);
-  if (done) return { pick: done, open: false };
-  return null;
+function titleOf(hit) {
+  if (hit.kind === "event") return hit.raw.title;
+  if (hit.kind === "pick") return hit.card.title;
+  const g = hit.raw;
+  return DRAW_SPORTS.has(g.sport) ? `${g.home} vs ${g.away}` : `${g.away} at ${g.home}`;
 }
 
 export async function generateMetadata({ params }) {
   const { id } = await params;
-  const hit = find(decodeURIComponent(id));
-  if (!hit) return { title: "Pick not found — TipLab" };
-  const p = hit.pick;
-  const pick = p.side === "home" ? p.home : p.away;
-  const result = p.result === "correct" ? "WON" : p.result === "wrong" ? "LOST" : p.result === "push" ? "PUSH" : "OPEN";
+  const hit = findForecast(decodeURIComponent(id));
+  if (!hit) return { title: "Forecast not found · TipLab" };
+  const c = hit.card;
+  const head = hit.kind === "pick"
+    ? `${hit.raw.result === "correct" ? "WON: " : hit.raw.result === "wrong" ? "LOST: " : ""}${titleOf(hit)}`
+    : titleOf(hit);
+  const nums = c && c.ai != null
+    ? `TipLab AI ${pct(c.ai)}${c.mk != null ? `, ${hit.kind === "event" ? "crowd" : "market"} ${pct(c.mk)}` : ""}. `
+    : "";
   return {
-    title: `${result} · ${pick} @ ${Number(p.price).toFixed(2)} — TipLab`,
-    description: `${p.match} · ${SPORT_LABEL[p.sport] || p.league}. Locked ${fmtTime(p.lockTs)}. Public record, graded in the open.`,
+    title: `${head} · TipLab`,
+    description: `${nums}Locked before it happens, graded in public.`,
   };
 }
 
-export default async function PickPage({ params }) {
-  const { id } = await params;
-  const hit = find(decodeURIComponent(id));
-  if (!hit) notFound();
-  const p = hit.pick;
-  const picked = p.side === "home" ? p.home : p.away;
-  const logo = p.side === "home" ? p.homeLogo : p.awayLogo;
-  const graded = ["correct", "wrong", "push"].includes(p.result);
-  // trackable while the pick is open and the game hasn't started
-  const trackable = hit.open && !graded && new Date(p.startsAt).getTime() > Date.now();
-  const user = await currentUser();
-  const following = isFollowing(user, p.gameId);
-
+function Gap({ gap, word }) {
+  if (gap == null) return null;
+  const pts = Math.round(gap * 100);
   return (
-    <section style={{ maxWidth: 640, margin: "0 auto" }}>
-      <p className="eyebrow">{graded ? "GRADED IN PUBLIC" : "OPEN PICK"}</p>
-      <h1 style={{ fontSize: "1.9rem", marginTop: 6 }}>
-        {p.away} <em>at</em> {p.home}
-      </h1>
-      <p className="muted-note">
-        <span className="league">{SPORT_LABEL[p.sport] || p.league}</span> · starts {fmtTime(p.startsAt)}
-        {p.lockTs ? ` · locked ${fmtTime(p.lockTs)}` : ""}
-      </p>
+    <div className="bigstat gap">
+      <b>{pts > 0 ? "+" : pts < 0 ? "−" : ""}{Math.abs(pts)}</b>
+      <span>Gap, points</span>
+    </div>
+  );
+}
 
-      <article className="pick" style={{ marginTop: 18 }}>
-        <div className="pick-main">
-          <div className="pick-choice" style={{ marginTop: 0 }}>
-            {logo && <img src={logo} alt="" />}
-            <span>Pick: {picked}</span>
-            {(trackable || following) && <FollowButton gameId={p.gameId} following={following} />}
+function Outcomes({ rows, word }) {
+  return (
+    <div className="panel">
+      <h2>Every outcome</h2>
+      <div className="otable">
+        {rows.map((r) => (
+          <div className="otr" key={r.key}>
+            <div className="ol">
+              {r.logo !== undefined && <Crest logo={r.logo} abbr={r.abbr} label={r.label} />}
+              <span>{r.label}</span>
+            </div>
+            <div className="bars">
+              <div className="pbar ai"><i style={{ width: `${Math.round((r.ai ?? 0) * 100)}%` }} /></div>
+              <div className="pbar mk"><i style={{ width: `${Math.round((r.mk ?? 0) * 100)}%` }} /></div>
+            </div>
+            <div className="ov"><b>{pct(r.ai)}</b>{word === "crowd" ? "crowd" : "mkt"} {pct(r.mk)}</div>
           </div>
-          {p.why && <div className="why">{p.why}</div>}
-          <div className="pick-meta">
-            Price {Number(p.price).toFixed(2)}
-            {p.modelPriced ? " (model price)" : ""} · model rated it {(p.modelProb * 100).toFixed(0)}%
-          </div>
+        ))}
+      </div>
+      <div className="keyline">
+        <span><i style={{ background: "var(--cobalt)" }} />TipLab AI</span>
+        <span><i style={{ background: "#d7deea" }} />{word === "crowd" ? "Crowd (Polymarket)" : "Market (bookmakers)"}</span>
+      </div>
+    </div>
+  );
+}
+
+function eventWhy(row) {
+  const f = row.forecast;
+  if (!f) return "Crowd price only for now. TipLab AI hasn't locked a number on this one yet.";
+  const withAi = row.outcomes.filter((o) => o.ai != null);
+  const lead = withAi.reduce((a, b) => (b.ai > a.ai ? b : a), withAi[0]);
+  if (!lead) return "";
+  const pts = Math.round((lead.ai - lead.crowd) * 100);
+  const on = row.kind === "multi" ? ` on ${lead.label}` : "";
+  const read = f.headlines
+    ? ` It read ${f.headlines} recent ${f.headlines === 1 ? "headline" : "headlines"} before locking.`
+    : " It found no fresh headlines, so it stayed close to the crowd.";
+  if (pts === 0) return `TipLab AI agrees with the crowd${on}.${read}`;
+  return `TipLab AI is ${Math.abs(pts)} ${Math.abs(pts) === 1 ? "point" : "points"} ${pts > 0 ? "above" : "below"} the crowd${on}.${read}`;
+}
+
+export default async function ForecastPage({ params }) {
+  const { id } = await params;
+  const hit = findForecast(decodeURIComponent(id));
+  if (!hit) notFound();
+  const user = await currentUser();
+  const c = hit.card;
+  const title = titleOf(hit);
+
+  if (hit.kind === "event") {
+    const row = hit.raw;
+    const f = row.forecast;
+    const rows = c.outcomes.map((o) => ({ key: o.id, label: o.label, ai: o.ai, mk: o.crowd }));
+    return (
+      <article className="dt">
+        <Link className="back" href="/markets">‹ World events</Link>
+        <div className="dt-head">
+          <CatIcon category={row.category} />
+          <h1>{title}</h1>
         </div>
-        <div className="pick-right">
-          {graded ? (
-            <>
-              <div className={"pick-result " + (p.result === "correct" ? "win" : p.result === "push" ? "" : "loss")}>
-                {p.result === "correct" ? "WON" : p.result === "push" ? "PUSH" : "LOST"}
-              </div>
-              <div className="pick-price">{p.final || ""}</div>
-              <div className="pick-price">
-                {p.profitUnits > 0 ? "+" : ""}{Number(p.profitUnits).toFixed(2)}u
-              </div>
-            </>
-          ) : (
-            <>
-              <div className="pick-edge">{(p.modelProb * 100).toFixed(0)}%</div>
-              {/* live score in place — a shared pick link should be followable */}
-              <Watch gameId={p.gameId} start={p.startsAt} home={p.home} away={p.away} />
-            </>
-          )}
+        <div className="dt-meta">
+          <span>{CATEGORY_LABEL[row.category] || row.category}</span>
+          <span>Ends <LocalTime iso={row.endsAt} mode="date" /></span>
+          {f && <span className="lk"><IconLock /> Locked <LocalTime iso={f.lockTs} /></span>}
+        </div>
+        <p className="dt-q">{c.binary ? "Chance it happens" : <>Chance of <b>{c.focusLabel}</b></>}</p>
+        <div className="dt-big">
+          <div className="bigstat ai"><b>{pct(c.ai)}</b><span>TipLab AI</span></div>
+          <div className="bigstat"><b>{pct(c.mk)}</b><span>Crowd now</span></div>
+          <Gap gap={c.gap} word="crowd" />
+        </div>
+        {!c.binary && <Outcomes rows={rows} word="crowd" />}
+        <div className="panel">
+          <h2>Why this number</h2>
+          <p>{eventWhy(row)}</p>
+          <p style={{ color: "var(--muted)", fontSize: 14 }}>Graded when the question resolves. Both TipLab AI and the crowd get a score.</p>
+        </div>
+        {f && f.sources.length > 0 && (
+          <div className="panel">
+            <h2>Headlines it read</h2>
+            <ul className="srcs2">
+              {f.sources.map((s) => (
+                <li key={s.url}>
+                  <a href={s.url} target="_blank" rel="nofollow noopener noreferrer">{s.title}</a>
+                  {s.source && <small>{s.source}</small>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        <div className="dt-actions">
+          <ShareButton path={`/p/${encodeURIComponent(row.id)}`} text={`${title} TipLab AI ${pct(c.ai)}, crowd ${pct(c.mk)}`} />
+          {!user && <Link className="btn" href="/start">Start free</Link>}
         </div>
       </article>
+    );
+  }
 
-      <p className="pulse-line">
-        Every pick is locked before kickoff with the price attached, then graded win or lose.{" "}
-        <Link href="/record">See the whole record →</Link>
-      </p>
+  const g = hit.raw;
+  const isPick = hit.kind === "pick";
+  const graded = isPick && ["correct", "wrong", "push"].includes(g.result);
+  const trackable = isPick && hit.open && !graded && new Date(g.startsAt).getTime() > Date.now();
+  const following = isPick && isFollowing(user, g.gameId);
+  const sport = g.sport;
+  const upcoming = new Date(g.startsAt).getTime() > Date.now();
+  const rows = c ? c.rows : [];
+  const topRow = rows.find((r) => r.top) || rows[0];
+  const more = gameCards({ skip: new Set([c?.id]) }).filter((x) => x.sport === sport).slice(0, 3);
 
-      {following && (
-        <p className="ok" style={{ marginTop: 14 }}>
-          Tracking — it grades itself after the final and lands in <Link href="/dashboard">your record</Link>.
-        </p>
+  return (
+    <article className="dt">
+      <Link className="back" href="/">‹ All forecasts</Link>
+      <div className="dt-head">
+        <div className="dt-logos">
+          <Crest logo={g.awayLogo} abbr={g.awayAbbr} label={g.away} />
+          <Crest logo={g.homeLogo} abbr={g.homeAbbr} label={g.home} />
+        </div>
+        <h1>{title}</h1>
+      </div>
+      <div className="dt-meta">
+        <span>{SPORT_LABEL[sport] || g.league}</span>
+        <LocalTime iso={g.startsAt} />
+        {isPick && !graded && <span className="badge" style={{ marginLeft: 0 }}>TipLab pick</span>}
+        {graded && <span className={"badge " + (g.result === "correct" ? "won" : g.result === "wrong" ? "lost" : "soft")} style={{ marginLeft: 0 }}>{g.result === "correct" ? "Won" : g.result === "wrong" ? "Lost" : "Push"}</span>}
+        {c?.lockTs && <span className="lk"><IconLock /> Locked <LocalTime iso={c.lockTs} />{isPick ? ` at ${Number(g.price).toFixed(2)}` : ""}</span>}
+      </div>
+
+      {c ? (
+        <>
+          <p className="dt-q">Chance of <b>{topRow?.key === "draw" ? "a draw" : `${topRow?.label} winning`}</b></p>
+          <div className="dt-big">
+            <div className="bigstat ai"><b>{pct(c.ai)}</b><span>TipLab AI</span></div>
+            <div className="bigstat"><b>{pct(c.mk)}</b><span>Market</span></div>
+            {graded ? (
+              <div className={"bigstat " + (g.result === "correct" ? "won" : g.result === "wrong" ? "lost" : "")}>
+                <b>{g.profitUnits > 0 ? "+" : ""}{Number(g.profitUnits).toFixed(2)}</b>
+                <span>Units, final {g.final}</span>
+              </div>
+            ) : (
+              <Gap gap={c.gap} word="market" />
+            )}
+          </div>
+          <Outcomes rows={rows} word="market" />
+          <div className="panel">
+            <h2>{isPick ? "Why it's a pick" : "About this number"}</h2>
+            {isPick ? (
+              <p>
+                {whyLine(g)}
+                {DRAW_SPORTS.has(sport) ? " These percentages leave the draw out, and a draw grades as a loss." : ""}
+              </p>
+            ) : (
+              <p>
+                TipLab AI&apos;s chance on every outcome, locked before kickoff and graded after. It isn&apos;t a pick:
+                picks need a bigger gap over the market.
+              </p>
+            )}
+          </div>
+        </>
+      ) : (
+        <div className="panel"><p>TipLab AI hasn&apos;t locked a number on this game yet. It does so up to three days before kickoff.</p></div>
       )}
 
-      <p className="muted-note" style={{ marginTop: 18 }}>
-        Tracking a pick puts it in your own record — your wins, your units, your
-        strike rate, counted honestly against the same grades. It takes a free
-        account and one click.
-      </p>
+      {upcoming && (
+        <div className="panel">
+          <h2>Your call</h2>
+          <p style={{ color: "var(--muted)", fontSize: 14 }}>Pick a side before kickoff. It&apos;s graded like the AI&apos;s, and you go on the leaderboard.</p>
+          <PickemButtons gameId={c?.id || g.id} drawPossible={g.drawPossible ?? DRAW_SPORTS.has(sport)} />
+        </div>
+      )}
 
-      <p style={{ marginTop: 18, display: "flex", gap: 9, flexWrap: "wrap" }}>
-        {!user && <Link className="btn" href="/start">Track picks like this →</Link>}
-        {p.sport && <Link className="btn btn-ghost" href={`/sport/${p.sport}`}>More {(SPORT_LABEL[p.sport] || p.sport)} →</Link>}
-      </p>
-    </section>
+      <div className="dt-actions">
+        {(trackable || following) && <FollowButton gameId={g.gameId} following={following} />}
+        <ShareButton path={`/p/${encodeURIComponent(c?.id || g.id)}`} text={`${title}: TipLab AI ${pct(c?.ai)}${c?.mk != null ? `, market ${pct(c.mk)}` : ""}`} />
+        {!graded && <Watch gameId={c?.id || g.id} start={g.startsAt} home={g.home} away={g.away} />}
+        {!user && <Link className="btn" href="/start">Start free</Link>}
+      </div>
+
+      {more.length > 0 && (
+        <section className="dt-related">
+          <div className="sec-head"><h2>More {SPORT_LABEL[sport] || "games"}</h2><Link href="/games">All games</Link></div>
+          <div className="board">{more.map((x) => <GameCard key={x.id} c={x} />)}</div>
+        </section>
+      )}
+    </article>
   );
 }

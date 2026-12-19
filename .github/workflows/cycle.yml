@@ -86,6 +86,8 @@ jobs:
           EMAIL_FROM: TipLab <updates@tiplab.io>
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # optional: TipLab AI forecasts on world events (engine/forecast.py)
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -X utf8 cycle.py ${{ steps.mode.outputs.live }}
 
       - name: Commit data
@@ -94,6 +96,7 @@ jobs:
           git config user.name  "tiplab-bot"
           git config user.email "bot@tiplab.io"
           git add data engine/model_state.json
+          git add engine/results_cache.json engine/forecast_log.json engine/outlook_log.json 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "no change"; exit 0
           fi

@@ -41,6 +41,14 @@ DRAW_BASE = {"epl": .26, "laliga": .25, "seriea": .27, "bundesliga": .24,
              "ligue1": .25, "ucl": .24, "uel": .25, "mls": .24,
              "brasileirao": .26, "ligaprof": .25, "superlig": .25, "ligapt": .24,
              "eredivisie": .22, "ligamx": .26}
+# Home advantage in rating points, per sport. Chosen on Nov 15 - Dec 3 2026
+# finals and confirmed on Dec 4 - 18 finals it never saw (log-loss 0.628 ->
+# 0.599 across 1,025 games). Sports where the data did not clearly favour a
+# change keep the old flat 25.
+HOME_ADV_DEFAULT = 25.0
+HOME_ADV = {"ncaab": 125.0, "nfl": 50.0, "ncaaf": 50.0}
+SOCCER_HOME_ADV = 50.0
+NO_HOME = {"tennis", "atp", "wta", "ufc"}
 MIN_EDGE = 0.045      # 4.5% model-vs-market edge required
 MODEL_MARGIN = 0.07   # cushion below true probability on model-priced (tennis/esports) picks
 THIN_EXTRA = 0.030    # extra edge demanded when only 1 book quotes
@@ -143,7 +151,12 @@ def side_odds(g):
 def model_probs(g, s):
     """Elo -> home/away (and draw) probabilities, home-advantage adjusted."""
     sport = g["sport"]
-    ha = 25.0 if sport != "tennis" and sport not in ("atp", "wta", "ufc") else 0.0
+    if sport in NO_HOME:
+        ha = 0.0
+    elif sport in CROSS_LEAGUE_MEMBERS:
+        ha = SOCCER_HOME_ADV
+    else:
+        ha = HOME_ADV.get(sport, HOME_ADV_DEFAULT)
     if sport in CUP:
         pool = s["ratings"].get("soccer_all") or {}
         a = pool.get(g["home"], rating(s, sport, g["home"])) + ha

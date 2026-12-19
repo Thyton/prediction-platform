@@ -1,55 +1,108 @@
 import Link from "next/link";
 import { Analytics } from "@vercel/analytics/react";
-import BottomNav from "./bottom-nav";
+import "@fontsource-variable/archivo/wdth.css";
 import "./globals.css";
+import { TopNav, BottomNav, Attribution } from "./ui/client";
+import Pixels from "./ui/pixels";
+import { Mark } from "./ui/kit";
 
 export const metadata = {
   metadataBase: new URL("https://tiplab.io"),
-  title: "TipLab — timestamped sports picks",
+  title: "TipLab: AI forecasts for sports, esports and world events",
   description:
-    "Market-aware sports picks locked before the price moves, with a public forward record graded in the open.",
+    "See what the AI thinks will happen, next to what the market thinks. Every forecast is locked with a timestamp and graded in public, wins and losses.",
   openGraph: {
-    title: "TipLab — every pick locked, before the price moves",
+    title: "TipLab: AI forecasts for everything, graded in public",
     description:
-      "Timestamped picks across 20+ competitions, a public forward record, and live in-play get-in/get-out signals.",
+      "Sports, esports, politics, crypto and the economy on one page. Locked before the event, scored in the open afterwards.",
     url: "https://tiplab.io",
     siteName: "TipLab",
     type: "website",
   },
-  twitter: { card: "summary_large_image", title: "TipLab", description: "Picks locked before the price moves." },
+  twitter: {
+    card: "summary_large_image",
+    title: "TipLab: AI forecasts for everything, graded in public",
+    description: "Locked before the event. Scored in the open afterwards.",
+  },
 };
 
-export const viewport = { themeColor: "#060e1a" };
+export const viewport = { themeColor: "#0a111d", colorScheme: "dark", width: "device-width", initialScale: 1 };
 
+// The frame stays static on purpose: it never reads the session, so pages
+// that can be cached (method, pricing, legal) stay cached. "Account" opens the
+// member area, which sends a signed-out visitor to sign-in by itself.
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
-        <main className="shell">
-          <Analytics />
-          <header className="nav">
-            <Link className="brand" href="/">TIP<span>LAB</span></Link>
-            <nav>
-              <Link href="/#tips">The board</Link>
-              <Link href="/markets">Markets</Link>
-              <Link href="/games">All games</Link>
-              <Link href="/record">Record</Link>
-              <Link href="/method">Method</Link>
-              <Link href="/pricing">Pricing</Link>
-              <Link className="login" href="/dashboard">Sign in</Link>
-            </nav>
-          </header>
+        <a className="skip" href="#main">Skip to content</a>
+        <header className="top">
+          <div className="shell top-in">
+            <Link className="brand" href="/" aria-label="TipLab home"><Mark /><span>TipLab</span></Link>
+            <TopNav />
+            <div className="top-actions">
+              <Link className="login hide-sm" href="/dashboard">Account</Link>
+              <Link className="btn btn-sm" href="/start">Start free</Link>
+            </div>
+          </div>
+        </header>
+        <main className="shell" id="main">
           {children}
-          <footer>
-            <span>Research only. No money wagered on your behalf.</span>
-            <span style={{ display: "inline-flex", gap: 18 }}>
-              <Link href="/privacy">Privacy</Link>
-              <Link href="/terms">Terms</Link>
-              <span>© TipLab</span>
-            </span>
-          </footer>
-          <BottomNav />
         </main>
+        <footer className="foot">
+          <div className="shell">
+            <div className="foot-grid">
+              <div>
+                <Link className="brand" href="/"><Mark size={22} /><span>TipLab</span></Link>
+                <p style={{ marginTop: 10, maxWidth: "34ch" }}>
+                  AI forecasts for sports, esports and world events. Locked before, graded in public after.
+                </p>
+              </div>
+              <div>
+                <h3>Forecasts</h3>
+                <ul>
+                  <li><Link href="/">Today</Link></li>
+                  <li><Link href="/games">All games</Link></li>
+                  <li><Link href="/markets">World events</Link></li>
+                  <li><Link href="/record">Track record</Link></li>
+                </ul>
+              </div>
+              <div>
+                <h3>TipLab</h3>
+                <ul>
+                  <li><Link href="/method">How it works</Link></li>
+                  <li><Link href="/pricing">Pricing</Link></li>
+                  <li><Link href="/start">Start free</Link></li>
+                  <li><Link href="/login">Sign in</Link></li>
+                </ul>
+              </div>
+              <div>
+                <h3>Small print</h3>
+                <ul>
+                  <li><Link href="/terms">Terms</Link></li>
+                  <li><Link href="/privacy">Privacy</Link></li>
+                  <li><Link href="/responsible">Use it responsibly</Link></li>
+                  <li><a href="mailto:support@pinzak.com">Contact</a></li>
+                </ul>
+              </div>
+            </div>
+            <div className="foot-legal">
+              <p style={{ margin: 0 }}>
+                <span className="age">18+</span>
+                TipLab is a research service. It does not take bets, hold money, or place anything on your behalf.
+                A forecast is a probability, never a promise: the AI is wrong often, and the public record shows how often.
+              </p>
+              <p style={{ margin: 0 }}>
+                If you bet, only do it where it is legal for you and only with money you can afford to lose.{" "}
+                <Link href="/responsible">Help and limits</Link>. © TipLab, operated by Pinzak Network.
+              </p>
+            </div>
+          </div>
+        </footer>
+        <BottomNav />
+        <Attribution />
+        <Pixels />
+        <Analytics />
       </body>
     </html>
   );

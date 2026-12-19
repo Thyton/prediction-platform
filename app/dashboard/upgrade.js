@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { trackEvent } from "../ui/pixels";
 
 // A plain form post returned JSON into the browser; this actually navigates
 // to Stripe once the session is created.
@@ -14,6 +15,7 @@ export default function Upgrade() {
       const r = await fetch("/api/checkout", { method: "POST" });
       const d = await r.json();
       if (!r.ok) throw new Error(d.error || "Could not start checkout.");
+      trackEvent("start_checkout");
       window.location.href = d.url;
     } catch (e) {
       setErr(e.message);
@@ -23,8 +25,8 @@ export default function Upgrade() {
 
   return (
     <>
-      <button onClick={go} disabled={busy} style={{ marginTop: 16 }}>
-        {busy ? "Opening Stripe…" : "Go Pro →"}
+      <button className="btn" onClick={go} disabled={busy} style={{ marginTop: 8 }}>
+        {busy ? "Opening Stripe…" : "Go Pro"}
       </button>
       {err && <p className="err">{err}</p>}
     </>

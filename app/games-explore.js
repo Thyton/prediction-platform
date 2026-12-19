@@ -7,7 +7,7 @@ import MatchSheet from "./match-sheet";
 // Every tracked game, not a slice of it. Filters are client-side so switching
 // sport or day never costs a round trip — the list is already in the payload.
 const TOP = ["nba", "nfl", "nhl", "mlb", "ncaab", "ncaaf", "epl"];
-const SHOW = 900;
+const PAGE = 120;
 const DONE = GAME_DONE;
 
 function dayKey(iso) {
@@ -28,6 +28,7 @@ export default function GamesExplore({ games }) {
   const [live, setLive] = useState(false);
   // which match sheet is open (one at a time — tap to expand, tap to close)
   const [openId, setOpenId] = useState(null);
+  const [limit, setLimit] = useState(PAGE);
   // the collector snapshot doesn't carry scores; the scores API does. Merge it
   // in so in-play rows show real numbers instead of dashes (30s poll, shared
   // with the strip's endpoint).
@@ -60,23 +61,24 @@ export default function GamesExplore({ games }) {
     let out = games;
     if (sport !== "all") out = out.filter((g) => g.sport === sport);
     if (live) out = out.filter((g) => g.state === "in");
-    return byKickoff(out).slice(0, SHOW);
+    return byKickoff(out);
   }, [games, sport, live]);
+  const shown = useMemo(() => rows.slice(0, limit), [rows, limit]);
 
   const groups = useMemo(() => {
     const m = new Map();
-    for (const g of rows) {
+    for (const g of shown) {
       const k = g.state === "in" ? "In play" : DONE.has(g.state) ? "Finished" : dayKey(g.startsAt);
       if (!m.has(k)) m.set(k, []);
       m.get(k).push(g);
     }
     return [...m.entries()];
-  }, [rows]);
+  }, [shown]);
 
   return (
     <>
       <div className="filters">
-        <button className={"chip" + (sport === "all" ? " on" : "")} onClick={() => setSport("all")}>
+        <button className={"chip" + (sport === "all" ? " on" : "")} onClick={() => { setSport("all"); setLimit(PAGE); }}>
           All <span>{games.length}</span>
         </button>
         {sports.map(([s, n]) => {
@@ -89,7 +91,7 @@ export default function GamesExplore({ games }) {
               {SPORT_LABEL[s] || s} <span>{n}</span>
             </Link>
           ) : (
-            <button key={s} className={cls} onClick={() => setSport(s)}>
+            <button key={s} className={cls} onClick={() => { setSport(s); setLimit(PAGE); }}>
               {SPORT_LABEL[s] || s} <span>{n}</span>
             </button>
           );
@@ -99,8 +101,7 @@ export default function GamesExplore({ games }) {
         <label className="inline-check">
           <input type="checkbox" checked={live} onChange={(e) => setLive(e.target.checked)} /> In play only
         </label>
-        {" · "}showing {rows.length} of {games.length}
-        {TOP.length ? "" : ""}
+        <span style={{ marginLeft: 12 }}>Showing {shown.length} of {rows.length}</span>
       </p>
 
       {groups.length ? (
@@ -146,7 +147,11 @@ export default function GamesExplore({ games }) {
                         ) : (
                           <>
                             <b className="kick">{fmtTime(g.startsAt)}</b>
-                            {price ? <small className="oddshint">{price.toFixed(2)}{books ? ` · ${books}bk` : ""}{espnOnly ? " · ESPN" : ""}</small> : <small className="oddshint">—</small>}
+                            {g.ai ? (
+                              <small className="aihint" title="TipLab AI's favourite and its probability">AI {Math.round(g.ai.p * 100)}% {g.ai.who}</small>
+                            ) : price ? (
+                              <small className="oddshint">Price {price.toFixed(2)}{espnOnly ? ", one book" : ""}</small>
+                            ) : null}
                           </>
                         )}
                       </span>
@@ -160,6 +165,13 @@ export default function GamesExplore({ games }) {
         ))
       ) : (
         <div className="empty">Nothing matches that filter right now.</div>
+      )}
+      {rows.length > shown.length && (
+        <p style={{ marginTop: 18 }}>
+          <button className="btn btn-ghost" onClick={() => setLimit((n) => n + PAGE * 2)}>
+            Show more games ({rows.length - shown.length} left)
+          </button>
+        </p>
       )}
     </>
   );

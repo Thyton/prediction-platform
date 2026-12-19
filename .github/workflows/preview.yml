@@ -1,0 +1,65 @@
+name: preview
+
+# Preview pipeline for the redesign branch only. It never deploys to production
+# and never touches main: it builds the world-events board and the AI forecasts
+# with the real engine code, commits that data to this branch, and (when the
+# commit message says [preview]) ships a Vercel PREVIEW deployment.
+on:
+  push:
+    branches: [redesign-v2]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preview
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: World events and AI forecasts
+        working-directory: engine
+        env:
+          # optional: without it the forecast step only grades and republishes
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORCE: ${{ contains(github.event.head_commit.message, '[forecast]') && '--force' || '' }}
+        run: |
+          python -X utf8 outlook.py || echo "::warning::every-game forecasts failed"
+          python -X utf8 events.py
+          python -X utf8 forecast.py $FORCE
+          python -X utf8 -c "import json;d=json.load(open('../data/forecasts.json'));print('model:',d.get('model'),'open:',len(d['items']))" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit generated data to this branch
+        run: |
+          git config user.name  "tiplab-bot"
+          git config user.email "bot@tiplab.io"
+          git add data/events.json data/forecasts.json data/forecast_record.json engine/forecast_log.json
+          git add data/outlook.json data/outlook_record.json engine/outlook_log.json 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "no data change"; exit 0
+          fi
+          git commit -q -m "preview data: $(date -u +%FT%TZ)"
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            sleep $((attempt * 4))
+            git pull --rebase --autostash origin redesign-v2 || true
+          done
+          echo "::warning::preview data push failed"
+
+      - name: Deploy preview (never production)
+        if: contains(github.event.head_commit.message, '[preview]')
+        working-directory: engine
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: python -X utf8 publish_preview.py >> "$GITHUB_STEP_SUMMARY"
+
+# eof

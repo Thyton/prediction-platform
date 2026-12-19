@@ -87,40 +87,17 @@ def tennis_finals(path, days):
 
 
 def main():
+    """Daily retrain, called by cycle.py. Delegates to history.py, which keeps
+    every final once and rebuilds the ratings from scratch. The old body of
+    this function loaded yesterday's ratings and replayed 21 days on top of
+    them, so each result was counted again every day; the helpers above are
+    kept only for backtest.py and other callers."""
     ap = argparse.ArgumentParser()
-    ap.add_argument("--days", type=int, default=21)
-    a = ap.parse_args()
-    s = M.load()
-    total = 0
-    # esports results from bo3 (finished matches carry winner_team_id)
-    try:
-        rows = C.bo3_finished(420)
-        for hn, an, hs, as_ in rows:
-            M.update(s, "esports", hn, an, hs, as_, margin_mult=1.0)
-            total += 1
-        print(f"  Esports: {len(rows)} finals", file=sys.stderr)
-    except Exception as e:
-        print(f"  ! esports: {e}", file=sys.stderr)
-
-    for path, sport, label, two_way in C.ESPN_LEAGUES:
-        if sport in ("atp", "wta"):
-            rows = tennis_finals(path, a.days)
-            for hn, an, hs, as_ in rows:
-                M.update(s, sport, hn, an, hs, as_, margin_mult=1.0)
-                total += 1
-            print(f"  {label}: {len(rows)} finals", file=sys.stderr)
-            continue
-        rows = finals_for(path, sport, two_way, a.days)
-        for hn, an, hs, as_ in rows:
-            margin = min(3.0, abs(hs - as_)) if sport != "mlb" else 1.0
-            M.update(s, sport, hn, an, hs, as_, margin_mult=0.7 + 0.3 * margin)
-            total += 1
-        print(f"  {label}: {len(rows)} finals", file=sys.stderr)
-    s["trainedAt"] = datetime.datetime.now(datetime.UTC).isoformat()
-    s["updated"] = s["trainedAt"]
-    M.save(s)
-    print(f"trained on {total} results; {sum(len(v) for v in s['ratings'].values())} rated teams", file=sys.stderr)
+    ap.add_argument("--days", type=int, default=21, help="kept for compatibility; history.py decides its own window")
+    ap.parse_args()
+    import history
+    return history.run()
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

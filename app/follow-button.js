@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { trackEvent } from "./ui/pixels";
 
 // "+ Track" works signed in or out. Signed out, the tap carries the pick into
 // signup and back: /login?up=1&track=<id>&next=<pick page>, and the login page
@@ -23,6 +24,7 @@ export default function FollowButton({ gameId, following, stake, next }) {
     if (r && r.ok) {
       const d = await r.json();
       setOn(d.following);
+      if (d.following) trackEvent("track_pick");
       router.refresh();
     } else if (r && r.status === 401) {
       const back = next || `/p/${encodeURIComponent(gameId)}`;

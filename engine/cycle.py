@@ -115,10 +115,23 @@ def main():
         r = run("markets.py")
         if r.returncode:
             print("markets collect failed (non-fatal)", r.stderr, file=sys.stderr)
+        # world events board + TipLab AI forecasts on it. Both are non-fatal:
+        # without a language-model key forecast.py only grades and republishes.
+        for step in ("events.py", "forecast.py"):
+            r = run(step)
+            print(r.stdout, r.stderr, sep="", file=sys.stderr)
+            if r.returncode:
+                print(f"{step} failed (non-fatal)", file=sys.stderr)
         r = run("model.py", "--games", gpath, "--out", os.path.join(DATA, "raw_picks.json"))
         if r.returncode:
             print("model failed", r.stderr, file=sys.stderr)
             return 1
+        # TipLab AI's number on every tracked game, locked before kickoff and
+        # graded after. Reads the same ratings; writes nothing the picks use.
+        r = run("outlook.py")
+        print(r.stdout, r.stderr, sep="", file=sys.stderr)
+        if r.returncode:
+            print("outlook failed (non-fatal)", file=sys.stderr)
         raw = json.load(open(os.path.join(DATA, "raw_picks.json")))
         led = json.load(open(LEDGER)) if os.path.exists(LEDGER) else {"items": []}
         led.setdefault("items", [])
@@ -335,12 +348,15 @@ def commit_data():
     repo = os.path.dirname(HERE)
     try:
         changed = subprocess.run(
-            ["git", "status", "--porcelain", "data", "engine/model_state.json", "engine/tuned.json"], cwd=repo,
+            ["git", "status", "--porcelain", "data", "engine/model_state.json", "engine/tuned.json",
+             "engine/results_cache.json", "engine/forecast_log.json", "engine/outlook_log.json"], cwd=repo,
             capture_output=True, text=True, timeout=60,
         ).stdout.strip()
         if not changed:
             return
-        subprocess.run(["git", "add", "data", "engine/model_state.json", "engine/tuned.json"], cwd=repo, timeout=60)
+        subprocess.run(["git", "add", "data", "engine/model_state.json", "engine/tuned.json",
+                        "engine/results_cache.json", "engine/forecast_log.json", "engine/outlook_log.json"],
+                       cwd=repo, timeout=60)
         subprocess.run(
             ["git", "commit", "-q", "-m",
              f"data: cycle {datetime.datetime.now(datetime.UTC).strftime('%Y-%m-%dT%H:%MZ')}"],
