@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T06:32:25.286664+00:00",
+ "generatedAt": "2026-12-19T07:03:36.860637+00:00",
  "picks": [
   {
    "gameId": "superlig:401888218",
@@ -160,16 +160,6 @@
  ],
  "alerts": [
   {
-   "gameId": "ncaab:401911235",
-   "match": "Florida Atlantic Owls @ Loyola Chicago Ramblers",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaaf:401874406",
    "match": "Cincinnati Bearcats @ Alabama Crimson Tide",
    "league": "NCAAF",
@@ -224,7 +214,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2799613454",
+   "gameId": "esports-poly:4755950716",
    "match": "Team Synapse vs Monaspa",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -782,17 +772,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:4584951196",
-   "match": "Romania vs Lithuania",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "ger2:401885013",
    "match": "Dynamo Dresden @ Karlsruher SC",
    "league": "2. Bundesliga",
@@ -883,6 +862,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:570302586",
+   "match": "BC.Game Esports vs 100RA",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "laliga:401882758",
    "match": "Racing Santander @ Sevilla",
    "league": "La Liga",
@@ -913,7 +902,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9473734932",
+   "gameId": "esports-poly:2952265046",
    "match": "Resp Gaming vs Team Tidebound",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -1025,7 +1014,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4502033327",
+   "gameId": "esports-poly:8200857875",
    "match": "Nice Try vs GenOne",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1320,7 +1309,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6973953631",
+   "gameId": "esports-poly:3519765887",
    "match": "HOTU vs B8",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1330,7 +1319,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7784299493",
+   "gameId": "esports-poly:9524587647",
    "match": "WBT vs STATE",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1340,7 +1329,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3851729353",
+   "gameId": "esports-poly:9018789560",
    "match": "BIG Academy vs WBT Academy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1455,7 +1444,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9356234207",
+   "gameId": "esports-poly:3150927819",
    "match": "FUT Esports vs Eintracht Frankfurt",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1790,10 +1779,11 @@
    "gameId": "ligapt:401885364",
    "match": "Casa Pia @ Arouca",
    "league": "Portugal Primeira Liga",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.83 \u2192 2.00 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1892,7 +1882,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2549311832",
+   "gameId": "esports-poly:4192895759",
    "match": "Heroic vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1995,7 +1985,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9338341978",
+   "gameId": "esports-poly:8429146998",
    "match": "Gentle Mates vs Team Liquid",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
