@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:28:41.681359+00:00",
+ "generatedAt": "2026-12-19T22:59:31.202586+00:00",
  "picks": [
   {
    "gameId": "laliga:401882759",
@@ -81,17 +81,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "superlig:401888217",
-   "match": "Eyupspor @ Konyaspor",
-   "league": "Turkish Super Lig",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ger2:401885013",
    "match": "Dynamo Dresden @ Karlsruher SC",
@@ -436,17 +425,6 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Drift against the favourite: 1.77 \u2192 1.95 (-9%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "esports:135912",
-   "match": "Big Academy vs Saw",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -922,6 +900,17 @@
    ]
   },
   {
+   "gameId": "esports:136131",
+   "match": "Fortress vs 1wing Lab",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401929203",
    "match": "Texas Southern Tigers @ Texas State Bobcats",
    "league": "NCAAB",
@@ -1100,23 +1089,24 @@
    ]
   },
   {
+   "gameId": "ncaab:401918975",
+   "match": "SMU Mustangs @ UNLV Rebels",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401920081",
    "match": "George Mason Patriots @ Towson Tigers",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
-   "gameId": "ncaab:401918975",
-   "match": "SMU Mustangs @ UNLV Rebels",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1126,7 +1116,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1158,7 +1148,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1170,7 +1160,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.24 \u2192 4.23 (-71%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.24 \u2192 1.60 (-23%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1202,7 +1192,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.59 \u2192 2.30 (-31%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.59 \u2192 2.31 (-31%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1213,7 +1203,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.59 \u2192 1.95 (-18%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.59 \u2192 2.40 (-34%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1244,7 +1234,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1255,7 +1245,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1267,7 +1257,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.27 \u2192 1.56 (-19%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.27 \u2192 2.65 (-52%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1328,10 +1318,11 @@
    "gameId": "ncaab:401920353",
    "match": "Sacramento State Hornets @ Fresno State Bulldogs",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.35 \u2192 1.87 (-28%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1372,7 +1363,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.46 \u2192 1.87 (-22%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.46 \u2192 2.60 (-44%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1393,7 +1384,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.14 \u2192 1.41 (-19%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1403,8 +1394,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.64 \u2192 1.79 (-8%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.60 \u2192 2.05 (-22%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1414,7 +1405,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1750,17 +1741,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5347707366",
-   "match": "ShindeN vs 9z",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:9329575563",
+   "gameId": "esports-poly:2913773507",
    "match": "Fnatic vs Sentinels",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1770,7 +1751,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:5260743584",
+   "gameId": "esports-poly:8498490778",
+   "match": "kairo vs FarmVille",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1966396682",
    "match": "Romania vs Mongolia",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1780,7 +1771,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1547485679",
+   "gameId": "esports-poly:739660525",
    "match": "Belarus vs Indonesia",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1790,7 +1781,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:6207012616",
+   "gameId": "esports-poly:5810659907",
+   "match": "100 Thieves vs Sentinels",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9600857381",
    "match": "100RA vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1812,7 +1813,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8016199238",
+   "gameId": "esports-poly:1605404419",
    "match": "Rex Regum Qeon vs Gen.G Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1842,7 +1843,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3586278262",
+   "gameId": "esports-poly:7991254472",
    "match": "Lithuania vs Kazakhstan",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1882,7 +1883,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3299146697",
+   "gameId": "esports-poly:6437303587",
    "match": "BC.Game Esports vs FlyQuest",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1942,7 +1943,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1622158519",
+   "gameId": "esports-poly:2007886953",
    "match": "Sharper Esport vs MeatZn",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -2288,6 +2289,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401920433",
+   "match": "UConn Huskies @ Virginia Cavaliers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "laliga:401882763",
    "match": "Real Madrid @ Deportivo",
    "league": "La Liga",
@@ -2370,6 +2381,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401923266",
+   "match": "Colorado State Rams @ Florida Atlantic Owls",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nhl:401892972",
    "match": "Los Angeles Kings @ Buffalo Sabres",
    "league": "NHL",
@@ -2428,6 +2449,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911236",
+   "match": "Nevada Wolf Pack @ Loyola Chicago Ramblers",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
