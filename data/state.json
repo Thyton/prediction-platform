@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T19:24:01.282824+00:00",
+ "generatedAt": "2026-12-19T19:54:51.973883+00:00",
  "picks": [
   {
    "gameId": "laliga:401882759",
@@ -258,7 +258,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7068320844",
+   "gameId": "esports-poly:7409463205",
    "match": "Legends Gaming vs Level UP",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -567,16 +567,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401909540",
-   "match": "Providence Friars @ Syracuse Orange",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaab:401919741",
    "match": "Chicago State Cougars @ South Dakota Coyotes",
    "league": "NCAAB",
@@ -599,14 +589,23 @@
    ]
   },
   {
+   "gameId": "ncaab:401909540",
+   "match": "Providence Friars @ Syracuse Orange",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaaf:401874296",
    "match": "Iowa Hawkeyes @ Tennessee Volunteers",
    "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.50 \u2192 2.45 (-39%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -676,7 +675,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -686,7 +685,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -730,7 +729,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.53 \u2192 2.64 (-42%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.47 \u2192 2.64 (-44%) \u2014 money moving the other way"
    ]
   },
   {
@@ -784,7 +783,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.45 \u2192 3.20 (-23%) \u2014 money moving the other way"
+    "Big underdog priced: market implies low confidence",
+    "Drift against the favourite: 2.45 \u2192 7.50 (-67%) \u2014 money moving the other way"
    ]
   },
   {
@@ -794,7 +794,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -827,7 +827,7 @@
    "flags": [
     "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin",
-    "Drift against the favourite: 1.07 \u2192 1.29 (-17%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.07 \u2192 1.17 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -838,7 +838,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.75 \u2192 1.49 (+17%) \u2014 market confirming"
+    "Steam: favourite shortened 1.69 \u2192 1.49 (+13%) \u2014 market confirming"
    ]
   },
   {
@@ -856,10 +856,11 @@
    "gameId": "ncaab:401921247",
    "match": "Presbyterian Blue Hose @ Navy Midshipmen",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.50 \u2192 1.74 (-14%) \u2014 money moving the other way"
    ]
   },
   {
@@ -870,7 +871,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Drift against the favourite: 1.01 \u2192 1.13 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -902,28 +904,28 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.61 \u2192 1.39 (+16%) \u2014 market confirming"
+    "Steam: favourite shortened 1.53 \u2192 1.39 (+10%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "ncaab:401911828",
    "match": "Mercer Bears @ Chattanooga Mocs",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.53 \u2192 2.30 (-34%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ncaab:401911057",
    "match": "Buffalo Bulls @ Ohio Bobcats",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.40 \u2192 2.05 (-32%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -944,7 +946,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -955,18 +957,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401912714",
-   "match": "North Carolina Tar Heels @ Kentucky Wildcats",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -976,17 +968,28 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
+   "gameId": "ncaab:401912714",
+   "match": "Kentucky Wildcats @ North Carolina Tar Heels",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "seriea:401874813",
    "match": "Juventus @ AS Roma",
    "league": "Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.95 \u2192 2.25 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1074,7 +1077,7 @@
   },
   {
    "gameId": "ncaab:401902286",
-   "match": "Butler Bulldogs @ Georgia Tech Yellow Jackets",
+   "match": "Georgia Tech Yellow Jackets @ Butler Bulldogs",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -1098,11 +1101,10 @@
    "gameId": "eredivisie:401875510",
    "match": "Heerenveen @ FC Utrecht",
    "league": "Dutch Eredivisie",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.15 \u2192 2.35 (-8%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1176,7 +1178,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.91 \u2192 2.10 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.83 \u2192 2.25 (-18%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1615,27 +1617,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8188648797",
-   "match": "Gorgc Team vs Stariy bog Team",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:7688530430",
-   "match": "WBT vs B8",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:9984039061",
+   "gameId": "esports-poly:7059824809",
    "match": "CyberHero vs Team Lynx",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1697,6 +1679,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:9320283386",
+   "match": "Fortress vs 1wing Lab",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nfl:401873126",
    "match": "Chicago Bears @ Buffalo Bills",
    "league": "NFL",
@@ -1729,7 +1721,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9082367696",
+   "gameId": "esports-poly:6493193005",
    "match": "LOUD vs Fnatic",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1803,7 +1795,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6895354765",
+   "gameId": "esports-poly:6874821357",
    "match": "Fnatic vs Sentinels",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1813,7 +1805,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1032457188",
+   "gameId": "esports-poly:5090913954",
    "match": "Romania vs Mongolia",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1823,7 +1815,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2671058109",
+   "gameId": "esports-poly:3392708142",
    "match": "100RA vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1837,14 +1829,15 @@
    "gameId": "superlig:401888362",
    "match": "\u00c7orum FK @ Genclerbirligi",
    "league": "Turkish Super Lig",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.40 \u2192 2.65 (-9%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "esports-poly:3992761294",
+   "gameId": "esports-poly:6603507273",
    "match": "Rex Regum Qeon vs Gen.G Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1874,7 +1867,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3243609780",
+   "gameId": "esports-poly:5874761916",
    "match": "Lithuania vs Kazakhstan",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1914,7 +1907,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3293043028",
+   "gameId": "esports-poly:7843076551",
    "match": "BC.Game Esports vs FlyQuest",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
