@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:42:10.261646+00:00",
+ "generatedAt": "2026-12-19T13:13:19.904280+00:00",
  "picks": [
   {
    "gameId": "superlig:401888218",
@@ -159,143 +159,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "nba:401910134",
-   "match": "LA Clippers @ Miami Heat",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nba:401910140",
-   "match": "Houston Rockets @ Memphis Grizzlies",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nba:401910141",
-   "match": "Phoenix Suns @ Milwaukee Bucks",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nba:401910142",
-   "match": "Los Angeles Lakers @ Minnesota Timberwolves",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nba:401910143",
-   "match": "Sacramento Kings @ New Orleans Pelicans",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nba:401910144",
-   "match": "Chicago Bulls @ San Antonio Spurs",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920419",
-   "match": "High Point Panthers @ LSU Tigers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401925946",
-   "match": "Utah Tech Trailblazers @ UC Riverside Highlanders",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401922515",
-   "match": "Northern Iowa Panthers @ Southern Illinois Salukis",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401922514",
-   "match": "Belmont Bruins @ Bradley Braves",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.67 \u2192 1.82 (-8%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "ncaab:401909804",
-   "match": "Little Rock Trojans @ Kansas State Wildcats",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaaf:401874295",
-   "match": "Indiana Hoosiers @ BYU Cougars",
-   "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401892958",
-   "match": "Anaheim Ducks @ Minnesota Wild",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaab:401911342",
    "match": "Alabama State Hornets @ Air Force Falcons",
@@ -458,7 +321,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9803811623",
+   "gameId": "esports-poly:4021293521",
    "match": "kairo vs LAG Gaming",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -528,17 +391,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.83 \u2192 2.25 (-18%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.83 \u2192 2.20 (-17%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "epl:401879203",
    "match": "Newcastle United @ Brentford",
    "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.95 \u2192 3.60 (-46%) \u2014 money moving the other way"
    ]
   },
   {
@@ -549,7 +413,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.35 \u2192 2.70 (-13%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.40 \u2192 2.70 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -570,7 +434,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.83 \u2192 3.45 (-47%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.83 \u2192 2.15 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -600,17 +464,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "superlig:401888218",
    "match": "Erzurum BB @ Istanbul Basaksehir",
    "league": "Turkish Super Lig",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.56 \u2192 2.55 (-39%) \u2014 money moving the other way"
    ]
   },
   {
@@ -620,11 +485,11 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
-   "gameId": "esports-poly:8337740683",
+   "gameId": "esports-poly:8613914251",
    "match": "Legends Gaming vs Level UP",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1020,7 +885,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3948487178",
+   "gameId": "esports-poly:2245903901",
    "match": "HOTU vs B8",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1116,23 +981,25 @@
    ]
   },
   {
-   "gameId": "esports-poly:8572888026",
+   "gameId": "esports-poly:1563950888",
    "match": "BIG Academy vs WBT Academy",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:2614781861",
+   "gameId": "esports-poly:3644119055",
    "match": "Lizok_ssk Team vs Stray Team",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1157,7 +1024,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9483083917",
+   "gameId": "esports-poly:5266730429",
    "match": "FUT Esports vs Eintracht Frankfurt",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1335,7 +1202,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8542735845",
+   "gameId": "esports-poly:9244731103",
    "match": "Monaspa vs Yellow Submarine",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1620,7 +1487,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6706127926",
+   "gameId": "esports-poly:2639753232",
    "match": "Heroic vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1723,7 +1590,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6722854300",
+   "gameId": "esports-poly:5548707416",
    "match": "Gentle Mates vs Team Liquid",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1740,7 +1607,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.63 \u2192 1.87 (-13%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.63 \u2192 1.90 (-14%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1806,7 +1673,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2273745473",
+   "gameId": "esports-poly:1987010690",
    "match": "Alliance vs Johnny Speeds",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -2081,7 +1948,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.73 \u2192 1.51 (+15%) \u2014 market confirming"
+    "Steam: favourite shortened 1.73 \u2192 1.49 (+16%) \u2014 market confirming"
    ]
   },
   {
@@ -2327,7 +2194,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.10 \u2192 2.30 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.10 \u2192 2.50 (-16%) \u2014 money moving the other way"
    ]
   },
   {
