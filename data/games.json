@@ -1,93 +1,6 @@
 {
- "generatedAt": "2026-12-20T23:06:37.575342+00:00",
+ "generatedAt": "2026-12-20T23:37:29.287697+00:00",
  "games": [
-  {
-   "id": "eredivisie:401875506",
-   "sport": "eredivisie",
-   "league": "Dutch Eredivisie",
-   "match": "ADO Den Haag @ NEC Nijmegen",
-   "home": "NEC Nijmegen",
-   "away": "ADO Den Haag",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-   "homeAbbr": "NEC",
-   "awayAbbr": "ADO",
-   "homeId": "147",
-   "awayId": "2726",
-   "startsAt": "2026-12-20T11:15Z",
-   "state": "post",
-   "_path": "soccer/ned.1",
-   "_eid": "401875506",
-   "_cid": "401875506",
-   "markets": {
-    "h2h": {
-     "outcome": "NEC Nijmegen",
-     "bestOdds": 1.5,
-     "otherOdds": 5.5,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401875506/ado-den-haag-nec-nijmegen",
-   "drawPossible": true
-  },
-  {
-   "id": "esports:135672",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Quazar vs Natus Vincere Junior",
-   "home": "Natus Vincere Junior",
-   "away": "Quazar",
-   "startsAt": "2026-12-20T11:30:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Natus Vincere Junior",
-     "bestOdds": 1.05,
-     "otherOdds": 7.5,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    1
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "seriea:401874836",
-   "sport": "seriea",
-   "league": "Serie A",
-   "match": "Bologna @ Fiorentina",
-   "home": "Fiorentina",
-   "away": "Bologna",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-   "homeAbbr": "FIO",
-   "awayAbbr": "BOL",
-   "homeId": "109",
-   "awayId": "107",
-   "startsAt": "2026-12-20T11:30Z",
-   "state": "post",
-   "_path": "soccer/ita.1",
-   "_eid": "401874836",
-   "_cid": "401874836",
-   "markets": {
-    "h2h": {
-     "outcome": "Fiorentina",
-     "bestOdds": 2.0,
-     "otherOdds": 3.6,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401874836/bologna-fiorentina",
-   "drawPossible": true
-  },
   {
    "id": "esports:135973",
    "sport": "esports",
@@ -2234,20 +2147,20 @@
    "homeId": "28",
    "awayId": "10",
    "startsAt": "2026-12-20T20:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/nba",
    "_eid": "401910150",
    "_cid": "401910150",
    "markets": {
     "h2h": {
      "outcome": "Houston Rockets",
-     "bestOdds": 1.787,
+     "bestOdds": 1.308,
      "otherOdds": 3.62,
-     "bookCount": "2",
+     "bookCount": "1",
      "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910150/rockets-raptors",
    "drawPossible": false
   },
   {
@@ -2294,20 +2207,20 @@
    "homeId": "29",
    "awayId": "21",
    "startsAt": "2026-12-20T21:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/nba",
    "_eid": "401910151",
    "_cid": "401910151",
    "markets": {
     "h2h": {
-     "outcome": "Phoenix Suns",
-     "bestOdds": 2.6,
-     "otherOdds": 4.83,
-     "bookCount": "2",
-     "favSide": "away"
+     "outcome": "Memphis Grizzlies",
+     "bestOdds": 1.524,
+     "otherOdds": 2.6,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910151/suns-grizzlies",
    "drawPossible": false
   },
   {
@@ -2346,12 +2259,34 @@
    "homeId": "2633",
    "awayId": "2368",
    "startsAt": "2026-12-20T21:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401906858",
    "_cid": "401906858",
    "markets": {},
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906858/marist-tennessee",
+   "drawPossible": false
+  },
+  {
+   "id": "ncaab:401925891",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Regis University Rangers @ Northern Colorado Bears",
+   "home": "Northern Colorado Bears",
+   "away": "Regis University Rangers",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png",
+   "awayLogo": null,
+   "homeAbbr": "UNCO",
+   "awayAbbr": "REGU",
+   "homeId": "2458",
+   "awayId": "2518",
+   "startsAt": "2026-12-20T21:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401925891",
+   "_cid": "401925891",
+   "markets": {},
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925891/regis-u-n-colorado",
    "drawPossible": false
   },
   {
@@ -2374,11 +2309,11 @@
    "_cid": "401925835",
    "markets": {
     "h2h": {
-     "outcome": "Bethune-Cookman Wildcats",
-     "bestOdds": 5.05,
-     "otherOdds": 5.5,
-     "bookCount": "2",
-     "favSide": "away"
+     "outcome": "North Texas Mean Green",
+     "bestOdds": 1.19,
+     "otherOdds": 5.05,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925835/bethune-north-texas",
@@ -2415,28 +2350,6 @@
    "drawPossible": false
   },
   {
-   "id": "ncaab:401925891",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Regis University Rangers @ Northern Colorado Bears",
-   "home": "Northern Colorado Bears",
-   "away": "Regis University Rangers",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png",
-   "awayLogo": null,
-   "homeAbbr": "UNCO",
-   "awayAbbr": "REGU",
-   "homeId": "2458",
-   "awayId": "2518",
-   "startsAt": "2026-12-20T21:00Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401925891",
-   "_cid": "401925891",
-   "markets": {},
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925891/regis-u-n-colorado",
-   "drawPossible": false
-  },
-  {
    "id": "nfl:401873135",
    "sport": "nfl",
    "league": "NFL",
@@ -2458,8 +2371,8 @@
     "h2h": {
      "outcome": "New York Jets",
      "bestOdds": 1.459,
-     "otherOdds": 29.0,
-     "bookCount": "2",
+     "otherOdds": 2.82,
+     "bookCount": "1",
      "favSide": "away"
     }
    },
@@ -2487,7 +2400,7 @@
    "markets": {
     "h2h": {
      "outcome": "Denver Broncos",
-     "bestOdds": 1.84,
+     "bestOdds": 1.629,
      "otherOdds": 3.38,
      "bookCount": "2",
      "favSide": "away"
@@ -2517,7 +2430,7 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Rams",
-     "bestOdds": 2.03,
+     "bestOdds": 1.461,
      "otherOdds": 2.81,
      "bookCount": "2",
      "favSide": "home"
@@ -2547,7 +2460,7 @@
    "markets": {
     "h2h": {
      "outcome": "Oregon Ducks",
-     "bestOdds": 1.4,
+     "bestOdds": 1.167,
      "otherOdds": 9.3,
      "bookCount": "2",
      "favSide": "home"
@@ -2578,8 +2491,8 @@
     "h2h": {
      "outcome": "Cal State Fullerton Titans",
      "bestOdds": 1.23,
-     "otherOdds": 13.0,
-     "bookCount": "2",
+     "otherOdds": 4.41,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
@@ -2607,9 +2520,9 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Red Wings",
-     "bestOdds": 1.909,
+     "bestOdds": 1.87,
      "otherOdds": 1.952,
-     "bookCount": "2",
+     "bookCount": "1",
      "favSide": "home"
     }
    },
@@ -2638,8 +2551,8 @@
     "h2h": {
      "outcome": "Dallas Stars",
      "bestOdds": 1.769,
-     "otherOdds": 2.1,
-     "bookCount": "1",
+     "otherOdds": 8.0,
+     "bookCount": "2",
      "favSide": "away"
     }
    },
@@ -2660,20 +2573,20 @@
    "homeId": "5",
    "awayId": "26",
    "startsAt": "2026-12-20T23:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/nba",
    "_eid": "401910152",
    "_cid": "401910152",
    "markets": {
     "h2h": {
      "outcome": "Cleveland Cavaliers",
-     "bestOdds": 1.324,
+     "bestOdds": 1.654,
      "otherOdds": 3.5,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910152/jazz-cavaliers",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -2690,7 +2603,7 @@
    "homeId": "14",
    "awayId": "23",
    "startsAt": "2026-12-20T23:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/nba",
    "_eid": "401910153",
    "_cid": "401910153",
@@ -2698,12 +2611,12 @@
     "h2h": {
      "outcome": "Miami Heat",
      "bestOdds": 1.127,
-     "otherOdds": 6.5,
-     "bookCount": "1",
+     "otherOdds": 12.2,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910153/kings-heat",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -2728,8 +2641,8 @@
     "h2h": {
      "outcome": "Montana State Bobcats",
      "bestOdds": 1.164,
-     "otherOdds": 5.6,
-     "bookCount": "1",
+     "otherOdds": 21.0,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
@@ -2758,8 +2671,8 @@
     "h2h": {
      "outcome": "Colorado State Rams",
      "bestOdds": 1.457,
-     "otherOdds": 2.79,
-     "bookCount": "1",
+     "otherOdds": 3.71,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
@@ -2789,7 +2702,7 @@
      "outcome": "Buffalo Sabres",
      "bestOdds": 1.741,
      "otherOdds": 2.14,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "home"
     }
    },
@@ -3027,8 +2940,8 @@
    "markets": {
     "h2h": {
      "outcome": "Illinois Fighting Illini",
-     "bestOdds": 1.034,
-     "otherOdds": 16.4,
+     "bestOdds": 1.04,
+     "otherOdds": 14.8,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -3057,8 +2970,8 @@
    "markets": {
     "h2h": {
      "outcome": "Boston Celtics",
-     "bestOdds": 1.271,
-     "otherOdds": 3.93,
+     "bestOdds": 1.285,
+     "otherOdds": 3.81,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3087,8 +3000,8 @@
    "markets": {
     "h2h": {
      "outcome": "Golden State Warriors",
-     "bestOdds": 1.621,
-     "otherOdds": 2.35,
+     "bestOdds": 1.524,
+     "otherOdds": 2.59,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -3147,8 +3060,8 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Vikings",
-     "bestOdds": 1.549,
-     "otherOdds": 2.52,
+     "bestOdds": 1.546,
+     "otherOdds": 2.54,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3277,21 +3190,21 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:7289045987",
+   "id": "esports-poly:615916830",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "9z vs ShindeN",
    "home": "ShindeN",
    "away": "9z",
-   "startsAt": "2026-12-21T04:40:00Z",
+   "startsAt": "2026-12-21T05:05:00Z",
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "ShindeN",
-     "bestOdds": 1.538,
-     "otherOdds": 2.857,
+     "outcome": "9z",
+     "bestOdds": 1.626,
+     "otherOdds": 2.597,
      "bookCount": "1",
-     "favSide": "home",
+     "favSide": "away",
      "source": "polymarket"
     }
    },
@@ -3299,7 +3212,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:3022136290",
+   "id": "esports-poly:1337704923",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Fire Flux Esports vs Nice Try",
@@ -3310,8 +3223,8 @@
    "markets": {
     "h2h": {
      "outcome": "Fire Flux Esports",
-     "bestOdds": 1.905,
-     "otherOdds": 2.105,
+     "bestOdds": 1.869,
+     "otherOdds": 2.151,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -4133,7 +4046,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:7961735174",
+   "id": "esports-poly:7728929828",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Spirit Academy vs Zero Tenacity",
@@ -4144,8 +4057,8 @@
    "markets": {
     "h2h": {
      "outcome": "Zero Tenacity",
-     "bestOdds": 1.923,
-     "otherOdds": 2.083,
+     "bestOdds": 1.905,
+     "otherOdds": 2.105,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -5705,8 +5618,8 @@
    "markets": {
     "h2h": {
      "outcome": "Delaware Blue Hens",
-     "bestOdds": 1.741,
-     "otherOdds": 2.14,
+     "bestOdds": 1.704,
+     "otherOdds": 2.2,
      "bookCount": "1",
      "favSide": "away"
     }
