@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T09:47:05.372599+00:00",
+ "generatedAt": "2026-12-20T10:17:43.409643+00:00",
  "picks": [
   {
    "gameId": "laliga:401882759",
@@ -55,68 +55,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401921675",
-   "match": "Gonzaga Bulldogs @ Michigan State Spartans",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401924995",
-   "match": "Nicholls Colonels @ Incarnate Word Cardinals",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920714",
-   "match": "Southeast Missouri State Redhawks @ Lipscomb Bisons",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911829",
-   "match": "Wofford Terriers @ Samford Bulldogs",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nfl:401873125",
-   "match": "Seattle Seahawks @ Philadelphia Eagles",
-   "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports:136027",
-   "match": "Shinden vs 9z",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401925092",
    "match": "Stephen F. Austin Lumberjacks @ UT Rio Grande Valley Vaqueros",
@@ -730,28 +668,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:5988140947",
-   "match": "GLITCH vs Phantom",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:7240756431",
-   "match": "BC.Game Esports vs TYLOO",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Steam: favourite shortened 2.55 \u2192 2.35 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -775,7 +693,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:9258376546",
+   "gameId": "esports-poly:2657125684",
+   "match": "BC.Game Esports vs TYLOO",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:7674583329",
    "match": "Yellow Submarine vs Inner Circle",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -788,10 +717,11 @@
    "gameId": "superlig:401888215",
    "match": "Caykur Rizespor @ Besiktas",
    "league": "Turkish Super Lig",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -856,7 +786,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3635993595",
+   "gameId": "esports-poly:8742027127",
    "match": "QUAZAR vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1057,7 +987,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.91 \u2192 2.10 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.95 \u2192 2.15 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1145,7 +1075,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7960920050",
+   "gameId": "esports-poly:9056512180",
    "match": "B8 vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1313,7 +1243,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:506705243",
+   "gameId": "esports-poly:7302235499",
    "match": "Eintracht Frankfurt vs Gentle Mates",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
