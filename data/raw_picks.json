@@ -1,102 +1,7 @@
 {
- "generatedAt": "2026-12-20T09:16:17.816994+00:00",
+ "generatedAt": "2026-12-20T09:47:05.294639+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401920883",
-   "match": "Jacksonville Dolphins @ USC Trojans",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401925035",
-   "match": "McNeese Cowboys @ Northwestern State Demons",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401925017",
-   "match": "Lamar Cardinals @ Texas A&M-Corpus Christi Islanders",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401924958",
-   "match": "LSU New Orleans Privateers @ Houston Christian Huskies",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920969",
-   "match": "Morehead State Eagles @ UNC Asheville Bulldogs",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920768",
-   "match": "Alabama A&M Bulldogs @ Tennessee State Tigers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920407",
-   "match": "Virginia Tech Hokies @ UCF Knights",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.73 \u2192 1.55 (+12%) \u2014 market confirming"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920353",
-   "match": "Sacramento State Hornets @ Fresno State Bulldogs",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911952",
-   "match": "Coastal Carolina Chanticleers @ Troy Trojans",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaab:401921675",
    "match": "Gonzaga Bulldogs @ Michigan State Spartans",
@@ -746,41 +651,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:2423161835",
-   "match": "Legends Gaming vs Monaspa",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "bundesliga:401884697",
    "match": "VfB Stuttgart @ SC Freiburg",
    "league": "Bundesliga",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:357211109",
-   "match": "QT DIG\u221e vs Nongshim RedForce",
-   "league": "Esports \u00b7 Valorant",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:3879824163",
-   "match": "Yakult Brothers.QuestionMark vs Cloud Rising",
-   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -808,8 +681,19 @@
    ]
   },
   {
-   "gameId": "esports-poly:5429790990",
+   "gameId": "esports-poly:5988140947",
    "match": "GLITCH vs Phantom",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:7240756431",
+   "match": "BC.Game Esports vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
@@ -831,6 +715,16 @@
    "gameId": "eredivisie:401875507",
    "match": "Ajax Amsterdam @ Go Ahead Eagles",
    "league": "Dutch Eredivisie",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9258376546",
+   "match": "Yellow Submarine vs Inner Circle",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -909,7 +803,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7120053569",
+   "gameId": "esports-poly:3635993595",
    "match": "QUAZAR vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1198,7 +1092,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1295487777",
+   "gameId": "esports-poly:7960920050",
    "match": "B8 vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1366,7 +1260,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:154138374",
+   "gameId": "esports-poly:506705243",
    "match": "Eintracht Frankfurt vs Gentle Mates",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
