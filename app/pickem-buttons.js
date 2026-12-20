@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 
 // Pick'em buttons inside the match sheet: your call, one tap, free. Changeable
 // until kickoff. The server enforces the cutoff; this just renders state.
-export default function PickemButtons({ gameId, drawPossible }) {
+export default function PickemButtons({ gameId, drawPossible, teams = null }) {
   const [mine, setMine] = useState(null);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState(null);
@@ -48,19 +48,19 @@ export default function PickemButtons({ gameId, drawPossible }) {
     }
   }
 
-  const opts = [
-    ["away", "Away"],
-    ...(drawPossible ? [["draw", "Draw"]] : []),
-    ["home", "Home"],
-  ];
+  const opts = teams && teams.length
+    ? teams.map((t) => [t.key, t.short || t.label, t.color])
+    : [["away", "Away"], ...(drawPossible ? [["draw", "Draw"]] : []), ["home", "Home"]];
   return (
     <div className="pickem">
-      <p className="pickem-label">Your call — beat the desk:</p>
-      <div className="pickem-row">
-        {opts.map(([side, label]) => (
+      {!teams && <p className="pickem-label">Your call — beat the desk:</p>}
+      <div className={teams ? "pk-btns n" + opts.length : "pickem-row"}>
+        {opts.map(([side, label, color]) => (
           <button
             key={side}
-            className={"chip" + (mine === side ? " on" : "")}
+            type="button"
+            className={teams ? "tb" + (color ? " has" : "") + (side === "draw" ? " draw" : "") + (mine === side ? " on" : "") : "chip" + (mine === side ? " on" : "")}
+            style={teams && color ? { "--tb": color.bg, "--tf": color.fg } : undefined}
             disabled={busy}
             onClick={() => pick(side)}
           >

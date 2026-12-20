@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { currentUser } from "../../../lib/session";
 import { read, write } from "../../../lib/store";
 import { getGames } from "../../../lib/data";
+import { aiSide, gameStats } from "../../../lib/game";
 
 // POST { gameId, side: "home"|"away"|"draw" } -> save the member's own call on
 // any tracked game (Pick'em). One pick per game, changeable until kickoff.
@@ -35,10 +36,13 @@ export async function POST(req) {
   const u = db.users.find((x) => x.id === user.id);
   if (!u) return NextResponse.json({ error: "Account missing." }, { status: 404 });
   const picks = Array.isArray(u.pickem) ? u.pickem : [];
+  // TipLab AI's side at the moment of the call: being right against it scores a bonus
+  const ai = aiSide(gameId);
   u.pickem = [
-    { gameId, side, ts: now.toISOString() },
+    { gameId, side, ts: now.toISOString(), ...(ai ? { ai } : {}) },
     ...picks.filter((p) => p.gameId !== gameId),
   ].slice(0, 600);
   await write(db);
-  return NextResponse.json({ ok: true, gameId, side });
+  const stats = gameStats(u);
+  return NextResponse.json({ ok: true, gameId, side, ai, xp: stats.xp, level: stats.level, streak: stats.streak });
 }

@@ -117,7 +117,9 @@ def main():
             print("markets collect failed (non-fatal)", r.stderr, file=sys.stderr)
         # world events board + TipLab AI forecasts on it. Both are non-fatal:
         # without a language-model key forecast.py only grades and republishes.
-        for step in ("events.py", "forecast.py"):
+        # team colours for the cards (display only, at most one refresh a day)
+        # venues: each game's Kalshi and Polymarket market, for the trade buttons
+        for step in ("events.py", "forecast.py", "teamcolors.py", "venues.py"):
             r = run(step)
             print(r.stdout, r.stderr, sep="", file=sys.stderr)
             if r.returncode:

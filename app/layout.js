@@ -1,8 +1,10 @@
 import Link from "next/link";
+import { Suspense } from "react";
 import { Analytics } from "@vercel/analytics/react";
-import "@fontsource-variable/archivo/wdth.css";
+import "@fontsource-variable/inter";
 import "./globals.css";
-import { TopNav, BottomNav, Attribution } from "./ui/client";
+import "./game.css";
+import { CatNav, SearchBox, BottomNav, Attribution } from "./ui/client";
 import Pixels from "./ui/pixels";
 import { Mark } from "./ui/kit";
 
@@ -26,7 +28,7 @@ export const metadata = {
   },
 };
 
-export const viewport = { themeColor: "#0a111d", colorScheme: "dark", width: "device-width", initialScale: 1 };
+export const viewport = { themeColor: "#0f1013", colorScheme: "dark", width: "device-width", initialScale: 1 };
 
 // The frame stays static on purpose: it never reads the session, so pages
 // that can be cached (method, pricing, legal) stay cached. "Account" opens the
@@ -39,11 +41,18 @@ export default function RootLayout({ children }) {
         <header className="top">
           <div className="shell top-in">
             <Link className="brand" href="/" aria-label="TipLab home"><Mark /><span>TipLab</span></Link>
-            <TopNav />
+            <SearchBox />
             <div className="top-actions">
-              <Link className="login hide-sm" href="/dashboard">Account</Link>
-              <Link className="btn btn-sm" href="/start">Start free</Link>
+              <Link className="top-link hide-sm" href="/method">How it works</Link>
+              <Link className="top-link hide-sm" href="/pricing">Pro</Link>
+              <Link className="btn btn-ghost btn-sm hide-sm" href="/login">Log in</Link>
+              <Link className="btn btn-sm" href="/start">Sign up</Link>
             </div>
+          </div>
+          <div className="shell">
+            <Suspense fallback={<nav className="catnav" />}>
+              <CatNav />
+            </Suspense>
           </div>
         </header>
         <main className="shell" id="main">

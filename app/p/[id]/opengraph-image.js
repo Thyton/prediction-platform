@@ -2,6 +2,7 @@ import { ImageResponse } from "next/og";
 import { getLive, getLedger, getRecord, SPORT_LABEL } from "../../../lib/data";
 import { recordLine } from "../../../lib/labels";
 import { OG_SIZE, C, inlineImage, frameStyle, clip } from "../../../lib/og";
+import { canSeePick } from "../../../lib/access";
 
 // Share card for one pick: the pick, the price, and — once graded — the result.
 export const alt = "TipLab pick — locked before kickoff, graded in public";
@@ -29,6 +30,13 @@ export default async function Image({ params }) {
   if (!p) {
     return new ImageResponse(
       (<div style={frameStyle()}>{logoTag}<div style={{ display: "flex", fontSize: 64, fontWeight: 800 }}>{"Every pick graded in public."}</div><div style={{ display: "flex", fontSize: 26, color: C.dim }}>{`tiplab.io · ${rec}`}</div></div>),
+      { ...size }
+    );
+  }
+  // a pick that is still Pro-only shares as a teaser: the game, not the side
+  if (!canSeePick(null, p)) {
+    return new ImageResponse(
+      (<div style={frameStyle()}>{logoTag}<div style={{ display: "flex", flexDirection: "column", gap: 14 }}><div style={{ display: "flex", fontSize: 30, color: C.muted }}>{clip(`${p.away} at ${p.home}`, 60)}</div><div style={{ display: "flex", fontSize: 64, fontWeight: 800 }}>{"TipLab has a pick on this game."}</div></div><div style={{ display: "flex", fontSize: 26, color: C.dim }}>{`Locked before kickoff · tiplab.io · ${rec}`}</div></div>),
       { ...size }
     );
   }

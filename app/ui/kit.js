@@ -16,6 +16,7 @@ export const IconHome = () => (<svg {...S}><path d="M3 18h18" /><path d="M7 4h6l
 export const IconGames = () => (<svg {...S}><circle cx="12" cy="12" r="9" /><path d="M12 3v18M3.6 9h16.8M3.6 15h16.8" strokeWidth="1.4" /></svg>);
 export const IconWorld = () => (<svg {...S}><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" strokeWidth="1.4" /></svg>);
 export const IconRecord = () => (<svg {...S}><path d="M5 20V10M12 20V4M19 20v-7" strokeWidth="2.6" /></svg>);
+export const IconPlay = () => (<svg {...S}><rect x="2.5" y="7" width="19" height="11" rx="5.5" /><path d="M7.5 10.5v4M5.5 12.5h4" /><circle cx="15.5" cy="11.2" r=".9" fill="currentColor" /><circle cx="17.6" cy="13.6" r=".9" fill="currentColor" /></svg>);
 export const IconYou = () => (<svg {...S}><circle cx="12" cy="8.5" r="4" /><path d="M4.5 20.5c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4" /></svg>);
 export const IconLock = () => (<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>);
 

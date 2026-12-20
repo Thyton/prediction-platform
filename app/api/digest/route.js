@@ -1,3 +1,4 @@
+import { canSeePick } from "../../../lib/access";
 import { read, write } from "../../../lib/store";
 import { send, digestEmail, followedToday, digestAudience } from "../../../lib/email";
 import { unsubUrl } from "../../../lib/unsub";
@@ -21,7 +22,7 @@ export async function POST(req) {
   if (!check && !picks.length) return Response.json({ sent: 0, reason: "empty-board" });
 
   const record = getRecord().forward;
-  const top = topPicks(3);
+  const top = topPicks(8);
   const db = await read();
   // one per member per UTC day, whatever calls this and however often: the
   // runner's own date stamp does not survive between CI runs
@@ -33,14 +34,16 @@ export async function POST(req) {
     return Response.json({ ok: true, live: process.env.DIGEST_LIVE === "1", optedIn: audience.length, dueToday: to.length });
   }
   if (process.env.DIGEST_LIVE !== "1") {
-    const m = digestEmail(top, record);
+    const m = digestEmail(top.slice(0, 3), record);
     return Response.json({ sent: 0, dryRun: true, wouldSend: to.length, subject: m.subject, text: m.text });
   }
 
   let sent = 0;
   for (const u of to) {
     const link = unsubUrl(u.id);
-    const mail = digestEmail(top, record, link);
+    // free members get the picks they may see (the free pick); Pro gets them all
+    const theirs = (u.pro ? top : top.filter((p) => canSeePick(u, p))).slice(0, 3);
+    const mail = digestEmail(theirs, record, link);
     mail.headers = { "List-Unsubscribe": `<${link}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" };
     const mine = followedToday(picks, u.teams);
     if (mine.length) {
