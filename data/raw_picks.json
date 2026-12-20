@@ -1,101 +1,7 @@
 {
- "generatedAt": "2026-12-20T08:45:42.179575+00:00",
+ "generatedAt": "2026-12-20T09:16:17.816994+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401909735",
-   "match": "West Virginia Mountaineers @ Wake Forest Demon Deacons",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401923320",
-   "match": "UAlbany Great Danes @ Drexel Dragons",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401922237",
-   "match": "Queens University Royals @ North Alabama Lions",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920803",
-   "match": "Wisconsin Badgers @ Auburn Tigers",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911955",
-   "match": "Marshall Thundering Herd @ Louisiana Ragin' Cajuns",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911951",
-   "match": "App State Mountaineers @ Louisiana Tech Bulldogs",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911827",
-   "match": "Western Carolina Catamounts @ Furman Paladins",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911826",
-   "match": "UNC Greensboro Spartans @ East Tennessee State Buccaneers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaaf:401935634",
-   "match": "South Dakota Coyotes @ South Dakota State Jackrabbits",
-   "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401920883",
    "match": "Jacksonville Dolphins @ USC Trojans",
@@ -658,6 +564,17 @@
    ]
   },
   {
+   "gameId": "esports:136355",
+   "match": "Bc Game vs Flyquest",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "superlig:401888362",
    "match": "\u00c7orum FK @ Genclerbirligi",
    "league": "Turkish Super Lig",
@@ -829,18 +746,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9349848256",
-   "match": "Team Resilience vs Yakult Brothers",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:4325227491",
+   "gameId": "esports-poly:2423161835",
    "match": "Legends Gaming vs Monaspa",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -861,19 +767,20 @@
    ]
   },
   {
-   "gameId": "esports-poly:6535545205",
+   "gameId": "esports-poly:357211109",
    "match": "QT DIG\u221e vs Nongshim RedForce",
    "league": "Esports \u00b7 Valorant",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:9752507406",
-   "match": "GLITCH vs Phantom",
-   "league": "Esports \u00b7 Counter-Strike",
+   "gameId": "esports-poly:3879824163",
+   "match": "Yakult Brothers.QuestionMark vs Cloud Rising",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -894,6 +801,16 @@
    "gameId": "esp2:401883080",
    "match": "Real Oviedo @ Tenerife",
    "league": "La Liga 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5429790990",
+   "match": "GLITCH vs Phantom",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -992,7 +909,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8426585693",
+   "gameId": "esports-poly:7120053569",
    "match": "QUAZAR vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1281,7 +1198,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:220637804",
+   "gameId": "esports-poly:1295487777",
    "match": "B8 vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1368,10 +1285,11 @@
    "gameId": "ligapt:401885359",
    "match": "Vit\u00f3ria de Guimaraes @ Santa Clara",
    "league": "Portugal Primeira Liga",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.35 \u2192 2.60 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1445,6 +1363,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:154138374",
+   "match": "Eintracht Frankfurt vs Gentle Mates",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
