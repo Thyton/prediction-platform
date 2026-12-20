@@ -1,87 +1,7 @@
 {
- "generatedAt": "2026-12-20T11:50:09.581031+00:00",
+ "generatedAt": "2026-12-20T12:20:56.566194+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nba:401910146",
-   "match": "Orlando Magic @ Atlanta Hawks",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401918964",
-   "match": "NC State Wolfpack @ Ole Miss Rebels",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401921761",
-   "match": "Sam Houston Bearkats @ Utah Utes",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401892964",
-   "match": "Tampa Bay Lightning @ Toronto Maple Leafs",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401892965",
-   "match": "St. Louis Blues @ Washington Capitals",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401892966",
-   "match": "Los Angeles Kings @ Columbus Blue Jackets",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401892967",
-   "match": "Montreal Canadiens @ Minnesota Wild",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401892968",
-   "match": "Dallas Stars @ Winnipeg Jets",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaab:401917579",
    "match": "Washington State Cougars @ Seattle U Redhawks",
@@ -624,16 +544,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:295113505",
-   "match": "QUAZAR vs NAVI Junior",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "laliga:401882766",
    "match": "Elche @ Alav\u00e9s",
    "league": "La Liga",
@@ -913,7 +823,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8778643796",
+   "gameId": "esports-poly:3715431630",
    "match": "B8 vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1081,7 +991,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3159881805",
+   "gameId": "esports-poly:9642877613",
    "match": "Eintracht Frankfurt vs Gentle Mates",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1262,10 +1172,11 @@
    "gameId": "nba:401910156",
    "match": "Detroit Pistons @ Boston Celtics",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
