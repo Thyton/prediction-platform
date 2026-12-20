@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:20:57.097634+00:00",
+ "generatedAt": "2026-12-20T12:51:45.948285+00:00",
  "picks": [
   {
    "gameId": "laliga:401882759",
@@ -55,27 +55,6 @@
   }
  ],
  "alerts": [
-  {
-   "gameId": "ncaab:401917579",
-   "match": "Washington State Cougars @ Seattle U Redhawks",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaaf:401874298",
-   "match": "Texas Tech Red Raiders @ Miami Hurricanes",
-   "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "nba:401910147",
    "match": "Chicago Bulls @ Dallas Mavericks",
@@ -307,7 +286,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -317,18 +296,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "seriea:401874836",
    "match": "Bologna @ Fiorentina",
    "league": "Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 2.20 \u2192 2.00 (+10%) \u2014 market confirming"
+    "Drift against the favourite: 2.20 \u2192 3.60 (-39%) \u2014 money moving the other way"
    ]
   },
   {
@@ -338,7 +317,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -348,7 +327,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -358,7 +337,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -437,10 +416,11 @@
    "gameId": "epl:401878738",
    "match": "Crystal Palace @ Sunderland",
    "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.30 \u2192 2.60 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -792,6 +772,26 @@
    ]
   },
   {
+   "gameId": "esports-poly:8102824410",
+   "match": "ggsel vs 7Hope eSports",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:4512319282",
+   "match": "THE GRIT vs The Chosen Few",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "bundesliga:401884693",
    "match": "Borussia M\u00f6nchengladbach @ Schalke 04",
    "league": "Bundesliga",
@@ -876,7 +876,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3715431630",
+   "gameId": "esports-poly:1183452938",
    "match": "B8 vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1044,7 +1044,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9642877613",
+   "gameId": "esports-poly:5903523912",
    "match": "Eintracht Frankfurt vs Gentle Mates",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
