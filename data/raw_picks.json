@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T01:33:49.383826+00:00",
+ "generatedAt": "2026-12-20T02:04:31.746885+00:00",
  "picks": [],
  "alerts": [
   {
@@ -826,22 +826,10 @@
    "gameId": "nba:401910145",
    "match": "Portland Trail Blazers @ Charlotte Hornets",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.54 \u2192 1.87 (-18%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911215",
-   "match": "San Francisco Dons @ George Washington Revolutionaries",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -866,6 +854,17 @@
    ]
   },
   {
+   "gameId": "ncaab:401911215",
+   "match": "San Francisco Dons @ George Washington Revolutionaries",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401911193",
    "match": "Dayton Flyers @ Liberty Flames",
    "league": "NCAAB",
@@ -879,11 +878,10 @@
    "gameId": "ncaab:401909747",
    "match": "Arkansas Razorbacks @ Arizona Wildcats",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.28 \u2192 1.40 (-8%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -920,11 +918,10 @@
    "gameId": "ncaab:401921761",
    "match": "Sam Houston Bearkats @ Utah Utes",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.50 \u2192 1.95 (-23%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -972,10 +969,11 @@
    "gameId": "nhl:401892968",
    "match": "Dallas Stars @ Winnipeg Jets",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.68 \u2192 2.24 (-25%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1023,10 +1021,11 @@
    "gameId": "ncaab:401917945",
    "match": "Central Arkansas Bears @ Oral Roberts Golden Eagles",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.75 \u2192 2.14 (-18%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1059,7 +1058,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.57 \u2192 1.95 (-19%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.57 \u2192 2.53 (-38%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1069,7 +1068,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1081,7 +1080,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.62 \u2192 1.38 (+18%) \u2014 market confirming"
+    "Steam: favourite shortened 1.59 \u2192 1.40 (+14%) \u2014 market confirming"
    ]
   },
   {
@@ -1098,17 +1097,6 @@
   {
    "gameId": "ncaab:401918081",
    "match": "Clemson Tigers @ Cincinnati Bearcats",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401917581",
-   "match": "Cal State Bakersfield Roadrunners @ Loyola Marymount Lions",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -1149,17 +1137,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6337262326",
-   "match": "kairo vs FarmVille",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:7353104611",
+   "gameId": "esports-poly:5118618113",
    "match": "100 Thieves vs LOUD",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1169,7 +1147,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3112176513",
+   "gameId": "esports-poly:7844798003",
    "match": "Romania vs Mongolia",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1179,7 +1157,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2090076102",
+   "gameId": "esports-poly:238199234",
    "match": "Belarus vs Indonesia",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1189,7 +1167,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2212602910",
+   "gameId": "esports-poly:9832234286",
    "match": "100 Thieves vs Sentinels",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1199,7 +1177,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7415422099",
+   "gameId": "esports-poly:3242430962",
    "match": "100RA vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1221,7 +1199,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3519565624",
+   "gameId": "esports-poly:993152213",
    "match": "Rex Regum Qeon vs Gen.G Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1251,7 +1229,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5830810289",
+   "gameId": "esports-poly:370929958",
    "match": "Lithuania vs Kazakhstan",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1291,7 +1269,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9196139338",
+   "gameId": "esports-poly:8746528442",
    "match": "BC.Game Esports vs FlyQuest",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1351,7 +1329,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6801493307",
+   "gameId": "esports-poly:1943313969",
    "match": "Sharper Esport vs MeatZn",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1446,11 +1424,10 @@
    "gameId": "esp2:401883080",
    "match": "Real Oviedo @ Tenerife",
    "league": "La Liga 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.30 \u2192 2.50 (-8%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1534,7 +1511,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:554046212",
+   "gameId": "esports-poly:7766916339",
    "match": "QUAZAR vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1995,6 +1972,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910155",
+   "match": "San Antonio Spurs @ New Orleans Pelicans",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
