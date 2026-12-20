@@ -1,50 +1,7 @@
 {
- "generatedAt": "2026-12-20T13:53:15.355114+00:00",
+ "generatedAt": "2026-12-20T14:24:03.553336+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nba:401910148",
-   "match": "Los Angeles Lakers @ Denver Nuggets",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401925870",
-   "match": "Utah State Aggies @ Tulsa Golden Hurricane",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401918081",
-   "match": "Clemson Tigers @ Cincinnati Bearcats",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401917581",
-   "match": "Cal State Bakersfield Roadrunners @ Loyola Marymount Lions",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "esports:136429",
    "match": "Romania vs Mongolia",
@@ -176,11 +133,10 @@
    "gameId": "ger2:401885018",
    "match": "TSV Eintracht Braunschweig @ 1. FC Heidenheim 1846",
    "league": "2. Bundesliga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.77 \u2192 2.05 (-14%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -200,7 +156,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -210,7 +166,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -218,22 +174,20 @@
    "gameId": "laliga:401882759",
    "match": "M\u00e1laga @ Rayo Vallecano",
    "league": "La Liga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.59 \u2192 1.83 (-13%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "esp2:401882287",
    "match": "Mallorca @ Albacete",
    "league": "La Liga 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.60 \u2192 2.85 (-9%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -250,10 +204,11 @@
    "gameId": "eredivisie:401875504",
    "match": "FC Groningen @ SC Cambuur",
    "league": "Dutch Eredivisie",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.40 \u2192 2.75 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -263,7 +218,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -285,38 +240,41 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.30 \u2192 2.65 (-13%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.35 \u2192 2.90 (-19%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "seriea:401874785",
    "match": "Cagliari @ Torino",
    "league": "Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.00 \u2192 2.25 (-11%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "seriea:401875118",
    "match": "Monza @ Venezia",
    "league": "Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.25 \u2192 2.45 (-8%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ita2:401899486",
    "match": "Arezzo @ Catanzaro",
    "league": "Serie B",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.77 \u2192 2.90 (-39%) \u2014 money moving the other way"
    ]
   },
   {
@@ -648,16 +606,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:3832733720",
-   "match": "Team Lynx vs casinOK",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaab:401924848",
    "match": "Niagara Purple Eagles @ Duquesne Dukes",
    "league": "NCAAB",
@@ -732,9 +680,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:29840093",
-   "match": "B8 vs Inner Circle Esports",
-   "league": "Esports \u00b7 Counter-Strike",
+   "gameId": "esports-poly:9436226504",
+   "match": "Stariy bog Team vs Stray Team",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -742,9 +690,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:8027921158",
-   "match": "Legends Gaming vs Yellow Submarine",
-   "league": "Esports \u00b7 Dota 2",
+   "gameId": "esports-poly:6944650070",
+   "match": "B8 vs Inner Circle Esports",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -839,6 +787,17 @@
    ]
   },
   {
+   "gameId": "esports-poly:863892444",
+   "match": "Legends Gaming vs Yellow Submarine",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "nba:401910151",
    "match": "Phoenix Suns @ Memphis Grizzlies",
    "league": "NBA",
@@ -863,10 +822,11 @@
    "gameId": "ncaab:401920360",
    "match": "Northern Kentucky Norse @ Harvard Crimson",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -912,7 +872,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:557495086",
+   "gameId": "esports-poly:9404427111",
    "match": "Eintracht Frankfurt vs Gentle Mates",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -922,7 +882,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2929264031",
+   "gameId": "esports-poly:2875644945",
    "match": "PAPAGAIO vs LA FALCONETA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
