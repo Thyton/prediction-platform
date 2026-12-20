@@ -1,36 +1,6 @@
 {
- "generatedAt": "2026-12-20T22:05:10.923731+00:00",
+ "generatedAt": "2026-12-20T22:35:46.917503+00:00",
  "games": [
-  {
-   "id": "superlig:401888362",
-   "sport": "superlig",
-   "league": "Turkish Super Lig",
-   "match": "Çorum FK @ Genclerbirligi",
-   "home": "Genclerbirligi",
-   "away": "Çorum FK",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-   "homeAbbr": "GEN",
-   "awayAbbr": "COR",
-   "homeId": "996",
-   "awayId": "132334",
-   "startsAt": "2026-12-20T10:30Z",
-   "state": "post",
-   "_path": "soccer/tur.1",
-   "_eid": "401888362",
-   "_cid": "401888362",
-   "markets": {
-    "h2h": {
-     "outcome": "Çorum FK",
-     "bestOdds": 2.65,
-     "otherOdds": 2.7,
-     "bookCount": "1",
-     "favSide": "away"
-    }
-   },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888362/corum-fk-genclerbirligi",
-   "drawPossible": true
-  },
   {
    "id": "eredivisie:401875506",
    "sport": "eredivisie",
@@ -2044,7 +2014,7 @@
    "homeId": "17",
    "awayId": "27",
    "startsAt": "2026-12-20T20:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/nba",
    "_eid": "401910149",
    "_cid": "401910149",
@@ -2052,12 +2022,12 @@
     "h2h": {
      "outcome": "Brooklyn Nets",
      "bestOdds": 1.893,
-     "otherOdds": 2.38,
+     "otherOdds": 12.6,
      "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910149/wizards-nets",
    "drawPossible": false
   },
   {
@@ -2074,80 +2044,20 @@
    "homeId": "258",
    "awayId": "41",
    "startsAt": "2026-12-20T20:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401920433",
    "_cid": "401920433",
    "markets": {
     "h2h": {
-     "outcome": "Virginia Cavaliers",
-     "bestOdds": 2.47,
-     "otherOdds": 10.8,
-     "bookCount": "2",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401918062",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Southern Jaguars @ California Golden Bears",
-   "home": "California Golden Bears",
-   "away": "Southern Jaguars",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
-   "homeAbbr": "CAL",
-   "awayAbbr": "SOU",
-   "homeId": "25",
-   "awayId": "2582",
-   "startsAt": "2026-12-20T20:00Z",
-   "state": "in",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401918062",
-   "_cid": "401918062",
-   "markets": {
-    "h2h": {
-     "outcome": "California Golden Bears",
-     "bestOdds": 1.01,
-     "otherOdds": 31.0,
+     "outcome": "UConn Huskies",
+     "bestOdds": 1.562,
+     "otherOdds": 2.47,
      "bookCount": "1",
-     "favSide": "home"
+     "favSide": "away"
     }
    },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401911259",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Jackson State Tigers @ Saint Louis Billikens",
-   "home": "Saint Louis Billikens",
-   "away": "Jackson State Tigers",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
-   "homeAbbr": "SLU",
-   "awayAbbr": "JKST",
-   "homeId": "139",
-   "awayId": "2296",
-   "startsAt": "2026-12-20T20:00Z",
-   "state": "in",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401911259",
-   "_cid": "401911259",
-   "markets": {
-    "h2h": {
-     "outcome": "Saint Louis Billikens",
-     "bestOdds": 1.011,
-     "otherOdds": 30.0,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920433/uconn-virginia",
    "drawPossible": false
   },
   {
@@ -2170,6 +2080,66 @@
    "_cid": "401926014",
    "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926014/ut-southern-mtsu",
+   "drawPossible": false
+  },
+  {
+   "id": "ncaab:401918062",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Southern Jaguars @ California Golden Bears",
+   "home": "California Golden Bears",
+   "away": "Southern Jaguars",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+   "homeAbbr": "CAL",
+   "awayAbbr": "SOU",
+   "homeId": "25",
+   "awayId": "2582",
+   "startsAt": "2026-12-20T20:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401918062",
+   "_cid": "401918062",
+   "markets": {
+    "h2h": {
+     "outcome": "California Golden Bears",
+     "bestOdds": 1.01,
+     "otherOdds": 31.0,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918062/southern-california",
+   "drawPossible": false
+  },
+  {
+   "id": "ncaab:401911259",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Jackson State Tigers @ Saint Louis Billikens",
+   "home": "Saint Louis Billikens",
+   "away": "Jackson State Tigers",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
+   "homeAbbr": "SLU",
+   "awayAbbr": "JKST",
+   "homeId": "139",
+   "awayId": "2296",
+   "startsAt": "2026-12-20T20:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401911259",
+   "_cid": "401911259",
+   "markets": {
+    "h2h": {
+     "outcome": "Saint Louis Billikens",
+     "bestOdds": 1.011,
+     "otherOdds": 30.0,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911259/jackson-st-saint-louis",
    "drawPossible": false
   },
   {
@@ -2240,7 +2210,7 @@
    "home": "9z",
    "away": "Papagaio",
    "startsAt": "2026-12-20T20:10:00.000+00:00",
-   "state": "current",
+   "state": "finished",
    "markets": {},
    "tier": "c",
    "boType": 3,
@@ -2271,8 +2241,8 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Rockets",
-     "bestOdds": 1.308,
-     "otherOdds": 6.19,
+     "bestOdds": 1.654,
+     "otherOdds": 3.62,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -2294,20 +2264,20 @@
    "homeId": "12215",
    "awayId": "5309",
    "startsAt": "2026-12-20T20:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/por.1",
    "_eid": "401885359",
    "_cid": "401885359",
    "markets": {
     "h2h": {
-     "outcome": "Vitória de Guimaraes",
-     "bestOdds": 2.75,
-     "otherOdds": 20.0,
-     "bookCount": "2",
-     "favSide": "away"
+     "outcome": "Santa Clara",
+     "bestOdds": 2.65,
+     "otherOdds": 2.75,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885359/vitoria-de-guimaraes-santa-clara",
    "drawPossible": true
   },
   {
@@ -2332,7 +2302,7 @@
     "h2h": {
      "outcome": "Memphis Grizzlies",
      "bestOdds": 1.524,
-     "otherOdds": 3.02,
+     "otherOdds": 3.86,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -2427,9 +2397,9 @@
    "markets": {
     "h2h": {
      "outcome": "North Texas Mean Green",
-     "bestOdds": 1.19,
+     "bestOdds": 1.465,
      "otherOdds": 5.05,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "home"
     }
    },
@@ -2456,11 +2426,11 @@
    "_cid": "401920360",
    "markets": {
     "h2h": {
-     "outcome": "Harvard Crimson",
-     "bestOdds": 2.85,
-     "otherOdds": 3.47,
+     "outcome": "Northern Kentucky Norse",
+     "bestOdds": 3.47,
+     "otherOdds": 5.7,
      "bookCount": "2",
-     "favSide": "home"
+     "favSide": "away"
     }
    },
    "espnUrl": null,
@@ -2488,8 +2458,8 @@
     "h2h": {
      "outcome": "New York Jets",
      "bestOdds": 1.459,
-     "otherOdds": 2.82,
-     "bookCount": "1",
+     "otherOdds": 14.6,
+     "bookCount": "2",
      "favSide": "away"
     }
    },
@@ -2517,8 +2487,8 @@
    "markets": {
     "h2h": {
      "outcome": "Denver Broncos",
-     "bestOdds": 1.342,
-     "otherOdds": 4.12,
+     "bestOdds": 1.662,
+     "otherOdds": 3.38,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -2548,7 +2518,7 @@
     "h2h": {
      "outcome": "Los Angeles Rams",
      "bestOdds": 1.461,
-     "otherOdds": 3.08,
+     "otherOdds": 2.81,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -2577,7 +2547,7 @@
    "markets": {
     "h2h": {
      "outcome": "Oregon Ducks",
-     "bestOdds": 1.095,
+     "bestOdds": 1.336,
      "otherOdds": 9.3,
      "bookCount": "2",
      "favSide": "home"
@@ -2608,8 +2578,8 @@
     "h2h": {
      "outcome": "Cal State Fullerton Titans",
      "bestOdds": 1.23,
-     "otherOdds": 4.41,
-     "bookCount": "1",
+     "otherOdds": 4.5,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
@@ -2630,7 +2600,7 @@
    "homeId": "5",
    "awayId": "20",
    "startsAt": "2026-12-20T22:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "hockey/nhl",
    "_eid": "401892971",
    "_cid": "401892971",
@@ -2639,11 +2609,11 @@
      "outcome": "Detroit Red Wings",
      "bestOdds": 1.87,
      "otherOdds": 1.952,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892971/lightning-red-wings",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -2660,7 +2630,7 @@
    "homeId": "28",
    "awayId": "9",
    "startsAt": "2026-12-20T22:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "hockey/nhl",
    "_eid": "401892973",
    "_cid": "401892973",
@@ -2673,7 +2643,7 @@
      "favSide": "away"
     }
    },
-   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892973/stars-jets",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -2877,8 +2847,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Antonio Spurs",
-     "bestOdds": 1.229,
-     "otherOdds": 4.4,
+     "bestOdds": 1.23,
+     "otherOdds": 4.39,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -3177,8 +3147,8 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Vikings",
-     "bestOdds": 1.556,
-     "otherOdds": 2.5,
+     "bestOdds": 1.565,
+     "otherOdds": 2.48,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3307,41 +3277,19 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:4499760951",
-   "sport": "esports",
-   "league": "Esports · Dota 2",
-   "match": "MODUS vs Spirit Academy",
-   "home": "Spirit Academy",
-   "away": "MODUS",
-   "startsAt": "2026-12-21T03:30:00Z",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "MODUS",
-     "bestOdds": 1.075,
-     "otherOdds": 14.286,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:9407817027",
+   "id": "esports-poly:6948816969",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
-   "match": "ENCELADE vs Fortress",
-   "home": "Fortress",
-   "away": "ENCELADE",
-   "startsAt": "2026-12-21T03:45:00Z",
+   "match": "9z vs ShindeN",
+   "home": "ShindeN",
+   "away": "9z",
+   "startsAt": "2026-12-21T04:40:00Z",
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "Fortress",
-     "bestOdds": 1.77,
-     "otherOdds": 2.299,
+     "outcome": "ShindeN",
+     "bestOdds": 1.653,
+     "otherOdds": 2.532,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -3607,7 +3555,7 @@
    "markets": {
     "h2h": {
      "outcome": "Benfica",
-     "bestOdds": 1.125,
+     "bestOdds": 1.111,
      "otherOdds": 16.0,
      "bookCount": "1",
      "favSide": "away"
@@ -4163,7 +4111,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:7866045761",
+   "id": "esports-poly:5436260291",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Spirit Academy vs Zero Tenacity",
@@ -4174,8 +4122,8 @@
    "markets": {
     "h2h": {
      "outcome": "Zero Tenacity",
-     "bestOdds": 1.961,
-     "otherOdds": 2.041,
+     "bestOdds": 1.818,
+     "otherOdds": 2.222,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -9350,7 +9298,15 @@
    "_path": "soccer/por.1",
    "_eid": "401885351",
    "_cid": "401885351",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Santa Clara",
+     "bestOdds": 2.0,
+     "otherOdds": 3.6,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885351/estrela-santa-clara",
    "drawPossible": true
   },
@@ -9602,7 +9558,15 @@
    "_path": "soccer/eng.1",
    "_eid": "401879190",
    "_cid": "401879190",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Leeds United",
+     "bestOdds": 1.741,
+     "otherOdds": 4.7,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879190/leeds-united-hull-city",
    "drawPossible": true
   },
@@ -9624,7 +9588,15 @@
    "_path": "soccer/eng.1",
    "_eid": "401879186",
    "_cid": "401879186",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Tottenham Hotspur",
+     "bestOdds": 2.5,
+     "otherOdds": 2.6,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879186/brighton-hove-albion-tottenham-hotspur",
    "drawPossible": true
   },
@@ -9866,7 +9838,15 @@
    "_path": "soccer/eng.1",
    "_eid": "401879192",
    "_cid": "401879192",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Manchester City",
+     "bestOdds": 1.667,
+     "otherOdds": 4.5,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton",
    "drawPossible": true
   },
@@ -9932,7 +9912,15 @@
    "_path": "soccer/eng.1",
    "_eid": "401878730",
    "_cid": "401878730",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Brentford",
+     "bestOdds": 1.8,
+     "otherOdds": 3.75,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401878730/brentford-coventry-city",
    "drawPossible": true
   },
@@ -9954,7 +9942,15 @@
    "_path": "soccer/eng.1",
    "_eid": "401879193",
    "_cid": "401879193",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "AFC Bournemouth",
+     "bestOdds": 2.05,
+     "otherOdds": 3.15,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879193/afc-bournemouth-crystal-palace",
    "drawPossible": true
   },
@@ -9976,7 +9972,15 @@
    "_path": "soccer/eng.1",
    "_eid": "401879191",
    "_cid": "401879191",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Arsenal",
+     "bestOdds": 1.588,
+     "otherOdds": 5.0,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham",
    "drawPossible": true
   },
@@ -9998,7 +10002,15 @@
    "_path": "soccer/eng.1",
    "_eid": "401879188",
    "_cid": "401879188",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Manchester United",
+     "bestOdds": 1.667,
+     "otherOdds": 4.6,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879188/sunderland-manchester-united",
    "drawPossible": true
   },
@@ -10020,7 +10032,15 @@
    "_path": "soccer/eng.1",
    "_eid": "401879187",
    "_cid": "401879187",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Newcastle United",
+     "bestOdds": 2.1,
+     "otherOdds": 3.25,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879187/nottingham-forest-newcastle-united",
    "drawPossible": true
   },
@@ -10042,7 +10062,15 @@
    "_path": "soccer/eng.1",
    "_eid": "401879194",
    "_cid": "401879194",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Liverpool",
+     "bestOdds": 2.25,
+     "otherOdds": 2.7,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879194/liverpool-aston-villa",
    "drawPossible": true
   },
@@ -10064,7 +10092,15 @@
    "_path": "soccer/eng.1",
    "_eid": "401879189",
    "_cid": "401879189",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Chelsea",
+     "bestOdds": 1.667,
+     "otherOdds": 4.3,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879189/chelsea-ipswich-town",
    "drawPossible": true
   },
