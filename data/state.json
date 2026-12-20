@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T20:32:40.973828+00:00",
+ "generatedAt": "2026-12-20T21:03:38.016133+00:00",
  "picks": [],
  "alerts": [
   {
@@ -414,16 +414,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401920910",
-   "match": "Delaware Blue Hens @ Bryant Bulldogs",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaab:401909703",
    "match": "Houston Cougars @ Florida State Seminoles",
    "league": "NCAAB",
@@ -455,6 +445,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401920910",
+   "match": "Delaware Blue Hens @ Bryant Bulldogs",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401919045",
    "match": "Northwestern Wildcats @ Oklahoma State Cowboys",
    "league": "NCAAB",
@@ -462,17 +462,6 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nfl:401873133",
-   "match": "Miami Dolphins @ Green Bay Packers",
-   "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -513,29 +502,29 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.33 \u2192 1.56 (-15%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "nfl:401873127",
    "match": "Atlanta Falcons @ Washington Commanders",
    "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "nfl:401873129",
    "match": "Cincinnati Bengals @ Carolina Panthers",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.57 \u2192 2.58 (-39%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -546,7 +535,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.50 \u2192 2.58 (-42%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.49 \u2192 2.58 (-42%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "nfl:401873133",
+   "match": "Miami Dolphins @ Green Bay Packers",
+   "league": "NFL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -556,7 +556,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -599,7 +599,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.05 \u2192 1.69 (-38%) \u2014 money moving the other way"
+    "Big underdog priced: market implies low confidence",
+    "Drift against the favourite: 1.05 \u2192 6.20 (-83%) \u2014 money moving the other way"
    ]
   },
   {
@@ -662,7 +663,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -673,7 +674,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -684,7 +685,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.66 \u2192 1.94 (-14%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.65 \u2192 1.94 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -695,7 +696,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.78 \u2192 2.04 (-13%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.74 \u2192 2.14 (-19%) \u2014 money moving the other way"
    ]
   },
   {
@@ -727,7 +728,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -739,18 +740,17 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.39 \u2192 1.54 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.39 \u2192 1.69 (-18%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nba:401910150",
    "match": "Houston Rockets @ Toronto Raptors",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -1060,7 +1060,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7109788289",
+   "gameId": "esports-poly:9410463169",
    "match": "Fnatic vs Sentinels",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1070,9 +1070,9 @@
    ]
   },
   {
-   "gameId": "ncaab:401930158",
-   "match": "Howard Bison @ UTEP Miners",
-   "league": "NCAAB",
+   "gameId": "esports-poly:3998680107",
+   "match": "Rostik999 Club vs Koma Club",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -1081,9 +1081,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:26395721",
-   "match": "PAPAGAIO vs 9z",
-   "league": "Esports \u00b7 Counter-Strike",
+   "gameId": "ncaab:401930158",
+   "match": "Howard Bison @ UTEP Miners",
+   "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -1559,6 +1559,16 @@
    ]
   },
   {
+   "gameId": "ita2:401899473",
+   "match": "Palermo @ Modena",
+   "league": "Serie B",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "epl:401878736",
    "match": "Chelsea @ Coventry City",
    "league": "EPL",
@@ -1619,9 +1629,39 @@
    ]
   },
   {
+   "gameId": "ita2:401899470",
+   "match": "Benevento @ Virtus Entella",
+   "league": "Serie B",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ita2:401899476",
+   "match": "Pisa @ Cesena",
+   "league": "Serie B",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "epl:401879195",
    "match": "Nottingham Forest @ Manchester United",
    "league": "EPL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ita2:401899472",
+   "match": "Hellas Verona @ Sampdoria",
+   "league": "Serie B",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
