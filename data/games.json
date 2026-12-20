@@ -1,66 +1,6 @@
 {
- "generatedAt": "2026-12-20T11:19:08.095090+00:00",
+ "generatedAt": "2026-12-20T11:49:57.303145+00:00",
  "games": [
-  {
-   "id": "ncaab:401909747",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Arkansas Razorbacks @ Arizona Wildcats",
-   "home": "Arizona Wildcats",
-   "away": "Arkansas Razorbacks",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
-   "homeAbbr": "ARIZ",
-   "awayAbbr": "ARK",
-   "homeId": "12",
-   "awayId": "8",
-   "startsAt": "2026-12-19T23:30Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401909747",
-   "_cid": "401909747",
-   "markets": {
-    "h2h": {
-     "outcome": "Arizona Wildcats",
-     "bestOdds": 1.397,
-     "otherOdds": 3.05,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909747/arkansas-arizona",
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401920573",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Xavier Musketeers @ Marquette Golden Eagles",
-   "home": "Marquette Golden Eagles",
-   "away": "Xavier Musketeers",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png",
-   "homeAbbr": "MARQ",
-   "awayAbbr": "XAV",
-   "homeId": "269",
-   "awayId": "2752",
-   "startsAt": "2026-12-19T23:30Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401920573",
-   "_cid": "401920573",
-   "markets": {
-    "h2h": {
-     "outcome": "Marquette Golden Eagles",
-     "bestOdds": 1.357,
-     "otherOdds": 3.26,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920573/xavier-marquette",
-   "drawPossible": false
-  },
   {
    "id": "nba:401910146",
    "sport": "nba",
@@ -1024,6 +964,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:136356",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Bc Game vs Tyloo Cs Go",
+   "home": "Tyloo Cs Go",
+   "away": "Bc Game",
+   "startsAt": "2026-12-20T09:55:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Bc Game",
+     "bestOdds": 1.003,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "a",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "superlig:401888362",
    "sport": "superlig",
    "league": "Turkish Super Lig",
@@ -1044,8 +1011,8 @@
    "markets": {
     "h2h": {
      "outcome": "Genclerbirligi",
-     "bestOdds": 2.8,
-     "otherOdds": 3.35,
+     "bestOdds": 2.7,
+     "otherOdds": 12.0,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -1074,9 +1041,9 @@
    "markets": {
     "h2h": {
      "outcome": "NEC Nijmegen",
-     "bestOdds": 1.526,
-     "otherOdds": 5.25,
-     "bookCount": "1",
+     "bestOdds": 1.5,
+     "otherOdds": 12.0,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
@@ -1097,20 +1064,20 @@
    "homeId": "109",
    "awayId": "107",
    "startsAt": "2026-12-20T11:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/ita.1",
    "_eid": "401874836",
    "_cid": "401874836",
    "markets": {
     "h2h": {
      "outcome": "Fiorentina",
-     "bestOdds": 2.05,
-     "otherOdds": 3.5,
-     "bookCount": "1",
+     "bestOdds": 2.0,
+     "otherOdds": 8.5,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401874836/bologna-fiorentina",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -1306,8 +1273,8 @@
    "markets": {
     "h2h": {
      "outcome": "Albacete",
-     "bestOdds": 2.55,
-     "otherOdds": 2.85,
+     "bestOdds": 2.5,
+     "otherOdds": 2.95,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1984,7 +1951,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:9446068695",
+   "id": "esports-poly:295113505",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "QUAZAR vs NAVI Junior",
@@ -1995,8 +1962,8 @@
    "markets": {
     "h2h": {
      "outcome": "QUAZAR",
-     "bestOdds": 1.626,
-     "otherOdds": 2.597,
+     "bestOdds": 1.399,
+     "otherOdds": 3.509,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -2116,8 +2083,8 @@
    "markets": {
     "h2h": {
      "outcome": "Sporting Gijón",
-     "bestOdds": 1.909,
-     "otherOdds": 4.2,
+     "bestOdds": 1.87,
+     "otherOdds": 4.3,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2297,7 +2264,7 @@
     "h2h": {
      "outcome": "Green Bay Packers",
      "bestOdds": 1.108,
-     "otherOdds": 7.3,
+     "otherOdds": 7.2,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2326,7 +2293,7 @@
    "markets": {
     "h2h": {
      "outcome": "Tennessee Titans",
-     "bestOdds": 1.901,
+     "bestOdds": 1.909,
      "otherOdds": 1.935,
      "bookCount": "1",
      "favSide": "home"
@@ -2506,8 +2473,8 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Texans",
-     "bestOdds": 1.469,
-     "otherOdds": 2.77,
+     "bestOdds": 1.488,
+     "otherOdds": 2.71,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2865,7 +2832,7 @@
     "h2h": {
      "outcome": "PSV Eindhoven",
      "bestOdds": 1.1,
-     "otherOdds": 17.0,
+     "otherOdds": 18.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2904,7 +2871,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:9468506165",
+   "id": "esports-poly:8778643796",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "B8 vs Inner Circle Esports",
@@ -2915,8 +2882,8 @@
    "markets": {
     "h2h": {
      "outcome": "B8",
-     "bestOdds": 1.802,
-     "otherOdds": 2.247,
+     "bestOdds": 1.818,
+     "otherOdds": 2.222,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -3208,8 +3175,8 @@
    "markets": {
     "h2h": {
      "outcome": "Memphis Grizzlies",
-     "bestOdds": 1.562,
-     "otherOdds": 2.49,
+     "bestOdds": 1.541,
+     "otherOdds": 2.55,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3364,8 +3331,8 @@
    "markets": {
     "h2h": {
      "outcome": "New York Jets",
-     "bestOdds": 1.402,
-     "otherOdds": 3.06,
+     "bestOdds": 1.403,
+     "otherOdds": 3.05,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -3464,7 +3431,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:1542761793",
+   "id": "esports-poly:3159881805",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "Eintracht Frankfurt vs Gentle Mates",
@@ -3475,8 +3442,8 @@
    "markets": {
     "h2h": {
      "outcome": "Gentle Mates",
-     "bestOdds": 1.613,
-     "otherOdds": 2.632,
+     "bestOdds": 1.626,
+     "otherOdds": 2.597,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -4076,8 +4043,8 @@
    "markets": {
     "h2h": {
      "outcome": "Minnesota Vikings",
-     "bestOdds": 1.481,
-     "otherOdds": 2.74,
+     "bestOdds": 1.498,
+     "otherOdds": 2.68,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -6367,7 +6334,7 @@
    "home": "Old Dominion Monarchs",
    "away": "Apprentice School Builders",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
-   "awayLogo": "https://a.espncdn.com/guid/b397839d-867b-397a-afae-4c2ede9e94b0/logos/default.png",
+   "awayLogo": null,
    "homeAbbr": "ODU",
    "awayAbbr": "APPR",
    "homeId": "295",
@@ -6647,7 +6614,7 @@
    "home": "Bowling Green Falcons",
    "away": "Cornerstone CORNERSTNE",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png",
-   "awayLogo": "https://a.espncdn.com/guid/4b6caac6-cc63-fbc2-6cb2-cace9bbaf555/logos/default.png",
+   "awayLogo": null,
    "homeAbbr": "BGSU",
    "awayAbbr": "CRST",
    "homeId": "189",
