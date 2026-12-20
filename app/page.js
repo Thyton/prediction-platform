@@ -1,133 +1,160 @@
 import Link from "next/link";
-import { getRecord, getGames, getSignals, getOutlookRecord } from "../lib/data";
-import { getWorld, getWorldRecord, CATEGORY_LABEL, CATEGORY_ORDER } from "../lib/world";
-import { openPicks, pickCard, gameCards, eventCards } from "../lib/board";
+import { getRecord } from "../lib/data";
+import { pickCards, gameCards, eventCards, sportsCards, edgeList } from "../lib/board";
 import { currentUser } from "../lib/session";
-import { AnyCard } from "./ui/cards";
-import { Board } from "./ui/client";
-import LiveBoard from "./live-board";
-import ScoreStrip from "./score-strip";
+import { isPro } from "../lib/access";
+import CardGrid from "./ui/card-grid";
+import { LockIcon, pct } from "./ui/cards";
+import { CATEGORY_LABEL } from "../lib/labels";
+import { proofStats } from "../lib/proof";
+import { gameStats, deckCards, XP, LEVELS } from "../lib/game";
+import Deck from "./ui/deck";
+import { Calibration } from "./ui/analysis";
 
 export const dynamic = "force-dynamic";
 
-const HOME_GAMES = 60;
+const TITLES = { picks: "TipLab picks", live: "Live now" };
 
-export default async function Home() {
-  const record = getRecord();
-  const games = getGames();
-  const signals = getSignals();
-  const world = getWorld();
-  const worldRecord = getWorldRecord();
-  const outlookRecord = getOutlookRecord();
+function Arrow({ up }) {
+  return (
+    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {up ? <path d="M7 17L17 7M9 7h8v8" /> : <path d="M7 7l10 10M17 9v8H9" />}
+    </svg>
+  );
+}
+
+const sinceDay = (iso) => (iso ? new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }) : "");
+
+function ProofMini({ s }) {
+  if (!s.graded) return null;
+  return (
+    <section className="side-box pm-box">
+      <div className="side-head"><h2>Why TipLab AI</h2><Link href="/record">Record</Link></div>
+      {s.confident.n >= 20 && (
+        <div className="pm-big"><b>{Math.round(s.confident.rate * 100)}%</b><span>right when the AI is 70%+ sure<small>{s.confident.hits} of {s.confident.n} since {sinceDay(s.since)}</small></span></div>
+      )}
+      <Calibration rows={s.rows} />
+      <div className="pf-key"><span><i className="k-said" />AI said</span><span><i className="k-hap" />Came true</span></div>
+      <p className="side-note">{(s.graded + s.open).toLocaleString("en-US")} forecasts locked before kickoff. Never edited.</p>
+    </section>
+  );
+}
+
+function PicksBox({ picks, record, pro }) {
+  const locked = picks.filter((c) => c.locked).length;
+  return (
+    <section className="side-box">
+      <div className="side-head"><h2>TipLab picks</h2><Link href="/?c=picks">See all</Link></div>
+      {picks.length === 0 && <p className="side-empty">No open picks right now.</p>}
+      <ol className="rank">
+        {picks.slice(0, 4).map((c, i) => (
+          <li key={c.id}>
+            <Link href={c.href} prefetch={false}>
+              <span className="rk-n">{i + 1}</span>
+              <span className="rk-t"><span className="rk-q">{c.title}</span><em>{c.league}</em></span>
+              {c.locked ? (
+                <span className="rk-v lock"><LockIcon size={13} /><small>Pro</small></span>
+              ) : (
+                <span className="rk-v"><b>{pct(c.ai)}</b><small className={c.result === "correct" ? "up" : c.result === "wrong" ? "down" : ""}>{c.result === "correct" ? "Won" : c.result === "wrong" ? "Lost" : c.state === "in" ? "Live" : c.free ? "Free" : "TipLab AI"}</small></span>
+              )}
+            </Link>
+          </li>
+        ))}
+      </ol>
+      {!pro && locked > 0 && (
+        <Link className="btn btn-block" href="/pricing">Unlock {locked} {locked === 1 ? "pick" : "picks"} with Pro</Link>
+      )}
+      <p className="side-note">Record {record.correct}–{record.wrong}, every pick graded in public. <Link href="/record">See the record</Link></p>
+    </section>
+  );
+}
+
+function EdgesBox({ list }) {
+  if (!list.length) return null;
+  return (
+    <section className="side-box">
+      <div className="side-head"><h2>Biggest AI edges</h2><span className="side-sub">AI vs market</span></div>
+      <ol className="rank">
+        {list.map((c, i) => {
+          const pts = Math.round((c.gap || 0) * 100);
+          return (
+            <li key={c.id}>
+              <Link href={c.href} prefetch={false}>
+                <span className="rk-n">{i + 1}</span>
+                <span className="rk-t"><span className="rk-q">{c.kind === "event" ? c.title : `${c.topLabel} to win`}</span><em>{c.kind === "event" ? CATEGORY_LABEL[c.category] : c.league}</em></span>
+                <span className="rk-v"><b>{pct(c.ai)}</b><small className={pts > 0 ? "up" : "down"}><Arrow up={pts > 0} />{Math.abs(pts)} pts</small></span>
+              </Link>
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  );
+}
+
+export default async function Home({ searchParams }) {
+  const sp = await searchParams;
+  const cat = ["picks", "live"].includes(sp?.c) ? sp.c : "trending";
   const user = await currentUser();
+  const pro = isPro(user);
+  const record = getRecord().forward;
+  const picks = pickCards(user);
 
-  const picks = openPicks().map(pickCard);
-  const gameList = gameCards({ skip: new Set(picks.map((c) => c.id)) }).slice(0, HOME_GAMES);
-  const events = eventCards();
-
-  // "Top": the picks, then the biggest AI-versus-market gaps, sports and world
-  // questions taking turns so the first screen shows the whole range.
-  const sportsQ = [...picks, ...gameList.slice(0, 12)];
-  const worldQ = events.filter((e) => e.locked).slice(0, 12);
-  const top = [];
-  for (let i = 0; i < Math.max(sportsQ.length, worldQ.length); i++) {
-    if (sportsQ[i]) top.push(sportsQ[i]);
-    if (worldQ[i]) top.push(worldQ[i]);
+  if (cat !== "trending") {
+    const cards = cat === "picks" ? picks : sportsCards(user).filter((c) => c.state === "in");
+    return (
+      <>
+        <div className="page-head">
+          <h1>{TITLES[cat]}</h1>
+          {cat === "picks" && (
+            <p>{pro ? "Every pick, the moment it locks." : "1 free pick a day. Pro gets them all."} Record {record.correct}–{record.wrong}. <Link href="/record">See every result</Link></p>
+          )}
+        </div>
+        <CardGrid
+          cards={cards}
+          proEvery={!pro && cat === "picks" ? 3 : 0}
+          empty={cat === "picks" ? "No open picks right now. They go out when the AI beats the market by enough." : "Nothing in play right now."}
+        />
+      </>
+    );
   }
-  const topIds = new Set(top.map((c) => c.id));
-  const sportCat = (c) => (c.sport === "esports" ? "esports" : "sports");
-  const items = [
-    ...top.map((c) => ({ c, isTop: true })),
-    ...[...gameList, ...events].filter((c) => !topIds.has(c.id)).map((c) => ({ c, isTop: false })),
-  ].map(({ c, isTop }) => ({
-    key: c.id,
-    cat: c.kind === "event" ? c.category : sportCat(c),
-    also: [...(isTop ? ["top"] : []), ...(c.kind === "pick" ? ["picks"] : [])],
-    node: <AnyCard c={c} />,
-  }));
-  const has = (cat) => items.some((i) => i.cat === cat || i.also.includes(cat));
-  const cats = [
-    ["top", "Top"],
-    ...(picks.length ? [["picks", "Picks"]] : []),
-    ["sports", "Sports"],
-    ...(has("esports") ? [["esports", "Esports"]] : []),
-    ...CATEGORY_ORDER.filter(has).map((c) => [c, CATEGORY_LABEL[c]]),
-  ];
 
-  const fwd = record.forward;
-  const liveSeeds = games
-    .filter((g) => g.state === "in")
-    .slice(0, 24)
-    .map((g) => ({
-      id: g.id, sport: g.sport, league: g.league, home: g.home, away: g.away,
-      homeAbbr: g.homeAbbr, awayAbbr: g.awayAbbr, homeLogo: g.homeLogo, awayLogo: g.awayLogo,
-      hs: null, as_: null, state: g.state, startsAt: g.startsAt,
-    }));
+  const proof = proofStats();
+  const stats = user ? gameStats(user) : null;
+  const called = new Set((Array.isArray(user?.pickem) ? user.pickem : []).map((p) => p.gameId));
+  const deck = deckCards(user, 30).filter((c) => !called.has(c.id));
+  const games = gameCards().slice(0, 12);
+  const events = eventCards().filter((e) => e.locked).slice(0, 6);
+  const trending = [];
+  for (let i = 0; i < Math.max(games.length, events.length); i++) {
+    if (games[i]) trending.push(games[i]);
+    if (events[i]) trending.push(events[i]);
+  }
 
   return (
     <>
-      <section className="intro">
-        <div>
-          <h1>AI odds on everything.</h1>
-          <p>
-            TipLab AI&apos;s chance next to the market&apos;s, for sports, esports and world events.{" "}
-            <b>Locked before, graded in public.</b>
-          </p>
+      <section className="home2">
+        <div className="h2-main">
+          <Deck
+            items={deck}
+            signedIn={Boolean(user)}
+            pro={pro}
+            stats={stats && { xp: stats.xp, streak: stats.streak, today: stats.today }}
+            points={XP}
+            levels={LEVELS}
+          />
         </div>
-        <div className="pstats">
-          <span className="pstat"><span className="dot" /><b>{games.length}</b> games</span>
-          <span className="pstat"><b>{world.rows.length}</b> world questions</span>
-          <span className="pstat"><b>{fwd.graded + worldRecord.graded + outlookRecord.graded}</b> graded</span>
-        </div>
+        <aside className="h2-side">
+          <PicksBox picks={picks} record={record} pro={pro} />
+          <EdgesBox list={edgeList(3)} />
+          <ProofMini s={proof} />
+        </aside>
       </section>
-
-      <Board
-        items={items}
-        cats={cats}
-        empty={{ picks: "No open picks right now. Picks only go out when the AI beats the market by enough." }}
-      />
-      <p className="muted-note" style={{ marginTop: 14, textAlign: "center" }}>
-        <Link href="/games">All {games.length} games</Link> · <Link href="/markets">All {world.rows.length} world questions</Link>
-      </p>
-
-      {liveSeeds.length > 0 && (
-        <section className="sec">
-          <div className="sec-head"><h2>Live now</h2><Link href="/games">All scores</Link></div>
-          <div style={{ marginTop: 12 }}><ScoreStrip initial={liveSeeds} /></div>
-          {signals.length > 0 && (
-            <div style={{ marginTop: 14 }}>
-              <LiveBoard signals={signals} pro={Boolean(user?.pro)} signedIn={Boolean(user)} />
-            </div>
-          )}
-        </section>
-      )}
-
-      <section className="sec">
-        <div className="sec-head"><h2>How it works</h2><Link href="/method">The method</Link></div>
-        <ol className="steps">
-          <li><b>The market sets the line</b><span>Bookmaker odds for sports, crowd prices for world events.</span></li>
-          <li><b>TipLab AI gives its own number</b><span>Team ratings for sports. A model reading the news for world events.</span></li>
-          <li><b>Locked, then graded</b><span>Timestamped before it happens, scored after. Losses stay up.</span></li>
-        </ol>
-      </section>
-
-      <section className="sec">
-        <div className="sec-head"><h2>The record</h2><Link href="/record">Every result</Link></div>
-        <div className="recband">
-          <div><b>{fwd.graded}</b><span>picks graded</span></div>
-          <div><b>{fwd.correct}–{fwd.wrong}</b><span>won, lost</span></div>
-          <div><b>{outlookRecord.open + outlookRecord.graded}</b><span>game forecasts locked</span></div>
-          <div><b>{worldRecord.open + worldRecord.graded}</b><span>world forecasts locked</span></div>
-        </div>
-      </section>
-
-      <section className="cta-band">
-        <div>
-          <h2>Keep your own record against the AI</h2>
-          <p>Track picks, make your own calls, see who&apos;s better. Free.</p>
-        </div>
-        <Link className="btn" href="/start">Start free</Link>
-      </section>
+      <div className="sec-row">
+        <h2>Trending</h2>
+        <div className="sec-links"><Link href="/explore">See all</Link></div>
+      </div>
+      <CardGrid cards={trending.slice(0, 8)} page={8} />
     </>
   );
 }
