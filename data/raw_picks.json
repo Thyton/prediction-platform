@@ -1,69 +1,7 @@
 {
- "generatedAt": "2026-12-20T10:48:18.868588+00:00",
+ "generatedAt": "2026-12-20T11:19:20.963103+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "esports:136132",
-   "match": "Poohank vs Encelade",
-   "league": "Esports",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nba:401910145",
-   "match": "Portland Trail Blazers @ Charlotte Hornets",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401922228",
-   "match": "North Florida Ospreys @ UT Arlington Mavericks",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920822",
-   "match": "SE Louisiana Lions @ East Texas A&M Lions",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911215",
-   "match": "San Francisco Dons @ George Washington Revolutionaries",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911193",
-   "match": "Dayton Flyers @ Liberty Flames",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaab:401909747",
    "match": "Arkansas Razorbacks @ Arizona Wildcats",
@@ -388,6 +326,17 @@
    ]
   },
   {
+   "gameId": "esports:135670",
+   "match": "Glitch vs Phantom Esports",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "superlig:401888362",
    "match": "\u00c7orum FK @ Genclerbirligi",
    "league": "Turkish Super Lig",
@@ -451,10 +400,11 @@
    "gameId": "nhl:401891811",
    "match": "Chicago Blackhawks @ Ottawa Senators",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -586,7 +536,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.55 \u2192 2.35 (+8%) \u2014 market confirming"
+    "Steam: favourite shortened 2.65 \u2192 2.30 (+15%) \u2014 market confirming"
    ]
   },
   {
@@ -603,16 +553,6 @@
    "gameId": "eredivisie:401875507",
    "match": "Ajax Amsterdam @ Go Ahead Eagles",
    "league": "Dutch Eredivisie",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:139259651",
-   "match": "Yellow Submarine vs Inner Circle",
-   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -692,7 +632,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4786765304",
+   "gameId": "esports-poly:9446068695",
    "match": "QUAZAR vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -981,7 +921,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6615817043",
+   "gameId": "esports-poly:9468506165",
    "match": "B8 vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1149,7 +1089,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:88824562",
+   "gameId": "esports-poly:1542761793",
    "match": "Eintracht Frankfurt vs Gentle Mates",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1193,10 +1133,11 @@
    "gameId": "nba:401910152",
    "match": "Utah Jazz @ Cleveland Cavaliers",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
