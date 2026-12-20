@@ -1,18 +1,7 @@
 {
- "generatedAt": "2026-12-20T15:56:09.716919+00:00",
+ "generatedAt": "2026-12-20T16:26:51.368635+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "esports:136354",
-   "match": "100ra vs Tyloo Cs Go",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "esports:136430",
    "match": "Lithuania vs Kazakhstan Cs",
@@ -194,11 +183,10 @@
    "gameId": "epl:401879198",
    "match": "Everton @ Nottingham Forest",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.25 \u2192 2.45 (-8%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -225,11 +213,10 @@
    "gameId": "seriea:401875118",
    "match": "Monza @ Venezia",
    "league": "Serie A",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.25 \u2192 2.80 (-20%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -246,11 +233,10 @@
    "gameId": "bundesliga:401884697",
    "match": "VfB Stuttgart @ SC Freiburg",
    "league": "Bundesliga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.00 \u2192 3.35 (-40%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -270,7 +256,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 2.60 \u2192 2.30 (+13%) \u2014 market confirming"
    ]
   },
   {
@@ -281,17 +268,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.45 \u2192 3.15 (-22%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.50 \u2192 3.15 (-21%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "eredivisie:401875507",
    "match": "Ajax Amsterdam @ Go Ahead Eagles",
    "league": "Dutch Eredivisie",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.61 \u2192 1.91 (-16%) \u2014 money moving the other way"
    ]
   },
   {
@@ -301,7 +289,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -312,7 +300,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -841,17 +829,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:7231580313",
+   "gameId": "esports-poly:4821428842",
    "match": "Eintracht Frankfurt vs Gentle Mates",
    "league": "Esports \u00b7 Valorant",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:5844758855",
+   "gameId": "esports-poly:5021348264",
    "match": "PAPAGAIO vs LA FALCONETA",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1027,6 +1016,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9777363097",
+   "match": "Haze vs DNK",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
