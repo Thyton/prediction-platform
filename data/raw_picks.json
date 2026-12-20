@@ -1,29 +1,7 @@
 {
- "generatedAt": "2026-12-20T07:13:17.780240+00:00",
+ "generatedAt": "2026-12-20T07:44:20.054126+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401929203",
-   "match": "Texas Southern Tigers @ Texas State Bobcats",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401917174",
-   "match": "Lafayette Leopards @ Penn State Nittany Lions",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401912714",
    "match": "Kentucky Wildcats @ North Carolina Tar Heels",
@@ -818,11 +796,10 @@
    "gameId": "superlig:401888362",
    "match": "\u00c7orum FK @ Genclerbirligi",
    "league": "Turkish Super Lig",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.40 \u2192 2.65 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -876,13 +853,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:53218953",
+   "gameId": "esports-poly:5845116341",
    "match": "BC.Game Esports vs FlyQuest",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -936,17 +914,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7950378570",
-   "match": "QT DIG\u221e vs Nongshim RedForce",
-   "league": "Esports \u00b7 Valorant",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:5347742496",
+   "gameId": "esports-poly:4136619379",
    "match": "Sharper Esport vs MeatZn",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1020,6 +988,26 @@
    "gameId": "bundesliga:401884697",
    "match": "VfB Stuttgart @ SC Freiburg",
    "league": "Bundesliga",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:971732908",
+   "match": "QT DIG\u221e vs Nongshim RedForce",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:3722861639",
+   "match": "GLITCH vs Phantom",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1139,7 +1127,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5370188765",
+   "gameId": "esports-poly:6935074598",
    "match": "QUAZAR vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1427,7 +1415,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2759750910",
+   "gameId": "esports-poly:4155587303",
    "match": "B8 vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
