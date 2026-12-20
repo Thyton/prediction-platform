@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T05:09:14.144180+00:00",
+ "generatedAt": "2026-12-20T05:41:07.633364+00:00",
  "picks": [
   {
    "gameId": "laliga:401882759",
@@ -950,8 +950,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.33 \u2192 1.76 (-25%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1096,11 +1096,10 @@
    "gameId": "ncaab:401921677",
    "match": "BYU Cougars @ San Diego State Aztecs",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.41 \u2192 3.05 (-54%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1110,7 +1109,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1136,7 +1135,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7039384034",
+   "gameId": "esports-poly:4068139226",
    "match": "Rex Regum Qeon vs Gen.G Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1166,9 +1165,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:9507418755",
-   "match": "Lithuania vs Kazakhstan",
-   "league": "Esports \u00b7 Counter-Strike",
+   "gameId": "esports-poly:9401618177",
+   "match": "100 Thieves vs Sentinels",
+   "league": "Esports \u00b7 Valorant",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1176,9 +1175,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:9057102352",
-   "match": "100 Thieves vs Sentinels",
-   "league": "Esports \u00b7 Valorant",
+   "gameId": "esports-poly:1104497228",
+   "match": "Lithuania vs Kazakhstan",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1216,7 +1215,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4935909160",
+   "gameId": "esports-poly:5889252328",
    "match": "BC.Game Esports vs FlyQuest",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1276,7 +1275,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:846758999",
+   "gameId": "esports-poly:7617215925",
    "match": "QT DIG\u221e vs Nongshim RedForce",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1286,7 +1285,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6615475224",
+   "gameId": "esports-poly:127025847",
    "match": "Sharper Esport vs MeatZn",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1468,7 +1467,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:428347382",
+   "gameId": "esports-poly:217700535",
    "match": "QUAZAR vs NAVI Junior",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1745,7 +1744,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9915759001",
+   "gameId": "esports-poly:3035789295",
    "match": "B8 vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
