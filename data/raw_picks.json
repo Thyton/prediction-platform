@@ -1,17 +1,7 @@
 {
- "generatedAt": "2026-12-21T14:04:37.465319+00:00",
+ "generatedAt": "2026-12-21T14:35:35.764756+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401930158",
-   "match": "Howard Bison @ UTEP Miners",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "nba:401910158",
    "match": "Indiana Pacers @ LA Clippers",
@@ -67,10 +57,11 @@
    "gameId": "superlig:401888220",
    "match": "Kocaelispor @ Trabzonspor",
    "league": "Turkish Super Lig",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.46 \u2192 1.59 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -135,39 +126,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:7827267913",
-   "match": "Daxak Club vs Cooman Club",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:3177168835",
-   "match": "Recrent Club vs Stariy Bog Club",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:9446081690",
-   "match": "HULIGANI vs Team Lynx",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -244,24 +202,13 @@
    ]
   },
   {
-   "gameId": "esports-poly:4015900491",
+   "gameId": "esports-poly:2917958629",
    "match": "BBL Esports vs FUT Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:4779887686",
-   "match": "7Hope eSports vs Yellow Submarine",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -276,7 +223,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:4348085573",
+   "gameId": "esports-poly:5087133005",
+   "match": "7Hope eSports vs Yellow Submarine",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:2542743180",
    "match": "MODUS vs Yellow Submarine",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -296,7 +254,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6775718798",
+   "gameId": "esports-poly:13232698",
    "match": "Spirit Academy vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -328,6 +286,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:2654528521",
+   "match": "Pcific Esports vs Eternal Fire",
+   "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401911216",
    "match": "Utah State Aggies @ George Washington Revolutionaries",
    "league": "NCAAB",
@@ -345,8 +313,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.90 \u2192 1.71 (+11%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
