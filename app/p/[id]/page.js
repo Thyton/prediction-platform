@@ -6,7 +6,7 @@ import { currentUser } from "../../../lib/session";
 import { isPro } from "../../../lib/access";
 import { isFollowing } from "../../../lib/userstats";
 import { LocalTime } from "../../ui/client";
-import { Crest, CatIcon, GameCard, Edge, LockIcon, money, pct } from "../../ui/cards";
+import { Crest, CatIcon, GameCard, Edge, LockIcon, Move, money, pct } from "../../ui/cards";
 import ProbChart from "../../ui/chart";
 import FollowButton from "../../follow-button";
 import ShareButton from "../../share-button";
@@ -38,22 +38,30 @@ export async function generateMetadata({ params }) {
 }
 
 function Outcomes({ rows, word, now = false }) {
+  const priced = rows.some((r) => r.px != null);
+  const mkWord = word === "crowd" ? "Crowd" : "Market";
   return (
     <section className="panel">
       <h2>Outcomes</h2>
-      <div className="otable">
-        <div className="otr oth"><span>Outcome</span><span>TipLab AI</span><span>{word === "crowd" ? "Crowd" : "Market"}{now ? " now" : ""}</span></div>
+      <div className={"xt" + (priced ? " priced" : "")}>
+        <div className="xt-r xt-h"><span /><span>TipLab AI</span>{priced ? <span>Price now</span> : <span>{mkWord}{now ? " now" : ""}</span>}</div>
         {rows.map((r) => (
-          <div className="otr" key={r.key}>
+          <div className={"xt-r" + (r.top ? " lead" : "")} key={r.key}>
             <div className="ol">
               {r.logo !== undefined && (r.key === "draw" ? <span className="crest draw">=</span> : <Crest logo={r.logo} abbr={r.abbr} label={r.label} color={r.color} />)}
               <span>{r.label}</span>
             </div>
-            <div className="ov ai"><span className="pbar"><i style={{ width: `${Math.round((r.ai ?? 0) * 100)}%`, ...(r.color ? { background: r.color.fg } : {}) }} /></span><b>{pct(r.ai)}</b></div>
-            <div className="ov"><b>{pct(r.mk)}</b></div>
+            <b className="xt-ai">{pct(r.ai)}</b>
+            {!priced && <span className="xt-mk">{pct(r.mk)}</span>}
+            {priced && (
+              <span className={"px" + (r.px != null && r.ai != null && r.ai - r.px >= 0.03 ? " val" : "")}>
+                {r.px != null ? `${Math.round(r.px * 100)}¢` : "–"}<Move v={r.mv} />
+              </span>
+            )}
           </div>
         ))}
       </div>
+      {priced && <p className="xt-note">Price: what one share pays $1 if it happens, on {rows.find((r) => r.venue)?.venue}. ▲▼ is the move since TipLab AI locked.</p>}
     </section>
   );
 }

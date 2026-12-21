@@ -97,38 +97,48 @@ function Status({ c }) {
 }
 
 /** A sports or esports game: a published pick or TipLab AI's number on it. */
+// a market move since the AI locked, exchange style: ▲4 / ▼3
+export function Move({ v }) {
+  if (v == null || v === 0) return null;
+  return <span className={"mv " + (v > 0 ? "up" : "dn")}>{v > 0 ? "▲" : "▼"}{Math.abs(v)}</span>;
+}
+
 export function GameCard({ c }) {
   if (!c) return null;
   const live = c.state === "in";
+  const priced = c.rows.some((r) => r.px != null);
   return (
     <Link className={"mc gc" + (c.locked ? " is-locked" : "")} href={c.href} prefetch={false}>
+      <div className="gc-head">
+        <span className="gc-meta">
+          {live && <span className="live-dot" aria-label="Live" />}
+          <span>{c.league}</span><span className="sep">·</span>
+          {live ? <span className="live-txt">Live</span> : <LocalTime iso={c.startsAt} mode="short" />}
+        </span>
+        {!c.locked && <span className="gc-cols"><span>AI</span>{priced && <span>Price</span>}</span>}
+      </div>
       <div className={"gc-rows" + (c.rows.length > 2 ? " r3" : "")}>
         {c.rows.map((r) => (
           <div key={r.key} className={"gc-team" + (r.top ? " lead" : "")}>
             {r.key === "draw" ? <span className="crest draw" aria-hidden="true">=</span> : <Crest logo={r.logo} abbr={r.abbr} label={r.label} color={r.color} />}
-            <span className="nm">{r.label}</span>
-            {r.pick && <span className="gc-tick" title="TipLab's pick">Pick</span>}
+            <span className="nm" title={r.label}>{r.short || r.label}{r.pick && <span className="gc-tick" title="TipLab's pick">Pick</span>}</span>
             {c.locked ? <span className="pc lockpc"><LockIcon /></span> : <span className="pc">{pct(r.ai ?? r.mk)}</span>}
+            {!c.locked && priced && (
+              <span className={"px" + (r.px != null && r.ai != null && r.ai - r.px >= 0.03 ? " val" : "")}>
+                {r.px != null ? `${Math.round(r.px * 100)}¢` : "–"}<Move v={r.mv} />
+              </span>
+            )}
           </div>
         ))}
       </div>
       {c.locked ? (
         <div className="gc-unlock"><LockIcon size={14} />Unlock this pick</div>
       ) : (
-        <div className={"gc-btns n" + c.rows.length}>
-          {c.rows.map((r) => (
-            <span key={r.key} className={"tb" + (r.color ? " has" : "") + (r.key === "draw" ? " draw" : "")} style={teamVars(r.color)}>{r.short}</span>
-          ))}
+        <div className="mc-foot">
+          <span className="gc-src">{priced ? `Price on ${c.rows.find((r) => r.venue)?.venue}` : "TipLab AI chance"}</span>
+          {c.kind === "pick" ? <Status c={c} /> : !c.blind && <Edge gap={c.gap} />}
         </div>
       )}
-      <div className="mc-foot">
-        <span className="gc-meta">
-          {live && <span className="live-dot" aria-label="Live" />}
-          <span>{c.league}</span><span className="sep">·</span>
-          {live ? <span className="live-txt">Live</span> : <LocalTime iso={c.startsAt} mode="short" />}
-        </span>
-        {c.kind === "pick" ? <Status c={c} /> : !c.blind && <Edge gap={c.gap} />}
-      </div>
     </Link>
   );
 }
