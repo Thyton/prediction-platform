@@ -8,7 +8,7 @@ import Recs from "../ui/recs";
 import { DailyPick } from "../ui/insight";
 import { dailyPick } from "../../lib/daily";
 import { read } from "../../lib/store";
-import { referralStats, GOAL, FRIEND_DAYS } from "../../lib/referral";
+import { referralStats } from "../../lib/referral";
 import { InviteShare } from "../ui/invite";
 import { AppChooser } from "../ui/apps";
 import SignOut from "./signout";
@@ -68,14 +68,12 @@ export default async function Dashboard({ searchParams }) {
           <section className="side-box inv" id="invite">
             <div className="side-head"><h2>Invite friends, get Pro free</h2></div>
             <ul className="inv-rules">
-              <li><b>Your friend</b> gets {FRIEND_DAYS} days of Pro free</li>
-              <li><b>{GOAL} friends who play</b> = 1 month of Pro for you</li>
-              <li><b>1 friend who goes Pro</b> = 1 month of Pro for you</li>
+              <li><b>Every friend who goes Pro</b> = 1 month of Pro for you</li>
+              <li>No limit. 12 friends = a year free</li>
             </ul>
             <InviteShare url={inviteUrl} />
             <div className="inv-prog">
-              <div className="inv-bar"><i style={{ width: `${((GOAL - ref.toNext) / GOAL) * 100}%` }} /></div>
-              <span>{GOAL - ref.toNext} of {GOAL} friends playing · {ref.joined} joined · {ref.months} free {ref.months === 1 ? "month" : "months"} earned</span>
+              <span>{ref.joined} joined · {ref.paid} went Pro · {ref.months} free {ref.months === 1 ? "month" : "months"} earned</span>
             </div>
           </section>
           <section className="side-box">

@@ -3,7 +3,7 @@ import { cookies } from "next/headers";
 import crypto from "node:crypto";
 import { read, write, hash, scryptHash, newSalt } from "../../../../lib/store";
 import { send, configured, welcomeEmail } from "../../../../lib/email";
-import { findByCode, extendPro, FRIEND_DAYS } from "../../../../lib/referral";
+import { findByCode } from "../../../../lib/referral";
 
 function startSession(user) {
   const token = crypto.randomBytes(24).toString("hex");
@@ -48,12 +48,9 @@ export async function POST(req) {
       created: new Date().toISOString(), verified: false, verifyToken: raw,
       digestOptIn: optIn, ...(optIn ? { digestOptInAt: new Date().toISOString() } : {}),
     };
-    // invited by a friend: remember who, and start 3 days of Pro
+    // invited by a friend: remember who, so a payment later rewards them
     const ref = findByCode(db, (await cookies()).get("tl_ref")?.value);
-    if (ref && ref.email !== clean) {
-      user.referredBy = ref.id;
-      extendPro(user, FRIEND_DAYS);
-    }
+    if (ref && ref.email !== clean) user.referredBy = ref.id;
     db.users.push(user);
     const link = `${new URL(req.url).origin}/api/auth/verify?t=${raw}`;
     if (configured()) {

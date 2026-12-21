@@ -103,42 +103,56 @@ export function Move({ v }) {
   return <span className={"mv " + (v > 0 ? "up" : "dn")}>{v > 0 ? "▲" : "▼"}{Math.abs(v)}</span>;
 }
 
+// "AI +6 vs market": how far TipLab's number sits from the exchange price
+function KEdge({ gap }) {
+  if (gap == null) return null;
+  const pts = Math.round(gap * 100);
+  if (Math.abs(pts) < 2) return <span className="k-edge">Agrees with market</span>;
+  return <span className={"k-edge" + (pts > 0 ? " up" : "")}>AI {pts > 0 ? "+" : "−"}{Math.abs(pts)} vs market</span>;
+}
+
+// Kalshi-style game card: matchup title, one row per side with the
+// exchange price in grey and TipLab AI's chance in the pill on the right.
 export function GameCard({ c }) {
   if (!c) return null;
   const live = c.state === "in";
   const priced = c.rows.some((r) => r.px != null);
+  const sides = c.rows.filter((r) => r.key !== "draw");
+  const title = sides.length === 2 ? `${sides[0].short || sides[0].label} vs ${sides[1].short || sides[1].label}` : c.title;
+  const venue = c.rows.find((r) => r.venue)?.venue;
   return (
-    <Link className={"mc gc" + (c.locked ? " is-locked" : "")} href={c.href} prefetch={false}>
-      <div className="gc-head">
-        <span className="gc-meta">
-          {live && <span className="live-dot" aria-label="Live" />}
-          <span>{c.league}</span><span className="sep">·</span>
-          {live ? <span className="live-txt">Live</span> : <LocalTime iso={c.startsAt} mode="short" />}
-        </span>
-        {!c.locked && <span className="gc-cols"><span>AI</span>{priced && <span>Price</span>}</span>}
+    <Link className={"mc gc k" + (c.locked ? " is-locked" : "")} href={c.href} prefetch={false}>
+      <div className="k-head">
+        <div className="k-t">
+          <h3>{title}</h3>
+          <span className="gc-meta">
+            {live && <span className="live-dot" aria-label="Live" />}
+            {live ? <span className="live-txt">Live</span> : <LocalTime iso={c.startsAt} mode="short" />}
+            <span className="sep">·</span><span>{c.league}</span>
+          </span>
+        </div>
+        <Status c={c} />
       </div>
-      <div className={"gc-rows" + (c.rows.length > 2 ? " r3" : "")}>
+      <div className="k-rows">
         {c.rows.map((r) => (
-          <div key={r.key} className={"gc-team" + (r.top ? " lead" : "")}>
-            {r.key === "draw" ? <span className="crest draw" aria-hidden="true">=</span> : <Crest logo={r.logo} abbr={r.abbr} label={r.label} color={r.color} />}
-            <span className="nm" title={r.label}>{r.short || r.label}{r.pick && <span className="gc-tick" title="TipLab's pick">Pick</span>}</span>
-            {c.locked ? <span className="pc lockpc"><LockIcon /></span> : <span className="pc">{pct(r.ai ?? r.mk)}</span>}
-            {!c.locked && priced && (
-              <span className={"px" + (r.px != null && r.ai != null && r.ai - r.px >= 0.03 ? " val" : "")}>
-                {r.px != null ? `${Math.round(r.px * 100)}¢` : "–"}<Move v={r.mv} />
-              </span>
+          <div key={r.key} className={"k-row" + (r.top ? " lead" : "")}>
+            {r.key === "draw" ? <span className="crest draw" aria-hidden="true">=</span> : <Crest logo={r.logo} abbr={r.abbr} label={r.label} color={r.color} size={24} />}
+            <span className="nm" title={r.label}>{r.short || r.label}</span>
+            {!c.locked && r.px != null ? (
+              <span className="k-px" title={`${venue} price`}>{Math.round(r.px * 100)}¢<Move v={r.mv} /></span>
+            ) : <span />}
+            {c.locked ? (
+              <span className="k-pill lock"><LockIcon size={13} /></span>
+            ) : (
+              <span className={"k-pill" + (r.pick || (r.top && c.kind !== "pick") ? " on" : "")} title="TipLab AI chance">{pct(r.ai ?? r.mk)}</span>
             )}
           </div>
         ))}
       </div>
-      {c.locked ? (
-        <div className="gc-unlock"><LockIcon size={14} />Unlock this pick</div>
-      ) : (
-        <div className="mc-foot">
-          <span className="gc-src">{priced ? `Price on ${c.rows.find((r) => r.venue)?.venue}` : "TipLab AI chance"}</span>
-          {c.kind === "pick" ? <Status c={c} /> : !c.blind && <Edge gap={c.gap} />}
-        </div>
-      )}
+      <div className="k-foot">
+        <span>{c.locked ? "Pro pick · unlock to see it" : priced ? `TipLab AI · ${venue} price` : "TipLab AI chance"}</span>
+        {!c.locked && c.kind !== "pick" && !c.blind && <KEdge gap={c.gap} />}
+      </div>
     </Link>
   );
 }

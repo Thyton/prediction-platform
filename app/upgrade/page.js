@@ -10,11 +10,12 @@ export default function UpgradePage() {
   useEffect(() => {
     (async () => {
       try {
-        const r = await fetch("/api/checkout", { method: "POST" });
-        if (r.status === 401) { window.location.replace("/login?up=1&next=/upgrade"); return; }
+        const plan = new URLSearchParams(window.location.search).get("plan") === "year" ? "year" : "month";
+        const r = await fetch("/api/checkout", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ plan }) });
+        if (r.status === 401) { window.location.replace(`/login?up=1&next=${encodeURIComponent("/upgrade?plan=" + plan)}`); return; }
         const d = await r.json();
         if (!r.ok || !d.url) throw new Error(d.error || "Checkout is unavailable right now.");
-        trackEvent("start_checkout");
+        trackEvent("start_checkout", { plan });
         window.location.replace(d.url);
       } catch (e) {
         setErr(e.message);

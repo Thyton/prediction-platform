@@ -13,6 +13,7 @@ export const CATS = [
   ["/", "For you", "foryou"],
   ["/live", "Live", "live"],
   ["/?c=picks", "Picks", "picks"],
+  ["/parlays", "Parlays", "parlays"],
   null,
   ["/games?s=nfl", "NFL", "nfl"],
   ["/games?s=nba", "NBA", "nba"],

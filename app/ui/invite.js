@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 export function InviteShare({ url }) {
   const [done, setDone] = useState(false);
   async function share() {
-    const text = "I use TipLab for AI sports picks. Join with my link and get 3 days of Pro free.";
+    const text = "I use TipLab for AI sports picks. Join with my link and get a free AI pick every day.";
     try {
       if (navigator.share) { await navigator.share({ title: "TipLab", text, url }); return; }
     } catch { /* closed the sheet: fall through to copy */ }
@@ -34,8 +34,8 @@ export function RefBanner() {
   if (!show) return null;
   return (
     <div className="ref-banner">
-      <span>A friend invited you. Sign up and get <b>3 days of Pro free</b>.</span>
-      <a className="btn btn-sm" href="/login?up=1&next=/dashboard">Claim it</a>
+      <span>A friend invited you to TipLab. Sign up free and get <b>an AI pick every day</b>.</span>
+      <a className="btn btn-sm" href="/login?up=1&next=/dashboard">Sign up free</a>
       <button type="button" aria-label="Close" onClick={() => setShow(false)}>×</button>
     </div>
   );

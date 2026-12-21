@@ -74,9 +74,10 @@ function ProPanel() {
       <ul>
         <li>All of today&apos;s AI calls, not just 2</li>
         <li>Every TipLab pick the moment it locks</li>
+        <li>Daily AI parlays, every leg</li>
         <li>Cancel any time</li>
       </ul>
-      <Link className="btn btn-block" href="/upgrade" prefetch={false}>Get Pro · $9 a month</Link>
+      <Link className="btn btn-block" href="/pricing" prefetch={false}>Get Pro · from $6.58 a month</Link>
     </section>
   );
 }
