@@ -1,12 +1,17 @@
+import { noTipReason } from "../../lib/tiprule";
+
 const pct = (v) => (v == null || Number.isNaN(Number(v)) ? "–" : `${Math.round(Number(v) * 100)}%`);
 
-// TipLab's tip on a game, in plain words: who, how strong, and the most it is
-// worth paying. Safe in server and client components.
-//   Strong  = the AI is 70%+ sure (the level with the public 84% record)
-//   Lean    = 58-70%
-//   Toss-up = under 58%: no tip
-// The entry price is the AI's chance less 2 cents: paying more than the AI
-// thinks the outcome is worth leaves no edge.
+// TipLab's tip on a game, in plain words: who, and the most it is worth paying.
+// A tip shows only when the AI is 70%+ sure (the level with the public 84%
+// record) AND the market roughly agrees (within 15 points). Everything else
+// says "No tip" and why. The entry price is the AI's chance less 2 cents.
+
+const WHY = {
+  low: "No tip: the AI isn't sure enough",
+  split: "No tip: the AI and the market disagree too much",
+  nomarket: "No tip: no market price to check the AI against",
+};
 
 export function tipFor(c) {
   if (!c || c.locked) return null;
@@ -14,19 +19,22 @@ export function tipFor(c) {
   if (!rows.length) return null;
   const side = rows.find((r) => r.pick) || [...rows].sort((a, b) => b.ai - a.ai)[0];
   const ai = side.ai;
-  const level = ai >= 0.7 ? "strong" : ai >= 0.58 ? "lean" : "none";
+  const mk = side.mk ?? side.px ?? null;
+  const why = side.key === "draw" ? "low" : noTipReason(ai, mk);
+  const level = side.pick ? "pick" : why ? "none" : "strong";
   const name = side.short || side.label;
   const max = level === "none" ? null : Math.max(1, Math.floor(ai * 100) - 2);
   const now = side.px != null ? Math.round(side.px * 100) : null;
   return {
-    level, ai, name, key: side.key,
+    level, why, ai, mk, name, key: side.key,
     say: side.key === "draw" ? "Draw" : `${name} to win`,
-    word: level === "strong" ? "Strong tip" : level === "lean" ? "Lean" : "No tip",
+    word: level === "strong" ? "Strong tip" : level === "pick" ? "TipLab pick" : "No tip",
     max, now, venue: side.venue || null,
     price: max == null || now == null ? null : now <= max ? "good" : "high",
     live: c.state === "in",
     done: Boolean(c.result) || ["post", "finished"].includes(c.state),
     pick: Boolean(side.pick),
+    split: mk != null && Math.abs(ai - mk) > 0.15,
   };
 }
 
@@ -35,9 +43,9 @@ const TICK = <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke=
 /** One line on a game card: "Tip: Chiefs to win · Strong". */
 export function TipLine({ t }) {
   if (!t) return null;
-  if (t.level === "none") return <div className="tip none"><span>No tip: too close to call</span></div>;
+  if (t.level === "none") return <div className="tip none"><span>{WHY[t.why] || WHY.low}</span></div>;
   return (
-    <div className={"tip " + t.level}>
+    <div className={"tip " + (t.level === "pick" ? "lean" : t.level)}>
       <span className="tip-say"><b>Tip</b>{t.say}</span>
       <span className="tip-lv">{t.word}</span>
     </div>
@@ -60,7 +68,7 @@ export function TipPrice({ t }) {
 export function TipBox({ t, track }) {
   if (!t) return null;
   return (
-    <section className={"panel tipbox " + t.level}>
+    <section className={"panel tipbox " + (t.level === "pick" ? "lean" : t.level)}>
       <div className="tb-top">
         <span className="tb-tag">{t.pick ? "TipLab pick" : "TipLab tip"}</span>
         <span className="tb-lv">{t.word}</span>
@@ -68,7 +76,13 @@ export function TipBox({ t, track }) {
       {t.level === "none" ? (
         <>
           <h2>No tip on this game</h2>
-          <p className="tb-sub">TipLab AI makes it too close to call ({pct(t.ai)} at most). Skipping is a call too.</p>
+          <p className="tb-sub">
+            {t.why === "split"
+              ? `TipLab AI says ${pct(t.ai)}, the market says ${pct(t.mk)}. When they are this far apart the market has usually known something the AI didn't, so we skip it.`
+              : t.why === "nomarket"
+                ? "There's no market price to check the AI against, so we don't tip it."
+                : `TipLab AI is ${pct(t.ai)} sure. We only tip at 70% or more, where its record is 84% right.`}
+          </p>
         </>
       ) : (
         <>
