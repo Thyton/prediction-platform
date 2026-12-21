@@ -80,9 +80,9 @@ function GameFace({ c, first }) {
       {c.venues?.length > 0 && (
         <div className="dk-venues">
           {c.venues.map((v) => (
-            <a key={v.key} className={"vchip v-" + v.key} href={v.url} target="_blank" rel="noopener noreferrer">
+            <span key={v.key} className={"vchip v-" + v.key}>
               <i />{v.name} <b>{cents(v.p[c.aiKey])}</b>
-            </a>
+            </span>
           ))}
         </div>
       )}

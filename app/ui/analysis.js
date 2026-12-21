@@ -40,7 +40,7 @@ const ICON = {
  * conf ({level, word}), track ({label, n, hits, happened} | null),
  * inputs: [{icon, text}]
  */
-export default function Analysis({ label, ai, mk, word = "market", vsLabel, conf, track, inputs = [], color }) {
+export default function Analysis({ label, ai, mk, word = "market", vsLabel, conf, track, inputs = [], reasons = null, color }) {
   if (ai == null) return null;
   return (
     <section className="panel an">
@@ -51,7 +51,7 @@ export default function Analysis({ label, ai, mk, word = "market", vsLabel, conf
       <div className="an-top">
         <Ring value={ai} color={color || "#8f9bff"} label="chance" />
         <div className="an-say">
-          <span className="an-l">TipLab AI backs</span>
+          <span className="an-l">TipLab AI pick</span>
           <b className="an-pick">{label}</b>
           {mk != null && (
             <span className="an-vs">{vsLabel || (word === "crowd" ? "Crowd" : "Market")} {pct(mk)} <Edge gap={ai - mk} word={word} /></span>
@@ -68,7 +68,13 @@ export default function Analysis({ label, ai, mk, word = "market", vsLabel, conf
           <Link className="an-more" href="/record">See every graded forecast</Link>
         </div>
       )}
-      {inputs.length > 0 && (
+      {reasons?.length > 0 && (
+        <div className="why an-why">
+          <h3>Top reasons</h3>
+          <ul>{reasons.map((r) => <li key={r}><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{r}</span></li>)}</ul>
+        </div>
+      )}
+      {!reasons?.length && inputs.length > 0 && (
         <ul className="an-in">
           {inputs.map((x) => <li key={x.text}>{ICON[x.icon] || ICON.rating}<span>{x.text}</span></li>)}
         </ul>

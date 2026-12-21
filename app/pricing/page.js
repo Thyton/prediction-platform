@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getRecord } from "../../lib/data";
 import { LockIcon } from "../ui/cards";
 import { currentUser } from "../../lib/session";
+import WhyTipLab from "../ui/why";
 
 export const metadata = {
   title: "TipLab Pro · every pick the moment it locks",
@@ -54,6 +55,8 @@ export default async function Pricing() {
         </div>
 
       </div>
+
+      <WhyTipLab />
 
       <div className="addons">
         <h2>Add-ons <span>coming soon</span></h2>

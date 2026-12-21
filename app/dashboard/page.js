@@ -5,6 +5,8 @@ import { personalRecord } from "../../lib/userstats";
 import { gameStats } from "../../lib/game";
 import { aiRecs } from "../../lib/recs";
 import Recs from "../ui/recs";
+import { DailyPick } from "../ui/insight";
+import { dailyPick } from "../../lib/daily";
 import { AppChooser } from "../ui/apps";
 import SignOut from "./signout";
 import DigestToggle from "./digest-toggle";
@@ -43,6 +45,7 @@ export default async function Dashboard({ searchParams }) {
 
       <div className="me-grid">
         <section className="me-main">
+          <DailyPick daily={dailyPick(user)} />
           <div className="me-title"><h2>Today&apos;s AI calls</h2><Link href="/" className="btn btn-ghost btn-sm">Play the deck</Link></div>
           <Recs recs={aiRecs(user)} />
         </section>

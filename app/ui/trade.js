@@ -11,16 +11,16 @@ export default function TradePanel({ venues, rows }) {
   if (!rows?.length) return null;
   if (!venues?.length) {
     return (
-      <section className="panel trade">
-        <div className="tr-head"><h2>Trade it</h2></div>
+      <details className="panel trade">
+        <summary className="tr-head"><h2>Trade it in your app</h2><span>Optional</span></summary>
         <AppsRow venues={[]} match={rows.filter((r) => r.key !== "draw").map((r) => r.label).join(" vs ")} />
         <p className="tr-note">Opens your app with the game copied. You confirm the trade there. Real money, 18+, where legal.</p>
-      </section>
+      </details>
     );
   }
   return (
-    <section className="panel trade">
-      <div className="tr-head"><h2>Trade it</h2><span>AI vs price</span></div>
+    <details className="panel trade">
+      <summary className="tr-head"><h2>Trade it in your app</h2><span>Optional · AI vs price</span></summary>
       {venues.map((v) => (
         <div className="tr-v" key={v.key}>
           <div className="tr-name"><i className={"vdot v-" + v.key} />{v.name}</div>
@@ -42,6 +42,6 @@ export default function TradePanel({ venues, rows }) {
       ))}
       <AppsRow venues={venues.map((v) => ({ key: v.key, url: v.url }))} match={rows.filter((r) => r.key !== "draw").map((r) => r.label).join(" vs ")} />
       <p className="tr-note">Opens the market in your own account. You confirm the trade there. Real money, 18+, where legal.</p>
-    </section>
+    </details>
   );
 }
