@@ -419,3 +419,16 @@ a.ls:hover { background: var(--surface-h); text-decoration: none; }
   .ls-grid { grid-template-columns: 1fr; }
   .ls-strip .ls { width: 240px; }
 }
+
+/* ── Trading apps ─────────────────────────────────────────────────────── */
+button.rc-trade { font: inherit; cursor: pointer; }
+.rc-trade i { background: var(--c, #2bd4a4); }
+.apps-row { display: grid; gap: 8px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.apps-h { font-size: 12.5px; font-weight: 700; color: var(--muted); }
+.apps-chips, .app-choose { display: flex; flex-wrap: wrap; gap: 8px; }
+.app-chip { font: inherit; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 12px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--rule-2); color: var(--ink); font-size: 13px; font-weight: 700; }
+.app-chip i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); }
+.app-chip:hover { background: var(--surface-3); }
+.app-chip.on { border-color: var(--c); box-shadow: inset 0 0 0 1px var(--c); }
+.me-note { margin: 2px 0 10px; font-size: 13px; color: var(--muted); }
+.app-toast { position: fixed; left: 50%; bottom: 92px; transform: translateX(-50%); z-index: 90; max-width: min(92vw, 420px); padding: 11px 16px; border-radius: 12px; background: var(--ink); color: var(--paper); font-size: 14px; font-weight: 650; box-shadow: 0 10px 30px rgba(0, 0, 0, .4); }

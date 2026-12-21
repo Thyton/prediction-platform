@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { Crest, LockIcon, pct } from "./cards";
 import { LocalTime } from "./client";
+import { TradeButton } from "./apps";
 
 // TipLab AI's calls as a clean list: who it backs, how sure, and one tap to
 // the market. Locked rows (free members) show the game and an unlock button.
 
-const cents = (p) => (p == null ? null : `${Math.round(p * 100)}¢`);
 
 function Row({ r }) {
   if (r.locked) {
@@ -26,9 +26,7 @@ function Row({ r }) {
         <span className="rc-t"><b>{r.label} to win</b><em>{r.league} · {r.state === "in" ? "Live" : <LocalTime iso={r.startsAt} mode="short" />}</em></span>
         <span className="rc-v"><b>{pct(r.ai)}</b><small>{r.mk != null ? `market ${pct(r.mk)}` : "TipLab AI"}</small></span>
       </Link>
-      {r.venue && r.venue.price != null && (
-        <a className={"rc-trade v-" + r.venue.key} href={r.venue.url} target="_blank" rel="noopener noreferrer"><i /><span className="rc-vn">{r.venue.name} </span>{cents(r.venue.price)}</a>
-      )}
+      <TradeButton venues={r.venues} match={r.match} side={r.label} />
     </li>
   );
 }

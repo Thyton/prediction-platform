@@ -5,6 +5,7 @@ import { personalRecord } from "../../lib/userstats";
 import { gameStats } from "../../lib/game";
 import { aiRecs } from "../../lib/recs";
 import Recs from "../ui/recs";
+import { AppChooser } from "../ui/apps";
 import SignOut from "./signout";
 import DigestToggle from "./digest-toggle";
 import Upgrade from "./upgrade";
@@ -55,6 +56,11 @@ export default async function Dashboard({ searchParams }) {
               <Upgrade />
             </section>
           )}
+          <section className="side-box">
+            <div className="side-head"><h2>Where you trade</h2></div>
+            <p className="me-note">Every Trade button opens this app.</p>
+            <AppChooser />
+          </section>
           <section className="side-box">
             <div className="side-head"><h2>Your record</h2></div>
             <div className="me-rec">
