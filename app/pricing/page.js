@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getRecord } from "../../lib/data";
 import { LockIcon } from "../ui/cards";
+import { currentUser } from "../../lib/session";
 
 export const metadata = {
   title: "TipLab Pro · every pick the moment it locks",
@@ -9,8 +10,11 @@ export const metadata = {
 
 const CHECK = <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>;
 
-export default function Pricing() {
+export const dynamic = "force-dynamic";
+
+export default async function Pricing() {
   const rec = getRecord().forward;
+  const user = await currentUser();
   return (
     <section className="pricing">
       <div className="page-head center">
@@ -31,7 +35,9 @@ export default function Pricing() {
             <li>{CHECK}Everything in Free</li>
             <li>{CHECK}Cancel any time from your account</li>
           </ul>
-          <Link className="btn btn-block" href="/login?up=1&next=/dashboard">Get Pro</Link>
+          {user?.pro
+            ? <Link className="btn btn-block" href="/dashboard">You&apos;re on Pro. See today&apos;s AI calls</Link>
+            : <Link className="btn btn-block" href="/login?up=1&next=/dashboard">Get Pro</Link>}
           <p className="fine">Founding price for the first 500 members, kept for life.</p>
         </div>
         <div className="plan">

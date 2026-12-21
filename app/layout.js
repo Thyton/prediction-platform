@@ -7,6 +7,7 @@ import "./game.css";
 import { CatNav, SearchBox, BottomNav, Attribution } from "./ui/client";
 import Pixels from "./ui/pixels";
 import { Mark } from "./ui/kit";
+import TopAuth from "./ui/topauth";
 
 export const metadata = {
   metadataBase: new URL("https://tiplab.io"),
@@ -44,9 +45,7 @@ export default function RootLayout({ children }) {
             <SearchBox />
             <div className="top-actions">
               <Link className="top-link hide-sm" href="/method">How it works</Link>
-              <Link className="top-link hide-sm" href="/pricing">Pro</Link>
-              <Link className="btn btn-ghost btn-sm hide-sm" href="/login">Log in</Link>
-              <Link className="btn btn-sm" href="/start">Sign up</Link>
+              <TopAuth />
             </div>
           </div>
           <div className="shell">

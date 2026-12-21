@@ -288,3 +288,67 @@
   .dk-b { width: 58px; height: 58px; }
   .dk-b.yes { width: 66px; height: 66px; }
 }
+
+/* ── Member home and AI calls list ────────────────────────────────────── */
+.me { padding: 18px 0 40px; display: grid; gap: 18px; }
+.me-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 18px; border-radius: 18px; background: var(--surface); border: 1px solid var(--rule); }
+.me-id { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.me-id h1 { margin: 0; font-size: 24px; }
+.me-id p { margin: 4px 0 0; color: var(--muted); font-size: 13.5px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.me-id .st { margin-left: 0; }
+.me-nums { display: flex; gap: 22px; }
+.me-nums div, .me-rec div { display: grid; }
+.me-nums b, .me-rec b { font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.me-nums span, .me-rec span { font-size: 12px; color: var(--muted); font-weight: 600; }
+.me-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; align-items: start; }
+.me-title { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.me-title h2 { margin: 0; font-size: 20px; }
+.me-side { display: grid; gap: 12px; }
+.me-up h3 { margin: 6px 0 4px; font-size: 18px; }
+.me-up p { margin: 0 0 12px; color: var(--ink-2); font-size: 14px; }
+.me-rec { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
+.me-set { display: grid; gap: 10px; }
+.pos { color: var(--yes); }
+.neg { color: var(--no); }
+.recs { display: grid; gap: 16px; }
+.recs-page { max-width: 760px; margin: 0 auto; }
+.rc-sec { padding: 14px; border-radius: 16px; background: var(--surface); border: 1px solid var(--rule); }
+.rc-h { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+.rc-h h2 { margin: 0; font-size: 16px; }
+.rc-h span { font-size: 12.5px; color: var(--muted); font-weight: 600; text-align: right; }
+.rc-list { list-style: none; margin: 0; padding: 0; }
+.rc { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--rule); }
+.rc:first-child { border-top: 0; }
+.rc-main { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; }
+.rc-main:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.rc-t { flex: 1; min-width: 0; display: grid; }
+.rc-t b { font-size: 15px; font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rc-t em { font-style: normal; font-size: 12.5px; color: var(--muted); }
+.rc-v { flex: none; display: grid; justify-items: end; }
+.rc-v b { font-size: 19px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.rc-v small { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+.rc-trade { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 10px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--rule-2); color: var(--ink); font-size: 12.5px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.rc-trade i { width: 8px; height: 8px; border-radius: 50%; }
+.rc-trade.v-kx i { background: #2bd4a4; }
+.rc-trade.v-pm i { background: #4c82fb; }
+.rc.locked .rc-ico { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: rgba(245, 197, 66, .12); color: #f3cf6b; flex: none; }
+.rc.locked .rc-t b { color: var(--ink-2); }
+.rc-pro { flex: none; font-size: 12.5px; font-weight: 800; color: #f3cf6b; }
+.rc-empty { margin: 0; padding: 18px; border-radius: 14px; background: var(--surface); color: var(--muted); text-align: center; }
+.rc-cta { margin-top: 2px; }
+@media (max-width: 900px) {
+  .me-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .me-nums { width: 100%; justify-content: space-between; }
+  .rc-trade { padding: 0 8px; font-size: 12px; }
+  .rc-v b { font-size: 17px; }
+}
+@media (max-width: 600px) {
+  .rc { gap: 8px; }
+  .rc-main { gap: 10px; }
+  .rc-t b { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.25; }
+  .rc-vn { display: none; }
+  .rc-trade { height: 32px; padding: 0 9px; }
+  .me-head { padding: 16px; }
+}

@@ -5,7 +5,7 @@ export default function SignOut() {
   const router = useRouter();
   return (
     <button
-      className="btn-ghost"
+      className="btn btn-ghost btn-block"
       onClick={async () => {
         await fetch("/api/auth/logout", { method: "POST" });
         router.push("/");
