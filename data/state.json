@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:37:26.394084+00:00",
+ "generatedAt": "2026-12-21T16:08:05.249950+00:00",
  "picks": [],
  "alerts": [
   {
@@ -203,7 +203,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:3081703444",
+   "gameId": "esports-poly:4495274746",
+   "match": "V vs Troll Division",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:6915963004",
    "match": "Team Aunkere vs Team OverDrive",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -214,7 +225,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1830748712",
+   "gameId": "esports-poly:7242653798",
    "match": "MODUS vs Yellow Submarine",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -234,7 +245,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5627744400",
+   "gameId": "esports-poly:9824687320",
    "match": "Spirit Academy vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -266,7 +277,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3018689207",
+   "gameId": "esports-poly:8818594399",
    "match": "Pcific Esports vs Eternal Fire",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -445,10 +456,11 @@
    "gameId": "ncaab:401906767",
    "match": "Alabama Crimson Tide @ Iowa Hawkeyes",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.62 \u2192 1.77 (-8%) \u2014 money moving the other way"
    ]
   },
   {
