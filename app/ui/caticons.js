@@ -4,6 +4,7 @@ const S = { width: 16, height: 16, viewBox: "0 0 24 24", fill: "none", stroke: "
 export const CAT_ICONS = {
   foryou: () => <svg {...S}><path d="M12 3l2.1 5.6L20 11l-5.9 2.2L12 19l-2.1-5.8L4 11l5.9-2.4z" fill="currentColor" stroke="none" /></svg>,
   live: () => <svg {...S}><circle cx="12" cy="12" r="3.2" fill="currentColor" stroke="none" /><path d="M7.5 7.5a6.4 6.4 0 0 0 0 9M16.5 7.5a6.4 6.4 0 0 1 0 9" /></svg>,
+  parlays: () => <svg {...S}><rect x="4" y="7" width="13" height="13" rx="2.5" /><path d="M8 4h9.5A2.5 2.5 0 0 1 20 6.5V16" /><path d="M8 13.5l2 2 3.5-4" /></svg>,
   picks: () => <svg {...S}><circle cx="12" cy="12" r="8.5" /><circle cx="12" cy="12" r="4.5" /><circle cx="12" cy="12" r="1" fill="currentColor" /></svg>,
   nfl: () => <svg {...S}><path d="M5 19c-1.6-4.6.4-10.4 5.2-13S19 5 19 5s1.6 4.2-1 9-8.4 6.6-13 5z" /><path d="M9.5 14.5l5-5M10.6 10.9l1.6 1.6M12.4 9.2l1.5 1.5M8.9 12.7l1.5 1.5" /></svg>,
   nba: () => <svg {...S}><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3v18M5.8 5.6c2.8 3.2 2.8 9.6 0 12.8M18.2 5.6c-2.8 3.2-2.8 9.6 0 12.8" /></svg>,
@@ -17,6 +18,6 @@ export const CAT_ICONS = {
 };
 
 export const CAT_COLORS = {
-  foryou: "#7f9bff", live: "#ff4d5e", picks: "#ffd84a", nfl: "#d9945a", nba: "#ff8a3d", college: "#6aa4ff",
+  foryou: "#7f9bff", live: "#ff4d5e", picks: "#ffd84a", parlays: "#48d483", nfl: "#d9945a", nba: "#ff8a3d", college: "#6aa4ff",
   nhl: "#8fdcff", soccer: "#3ddc84", esports: "#b98bff", world: "#2fd3c6", record: "#a9b3c1", more: "#a9b3c1",
 };

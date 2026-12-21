@@ -17,6 +17,7 @@ import LiveScores from "./ui/livescores";
 import { liveContext } from "../lib/live";
 import { redirect } from "next/navigation";
 import { aiRecs } from "../lib/recs";
+import { confidentCalls, aiParlays } from "../lib/parlay";
 import { Calibration } from "./ui/analysis";
 
 export const dynamic = "force-dynamic";
@@ -126,20 +127,29 @@ export default async function Home({ searchParams }) {
   const stats = user ? gameStats(user) : null;
   const called = new Set((Array.isArray(user?.pickem) ? user.pickem : []).map((p) => p.gameId));
   const deck = deckCards(user, 30).filter((c) => !called.has(c.id));
-  const games = gameCards().slice(0, 12);
-  const events = eventCards().filter((e) => e.locked).slice(0, 6);
-  const trending = [];
-  for (let i = 0; i < Math.max(games.length, events.length); i++) {
-    if (games[i]) trending.push(games[i]);
-    if (events[i]) trending.push(events[i]);
-  }
-
+  const top = confidentCalls(6);
+  const nCalls = pro ? 0 : confidentCalls(50).length;
+  const nParlays = pro ? 0 : aiParlays().length;
   return (
     <>
       <LiveScores ctx={liveContext(user, { from: -6, to: 1 })} mode="rail" />
       <DailyPick daily={dailyPick(user)} />
+      {!pro && nCalls > 2 && (
+        <Link className="k-upsell" href="/pricing" prefetch={false}>
+          <span>Pro today: <b>{nCalls} AI calls</b>{nParlays > 0 && <> · <b>{nParlays} AI parlays</b></>}</span>
+          <span className="k-up-cta">Unlock</span>
+        </Link>
+      )}
       <section className="home2">
         <div className="h2-main">
+          <div className="sec-row k-sec">
+            <h2>Top AI calls</h2>
+            <div className="sec-links"><Link href="/games">All games</Link></div>
+          </div>
+          <CardGrid cards={top} page={6} />
+          <div className="sec-row k-sec">
+            <h2>Play: call today&apos;s games</h2>
+          </div>
           <Deck
             items={deck}
             signedIn={Boolean(user)}
@@ -156,11 +166,11 @@ export default async function Home({ searchParams }) {
         </aside>
       </section>
       <WhyTipLab />
-      <div className="sec-row">
-        <h2>Trending</h2>
-        <div className="sec-links"><Link href="/explore">See all</Link></div>
+      <div className="sec-row k-sec">
+        <h2>World events</h2>
+        <div className="sec-links"><Link href="/markets">See all</Link></div>
       </div>
-      <CardGrid cards={trending.slice(0, 8)} page={8} />
+      <CardGrid cards={eventCards().filter((e) => e.locked).slice(0, 6)} page={6} />
     </>
   );
 }

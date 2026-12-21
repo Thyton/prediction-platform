@@ -8,6 +8,7 @@ import { CatNav, SearchBox, BottomNav, Attribution } from "./ui/client";
 import Pixels from "./ui/pixels";
 import { Mark } from "./ui/kit";
 import TopAuth from "./ui/topauth";
+import { RefBanner } from "./ui/invite";
 
 export const metadata = {
   metadataBase: new URL("https://tiplab.io"),
@@ -39,11 +40,13 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body>
         <a className="skip" href="#main">Skip to content</a>
+        <RefBanner />
         <header className="top">
           <div className="shell top-in">
             <Link className="brand" href="/" aria-label="TipLab home"><Mark /><span>TipLab</span></Link>
             <SearchBox />
             <div className="top-actions">
+              <Link className="top-search" href="/search" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg></Link>
               <Link className="top-link hide-sm" href="/method">How it works</Link>
               <TopAuth />
             </div>

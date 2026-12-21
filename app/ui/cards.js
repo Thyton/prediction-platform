@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { LocalTime } from "./client";
 import { CATEGORY_LABEL } from "../../lib/labels";
+import { tipFor, TipLine, TipPrice } from "./tip";
 
 // Market cards, built to read like Polymarket: teams with their colours and
 // one number each, two big buttons, one line of meta. Everything else is on
@@ -97,37 +98,55 @@ function Status({ c }) {
 }
 
 /** A sports or esports game: a published pick or TipLab AI's number on it. */
+// a market move since the AI locked, exchange style: ▲4 / ▼3
+export function Move({ v }) {
+  if (v == null || v === 0) return null;
+  return <span className={"mv " + (v > 0 ? "up" : "dn")}>{v > 0 ? "▲" : "▼"}{Math.abs(v)}</span>;
+}
+
+// Kalshi-style game card: matchup title, one row per side with the
+// exchange price in grey and TipLab AI's chance in the pill on the right.
 export function GameCard({ c }) {
   if (!c) return null;
   const live = c.state === "in";
+  const priced = c.rows.some((r) => r.px != null);
+  const sides = c.rows.filter((r) => r.key !== "draw");
+  const title = sides.length === 2 ? `${sides[0].short || sides[0].label} vs ${sides[1].short || sides[1].label}` : c.title;
+  const venue = c.rows.find((r) => r.venue)?.venue;
+  const t = tipFor(c);
   return (
-    <Link className={"mc gc" + (c.locked ? " is-locked" : "")} href={c.href} prefetch={false}>
-      <div className={"gc-rows" + (c.rows.length > 2 ? " r3" : "")}>
+    <Link className={"mc gc k" + (c.locked ? " is-locked" : "")} href={c.href} prefetch={false}>
+      <div className="k-head">
+        <div className="k-t">
+          <h3>{title}</h3>
+          <span className="gc-meta">
+            {live && <span className="live-dot" aria-label="Live" />}
+            {live ? <span className="live-txt">Live</span> : <LocalTime iso={c.startsAt} mode="short" />}
+            <span className="sep">·</span><span>{c.league}</span>
+          </span>
+        </div>
+        <Status c={c} />
+      </div>
+      <TipLine t={t} />
+      <div className="k-rows">
         {c.rows.map((r) => (
-          <div key={r.key} className={"gc-team" + (r.top ? " lead" : "")}>
-            {r.key === "draw" ? <span className="crest draw" aria-hidden="true">=</span> : <Crest logo={r.logo} abbr={r.abbr} label={r.label} color={r.color} />}
-            <span className="nm">{r.label}</span>
-            {r.pick && <span className="gc-tick" title="TipLab's pick">Pick</span>}
-            {c.locked ? <span className="pc lockpc"><LockIcon /></span> : <span className="pc">{pct(r.ai ?? r.mk)}</span>}
+          <div key={r.key} className={"k-row" + (r.top ? " lead" : "")}>
+            {r.key === "draw" ? <span className="crest draw" aria-hidden="true">=</span> : <Crest logo={r.logo} abbr={r.abbr} label={r.label} color={r.color} size={24} />}
+            <span className="nm" title={r.label}>{r.short || r.label}</span>
+            {!c.locked && r.px != null ? (
+              <span className="k-px" title={`${venue} price`}>{Math.round(r.px * 100)}¢<Move v={r.mv} /></span>
+            ) : <span />}
+            {c.locked ? (
+              <span className="k-pill lock"><LockIcon size={13} /></span>
+            ) : (
+              <span className={"k-pill" + (t && t.level !== "none" && r.key === t.key ? " on" : "")} title="TipLab AI chance">{pct(r.ai ?? r.mk)}</span>
+            )}
           </div>
         ))}
       </div>
-      {c.locked ? (
-        <div className="gc-unlock"><LockIcon size={14} />Unlock this pick</div>
-      ) : (
-        <div className={"gc-btns n" + c.rows.length}>
-          {c.rows.map((r) => (
-            <span key={r.key} className={"tb" + (r.color ? " has" : "") + (r.key === "draw" ? " draw" : "")} style={teamVars(r.color)}>{r.short}</span>
-          ))}
-        </div>
-      )}
-      <div className="mc-foot">
-        <span className="gc-meta">
-          {live && <span className="live-dot" aria-label="Live" />}
-          <span>{c.league}</span><span className="sep">·</span>
-          {live ? <span className="live-txt">Live</span> : <LocalTime iso={c.startsAt} mode="short" />}
-        </span>
-        {c.kind === "pick" ? <Status c={c} /> : !c.blind && <Edge gap={c.gap} />}
+      <div className="k-foot">
+        {c.locked ? <span>Pro pick · unlock to see the tip</span> : <TipPrice t={t} />}
+        {!c.locked && <span className="k-key">{priced ? `AI % · ${venue} ¢` : "AI %"}</span>}
       </div>
     </Link>
   );

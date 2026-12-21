@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { tipFor, TipBox } from "../../ui/tip";
 import { notFound } from "next/navigation";
 import { findForecast, gameCards, marketSeries, pickCards } from "../../../lib/board";
 import { SPORT_LABEL, DRAW_SPORTS, whyLine, CATEGORY_LABEL } from "../../../lib/labels";
@@ -6,7 +7,7 @@ import { currentUser } from "../../../lib/session";
 import { isPro } from "../../../lib/access";
 import { isFollowing } from "../../../lib/userstats";
 import { LocalTime } from "../../ui/client";
-import { Crest, CatIcon, GameCard, Edge, LockIcon, money, pct } from "../../ui/cards";
+import { Crest, CatIcon, GameCard, Edge, LockIcon, Move, money, pct } from "../../ui/cards";
 import ProbChart from "../../ui/chart";
 import FollowButton from "../../follow-button";
 import ShareButton from "../../share-button";
@@ -38,22 +39,30 @@ export async function generateMetadata({ params }) {
 }
 
 function Outcomes({ rows, word, now = false }) {
+  const priced = rows.some((r) => r.px != null);
+  const mkWord = word === "crowd" ? "Crowd" : "Market";
   return (
     <section className="panel">
       <h2>Outcomes</h2>
-      <div className="otable">
-        <div className="otr oth"><span>Outcome</span><span>TipLab AI</span><span>{word === "crowd" ? "Crowd" : "Market"}{now ? " now" : ""}</span></div>
+      <div className={"xt" + (priced ? " priced" : "")}>
+        <div className="xt-r xt-h"><span /><span>TipLab AI</span>{priced ? <span>Price now</span> : <span>{mkWord}{now ? " now" : ""}</span>}</div>
         {rows.map((r) => (
-          <div className="otr" key={r.key}>
+          <div className={"xt-r" + (r.top ? " lead" : "")} key={r.key}>
             <div className="ol">
               {r.logo !== undefined && (r.key === "draw" ? <span className="crest draw">=</span> : <Crest logo={r.logo} abbr={r.abbr} label={r.label} color={r.color} />)}
               <span>{r.label}</span>
             </div>
-            <div className="ov ai"><span className="pbar"><i style={{ width: `${Math.round((r.ai ?? 0) * 100)}%`, ...(r.color ? { background: r.color.fg } : {}) }} /></span><b>{pct(r.ai)}</b></div>
-            <div className="ov"><b>{pct(r.mk)}</b></div>
+            <b className="xt-ai">{pct(r.ai)}</b>
+            {!priced && <span className="xt-mk">{pct(r.mk)}</span>}
+            {priced && (
+              <span className={"px" + (r.px != null && r.ai != null && r.ai - r.px >= 0.03 ? " val" : "")}>
+                {r.px != null ? `${Math.round(r.px * 100)}¢` : "–"}<Move v={r.mv} />
+              </span>
+            )}
           </div>
         ))}
       </div>
+      {priced && <p className="xt-note">Price: what one share pays $1 if it happens, on {rows.find((r) => r.venue)?.venue}. ▲▼ is the move since TipLab AI locked.</p>}
     </section>
   );
 }
@@ -62,13 +71,14 @@ function ProPanel() {
   return (
     <section className="panel pro-panel">
       <div className="pro-tag"><LockIcon size={12} /> TipLab Pro</div>
-      <h3>Every pick the moment it locks</h3>
+      <h3>Every AI call, every day</h3>
       <ul>
-        <li>All TipLab picks, hours before kickoff</li>
-        <li>Live in-play signals with alerts</li>
+        <li>All of today&apos;s AI calls, not just 2</li>
+        <li>Every TipLab pick the moment it locks</li>
+        <li>Daily AI parlays, every leg</li>
         <li>Cancel any time</li>
       </ul>
-      <Link className="btn btn-block" href="/pricing">Get Pro · $9 a month</Link>
+      <Link className="btn btn-block" href="/pricing" prefetch={false}>Get Pro · from $6.58 a month</Link>
     </section>
   );
 }
@@ -253,6 +263,7 @@ export default async function ForecastPage({ params }) {
               {graded && (
                 <div className="dp-result"><span className={"st " + (g.result === "correct" ? "won" : "lost")}>{g.result === "correct" ? "Won" : g.result === "wrong" ? "Lost" : "Push"} · {g.profitUnits > 0 ? "+" : ""}{Number(g.profitUnits).toFixed(2)} units</span></div>
               )}
+              {!graded && <TipBox t={tipFor(c)} track={trackFor(tipFor(c)?.ai)} />}
               <Analysis
                 label={top?.label}
                 ai={top?.ai}

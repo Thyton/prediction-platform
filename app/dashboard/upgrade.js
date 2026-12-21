@@ -26,8 +26,9 @@ export default function Upgrade() {
   return (
     <>
       <button className="btn" onClick={go} disabled={busy} style={{ marginTop: 8 }}>
-        {busy ? "Opening Stripe…" : "Go Pro"}
+        {busy ? "Opening secure checkout…" : "Get Pro · $9 a month"}
       </button>
+      <a className="up-year" href="/upgrade?plan=year">or $79 a year, save $29</a>
       {err && <p className="err">{err}</p>}
     </>
   );

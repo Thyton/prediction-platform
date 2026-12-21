@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Crest, pct } from "./cards";
 import { LocalTime } from "./client";
 import Countdown from "./countdown";
+import { tipFor, TipPrice } from "./tip";
 
 // The pieces that make a TipLab call trustworthy at a glance: the reasons
 // behind it and a check on the game's prices.
@@ -41,32 +42,36 @@ export function IntegrityPanel({ insight }) {
   );
 }
 
-/** The free AI pick of the day, as a hero card. */
+/** The free AI pick of the day: one card, one number, one reason. */
 export function DailyPick({ daily }) {
   if (!daily) return null;
   const { card: c, insight } = daily;
   const top = c.rows.find((r) => r.pick) || c.rows.find((r) => r.top) || c.rows[0];
   const other = c.rows.find((r) => r !== top && r.key !== "draw");
-  const headline = top.key === "draw" ? `Draw: ${c.title}` : `${top.label} to beat ${other?.label}`;
+  const headline = top.key === "draw" ? `Draw: ${c.title}` : `${top.short || top.label} to beat ${other?.short || other?.label}`;
+  const reason = insight?.reasons?.[0];
+  const clear = insight?.integrity?.status === "clear";
   return (
-    <section className="daily">
-      <div className="dl-top">
-        <span className="dl-tag">{daily.kind === "pick" ? "Free TipLab pick today" : "Free AI pick of the day"}</span>
-        <IntegrityBadge status={insight?.integrity?.status} />
+    <Link href={c.href} prefetch={false} className="daily k-daily">
+      <div className="kd-top">
+        <span className="kd-tag"><i />Free AI pick today</span>
+        <span className="kd-lock"><Countdown iso={c.startsAt} /></span>
       </div>
-      <Link href={c.href} prefetch={false} className="dl-main">
-        <Crest logo={top.logo} abbr={top.abbr} label={top.label} color={top.color} size={52} />
-        <div className="dl-say">
+      <div className="kd-main">
+        <Crest logo={top.logo} abbr={top.abbr} label={top.label} color={top.color} size={40} />
+        <div className="kd-say">
           <b>{headline}</b>
-          <span>{c.league} · <LocalTime iso={c.startsAt} mode="short" /> · <Countdown iso={c.startsAt} /></span>
+          <span>{c.league} · <LocalTime iso={c.startsAt} mode="short" /></span>
         </div>
-        <div className="dl-pct"><b>{pct(top.ai)}</b><small>TipLab AI</small></div>
-      </Link>
-      <Reasons insight={insight} />
-      <div className="dl-foot">
-        <Link className="btn" href={c.href} prefetch={false}>See the full analysis</Link>
-        <span>A new free pick every day</span>
+        <div className="kd-pct"><b>{pct(top.ai)}</b><small>TipLab AI</small></div>
       </div>
-    </section>
+      {(reason || clear) && (
+        <div className="kd-why">
+          {reason && <span>{CHECK}{reason}</span>}
+          {clear && <span className="kd-ig">{SHIELD}Integrity check clear</span>}
+        </div>
+      )}
+      <div className="kd-foot"><TipPrice t={tipFor(c)} /><span className="kd-cta">See all reasons</span></div>
+    </Link>
   );
 }

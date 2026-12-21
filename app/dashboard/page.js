@@ -7,6 +7,9 @@ import { aiRecs } from "../../lib/recs";
 import Recs from "../ui/recs";
 import { DailyPick } from "../ui/insight";
 import { dailyPick } from "../../lib/daily";
+import { read } from "../../lib/store";
+import { referralStats } from "../../lib/referral";
+import { InviteShare } from "../ui/invite";
 import { AppChooser } from "../ui/apps";
 import SignOut from "./signout";
 import DigestToggle from "./digest-toggle";
@@ -22,7 +25,10 @@ export default async function Dashboard({ searchParams }) {
   const upgraded = (await searchParams)?.upgraded;
   const me = personalRecord(user);
   const g = gameStats(user);
-  const plan = user.owner ? "Owner · Pro" : user.pro ? "Pro" : "Free";
+  const freeUntil = user.proFree ? new Date(user.proUntil).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : null;
+  const plan = user.owner ? "Owner · Pro" : freeUntil ? `Pro free until ${freeUntil}` : user.pro ? "Pro" : "Free";
+  const ref = referralStats(await read(), user);
+  const inviteUrl = `https://tiplab.io/?r=${ref.code}`;
 
   return (
     <div className="me">
@@ -51,14 +57,25 @@ export default async function Dashboard({ searchParams }) {
         </section>
 
         <aside className="me-side">
-          {!user.pro && (
+          {(!user.pro || user.proFree) && (
             <section className="side-box me-up">
               <span className="pro-tag">TipLab Pro</span>
-              <h3>Every AI call, every pick</h3>
-              <p>All of today&apos;s calls, picks the moment they lock, live signals and alerts.</p>
+              <h3>Every AI call, every day</h3>
+              <p>All of today&apos;s AI calls, and every TipLab pick the moment it locks. $9 a month, cancel any time.</p>
               <Upgrade />
             </section>
           )}
+          <section className="side-box inv" id="invite">
+            <div className="side-head"><h2>Invite friends, get Pro free</h2></div>
+            <ul className="inv-rules">
+              <li><b>Every friend who goes Pro</b> = 1 month of Pro for you</li>
+              <li>No limit. 12 friends = a year free</li>
+            </ul>
+            <InviteShare url={inviteUrl} />
+            <div className="inv-prog">
+              <span>{ref.joined} joined · {ref.paid} went Pro · {ref.months} free {ref.months === 1 ? "month" : "months"} earned</span>
+            </div>
+          </section>
           <section className="side-box">
             <div className="side-head"><h2>Where you trade</h2></div>
             <p className="me-note">Every Trade button opens this app.</p>

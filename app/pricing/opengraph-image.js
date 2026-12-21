@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "TipLab Pro — live in-play signals, $9/month";
+export const alt = "TipLab Pro: every AI call, every day. $9 a month";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -36,7 +36,7 @@ export default function OpengraphImage() {
             {"while the game is live."}
           </div>
           <div style={{ display: "flex", fontSize: 26, color: "#93a2b8", marginTop: 12 }}>
-            {"In-play get-in / get-out signals across every sport we price."}
+            {"Every AI call and every TipLab pick, the moment it locks."}
           </div>
         </div>
 
