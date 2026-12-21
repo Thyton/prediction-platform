@@ -21,7 +21,7 @@ export async function generateMetadata({ searchParams }) {
 }
 
 const EMPTY = {
-  esports: "No esports matches open right now. CS2 and Valorant matches show up here as soon as they're scheduled.",
+  esports: "Esports tips are coming soon. TipLab AI is learning CS2, Dota 2, LoL and Valorant teams from thousands of past matches, and goes live here once it passes the same tests as sports.",
 };
 
 export default async function GamesPage({ searchParams }) {
