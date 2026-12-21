@@ -1,70 +1,7 @@
 {
- "generatedAt": "2026-12-21T08:56:44.140840+00:00",
+ "generatedAt": "2026-12-21T09:27:16.662961+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nba:401910151",
-   "match": "Phoenix Suns @ Memphis Grizzlies",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401925835",
-   "match": "Bethune-Cookman Wildcats @ North Texas Mean Green",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920360",
-   "match": "Northern Kentucky Norse @ Harvard Crimson",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nfl:401873135",
-   "match": "New York Jets @ Arizona Cardinals",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nfl:401873137",
-   "match": "Denver Broncos @ Las Vegas Raiders",
-   "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nfl:401873136",
-   "match": "Dallas Cowboys @ Los Angeles Rams",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaab:401925920",
    "match": "Portland State Vikings @ Oregon Ducks",
@@ -352,13 +289,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:7701586997",
+   "gameId": "esports-poly:1505204769",
    "match": "Fire Flux Esports vs Nice Try",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -382,13 +320,24 @@
    ]
   },
   {
-   "gameId": "esports-poly:9547329357",
+   "gameId": "esports-poly:6281381906",
    "match": "NAVI Junior vs GLITCH",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9804913541",
+   "match": "Eclipse vs Zero Tenacity",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -426,6 +375,17 @@
    "gameId": "ncaaf:401874408",
    "match": "Western Michigan Broncos @ Texas State Bobcats",
    "league": "NCAAF",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:862197207",
+   "match": "7Hope eSports vs Yellow Submarine",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -496,7 +456,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7436451238",
+   "gameId": "esports-poly:7226785031",
    "match": "BBL Esports vs FUT Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -526,7 +486,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1170394746",
+   "gameId": "esports-poly:6386175197",
    "match": "Spirit Academy vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
