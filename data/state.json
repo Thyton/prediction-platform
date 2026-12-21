@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T13:33:39.840450+00:00",
+ "generatedAt": "2026-12-21T14:04:37.522753+00:00",
  "picks": [],
  "alerts": [
   {
@@ -138,29 +138,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:1733054700",
-   "match": "Recrent Club vs Stariy Bog Club",
+   "gameId": "esports-poly:7827267913",
+   "match": "Daxak Club vs Cooman Club",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:4373173556",
-   "match": "HULIGANI vs Team Lynx",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaaf:401874408",
-   "match": "Western Michigan Broncos @ Texas State Bobcats",
-   "league": "NCAAF",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -169,9 +149,31 @@
    ]
   },
   {
-   "gameId": "esports-poly:2568163783",
-   "match": "7Hope eSports vs Yellow Submarine",
+   "gameId": "esports-poly:3177168835",
+   "match": "Recrent Club vs Stariy Bog Club",
    "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9446081690",
+   "match": "HULIGANI vs Team Lynx",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaaf:401874408",
+   "match": "Western Michigan Broncos @ Texas State Bobcats",
+   "league": "NCAAF",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -242,13 +244,24 @@
    ]
   },
   {
-   "gameId": "esports-poly:6069293519",
+   "gameId": "esports-poly:4015900491",
    "match": "BBL Esports vs FUT Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:4779887686",
+   "match": "7Hope eSports vs Yellow Submarine",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -263,7 +276,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8958091302",
+   "gameId": "esports-poly:4348085573",
    "match": "MODUS vs Yellow Submarine",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -283,7 +296,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6062668221",
+   "gameId": "esports-poly:6775718798",
    "match": "Spirit Academy vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -694,10 +707,11 @@
    "gameId": "nhl:401892981",
    "match": "Utah Mammoth @ Vancouver Canucks",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
