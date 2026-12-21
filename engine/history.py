@@ -166,6 +166,65 @@ def fetch_esports():
     return out
 
 
+# Polymarket's closed esports matches, for teams bo3.gg never carries (Dota 2,
+# Valorant, LoL, R6, most CS2 tier 2). Names are the market's own outcome
+# labels, the same ones the board uses for these games, so ratings line up.
+PM_ES_SERIES = {"cs2": "10310", "dota2": "10309", "val": "10369", "lol": "10311", "r6siege": "10432"}
+PM_ES_DAYS = 120
+
+
+def _pm_get(url):
+    import gzip, urllib.request
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (TipLab)", "Accept": "application/json", "Accept-Encoding": "gzip"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        raw = r.read()
+        if r.headers.get("Content-Encoding") == "gzip":
+            raw = gzip.decompress(raw)
+    return json.loads(raw)
+
+
+def fetch_poly_esports(since):
+    """Settled match winners since `since` (YYYY-MM-DD), keyed pm:<market id>."""
+    out = {}
+    for game, sid in PM_ES_SERIES.items():
+        for page in range(10):
+            try:
+                evs = _pm_get("https://gamma-api.polymarket.com/events?series_id=%s&closed=true&limit=100"
+                              "&offset=%d&order=endDate&ascending=false" % (sid, page * 100))
+            except Exception as e:
+                print(f"  ! polymarket esports history ({game}): {str(e)[:100]}", file=sys.stderr)
+                break
+            if not evs:
+                break
+            old = False
+            for e in evs:
+                end = str(e.get("endDate") or "")
+                if end[:10] < since:
+                    old = True
+                    continue
+                m = next((m for m in (e.get("markets") or []) if m.get("sportsMarketType") == "moneyline"), None)
+                if not m:
+                    continue
+                try:
+                    outs = json.loads(m.get("outcomes") or "[]")
+                    px = [float(x) for x in json.loads(m.get("outcomePrices") or "[]")]
+                except Exception:
+                    continue
+                if len(outs) != 2 or len(px) != 2:
+                    continue
+                if px[0] >= 0.99 and px[1] <= 0.01:
+                    hs, as_ = 1, 0
+                elif px[1] >= 0.99 and px[0] <= 0.01:
+                    hs, as_ = 0, 1
+                else:
+                    continue            # unresolved or voided
+                st = str(e.get("startTime") or m.get("gameStartTime") or end).replace(" ", "T")[:16]
+                out[f"pm:{m.get('id')}"] = [st, str(outs[0]).strip(), str(outs[1]).strip(), hs, as_]
+            if old or len(evs) < 100:
+                break
+    return out
+
+
 def refresh(cache, backfill_days, refresh_days):
     today = utc_today()
     added = 0
@@ -192,6 +251,14 @@ def refresh(cache, backfill_days, refresh_days):
     bucket.update(es)
     added += len(bucket) - before
     cache["fetched"]["esports"] = today.isoformat()
+    last = cache["fetched"].get("esports-pm")
+    since = (datetime.date.fromisoformat(last) - datetime.timedelta(days=3)) if last else today - datetime.timedelta(days=PM_ES_DAYS)
+    pm = fetch_poly_esports(since.isoformat())
+    before = len(bucket)
+    bucket.update(pm)
+    added += len(bucket) - before
+    cache["fetched"]["esports-pm"] = today.isoformat()
+    print(f"  polymarket esports: {len(pm)} settled matches read, {len(bucket) - before} new", file=sys.stderr)
     # drop finals older than the window
     cutoff = (today - datetime.timedelta(days=KEEP_DAYS)).isoformat()
     for sport, bucket in cache["results"].items():

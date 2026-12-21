@@ -88,6 +88,9 @@ def poly_events(tag, limit=12):
                     "volume24h": vol,
                     "liquidity": float(e.get("liquidity") or 0),
                     "endsAt": e.get("endDate"),
+                    # the match's own start; endDate is only when the market closes
+                    "startsAt": e.get("startTime") or str(m0.get("gameStartTime") or "").replace(" ", "T") or None,
+                    "marketId": str(m0.get("id") or ""),
                     "source": "polymarket",
                     "url": f"https://polymarket.com/event/{e.get('slug')}",
                 })

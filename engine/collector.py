@@ -547,6 +547,16 @@ def main():
             _sock.getaddrinfo = _patched
         except Exception:
             pass
+        def _iso_z(v):
+            """'2026-12-21 01:45:00+00' or '...T01:45:00Z' -> '2026-12-21T01:45:00Z'."""
+            v = str(v or "").strip().replace(" ", "T")
+            if not v:
+                return ""
+            try:
+                d = datetime.datetime.fromisoformat(v.replace("Z", "+00:00").replace("+00", "+00:00") if v.endswith("+00") else v.replace("Z", "+00:00"))
+                return d.astimezone(datetime.UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+            except Exception:
+                return v
         quotes = _mk.poly_esports_odds()
         print(f"  polymarket esports quotes: {len(quotes)}", file=sys.stderr)
         filled = 0
@@ -574,13 +584,16 @@ def main():
             # tier-1 matches missing from bo3 entirely get their own board row
             if not hit and q["volume24h"] > 5000:
                 games.append({
-                    "id": f"esports-poly:{abs(hash(q['matchKey'])) % 10**10}",
+                    # the market id is stable across runs; hash() of a str is
+                    # salted per process, so the old id changed every cycle
+                    "id": f"esports-poly:{q.get('marketId') or abs(hash(q['matchKey'])) % 10**10}",
                     "sport": "esports",
                     "league": f"Esports · {q['game']}",
                     "match": f"{q['away']} vs {q['home']}",
                     "home": q["home"],
                     "away": q["away"],
-                    "startsAt": q.get("endsAt") or "",
+                    "startsAt": _iso_z(q.get("startsAt") or q.get("endsAt")),
+                    "pmUrl": q.get("url"),
                     "state": "pre",
                     "markets": {"h2h": {
                         "outcome": q["home"] if q["homeOdds"] <= q["bestOdds"] else q["away"],
