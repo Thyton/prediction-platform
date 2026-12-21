@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T22:17:33.767471+00:00",
+ "generatedAt": "2026-12-21T22:48:12.623342+00:00",
  "picks": [],
  "alerts": [
   {
@@ -114,28 +114,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401921016",
-   "match": "SIU Edwardsville Cougars @ Kansas City Roos",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911343",
-   "match": "Eastern Kentucky Colonels @ Air Force Falcons",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -150,6 +130,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401921016",
+   "match": "SIU Edwardsville Cougars @ Kansas City Roos",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401919027",
    "match": "UNC Asheville Bulldogs @ UAB Blazers",
    "league": "NCAAB",
@@ -158,6 +148,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911343",
+   "match": "Eastern Kentucky Colonels @ Air Force Falcons",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -187,7 +187,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -195,11 +195,20 @@
    "gameId": "ncaab:401917677",
    "match": "San Francisco Dons @ Tulsa Golden Hurricane",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.56 \u2192 1.83 (-14%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
+   "gameId": "ncaab:401917583",
+   "match": "Boise State Broncos @ Santa Clara Broncos",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -485,7 +494,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:877820023",
+   "gameId": "esports-poly:5792744088",
    "match": "Team Lynx vs Team Synapse",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -611,6 +620,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401932059",
+   "match": "Kent State Golden Flashes @ UTEP Miners",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401922517",
    "match": "Belmont Bruins @ Illinois State Redbirds",
    "league": "NCAAB",
@@ -661,7 +680,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.31 \u2192 1.21 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -790,6 +810,16 @@
    "gameId": "nhl:401892991",
    "match": "Los Angeles Kings @ Minnesota Wild",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401920574",
+   "match": "Creighton Bluejays @ Xavier Musketeers",
+   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
