@@ -12,8 +12,8 @@ export default function Responsible() {
       <h1 style={{ fontSize: "clamp(30px, 4.6vw, 46px)" }}>Forecasts are for thinking, not chasing.</h1>
       <div style={{ display: "grid", gap: 14, fontSize: 16.5, color: "var(--ink-2)" }}>
         <p>
-          TipLab is for adults (18+). It publishes probabilities and grades them in public. It does not take bets,
-          hold money, or link you to a bookmaker, and nothing on the site is a recommendation to bet.
+          TipLab is for adults (18+). It publishes probabilities and grades them in public. It does not take bets
+          or hold money. Its tips are the AI&apos;s opinion, never a promise: only use money you can afford to lose.
         </p>
         <p>
           <b>A forecast misses by design.</b> A 75% forecast should be wrong about one time in four. Judge it over
