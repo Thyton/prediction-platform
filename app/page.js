@@ -9,6 +9,11 @@ import { CATEGORY_LABEL } from "../lib/labels";
 import { proofStats } from "../lib/proof";
 import { gameStats, deckCards, XP, LEVELS } from "../lib/game";
 import Deck from "./ui/deck";
+import Recs from "./ui/recs";
+import LiveScores from "./ui/livescores";
+import { liveContext } from "../lib/live";
+import { redirect } from "next/navigation";
+import { aiRecs } from "../lib/recs";
 import { Calibration } from "./ui/analysis";
 
 export const dynamic = "force-dynamic";
@@ -100,24 +105,19 @@ export default async function Home({ searchParams }) {
   const record = getRecord().forward;
   const picks = pickCards(user);
 
-  if (cat !== "trending") {
-    const cards = cat === "picks" ? picks : sportsCards(user).filter((c) => c.state === "in");
+  if (cat === "picks") {
     return (
-      <>
+      <div className="recs-page">
         <div className="page-head">
-          <h1>{TITLES[cat]}</h1>
-          {cat === "picks" && (
-            <p>{pro ? "Every pick, the moment it locks." : "1 free pick a day. Pro gets them all."} Record {record.correct}–{record.wrong}. <Link href="/record">See every result</Link></p>
-          )}
+          <h1>Today&apos;s AI calls</h1>
+          <p>{pro ? "Everything the AI recommends, the moment it locks." : "Free: the top 2 of each list. Pro: all of them."} Picks record {record.correct}–{record.wrong}. <Link href="/record">See every result</Link></p>
         </div>
-        <CardGrid
-          cards={cards}
-          proEvery={!pro && cat === "picks" ? 3 : 0}
-          empty={cat === "picks" ? "No open picks right now. They go out when the AI beats the market by enough." : "Nothing in play right now."}
-        />
-      </>
+        <Recs recs={aiRecs(user)} />
+      </div>
     );
   }
+
+  if (cat === "live") redirect("/live");
 
   const proof = proofStats();
   const stats = user ? gameStats(user) : null;
@@ -133,6 +133,7 @@ export default async function Home({ searchParams }) {
 
   return (
     <>
+      <LiveScores ctx={liveContext(user, { from: -6, to: 1 })} mode="rail" />
       <section className="home2">
         <div className="h2-main">
           <Deck

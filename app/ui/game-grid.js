@@ -16,7 +16,7 @@ export default function GameGrid({ cards, page = 24, initial = "all", pro = fals
       ["all", "All"],
       ...(live ? [["live", "Live"]] : []),
       ...(picks ? [["picks", "Picks"]] : []),
-      ...[...counts.entries()].sort((a, b) => b[1] - a[1]).map(([lg]) => [lg, lg]),
+      ...(counts.size > 1 ? [...counts.entries()].sort((a, b) => b[1] - a[1]).map(([lg]) => [lg, lg]) : []),
     ];
   }, [cards]);
   const shown = tab === "all" ? cards
