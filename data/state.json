@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T05:21:04.256620+00:00",
+ "generatedAt": "2026-12-21T05:52:01.033752+00:00",
  "picks": [],
  "alerts": [
   {
@@ -632,7 +632,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -646,7 +646,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5371361414",
+   "gameId": "esports-poly:7243670447",
    "match": "Fire Flux Esports vs Nice Try",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -676,7 +676,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6180676630",
+   "gameId": "esports-poly:9292139281",
    "match": "NAVI Junior vs GLITCH",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -790,7 +790,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1428520539",
+   "gameId": "esports-poly:3315837336",
    "match": "BBL Esports vs FUT Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -820,7 +820,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5571587399",
+   "gameId": "esports-poly:7781358148",
    "match": "Spirit Academy vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1067,6 +1067,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910166",
+   "match": "Milwaukee Bucks @ San Antonio Spurs",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
