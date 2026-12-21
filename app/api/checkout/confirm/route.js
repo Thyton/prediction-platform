@@ -20,6 +20,7 @@ export async function GET(req) {
   let paid = false;
   let sub = null;
   let customer = null;
+  let plan = null;
   try {
     const r = await fetch(`https://api.stripe.com/v1/checkout/sessions/${sessionId}`, {
       headers: { Authorization: `Bearer ${key}` },
@@ -30,6 +31,7 @@ export async function GET(req) {
       // a session id only upgrades the member who started it
       paid = (s.payment_status === "paid" || s.status === "complete") && (!s.client_reference_id || s.client_reference_id === user.id);
       sub = s.subscription;
+      plan = s.metadata?.plan === "year" ? "year" : "month";
       customer = s.customer;
     }
   } catch {
@@ -41,6 +43,7 @@ export async function GET(req) {
     const u = db.users.find((x) => x.id === user.id);
     if (u) {
       u.pro = true;
+      if (plan) u.plan = plan;
       u.stripeSub = sub || u.stripeSub;
       // the portal needs this to find their subscription; the webhook may be unregistered
       u.stripeCustomer = customer || u.stripeCustomer;

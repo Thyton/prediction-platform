@@ -10,9 +10,7 @@ import { dailyPick } from "../../lib/daily";
 import { read } from "../../lib/store";
 import { referralStats } from "../../lib/referral";
 import { InviteShare } from "../ui/invite";
-import { AppChooser } from "../ui/apps";
 import SignOut from "./signout";
-import DigestToggle from "./digest-toggle";
 import Upgrade from "./upgrade";
 
 // The member home: what TipLab AI recommends today first, then your game
@@ -36,8 +34,8 @@ export default async function Dashboard({ searchParams }) {
         <div className="me-id">
           <span className="lv-badge">{g.level.n}</span>
           <div>
-            <h1>{g.level.name}</h1>
-            <p>{user.email} <span className={"st" + (user.pro ? " pro" : "")}>{plan}</span></p>
+            <h1>My AI calls</h1>
+            <p>{g.level.name} · {user.email} <span className={"st" + (user.pro ? " pro" : "")}>{plan}</span></p>
           </div>
         </div>
         <div className="me-nums">
@@ -61,7 +59,7 @@ export default async function Dashboard({ searchParams }) {
             <section className="side-box me-up">
               <span className="pro-tag">TipLab Pro</span>
               <h3>Every AI call, every day</h3>
-              <p>All of today&apos;s AI calls, and every TipLab pick the moment it locks. $9 a month, cancel any time.</p>
+              <p>Every AI call, every pick when it locks, and daily AI parlays. $9 a month or $79 a year.</p>
               <Upgrade />
             </section>
           )}
@@ -76,25 +74,9 @@ export default async function Dashboard({ searchParams }) {
               <span>{ref.joined} joined · {ref.paid} went Pro · {ref.months} free {ref.months === 1 ? "month" : "months"} earned</span>
             </div>
           </section>
-          <section className="side-box">
-            <div className="side-head"><h2>Where you trade</h2></div>
-            <p className="me-note">Every Trade button opens this app.</p>
-            <AppChooser />
-          </section>
-          <section className="side-box">
-            <div className="side-head"><h2>Your record</h2></div>
-            <div className="me-rec">
-              <div><b>{me.graded.length}</b><span>picks tracked</span></div>
-              <div><b>{me.accuracy != null ? `${Math.round(me.accuracy * 100)}%` : "–"}</b><span>accuracy</span></div>
-              <div><b className={me.units >= 0 ? "pos" : "neg"}>{me.units >= 0 ? "+" : ""}{me.units}</b><span>units</span></div>
-              <div><b>{g.beatAi}</b><span>times you beat the AI</span></div>
-            </div>
-          </section>
           <section className="side-box me-set">
             <div className="side-head"><h2>Account</h2></div>
-            {!user.verified && <a className="btn btn-ghost btn-block" href="/api/auth/verify/start">Confirm your email</a>}
-            {user.pro && !user.owner && <Link className="btn btn-ghost btn-block" href="/api/portal">Billing and cancel</Link>}
-            <DigestToggle initial={user.digestOptIn === true} />
+            <Link className="btn btn-ghost btn-block" href="/account">Account and subscription</Link>
             <SignOut />
           </section>
         </aside>

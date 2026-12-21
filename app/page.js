@@ -146,6 +146,7 @@ export default async function Home({ searchParams }) {
             <h2>Top AI calls</h2>
             <div className="sec-links"><Link href="/games">All games</Link></div>
           </div>
+          <p className="k-legend">The % is TipLab AI&apos;s chance. The ¢ is the price on Kalshi: a winning share pays $1.</p>
           <CardGrid cards={top} page={6} />
           <div className="sec-row k-sec">
             <h2>Play: call today&apos;s games</h2>

@@ -80,7 +80,6 @@ export default function Login() {
 
   return (
     <section className="hero narrow">
-      <p className="eyebrow">MEMBERS</p>
       <h1 style={{ fontSize: "2rem" }}>{title}</h1>
       <p className="lede">
         {carry.track && mode !== "forgot"
@@ -92,7 +91,7 @@ export default function Login() {
               ? "Sign in and every open pick is tracked at 1u straight away."
               : "Sign in and that pick is tracked in your record straight away."
           : mode === "up"
-          ? "Picks are free during beta. Sign in to track them and keep your own record."
+          ? "Free, no card: an AI pick every day, TipLab AI's chance and tip on every game, and the free game."
           : mode === "forgot"
             ? "Enter your address and we'll send a reset link."
             : "Welcome back."}
@@ -113,7 +112,7 @@ export default function Login() {
         {mode === "up" && (
           <label className="muted-note optin">
             <input type="checkbox" checked={digest} onChange={(e) => setDigest(e.target.checked)} />
-            Email me the daily top 3
+            Email me the daily free pick
           </label>
         )}
         {err && <p className="err">{err}</p>}
@@ -133,7 +132,7 @@ export default function Login() {
           </>
         )}
         {mode !== "in" && (
-          <a href="#" onClick={(e) => { e.preventDefault(); go("in"); }}>← Back to sign in</a>
+          <a href="#" onClick={(e) => { e.preventDefault(); go("in"); }}>{mode === "up" ? "Already have an account? Sign in" : "Back to sign in"}</a>
         )}
       </p>
     </section>

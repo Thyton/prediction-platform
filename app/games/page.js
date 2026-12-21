@@ -41,7 +41,7 @@ export default async function GamesPage({ searchParams }) {
         {Ic && <span className="sport-ic" style={{ "--c": CAT_COLORS[group] }}><Ic /></span>}
         <div>
           <h1>{initial !== "all" ? initial : group ? GROUPS[group].label : "Sports"}</h1>
-          <p>{cards.length} {cards.length === 1 ? "game" : "games"} · TipLab AI vs the market</p>
+          <p>{cards.length} {cards.length === 1 ? "game" : "games"} · the % is TipLab AI&apos;s chance, the ¢ is the price on Kalshi</p>
         </div>
       </div>
       <LiveScores ctx={ctx} mode="rail" />

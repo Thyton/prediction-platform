@@ -146,7 +146,6 @@ export function GameCard({ c }) {
       </div>
       <div className="k-foot">
         {c.locked ? <span>Pro pick · unlock to see the tip</span> : <TipPrice t={t} />}
-        {!c.locked && <span className="k-key">{priced ? `AI % · ${venue} ¢` : "AI %"}</span>}
       </div>
     </Link>
   );

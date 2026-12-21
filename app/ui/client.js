@@ -108,7 +108,7 @@ const ITEMS = [
   ["/live", "Live", IconLive],
   ["/explore", "Explore", IconGames],
   ["/markets", "World", IconWorld],
-  ["/dashboard", "You", IconYou],
+  ["/account", "You", IconYou],
 ];
 
 export function BottomNav() {
