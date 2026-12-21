@@ -10,6 +10,9 @@ import { proofStats } from "../lib/proof";
 import { gameStats, deckCards, XP, LEVELS } from "../lib/game";
 import Deck from "./ui/deck";
 import Recs from "./ui/recs";
+import LiveScores from "./ui/livescores";
+import { liveContext } from "../lib/live";
+import { redirect } from "next/navigation";
 import { aiRecs } from "../lib/recs";
 import { Calibration } from "./ui/analysis";
 
@@ -114,14 +117,7 @@ export default async function Home({ searchParams }) {
     );
   }
 
-  if (cat === "live") {
-    return (
-      <>
-        <div className="page-head"><h1>{TITLES[cat]}</h1></div>
-        <CardGrid cards={sportsCards(user).filter((c) => c.state === "in")} empty="Nothing in play right now." />
-      </>
-    );
-  }
+  if (cat === "live") redirect("/live");
 
   const proof = proofStats();
   const stats = user ? gameStats(user) : null;
@@ -137,6 +133,7 @@ export default async function Home({ searchParams }) {
 
   return (
     <>
+      <LiveScores ctx={liveContext(user, { from: -6, to: 1 })} mode="rail" />
       <section className="home2">
         <div className="h2-main">
           <Deck

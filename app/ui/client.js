@@ -2,40 +2,78 @@
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { IconHome, IconGames, IconWorld, IconRecord, IconYou, IconPlay } from "./kit";
+import { IconHome, IconGames, IconWorld, IconRecord, IconYou, IconPlay, IconLive } from "./kit";
 import { trackEvent } from "./pixels";
+import { CAT_ICONS, CAT_COLORS } from "./caticons";
 
 // ── header: search and the category row ──
 // One row of categories under the top bar, like Polymarket and Kalshi. Each
 // is a plain link, so every view has its own address and can be shared.
 export const CATS = [
-  ["/", "For you"],
-  ["/explore", "Explore"],
-  ["/?c=picks", "Picks"],
-  ["/?c=live", "Live"],
+  ["/", "For you", "foryou"],
+  ["/live", "Live", "live"],
+  ["/?c=picks", "Picks", "picks"],
   null,
-  ["/games", "Sports"],
-  ["/markets", "World"],
-  ["/record", "Record"],
+  ["/games?s=nfl", "NFL", "nfl"],
+  ["/games?s=nba", "NBA", "nba"],
+  ["/games?s=college", "College", "college"],
+  ["/games?s=nhl", "NHL", "nhl"],
+  ["/games?s=soccer", "Soccer", "soccer"],
+  ["/games?s=esports", "Esports", "esports"],
+  ["/markets", "World", "world"],
+  null,
+  ["/record", "Record", "record"],
 ];
+
+// how many games are in play right now, for the red badge on Live
+function useLiveCount() {
+  const [n, setN] = useState(0);
+  useEffect(() => {
+    let live = true;
+    const KEY = "tl_live_n";
+    try {
+      const c = JSON.parse(sessionStorage.getItem(KEY) || "null");
+      if (c && Date.now() - c.at < 60e3) { setN(c.n); return; }
+    } catch {}
+    fetch("/api/scores", { cache: "no-store" }).then((r) => r.json()).then((d) => {
+      const k = (d.games || []).filter((g) => g.state === "in").length;
+      if (live) setN(k);
+      try { sessionStorage.setItem(KEY, JSON.stringify({ at: Date.now(), n: k })); } catch {}
+    }).catch(() => {});
+    return () => { live = false; };
+  }, []);
+  return n;
+}
 
 export function CatNav() {
   const path = usePathname() || "/";
   const params = useSearchParams();
+  const liveN = useLiveCount();
   const isOn = (href) => {
     const [p, query = ""] = href.split("?");
     if (p !== path) return false;
     if (!query && p !== "/") return true;
     const want = new URLSearchParams(query);
     const have = params || new URLSearchParams();
-    for (const k of ["c", "l"]) if ((want.get(k) || "") !== (have.get(k) || "")) return false;
+    for (const k of ["c", "l", "s"]) if ((want.get(k) || "") !== (have.get(k) || "")) return false;
     return true;
   };
   return (
     <nav className="catnav" aria-label="Categories">
-      {CATS.map((it, i) => it === null
-        ? <span key={"s" + i} className="catnav-sep" aria-hidden="true" />
-        : <Link key={it[0]} href={it[0]} className={isOn(it[0]) ? "on" : ""} aria-current={isOn(it[0]) ? "page" : undefined}>{it[1]}</Link>)}
+      {CATS.map((it, i) => {
+        if (it === null) return <span key={"s" + i} className="catnav-sep" aria-hidden="true" />;
+        const [href, label, icon] = it;
+        const color = CAT_COLORS[icon];
+        const Ic = CAT_ICONS[icon];
+        const on = isOn(href);
+        return (
+          <Link key={href} href={href} className={on ? "on" : ""} aria-current={on ? "page" : undefined} style={{ "--c": color }}>
+            <span className={"cat-ic" + (icon === "live" && liveN ? " pulse" : "")}><Ic /></span>
+            <span>{label}</span>
+            {icon === "live" && liveN > 0 && <b className="cat-n">{liveN}</b>}
+          </Link>
+        );
+      })}
     </nav>
   );
 }
@@ -66,9 +104,9 @@ export function SearchBox() {
 // Hidden on wide screens, where the top bar carries the same links.
 const ITEMS = [
   ["/", "For you", IconPlay],
+  ["/live", "Live", IconLive],
   ["/explore", "Explore", IconGames],
   ["/markets", "World", IconWorld],
-  ["/record", "Record", IconRecord],
   ["/dashboard", "You", IconYou],
 ];
 

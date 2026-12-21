@@ -1,29 +1,55 @@
 import { sportsCards } from "../../lib/board";
 import { currentUser } from "../../lib/session";
 import { isPro } from "../../lib/access";
+import { GROUPS } from "../../lib/sports";
+import { liveContext } from "../../lib/live";
+import { CAT_ICONS, CAT_COLORS } from "../ui/caticons";
+import LiveScores from "../ui/livescores";
 import GameGrid from "../ui/game-grid";
 
-// Every game TipLab is tracking that is live or still to come, as cards.
+// Every game TipLab tracks that is live or still to come, as cards. ?s= picks
+// a sport group from the category rail (NFL, Soccer, Esports...).
 export const dynamic = "force-dynamic";
 
-export const metadata = {
-  title: "Sports: AI odds on every game · TipLab",
-  description: "Every game TipLab tracks, with TipLab AI's chance next to the market's. Live first, then by kickoff.",
+export async function generateMetadata({ searchParams }) {
+  const s = (await searchParams)?.s;
+  const label = GROUPS[s]?.label || "Sports";
+  return {
+    title: `${label}: AI odds on every game · TipLab`,
+    description: `Every ${label === "Sports" ? "" : label + " "}game TipLab tracks, with TipLab AI's chance next to the market's. Live first, then by kickoff.`,
+  };
+}
+
+const EMPTY = {
+  esports: "No esports matches open right now. CS2 and Valorant matches show up here as soon as they're scheduled.",
 };
 
 export default async function GamesPage({ searchParams }) {
   const sp = await searchParams;
   const user = await currentUser();
-  const cards = sportsCards(user);
+  const group = GROUPS[sp?.s] ? sp.s : null;
+  const all = sportsCards(user);
+  const cards = group ? all.filter((c) => GROUPS[group].sports.includes(c.sport)) : all;
   const leagues = new Set(cards.map((c) => c.league));
   const initial = sp?.l && leagues.has(sp.l) ? sp.l : "all";
+  const Ic = group && CAT_ICONS[group];
+  const ctx = liveContext(user, { from: -6, to: 1 });
+  if (group) for (const id of Object.keys(ctx)) if (!GROUPS[group].sports.includes(ctx[id].sport)) delete ctx[id];
   return (
     <>
-      <div className="page-head">
-        <h1>{initial === "all" ? "Sports" : initial}</h1>
-        <p>{cards.length} games · TipLab AI vs the market</p>
+      <div className="page-head sport-head">
+        {Ic && <span className="sport-ic" style={{ "--c": CAT_COLORS[group] }}><Ic /></span>}
+        <div>
+          <h1>{initial !== "all" ? initial : group ? GROUPS[group].label : "Sports"}</h1>
+          <p>{cards.length} {cards.length === 1 ? "game" : "games"} · TipLab AI vs the market</p>
+        </div>
       </div>
-      <GameGrid key={initial} cards={cards} initial={initial} pro={isPro(user)} />
+      <LiveScores ctx={ctx} mode="rail" />
+      {cards.length ? (
+        <GameGrid key={(group || "all") + initial} cards={cards} initial={initial} pro={isPro(user)} />
+      ) : (
+        <p className="rc-empty">{EMPTY[group] || "No games here right now. New ones land as they're scheduled."}</p>
+      )}
     </>
   );
 }
