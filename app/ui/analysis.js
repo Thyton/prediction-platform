@@ -40,7 +40,7 @@ const ICON = {
  * conf ({level, word}), track ({label, n, hits, happened} | null),
  * inputs: [{icon, text}]
  */
-export default function Analysis({ label, ai, mk, word = "market", conf, track, inputs = [], color }) {
+export default function Analysis({ label, ai, mk, word = "market", vsLabel, conf, track, inputs = [], color }) {
   if (ai == null) return null;
   return (
     <section className="panel an">
@@ -54,7 +54,7 @@ export default function Analysis({ label, ai, mk, word = "market", conf, track, 
           <span className="an-l">TipLab AI backs</span>
           <b className="an-pick">{label}</b>
           {mk != null && (
-            <span className="an-vs">{word === "crowd" ? "Crowd" : "Market"} {pct(mk)} <Edge gap={ai - mk} word={word} /></span>
+            <span className="an-vs">{vsLabel || (word === "crowd" ? "Crowd" : "Market")} {pct(mk)} <Edge gap={ai - mk} word={word} /></span>
           )}
         </div>
       </div>

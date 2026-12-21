@@ -13,6 +13,8 @@ import ShareButton from "../../share-button";
 import PickemButtons from "../../pickem-buttons";
 import Analysis from "../../ui/analysis";
 import TradePanel from "../../ui/trade";
+import TrustPanel from "../../ui/trust";
+import { AppsRow } from "../../ui/apps";
 import { venuesFor } from "../../../lib/venues";
 import { trackFor, confidence } from "../../../lib/proof";
 import { getOutlook, getGames } from "../../../lib/data";
@@ -33,12 +35,12 @@ export async function generateMetadata({ params }) {
   return { title: `${title} · TipLab`, description: `${nums}Locked before it happens, graded in public.` };
 }
 
-function Outcomes({ rows, word }) {
+function Outcomes({ rows, word, now = false }) {
   return (
     <section className="panel">
       <h2>Outcomes</h2>
       <div className="otable">
-        <div className="otr oth"><span>Outcome</span><span>TipLab AI</span><span>{word === "crowd" ? "Crowd" : "Market"}</span></div>
+        <div className="otr oth"><span>Outcome</span><span>TipLab AI</span><span>{word === "crowd" ? "Crowd" : "Market"}{now ? " now" : ""}</span></div>
         {rows.map((r) => (
           <div className="otr" key={r.key}>
             <div className="ol">
@@ -102,6 +104,21 @@ export default async function ForecastPage({ params }) {
     const f = row.forecast;
     const rows = c.outcomes.map((o) => ({ key: o.id, label: o.label, ai: o.ai, mk: o.crowd }));
     const trade = tradeUrl(c);
+    const aiCall = c.ai != null ? (
+
+              <section className="panel ai-call">
+                <span className="an-tag">TipLab AI predicts</span>
+                <div className="ac-pick"><b>{c.binary ? (c.ai >= 0.5 ? "Yes" : "No") : c.focusLabel}</b><span>{pct(c.binary ? Math.max(c.ai, 1 - c.ai) : c.ai)}</span></div>
+                {c.mk != null && (
+                  <p className="ac-vs">Crowd now {pct(c.binary && c.ai < 0.5 ? 1 - c.mk : c.mk)}. {Math.abs(Math.round((c.ai - c.mk) * 100)) >= 3
+                    ? `TipLab AI is ${Math.abs(Math.round((c.ai - c.mk) * 100))} points ${c.ai > c.mk ? "higher" : "lower"} on ${c.binary ? "Yes" : c.focusLabel}.`
+                    : "TipLab AI and the crowd agree."}</p>
+                )}
+                {trade && <a className="btn btn-block" href={trade} target="_blank" rel="sponsored noopener">Trade it on Polymarket</a>}
+                <AppsRow venues={trade ? [{ key: "pm", url: trade }] : []} match={row.title} />
+                <p className="muted-s">You trade in your own account. TipLab never holds your money.</p>
+              </section>
+    ) : null;
     return (
       <article className="dp">
         <nav className="crumbs"><Link href="/markets">World events</Link><span>›</span><Link href={`/markets?c=${row.category}`}>{CATEGORY_LABEL[row.category]}</Link></nav>
@@ -124,6 +141,7 @@ export default async function ForecastPage({ params }) {
                 ai={c.ai}
                 mk={c.mkLock ?? c.mk}
                 word="crowd"
+                vsLabel={c.mkLock != null ? "Crowd at lock" : "Crowd"}
                 conf={confidence(c.binary ? Math.max(c.ai, 1 - c.ai) : c.ai)}
                 track={null}
                 inputs={[
@@ -135,7 +153,8 @@ export default async function ForecastPage({ params }) {
             ) : (
               <section className="panel"><p>{eventWhy(row)}</p></section>
             )}
-            <Outcomes rows={rows} word="crowd" />
+            {aiCall && <div className="only-mob">{aiCall}</div>}
+            <Outcomes rows={rows} word="crowd" now />
             {f && f.sources.length > 0 && (
               <section className="panel">
                 <h2>Headlines it read</h2>
@@ -148,13 +167,14 @@ export default async function ForecastPage({ params }) {
             )}
           </div>
           <aside className="dp-side">
-            {trade && (
+            {aiCall && <div className="only-desk">{aiCall}</div>}
+            {c.ai == null && trade && (
               <section className="panel">
                 <h2>Trade this question</h2>
-                <p className="muted-s">The crowd price comes from Polymarket. TipLab never holds your money.</p>
                 <a className="btn btn-block" href={trade} target="_blank" rel="sponsored noopener">Open on Polymarket</a>
               </section>
             )}
+            <TrustPanel world />
             <section className="panel">
               <ShareButton path={`/p/${encodeURIComponent(row.id)}`} text={`${row.title} TipLab AI ${pct(c.ai)}, crowd ${pct(c.mk)}`} />
             </section>
@@ -266,6 +286,7 @@ export default async function ForecastPage({ params }) {
           <section className="panel">
             <ShareButton path={`/p/${encodeURIComponent(gid)}`} text={locked ? `${title}: TipLab has a pick` : `${title}: TipLab AI ${pct(c?.ai)}${c?.mk != null ? `, market ${pct(c.mk)}` : ""}`} />
           </section>
+          <TrustPanel />
           {!pro && <ProPanel />}
         </aside>
       </div>

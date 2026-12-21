@@ -432,3 +432,25 @@ button.rc-trade { font: inherit; cursor: pointer; }
 .app-chip.on { border-color: var(--c); box-shadow: inset 0 0 0 1px var(--c); }
 .me-note { margin: 2px 0 10px; font-size: 13px; color: var(--muted); }
 .app-toast { position: fixed; left: 50%; bottom: 92px; transform: translateX(-50%); z-index: 90; max-width: min(92vw, 420px); padding: 11px 16px; border-radius: 12px; background: var(--ink); color: var(--paper); font-size: 14px; font-weight: 650; box-shadow: 0 10px 30px rgba(0, 0, 0, .4); }
+
+/* ── Trust panel and the AI call box ──────────────────────────────────── */
+.trust h2 { margin: 0 0 12px; font-size: 17px; }
+.ts-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.ts-stats > div { display: grid; padding: 12px; border-radius: 12px; background: var(--surface-2); }
+.ts-stats b { font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.ts-stats span { font-size: 12.5px; color: var(--ink-2); font-weight: 600; }
+.ts-stats em { font-style: normal; font-size: 12px; color: var(--muted); margin-top: 2px; }
+.ts-stats .ts-big { grid-column: 1 / -1; background: linear-gradient(135deg, rgba(61, 220, 132, .16), rgba(61, 220, 132, .04)); border: 1px solid rgba(61, 220, 132, .28); }
+.ts-stats .ts-big b { font-size: 34px; color: var(--yes); line-height: 1.05; }
+.ts-why { list-style: none; margin: 14px 0 6px; padding: 0; display: grid; gap: 8px; }
+.ts-why li { display: flex; gap: 8px; align-items: flex-start; font-size: 13.5px; color: var(--ink-2); }
+.ts-why svg { flex: none; color: var(--yes); margin-top: 2px; }
+.ts-new { margin: 10px 0 0; font-size: 12.5px; color: var(--muted); }
+.ts-link { display: inline-block; margin-top: 10px; font-size: 13.5px; font-weight: 700; }
+.ai-call { display: grid; gap: 10px; border-color: rgba(127, 155, 255, .35); background: linear-gradient(180deg, rgba(91, 132, 255, .12), var(--surface) 70%); }
+.ai-call .an-tag { justify-self: start; }
+.ac-pick { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.ac-pick b { font-size: 22px; line-height: 1.2; }
+.ac-pick span { font-size: 30px; font-weight: 800; color: #a9b8ff; font-variant-numeric: tabular-nums; }
+.ac-vs { margin: 0; font-size: 14px; color: var(--ink-2); }
+.ai-call .apps-row { margin-top: 2px; }
