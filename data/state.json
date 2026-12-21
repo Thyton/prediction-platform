@@ -1,18 +1,7 @@
 {
- "generatedAt": "2026-12-21T00:39:47.910062+00:00",
+ "generatedAt": "2026-12-21T01:13:53.496939+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nhl:401891811",
-   "match": "Ottawa Senators @ Chicago Blackhawks",
-   "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "esports:135872",
    "match": "B8 vs Inner Circle Esports",
@@ -410,7 +399,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -464,7 +453,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -474,7 +463,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -485,7 +474,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.36 \u2192 1.50 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.35 \u2192 2.25 (-40%) \u2014 money moving the other way"
    ]
   },
   {
@@ -517,7 +506,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -611,7 +600,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -630,12 +619,11 @@
    "gameId": "nba:401910157",
    "match": "Golden State Warriors @ Milwaukee Bucks",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.47 \u2192 1.30 (+13%) \u2014 market confirming"
+    "Thin market: only 2 books quoting",
+    "Steam: favourite shortened 1.49 \u2192 1.37 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -702,9 +690,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:8341960998",
-   "match": "Fnatic vs 100 Thieves",
-   "league": "Esports \u00b7 Valorant",
+   "gameId": "esports-poly:5691110307",
+   "match": "FarmVille vs Marsborne",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -713,7 +701,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9710603948",
+   "gameId": "esports-poly:8560435010",
    "match": "Fire Flux Esports vs Nice Try",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -743,7 +731,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6062189045",
+   "gameId": "esports-poly:97967786",
    "match": "NAVI Junior vs GLITCH",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -847,7 +835,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9116334073",
+   "gameId": "esports-poly:3015934911",
    "match": "Spirit Academy vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -865,6 +853,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nba:401910159",
+   "match": "Philadelphia 76ers @ Charlotte Hornets",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
