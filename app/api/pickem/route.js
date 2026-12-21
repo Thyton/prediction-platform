@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { checkJoinGoal, ACTIVE_CALLS } from "../../../lib/referral";
 import { currentUser } from "../../../lib/session";
 import { read, write } from "../../../lib/store";
 import { getGames } from "../../../lib/data";
@@ -42,6 +43,7 @@ export async function POST(req) {
     { gameId, side, ts: now.toISOString(), ...(ai ? { ai } : {}) },
     ...picks.filter((p) => p.gameId !== gameId),
   ].slice(0, 600);
+  if (u.referredBy && picks.length < ACTIVE_CALLS && u.pickem.length >= ACTIVE_CALLS) await checkJoinGoal(db, u);
   await write(db);
   const stats = gameStats(u);
   return NextResponse.json({ ok: true, gameId, side, ai, xp: stats.xp, level: stats.level, streak: stats.streak });

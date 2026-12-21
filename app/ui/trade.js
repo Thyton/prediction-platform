@@ -1,4 +1,5 @@
 import { pct } from "./cards";
+import { AppsRow } from "./apps";
 
 // One tap from TipLab AI's number to the market: each venue's price for each
 // side, next to the AI's chance, and a link that opens that exact market.
@@ -7,11 +8,19 @@ import { pct } from "./cards";
 const cents = (p) => `${Math.round(p * 100)}¢`;
 
 export default function TradePanel({ venues, rows }) {
-  if (!venues?.length) return null;
-  const names = venues.map((v) => v.name).join(" or ");
+  if (!rows?.length) return null;
+  if (!venues?.length) {
+    return (
+      <details className="panel trade">
+        <summary className="tr-head"><h2>Trade it in your app</h2><span>Optional</span></summary>
+        <AppsRow venues={[]} match={rows.filter((r) => r.key !== "draw").map((r) => r.label).join(" vs ")} />
+        <p className="tr-note">Opens your app with the game copied. You confirm the trade there. Real money, 18+, where legal.</p>
+      </details>
+    );
+  }
   return (
-    <section className="panel trade">
-      <div className="tr-head"><h2>Trade it</h2><span>AI vs price</span></div>
+    <details className="panel trade">
+      <summary className="tr-head"><h2>Trade it in your app</h2><span>Optional · AI vs price</span></summary>
       {venues.map((v) => (
         <div className="tr-v" key={v.key}>
           <div className="tr-name"><i className={"vdot v-" + v.key} />{v.name}</div>
@@ -31,7 +40,8 @@ export default function TradePanel({ venues, rows }) {
           </div>
         </div>
       ))}
-      <p className="tr-note">Opens the market on {names}. You confirm the trade there. Real money, 18+, where legal.</p>
-    </section>
+      <AppsRow venues={venues.map((v) => ({ key: v.key, url: v.url }))} match={rows.filter((r) => r.key !== "draw").map((r) => r.label).join(" vs ")} />
+      <p className="tr-note">Opens the market in your own account. You confirm the trade there. Real money, 18+, where legal.</p>
+    </details>
   );
 }

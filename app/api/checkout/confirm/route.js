@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { redirect } from "next/navigation";
 import { currentUser } from "../../../../lib/session";
 import { read, write } from "../../../../lib/store";
+import { rewardPaid } from "../../../../lib/referral";
 
 // Stripe sends the browser back here with the session id. We verify with Stripe
 // directly (server-side, secret key) and grant Pro. No webhook required.
@@ -26,7 +27,8 @@ export async function GET(req) {
     });
     if (r.ok) {
       const s = await r.json();
-      paid = s.payment_status === "paid" || s.status === "complete";
+      // a session id only upgrades the member who started it
+      paid = (s.payment_status === "paid" || s.status === "complete") && (!s.client_reference_id || s.client_reference_id === user.id);
       sub = s.subscription;
       customer = s.customer;
     }
@@ -42,6 +44,7 @@ export async function GET(req) {
       u.stripeSub = sub || u.stripeSub;
       // the portal needs this to find their subscription; the webhook may be unregistered
       u.stripeCustomer = customer || u.stripeCustomer;
+      await rewardPaid(db, u);
       await write(db);
     }
   }

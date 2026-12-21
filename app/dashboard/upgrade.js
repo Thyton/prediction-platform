@@ -26,7 +26,7 @@ export default function Upgrade() {
   return (
     <>
       <button className="btn" onClick={go} disabled={busy} style={{ marginTop: 8 }}>
-        {busy ? "Opening Stripe…" : "Go Pro"}
+        {busy ? "Opening secure checkout…" : "Get Pro · $9 a month"}
       </button>
       {err && <p className="err">{err}</p>}
     </>

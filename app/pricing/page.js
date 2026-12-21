@@ -2,10 +2,11 @@ import Link from "next/link";
 import { getRecord } from "../../lib/data";
 import { LockIcon } from "../ui/cards";
 import { currentUser } from "../../lib/session";
+import WhyTipLab from "../ui/why";
 
 export const metadata = {
   title: "TipLab Pro · every pick the moment it locks",
-  description: "TipLab Pro: every pick hours before kickoff, live in-play signals and alerts. $9 a month, cancel any time.",
+  description: "TipLab Pro: every AI call every day, and every TipLab pick the moment it locks. $9 a month, cancel any time.",
 };
 
 const CHECK = <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>;
@@ -28,32 +29,44 @@ export default async function Pricing() {
           <h2>Pro</h2>
           <p className="price"><b>$9</b><span> a month</span></p>
           <ul>
-            <li>{CHECK}<span><b>Every pick the moment it locks</b>, hours before kickoff</span></li>
-            <li>{CHECK}Live in-play signals: hold, get in, get out</li>
-            <li>{CHECK}Browser and email alerts when a signal fires</li>
-            <li>{CHECK}One tap to the market on Kalshi or Polymarket</li>
+            <li>{CHECK}<span><b>Every AI call, every day</b>: all of the AI&apos;s confident calls and its biggest disagreements with the market</span></li>
+            <li>{CHECK}<span><b>Every TipLab pick the moment it locks</b>, hours before kickoff</span></li>
+            <li>{CHECK}Top reasons and an integrity check on every call</li>
             <li>{CHECK}Everything in Free</li>
             <li>{CHECK}Cancel any time from your account</li>
           </ul>
-          {user?.pro
+          {user?.pro && !user?.proFree
             ? <Link className="btn btn-block" href="/dashboard">You&apos;re on Pro. See today&apos;s AI calls</Link>
-            : <Link className="btn btn-block" href="/login?up=1&next=/dashboard">Get Pro</Link>}
+            : <Link className="btn btn-block" href="/upgrade" prefetch={false}>Get Pro · $9 a month</Link>}
           <p className="fine">Founding price for the first 500 members, kept for life.</p>
         </div>
         <div className="plan">
           <h2>Free</h2>
           <p className="price"><b>$0</b></p>
           <ul>
+            <li>{CHECK}<span><b>A free AI pick every day</b>, with its reasons</span></li>
+            <li>{CHECK}The top 2 of today&apos;s AI calls</li>
             <li>{CHECK}TipLab AI&apos;s chance on every game and question</li>
-            <li>{CHECK}One free pick every day</li>
-            <li>{CHECK}Every other pick at kickoff</li>
-            <li>{CHECK}Your own calls and the leaderboard</li>
-            <li>{CHECK}The full public record</li>
+            <li>{CHECK}Integrity check on every game</li>
+            <li>{CHECK}The free game and the full public record</li>
           </ul>
           <Link className="btn btn-ghost btn-block" href="/start">Sign up free</Link>
         </div>
 
       </div>
+
+      <div className="cmp">
+        <div className="cmp-r cmp-h"><span /><b>Free</b><b>Pro</b></div>
+        <div className="cmp-r"><span>Free AI pick of the day</span><i>✓</i><i>✓</i></div>
+        <div className="cmp-r"><span>Reasons and integrity check</span><i>✓</i><i>✓</i></div>
+        <div className="cmp-r"><span>Today&apos;s AI calls</span><em>Top 2</em><i>All</i></div>
+        <div className="cmp-r"><span>TipLab picks</span><em>1 a day</em><i>All, when they lock</i></div>
+        <div className="cmp-r"><span>Esports AI calls</span><em>Soon</em><em>Soon</em></div>
+      </div>
+
+      <p className="inv-promo">Invite friends: 5 friends who play, or 1 friend who goes Pro, gets you <b>a month of Pro free</b>. <Link href="/dashboard#invite">Get your link</Link></p>
+
+      <WhyTipLab />
 
       <div className="addons">
         <h2>Add-ons <span>coming soon</span></h2>

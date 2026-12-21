@@ -10,6 +10,9 @@ import { proofStats } from "../lib/proof";
 import { gameStats, deckCards, XP, LEVELS } from "../lib/game";
 import Deck from "./ui/deck";
 import Recs from "./ui/recs";
+import { DailyPick } from "./ui/insight";
+import WhyTipLab from "./ui/why";
+import { dailyPick } from "../lib/daily";
 import LiveScores from "./ui/livescores";
 import { liveContext } from "../lib/live";
 import { redirect } from "next/navigation";
@@ -134,6 +137,7 @@ export default async function Home({ searchParams }) {
   return (
     <>
       <LiveScores ctx={liveContext(user, { from: -6, to: 1 })} mode="rail" />
+      <DailyPick daily={dailyPick(user)} />
       <section className="home2">
         <div className="h2-main">
           <Deck
@@ -151,6 +155,7 @@ export default async function Home({ searchParams }) {
           <ProofMini s={proof} />
         </aside>
       </section>
+      <WhyTipLab />
       <div className="sec-row">
         <h2>Trending</h2>
         <div className="sec-links"><Link href="/explore">See all</Link></div>

@@ -13,6 +13,10 @@ import ShareButton from "../../share-button";
 import PickemButtons from "../../pickem-buttons";
 import Analysis from "../../ui/analysis";
 import TradePanel from "../../ui/trade";
+import TrustPanel from "../../ui/trust";
+import { IntegrityPanel } from "../../ui/insight";
+import { gameInsight } from "../../../lib/insight";
+import { AppsRow } from "../../ui/apps";
 import { venuesFor } from "../../../lib/venues";
 import { trackFor, confidence } from "../../../lib/proof";
 import { getOutlook, getGames } from "../../../lib/data";
@@ -33,12 +37,12 @@ export async function generateMetadata({ params }) {
   return { title: `${title} · TipLab`, description: `${nums}Locked before it happens, graded in public.` };
 }
 
-function Outcomes({ rows, word }) {
+function Outcomes({ rows, word, now = false }) {
   return (
     <section className="panel">
       <h2>Outcomes</h2>
       <div className="otable">
-        <div className="otr oth"><span>Outcome</span><span>TipLab AI</span><span>{word === "crowd" ? "Crowd" : "Market"}</span></div>
+        <div className="otr oth"><span>Outcome</span><span>TipLab AI</span><span>{word === "crowd" ? "Crowd" : "Market"}{now ? " now" : ""}</span></div>
         {rows.map((r) => (
           <div className="otr" key={r.key}>
             <div className="ol">
@@ -58,13 +62,13 @@ function ProPanel() {
   return (
     <section className="panel pro-panel">
       <div className="pro-tag"><LockIcon size={12} /> TipLab Pro</div>
-      <h3>Every pick the moment it locks</h3>
+      <h3>Every AI call, every day</h3>
       <ul>
-        <li>All TipLab picks, hours before kickoff</li>
-        <li>Live in-play signals with alerts</li>
+        <li>All of today&apos;s AI calls, not just 2</li>
+        <li>Every TipLab pick the moment it locks</li>
         <li>Cancel any time</li>
       </ul>
-      <Link className="btn btn-block" href="/pricing">Get Pro · $9 a month</Link>
+      <Link className="btn btn-block" href="/upgrade" prefetch={false}>Get Pro · $9 a month</Link>
     </section>
   );
 }
@@ -102,6 +106,24 @@ export default async function ForecastPage({ params }) {
     const f = row.forecast;
     const rows = c.outcomes.map((o) => ({ key: o.id, label: o.label, ai: o.ai, mk: o.crowd }));
     const trade = tradeUrl(c);
+    const aiCall = c.ai != null ? (
+
+              <section className="panel ai-call">
+                <span className="an-tag">TipLab AI predicts</span>
+                <div className="ac-pick"><b>{c.binary ? (c.ai >= 0.5 ? "Yes" : "No") : c.focusLabel}</b><span>{pct(c.binary ? Math.max(c.ai, 1 - c.ai) : c.ai)}</span></div>
+                {c.mk != null && (
+                  <p className="ac-vs">Crowd now {pct(c.binary && c.ai < 0.5 ? 1 - c.mk : c.mk)}. {Math.abs(Math.round((c.ai - c.mk) * 100)) >= 3
+                    ? `TipLab AI is ${Math.abs(Math.round((c.ai - c.mk) * 100))} points ${c.ai > c.mk ? "higher" : "lower"} on ${c.binary ? "Yes" : c.focusLabel}.`
+                    : "TipLab AI and the crowd agree."}</p>
+                )}
+                <details className="ac-trade">
+                  <summary>Trade it in your app <span>Optional</span></summary>
+                  {trade && <a className="app-chip" style={{ "--c": "#4c82fb" }} href={trade} target="_blank" rel="sponsored noopener"><i />Polymarket</a>}
+                  <AppsRow venues={trade ? [{ key: "pm", url: trade }] : []} match={row.title} />
+                  <p className="muted-s">You trade in your own account. TipLab never holds your money.</p>
+                </details>
+              </section>
+    ) : null;
     return (
       <article className="dp">
         <nav className="crumbs"><Link href="/markets">World events</Link><span>›</span><Link href={`/markets?c=${row.category}`}>{CATEGORY_LABEL[row.category]}</Link></nav>
@@ -124,6 +146,7 @@ export default async function ForecastPage({ params }) {
                 ai={c.ai}
                 mk={c.mkLock ?? c.mk}
                 word="crowd"
+                vsLabel={c.mkLock != null ? "Crowd at lock" : "Crowd"}
                 conf={confidence(c.binary ? Math.max(c.ai, 1 - c.ai) : c.ai)}
                 track={null}
                 inputs={[
@@ -135,7 +158,8 @@ export default async function ForecastPage({ params }) {
             ) : (
               <section className="panel"><p>{eventWhy(row)}</p></section>
             )}
-            <Outcomes rows={rows} word="crowd" />
+            {aiCall && <div className="only-mob">{aiCall}</div>}
+            <Outcomes rows={rows} word="crowd" now />
             {f && f.sources.length > 0 && (
               <section className="panel">
                 <h2>Headlines it read</h2>
@@ -148,13 +172,14 @@ export default async function ForecastPage({ params }) {
             )}
           </div>
           <aside className="dp-side">
-            {trade && (
+            {aiCall && <div className="only-desk">{aiCall}</div>}
+            {c.ai == null && trade && (
               <section className="panel">
                 <h2>Trade this question</h2>
-                <p className="muted-s">The crowd price comes from Polymarket. TipLab never holds your money.</p>
                 <a className="btn btn-block" href={trade} target="_blank" rel="sponsored noopener">Open on Polymarket</a>
               </section>
             )}
+            <TrustPanel world />
             <section className="panel">
               <ShareButton path={`/p/${encodeURIComponent(row.id)}`} text={`${row.title} TipLab AI ${pct(c.ai)}, crowd ${pct(c.mk)}`} />
             </section>
@@ -184,6 +209,7 @@ export default async function ForecastPage({ params }) {
   const fixture = getGames().find((x) => x.id === gid);
   const books = Number(fixture?.markets?.h2h?.bookCount || g.bookCount || 0) || 0;
   const depth = ol?.depth || null;
+  const insight = gameInsight(gid);
   const inputs = [
     { icon: "price", text: books ? `Prices from ${books} ${books === 1 ? "bookmaker" : "bookmakers"}` : "Market prices" },
     { icon: "rating", text: depth ? `Team ratings from ${depth}+ games each` : "Team ratings from every result" },
@@ -234,9 +260,10 @@ export default async function ForecastPage({ params }) {
                 conf={confidence(top?.ai)}
                 track={trackFor(top?.ai)}
                 inputs={inputs}
+                reasons={insight?.reasons?.filter((r) => !r.startsWith("When TipLab AI is"))}
                 color={top?.color?.fg}
               />
-              {!graded && <TradePanel venues={venuesFor(gid)} rows={rows} />}
+              {!graded && <IntegrityPanel insight={insight} />}
               {series && (
                 <section className="panel">
                   <div className="only-desk"><ProbChart series={series} ai={top.ai} height={300} width={820} color={top.color?.fg} gid="dpc" /></div>
@@ -246,6 +273,7 @@ export default async function ForecastPage({ params }) {
               )}
               <Outcomes rows={rows} word="market" />
               {isPick && DRAW_SPORTS.has(sport) && <p className="dp-note">Picks are to win in regular time. A draw grades as a loss.</p>}
+              {!graded && <TradePanel venues={venuesFor(gid)} rows={rows} />}
             </>
           ) : (
             <section className="panel"><p>TipLab AI hasn&apos;t locked a number on this game yet. It does so up to three days before kickoff.</p></section>
@@ -266,6 +294,7 @@ export default async function ForecastPage({ params }) {
           <section className="panel">
             <ShareButton path={`/p/${encodeURIComponent(gid)}`} text={locked ? `${title}: TipLab has a pick` : `${title}: TipLab AI ${pct(c?.ai)}${c?.mk != null ? `, market ${pct(c.mk)}` : ""}`} />
           </section>
+          <TrustPanel />
           {!pro && <ProPanel />}
         </aside>
       </div>
