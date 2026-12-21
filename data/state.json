@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T02:15:58.184968+00:00",
+ "generatedAt": "2026-12-21T02:47:00.300642+00:00",
  "picks": [],
  "alerts": [
   {
@@ -526,7 +526,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -536,7 +536,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -618,10 +618,12 @@
    "gameId": "nba:401910157",
    "match": "Golden State Warriors @ Milwaukee Bucks",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.65 \u2192 1.31 (+25%) \u2014 market confirming"
    ]
   },
   {
@@ -632,7 +634,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.32 \u2192 1.83 (-28%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -688,18 +690,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8607515009",
-   "match": "FarmVille vs Marsborne",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:1256441202",
+   "gameId": "esports-poly:9132487296",
    "match": "Fire Flux Esports vs Nice Try",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -729,7 +720,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5603512791",
+   "gameId": "esports-poly:1120213086",
    "match": "NAVI Junior vs GLITCH",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -864,7 +855,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5328711397",
+   "gameId": "esports-poly:8987897114",
    "match": "Spirit Academy vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
