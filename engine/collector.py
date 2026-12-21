@@ -201,6 +201,9 @@ def parse_espn_event(event, sport, league, two_way):
     away_logo = (away.get("team") or {}).get("logo") or (away.get("athlete") or {}).get("headshot", {}).get("href")
     home_abbr = (home.get("team") or {}).get("abbreviation")
     away_abbr = (away.get("team") or {}).get("abbreviation")
+    # the school or city on its own ("Maine"), so college games read by school
+    home_loc = (home.get("team") or {}).get("location")
+    away_loc = (away.get("team") or {}).get("location")
     # ESPN team ids unlock the team/player pages; athletes carry no team id, so
     # tennis gets none and those links simply do not render.
     home_id = (home.get("team") or {}).get("id")
@@ -228,6 +231,8 @@ def parse_espn_event(event, sport, league, two_way):
         "awayLogo": away_logo,
         "homeAbbr": home_abbr,
         "awayAbbr": away_abbr,
+        "homeLoc": home_loc,
+        "awayLoc": away_loc,
         "homeId": home_id,
         "awayId": away_id,
         "startsAt": event_get(event, "date"),
