@@ -1,18 +1,7 @@
 {
- "generatedAt": "2026-12-21T03:48:23.042541+00:00",
+ "generatedAt": "2026-12-21T04:19:20.790567+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "esports:136028",
-   "match": "Papagaio vs La Falconeta",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401920779",
    "match": "Siena Saints @ Colgate Raiders",
@@ -610,7 +599,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -633,19 +622,18 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.31 \u2192 1.65 (-21%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "nfl:401873138",
    "match": "Detroit Lions @ Minnesota Vikings",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.55 \u2192 2.46 (-37%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -655,7 +643,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -690,7 +678,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8573697788",
+   "gameId": "esports-poly:7487768173",
    "match": "Fire Flux Esports vs Nice Try",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -720,7 +708,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2295588902",
+   "gameId": "esports-poly:9349883839",
    "match": "NAVI Junior vs GLITCH",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -835,7 +823,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6627784861",
+   "gameId": "esports-poly:8435309471",
    "match": "BBL Esports vs FUT Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -865,7 +853,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:176428755",
+   "gameId": "esports-poly:8221553334",
    "match": "Spirit Academy vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1052,6 +1040,16 @@
    ]
   },
   {
+   "gameId": "nba:401910162",
+   "match": "Portland Trail Blazers @ Brooklyn Nets",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nba:401910163",
    "match": "Chicago Bulls @ Miami Heat",
    "league": "NBA",
@@ -1081,6 +1079,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nba:401910165",
+   "match": "Memphis Grizzlies @ New Orleans Pelicans",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
