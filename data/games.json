@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T16:38:31.601981+00:00",
+ "generatedAt": "2026-12-21T17:09:15.901296+00:00",
  "games": [
   {
    "id": "esports:135673",
@@ -157,12 +157,12 @@
    "homeId": "2430",
    "awayId": "108942",
    "startsAt": "2026-12-21T17:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401926185",
    "_cid": "401926185",
    "markets": {},
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926185/carolina-u-unc-greensboro",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -179,12 +179,12 @@
    "homeId": "2737",
    "awayId": "2648",
    "startsAt": "2026-12-21T17:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401925715",
    "_cid": "401925715",
    "markets": {},
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925715/toccoa-falls-winthrop",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -201,20 +201,20 @@
    "homeId": "2916",
    "awayId": "2443",
    "startsAt": "2026-12-21T17:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401924996",
    "_cid": "401924996",
    "markets": {
     "h2h": {
      "outcome": "Incarnate Word Cardinals",
-     "bestOdds": 1.735,
-     "otherOdds": 2.13,
+     "bestOdds": 1.671,
+     "otherOdds": 2.23,
      "bookCount": "1",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924996/lsu-n-orleans-incarnate-word",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -231,7 +231,7 @@
    "homeId": "997",
    "awayId": "995",
    "startsAt": "2026-12-21T17:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/tur.1",
    "_eid": "401888220",
    "_cid": "401888220",
@@ -239,12 +239,12 @@
     "h2h": {
      "outcome": "Trabzonspor",
      "bestOdds": 1.625,
-     "otherOdds": 5.25,
-     "bookCount": "1",
+     "otherOdds": 5.75,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401888220/kocaelispor-trabzonspor",
+   "espnUrl": null,
    "drawPossible": true
   },
   {
@@ -550,8 +550,8 @@
    "markets": {
     "h2h": {
      "outcome": "Washington Capitals",
-     "bestOdds": 1.676,
-     "otherOdds": 2.24,
+     "bestOdds": 1.645,
+     "otherOdds": 2.3,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -692,8 +692,8 @@
    "markets": {
     "h2h": {
      "outcome": "UAB Blazers",
-     "bestOdds": 1.141,
-     "otherOdds": 6.24,
+     "bestOdds": 1.147,
+     "otherOdds": 6.08,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -805,7 +805,7 @@
     "h2h": {
      "outcome": "Athletic Club",
      "bestOdds": 1.909,
-     "otherOdds": 3.7,
+     "otherOdds": 3.75,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -910,29 +910,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:6726869173",
-   "sport": "esports",
-   "league": "Esports · Dota 2",
-   "match": "MODUS vs Yellow Submarine",
-   "home": "Yellow Submarine",
-   "away": "MODUS",
-   "startsAt": "2026-12-21T22:00:00Z",
-   "pmUrl": "https://polymarket.com/event/dota2-yes-modus-2026-12-21",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "MODUS",
-     "bestOdds": 1.739,
-     "otherOdds": 2.353,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
    "id": "ncaab:401921829",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -977,7 +954,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:6388010944",
+   "id": "esports-poly:8431961742",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "Pcific Esports vs Eternal Fire",
@@ -989,10 +966,33 @@
    "markets": {
     "h2h": {
      "outcome": "Pcific Esports",
-     "bestOdds": 1.77,
-     "otherOdds": 2.299,
+     "bestOdds": 1.429,
+     "otherOdds": 3.333,
      "bookCount": "1",
      "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:8023921562",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "Rostik999 Club vs Daxak Club",
+   "home": "Daxak Club",
+   "away": "Rostik999 Club",
+   "startsAt": "2026-12-21T22:30:00Z",
+   "pmUrl": "https://polymarket.com/event/dota2-daxakc-rostik1-2026-12-21",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Daxak Club",
+     "bestOdds": 1.266,
+     "otherOdds": 4.762,
+     "bookCount": "1",
+     "favSide": "home",
      "source": "polymarket"
     }
    },
@@ -1030,7 +1030,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:4570652135",
+   "id": "esports-poly:1129068221",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Spirit Academy vs Zero Tenacity",
@@ -1042,8 +1042,8 @@
    "markets": {
     "h2h": {
      "outcome": "Zero Tenacity",
-     "bestOdds": 1.77,
-     "otherOdds": 2.299,
+     "bestOdds": 1.639,
+     "otherOdds": 2.564,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1827,8 +1827,8 @@
    "markets": {
     "h2h": {
      "outcome": "Columbus Blue Jackets",
-     "bestOdds": 1.87,
-     "otherOdds": 1.952,
+     "bestOdds": 1.893,
+     "otherOdds": 1.926,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2343,8 +2343,8 @@
    "markets": {
     "h2h": {
      "outcome": "Kansas City Chiefs",
-     "bestOdds": 1.164,
-     "otherOdds": 5.53,
+     "bestOdds": 1.161,
+     "otherOdds": 5.56,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -6141,8 +6141,8 @@
    "markets": {
     "h2h": {
      "outcome": "Queens Park Rangers",
-     "bestOdds": 1.645,
-     "otherOdds": 4.8,
+     "bestOdds": 1.667,
+     "otherOdds": 4.7,
      "bookCount": "1",
      "favSide": "home"
     }
