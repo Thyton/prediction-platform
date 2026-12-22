@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T18:23:46.319837+00:00",
+ "generatedAt": "2026-12-22T18:54:50.255678+00:00",
  "picks": [],
  "alerts": [
   {
@@ -21,7 +21,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.22 \u2192 1.62 (-25%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -32,7 +32,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.33 \u2192 1.71 (-22%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -42,7 +42,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.59 \u2192 1.47 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -95,8 +96,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.77 \u2192 1.54 (+15%) \u2014 market confirming"
+    "Thin market: only 2 books quoting",
+    "Steam: favourite shortened 1.74 \u2192 1.50 (+16%) \u2014 market confirming"
    ]
   },
   {
@@ -106,7 +107,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -263,7 +264,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:584827246",
+   "gameId": "esports-poly:7576168707",
    "match": "Team Synapse vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -648,6 +649,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:3190899007",
+   "match": "Zero Tenacity vs V",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nba:401910170",
    "match": "Detroit Pistons @ Oklahoma City Thunder",
    "league": "NBA",
@@ -922,7 +933,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4401536245",
+   "gameId": "esports-poly:442478877",
    "match": "Young27 vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -932,7 +943,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7447896025",
+   "gameId": "esports-poly:5058878756",
    "match": "Elimai Esports vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -943,7 +954,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8123523214",
+   "gameId": "esports-poly:7271859760",
    "match": "NAVI Junior vs Fire Flux Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -963,7 +974,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2282090843",
+   "gameId": "esports-poly:6838854732",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
