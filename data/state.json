@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:21:57.134866+00:00",
+ "generatedAt": "2026-12-22T17:52:43.969088+00:00",
  "picks": [],
  "alerts": [
   {
@@ -21,7 +21,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.22 \u2192 1.44 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -32,7 +32,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.33 \u2192 1.62 (-18%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.33 \u2192 1.91 (-30%) \u2014 money moving the other way"
    ]
   },
   {
@@ -43,7 +43,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.58 \u2192 1.47 (+8%) \u2014 market confirming"
+    "Steam: favourite shortened 1.60 \u2192 1.47 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -242,7 +242,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7877386407",
+   "gameId": "esports-poly:9986604424",
    "match": "Team Synapse vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -265,17 +265,6 @@
    "gameId": "ncaaf:401874410",
    "match": "Toledo Rockets @ Georgia Southern Eagles",
    "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:8117115469",
-   "match": "Team Shadowkek vs Team OverDrive",
-   "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -353,11 +342,10 @@
    "gameId": "ncaab:401917588",
    "match": "Wyoming Cowboys @ Loyola Marymount Lions",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -913,7 +901,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1161463781",
+   "gameId": "esports-poly:4033068",
    "match": "Young27 vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -923,7 +911,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9923035800",
+   "gameId": "esports-poly:5926268330",
    "match": "Elimai Esports vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -931,6 +919,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:4459208056",
+   "match": "NAVI Junior vs Fire Flux Esports",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -944,7 +942,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7910608663",
+   "gameId": "esports-poly:8889103845",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1059,10 +1057,11 @@
    "gameId": "nba:401909099",
    "match": "Philadelphia 76ers @ Los Angeles Lakers",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
