@@ -1,17 +1,7 @@
 {
- "generatedAt": "2026-12-22T08:36:44.836386+00:00",
+ "generatedAt": "2026-12-22T09:07:32.089642+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401917677",
-   "match": "San Francisco Dons @ Tulsa Golden Hurricane",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaab:401917583",
    "match": "Boise State Broncos @ Santa Clara Broncos",
@@ -304,7 +294,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1779647890",
+   "gameId": "esports-poly:5415458718",
    "match": "Team Lynx vs Team Synapse",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -494,17 +484,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7414426175",
-   "match": "4Pirates vs Monaspa",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:8294597185",
+   "gameId": "esports-poly:5463848851",
    "match": "GLITCH vs Nice Try",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -514,7 +494,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8848639238",
+   "gameId": "esports-poly:3300483898",
    "match": "Passion Academy vs VOIT",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -674,7 +654,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:697202479",
+   "gameId": "esports-poly:9246027623",
    "match": "Eternal Fire vs BBL Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -1256,7 +1236,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6894670383",
+   "gameId": "esports-poly:9677433595",
    "match": "Young27 vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1338,9 +1318,29 @@
    ]
   },
   {
+   "gameId": "nba:401909097",
+   "match": "San Antonio Spurs @ New York Knicks",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nfl:401873141",
    "match": "Green Bay Packers @ Chicago Bears",
    "league": "NFL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401909098",
+   "match": "Miami Heat @ Boston Celtics",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1358,9 +1358,40 @@
    ]
   },
   {
+   "gameId": "nba:401909099",
+   "match": "Philadelphia 76ers @ Los Angeles Lakers",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nba:401909100",
+   "match": "Oklahoma City Thunder @ Minnesota Timberwolves",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nfl:401873143",
    "match": "Los Angeles Rams @ Seattle Seahawks",
    "league": "NFL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401909101",
+   "match": "Denver Nuggets @ Golden State Warriors",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
