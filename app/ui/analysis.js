@@ -40,21 +40,23 @@ const ICON = {
  * conf ({level, word}), track ({label, n, hits, happened} | null),
  * inputs: [{icon, text}]
  */
-export default function Analysis({ label, ai, mk, word = "market", vsLabel, conf, track, inputs = [], reasons = null, color }) {
+// noTip: the game failed the tip rule, so this is a lean, never a pick.
+export default function Analysis({ label, ai, mk, word = "market", vsLabel, conf, track, inputs = [], reasons = null, color, noTip = false }) {
   if (ai == null) return null;
   return (
     <section className="panel an">
       <div className="an-head">
         <span className="an-tag">TipLab AI analysis</span>
-        {conf && <span className="an-conf"><ConfDots level={conf.level} />{conf.word} confidence</span>}
+        {conf && !noTip && <span className="an-conf"><ConfDots level={conf.level} />{conf.word} confidence</span>}
+        {noTip && <span className="an-conf an-notip">No tip</span>}
       </div>
       <div className="an-top">
         <Ring value={ai} color={color || "#8f9bff"} label="chance" />
         <div className="an-say">
-          <span className="an-l">TipLab AI pick</span>
+          <span className="an-l">{noTip ? "TipLab AI leans to" : "TipLab AI pick"}</span>
           <b className="an-pick">{label}</b>
           {mk != null && (
-            <span className="an-vs">{vsLabel || (word === "crowd" ? "Crowd" : "Market")} {pct(mk)} <Edge gap={ai - mk} word={word} /></span>
+            <span className="an-vs">{vsLabel || (word === "crowd" ? "Crowd" : "Market")} {pct(mk)} {noTip ? <span className="an-warn">{Math.abs(ai - mk) > 0.15 ? "Too far from the market to trust" : "Not sure enough to tip"}</span> : <Edge gap={ai - mk} word={word} />}</span>
           )}
         </div>
       </div>

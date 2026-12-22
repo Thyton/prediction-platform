@@ -273,6 +273,7 @@ export default async function ForecastPage({ params }) {
                 inputs={inputs}
                 reasons={insight?.reasons?.filter((r) => !r.startsWith("When TipLab AI is"))}
                 color={top?.color?.fg}
+                noTip={tipFor(c)?.level === "none"}
               />
               {!graded && <IntegrityPanel insight={insight} />}
               {series && (
