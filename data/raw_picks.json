@@ -1,17 +1,7 @@
 {
- "generatedAt": "2026-12-22T14:16:31.209328+00:00",
+ "generatedAt": "2026-12-22T14:47:16.884814+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401932059",
-   "match": "Kent State Golden Flashes @ UTEP Miners",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "nba:401910167",
    "match": "Indiana Pacers @ Los Angeles Lakers",
@@ -206,9 +196,19 @@
    ]
   },
   {
-   "gameId": "esports-poly:2844123436",
+   "gameId": "esports-poly:1841759729",
    "match": "Eternal Fire vs BBL Esports",
    "league": "Esports \u00b7 Valorant",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:3328471297",
+   "match": "Team Shadowkek vs Team OverDrive",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -413,11 +413,10 @@
    "gameId": "ncaab:401911062",
    "match": "Buffalo Bulls @ Rhode Island Rams",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -455,10 +454,11 @@
    "gameId": "ncaab:401928355",
    "match": "UC Santa Barbara Gauchos @ Fresno State Bulldogs",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.33 \u2192 1.45 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -882,10 +882,11 @@
    "gameId": "ncaab:401920303",
    "match": "North Dakota State Bison @ Cal State Northridge Matadors",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -942,7 +943,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9284882597",
+   "gameId": "esports-poly:8396410441",
    "match": "Young27 vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -952,7 +953,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1549576129",
+   "gameId": "esports-poly:1723974887",
    "match": "Elimai Esports vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
