@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:52:37.399512+00:00",
+ "generatedAt": "2026-12-22T18:23:38.644361+00:00",
  "picks": [],
  "alerts": [
   {
@@ -21,7 +21,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.22 \u2192 1.44 (-15%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.22 \u2192 1.62 (-25%) \u2014 money moving the other way"
    ]
   },
   {
@@ -32,7 +32,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.33 \u2192 1.91 (-30%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.33 \u2192 1.71 (-22%) \u2014 money moving the other way"
    ]
   },
   {
@@ -42,8 +42,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
+   "gameId": "ncaab:401921807",
+   "match": "Sacred Heart Pioneers @ Kentucky Wildcats",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
     "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.60 \u2192 1.47 (+9%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -53,12 +63,23 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "ncaab:401921759",
    "match": "Towson Tigers @ UCF Knights",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401918965",
+   "match": "Alabama A&M Bulldogs @ NC State Wolfpack",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -75,7 +96,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.74 \u2192 1.57 (+11%) \u2014 market confirming"
+    "Steam: favourite shortened 1.77 \u2192 1.54 (+15%) \u2014 market confirming"
    ]
   },
   {
@@ -242,7 +263,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9986604424",
+   "gameId": "esports-poly:584827246",
    "match": "Team Synapse vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -901,7 +922,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4033068",
+   "gameId": "esports-poly:4401536245",
    "match": "Young27 vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -911,7 +932,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5926268330",
+   "gameId": "esports-poly:7447896025",
    "match": "Elimai Esports vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -922,7 +943,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4459208056",
+   "gameId": "esports-poly:8123523214",
    "match": "NAVI Junior vs Fire Flux Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -942,7 +963,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8889103845",
+   "gameId": "esports-poly:2282090843",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
