@@ -1,28 +1,7 @@
 {
- "generatedAt": "2026-12-22T14:47:23.304811+00:00",
+ "generatedAt": "2026-12-22T15:18:36.550923+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nba:401910167",
-   "match": "Indiana Pacers @ Los Angeles Lakers",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nhl:401892982",
-   "match": "Carolina Hurricanes @ Vegas Golden Knights",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "nba:401910168",
    "match": "Denver Nuggets @ LA Clippers",
@@ -90,6 +69,17 @@
   {
    "gameId": "ncaab:401921759",
    "match": "Towson Tigers @ UCF Knights",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401918965",
+   "match": "Alabama A&M Bulldogs @ NC State Wolfpack",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -196,7 +186,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1841759729",
+   "gameId": "esports-poly:3140599428",
    "match": "Eternal Fire vs BBL Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -206,7 +196,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3328471297",
+   "gameId": "esports-poly:6387328337",
    "match": "Team Shadowkek vs Team OverDrive",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -943,7 +933,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8396410441",
+   "gameId": "esports-poly:3046160032",
    "match": "Young27 vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -953,7 +943,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1723974887",
+   "gameId": "esports-poly:6262887570",
    "match": "Elimai Esports vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -961,6 +951,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1461222306",
+   "match": "NAVI Junior vs Fire Flux Esports",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
