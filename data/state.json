@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T22:00:43.631633+00:00",
+ "generatedAt": "2026-12-22T22:31:32.453118+00:00",
  "picks": [],
  "alerts": [
   {
@@ -121,8 +121,8 @@
    ]
   },
   {
-   "gameId": "ncaab:401921040",
-   "match": "Jackson State Tigers @ Louisiana Tech Bulldogs",
+   "gameId": "ncaab:401925635",
+   "match": "Coppin State Eagles @ James Madison Dukes",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -132,8 +132,8 @@
    ]
   },
   {
-   "gameId": "ncaab:401925635",
-   "match": "Coppin State Eagles @ James Madison Dukes",
+   "gameId": "ncaab:401921040",
+   "match": "Jackson State Tigers @ Louisiana Tech Bulldogs",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -161,7 +161,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.17 \u2192 1.95 (-40%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -215,7 +215,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -253,7 +253,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9129804224",
+   "gameId": "esports-poly:2007626804",
    "match": "Team Synapse vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -266,10 +266,11 @@
    "gameId": "ncaab:401917587",
    "match": "Portland Pilots @ Long Beach State Beach",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.78 \u2192 1.95 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -279,7 +280,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -912,7 +913,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2260617848",
+   "gameId": "esports-poly:1522788843",
    "match": "Young27 vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -922,7 +923,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4699811182",
+   "gameId": "esports-poly:5766159554",
    "match": "Legends Gaming vs Spirit Academy",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -932,7 +933,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8364260878",
+   "gameId": "esports-poly:7763100473",
    "match": "NAVI Junior vs Fire Flux Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -972,7 +973,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2262276550",
+   "gameId": "esports-poly:7515861858",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -1007,6 +1008,37 @@
    "gameId": "ncaab:401917589",
    "match": "Santa Clara Broncos @ Oregon State Beavers",
    "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910173",
+   "match": "Charlotte Hornets @ Orlando Magic",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910176",
+   "match": "San Antonio Spurs @ Brooklyn Nets",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nba:401910179",
+   "match": "Houston Rockets @ Philadelphia 76ers",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
