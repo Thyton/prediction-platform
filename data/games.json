@@ -1,62 +1,6 @@
 {
- "generatedAt": "2026-12-22T13:14:20.748298+00:00",
+ "generatedAt": "2026-12-22T13:45:10.923788+00:00",
  "games": [
-  {
-   "id": "nfl:401873139",
-   "sport": "nfl",
-   "league": "NFL",
-   "match": "New England Patriots @ Kansas City Chiefs",
-   "home": "Kansas City Chiefs",
-   "away": "New England Patriots",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-   "homeAbbr": "KC",
-   "awayAbbr": "NE",
-   "homeLoc": "Kansas City",
-   "awayLoc": "New England",
-   "homeId": "12",
-   "awayId": "17",
-   "startsAt": "2026-12-22T01:15Z",
-   "state": "post",
-   "_path": "football/nfl",
-   "_eid": "401873139",
-   "_cid": "401873139",
-   "markets": {
-    "h2h": {
-     "outcome": "Kansas City Chiefs",
-     "bestOdds": 1.147,
-     "otherOdds": 5.95,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs",
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401942284",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Nelson American Indian Warriors @ New Mexico State Aggies",
-   "home": "New Mexico State Aggies",
-   "away": "Nelson American Indian Warriors",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
-   "awayLogo": null,
-   "homeAbbr": "NMSU",
-   "awayAbbr": "NAIC",
-   "homeLoc": "New Mexico State",
-   "awayLoc": "Nelson American Indian",
-   "homeId": "166",
-   "awayId": "131646",
-   "startsAt": "2026-12-22T01:30Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401942284",
-   "_cid": "401942284",
-   "markets": {},
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401942284/nelson-aic-new-mexico-st",
-   "drawPossible": false
-  },
   {
    "id": "ncaab:401909748",
    "sport": "ncaab",
@@ -340,6 +284,24 @@
    "home": "Voit",
    "away": "Passion Academy",
    "startsAt": "2026-12-22T09:00:00.000+00:00",
+   "state": "finished",
+   "markets": {},
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    0,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports:136471",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Esport Academy Copenhagen vs Invicta Dk",
+   "home": "Invicta Dk",
+   "away": "Esport Academy Copenhagen",
+   "startsAt": "2026-12-22T11:45:00.000+00:00",
    "state": "finished",
    "markets": {},
    "tier": "c",
@@ -679,30 +641,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:5908894143",
-   "sport": "esports",
-   "league": "Esports · Dota 2",
-   "match": "V vs Eclipse",
-   "home": "Eclipse",
-   "away": "V",
-   "startsAt": "2026-12-22T18:10:00Z",
-   "pmUrl": "https://polymarket.com/event/dota2-ecp-v2-2026-12-22",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Eclipse",
-     "bestOdds": 1.156,
-     "otherOdds": 7.407,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:3724537782",
+   "id": "esports-poly:8261707703",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Avice Team vs Stray Team",
@@ -713,11 +652,11 @@
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "Avice Team",
-     "bestOdds": 1.887,
-     "otherOdds": 2.128,
+     "outcome": "Stray Team",
+     "bestOdds": 1.923,
+     "otherOdds": 2.083,
      "bookCount": "1",
-     "favSide": "away",
+     "favSide": "home",
      "source": "polymarket"
     }
    },
@@ -789,7 +728,30 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:1729910902",
+   "id": "esports-poly:9595932184",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "Kalmychata vs MODUS",
+   "home": "MODUS",
+   "away": "Kalmychata",
+   "startsAt": "2026-12-22T19:00:00Z",
+   "pmUrl": "https://polymarket.com/event/dota2-modus-kalmy-2026-12-22",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "MODUS",
+     "bestOdds": 1.13,
+     "otherOdds": 8.696,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:3933961505",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Spirit Academy vs Yellow Submarine",
@@ -801,8 +763,8 @@
    "markets": {
     "h2h": {
      "outcome": "Yellow Submarine",
-     "bestOdds": 1.29,
-     "otherOdds": 4.444,
+     "bestOdds": 1.695,
+     "otherOdds": 2.439,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -812,22 +774,22 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:7437939287",
+   "id": "esports-poly:5128843376",
    "sport": "esports",
    "league": "Esports · Dota 2",
-   "match": "Kalmychata vs MODUS",
-   "home": "MODUS",
-   "away": "Kalmychata",
+   "match": "Koma Club vs NS Club",
+   "home": "NS Club",
+   "away": "Koma Club",
    "startsAt": "2026-12-22T19:00:00Z",
-   "pmUrl": "https://polymarket.com/event/dota2-modus-kalmy-2026-12-22",
+   "pmUrl": "https://polymarket.com/event/dota2-nsclub-kc-2026-12-22",
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "Kalmychata",
-     "bestOdds": 1.905,
-     "otherOdds": 2.105,
+     "outcome": "NS Club",
+     "bestOdds": 1.282,
+     "otherOdds": 4.545,
      "bookCount": "1",
-     "favSide": "away",
+     "favSide": "home",
      "source": "polymarket"
     }
    },
@@ -881,8 +843,8 @@
    "markets": {
     "h2h": {
      "outcome": "Davidson Wildcats",
-     "bestOdds": 1.213,
-     "otherOdds": 4.65,
+     "bestOdds": 1.205,
+     "otherOdds": 4.78,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -945,8 +907,8 @@
    "markets": {
     "h2h": {
      "outcome": "Clemson Tigers",
-     "bestOdds": 1.088,
-     "otherOdds": 8.8,
+     "bestOdds": 1.093,
+     "otherOdds": 8.4,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1081,8 +1043,8 @@
    "markets": {
     "h2h": {
      "outcome": "Louisiana Tech Bulldogs",
-     "bestOdds": 1.096,
-     "otherOdds": 8.2,
+     "bestOdds": 1.105,
+     "otherOdds": 7.7,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1179,7 +1141,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:946056495",
+   "id": "esports-poly:9178471986",
    "sport": "esports",
    "league": "Esports · Valorant",
    "match": "Eternal Fire vs BBL Esports",
@@ -1224,8 +1186,8 @@
    "markets": {
     "h2h": {
      "outcome": "UCLA Bruins",
-     "bestOdds": 1.01,
-     "otherOdds": 43.0,
+     "bestOdds": 1.011,
+     "otherOdds": 31.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1257,7 +1219,7 @@
     "h2h": {
      "outcome": "Ole Miss Rebels",
      "bestOdds": 1.01,
-     "otherOdds": 36.0,
+     "otherOdds": 32.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1320,8 +1282,8 @@
    "markets": {
     "h2h": {
      "outcome": "South Carolina Gamecocks",
-     "bestOdds": 1.01,
-     "otherOdds": 47.0,
+     "bestOdds": 1.011,
+     "otherOdds": 31.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1352,8 +1314,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Diego Toreros",
-     "bestOdds": 1.231,
-     "otherOdds": 4.38,
+     "bestOdds": 1.24,
+     "otherOdds": 4.27,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1776,8 +1738,8 @@
    "markets": {
     "h2h": {
      "outcome": "Wyoming Cowboys",
-     "bestOdds": 1.352,
-     "otherOdds": 3.3,
+     "bestOdds": 1.338,
+     "otherOdds": 3.39,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1808,8 +1770,8 @@
    "markets": {
     "h2h": {
      "outcome": "Pennsylvania Quakers",
-     "bestOdds": 1.549,
-     "otherOdds": 2.5,
+     "bestOdds": 1.505,
+     "otherOdds": 2.62,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1936,8 +1898,8 @@
    "markets": {
     "h2h": {
      "outcome": "Villanova Wildcats",
-     "bestOdds": 1.826,
-     "otherOdds": 2.0,
+     "bestOdds": 1.855,
+     "otherOdds": 1.971,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2024,8 +1986,8 @@
    "markets": {
     "h2h": {
      "outcome": "UC Santa Barbara Gauchos",
-     "bestOdds": 1.373,
-     "otherOdds": 3.17,
+     "bestOdds": 1.388,
+     "otherOdds": 3.09,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2232,8 +2194,8 @@
    "markets": {
     "h2h": {
      "outcome": "George Mason Patriots",
-     "bestOdds": 1.04,
-     "otherOdds": 15.0,
+     "bestOdds": 1.036,
+     "otherOdds": 16.2,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2424,8 +2386,8 @@
    "markets": {
     "h2h": {
      "outcome": "Arkansas Razorbacks",
-     "bestOdds": 1.01,
-     "otherOdds": 49.0,
+     "bestOdds": 1.011,
+     "otherOdds": 31.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2680,8 +2642,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tennessee Tech Golden Eagles",
-     "bestOdds": 1.108,
-     "otherOdds": 7.6,
+     "bestOdds": 1.093,
+     "otherOdds": 8.4,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3280,8 +3242,8 @@
    "markets": {
     "h2h": {
      "outcome": "Utah Utes",
-     "bestOdds": 1.061,
-     "otherOdds": 11.4,
+     "bestOdds": 1.064,
+     "otherOdds": 11.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3376,8 +3338,8 @@
    "markets": {
     "h2h": {
      "outcome": "Vegas Golden Knights",
-     "bestOdds": 1.82,
-     "otherOdds": 2.02,
+     "bestOdds": 1.847,
+     "otherOdds": 1.98,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -3472,7 +3434,7 @@
    "markets": {
     "h2h": {
      "outcome": "Washington State Cougars",
-     "bestOdds": 1.49,
+     "bestOdds": 1.493,
      "otherOdds": 2.67,
      "bookCount": "1",
      "favSide": "away"
@@ -3674,7 +3636,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:512730937",
+   "id": "esports-poly:5403954231",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Young27 vs WW Team",
@@ -3686,8 +3648,8 @@
    "markets": {
     "h2h": {
      "outcome": "WW Team",
-     "bestOdds": 1.493,
-     "otherOdds": 3.03,
+     "bestOdds": 1.562,
+     "otherOdds": 2.778,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -3697,7 +3659,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:5717293254",
+   "id": "esports-poly:2617548580",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Elimai Esports vs LUNTIKI",
@@ -3709,8 +3671,8 @@
    "markets": {
     "h2h": {
      "outcome": "LUNTIKI",
-     "bestOdds": 1.212,
-     "otherOdds": 5.714,
+     "bestOdds": 1.227,
+     "otherOdds": 5.405,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
