@@ -1,38 +1,6 @@
 {
- "generatedAt": "2026-12-23T11:22:14.427854+00:00",
+ "generatedAt": "2026-12-23T11:53:16.397188+00:00",
  "games": [
-  {
-   "id": "ncaab:401920575",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Providence Friars @ Villanova Wildcats",
-   "home": "Villanova Wildcats",
-   "away": "Providence Friars",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
-   "homeAbbr": "VILL",
-   "awayAbbr": "PROV",
-   "homeLoc": "Villanova",
-   "awayLoc": "Providence",
-   "homeId": "222",
-   "awayId": "2507",
-   "startsAt": "2026-12-22T23:30Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401920575",
-   "_cid": "401920575",
-   "markets": {
-    "h2h": {
-     "outcome": "Villanova Wildcats",
-     "bestOdds": 1.833,
-     "otherOdds": 2.0,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920575/providence-villanova",
-   "drawPossible": false
-  },
   {
    "id": "nba:401910169",
    "sport": "nba",
@@ -1951,7 +1919,34 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:4491570373",
+   "id": "esports:136578",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Ww vs Chaos Enforcers",
+   "home": "Chaos Enforcers",
+   "away": "Ww",
+   "startsAt": "2026-12-23T08:50:00.000+00:00",
+   "state": "current",
+   "markets": {
+    "h2h": {
+     "outcome": "Ww",
+     "bestOdds": 1.13,
+     "otherOdds": 5.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    1,
+    2
+   ],
+   "drawPossible": false
+  },
+  {
+   "id": "esports-poly:1071358971",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Spirit Academy vs Kalmychata",
@@ -1963,10 +1958,33 @@
    "markets": {
     "h2h": {
      "outcome": "Kalmychata",
-     "bestOdds": 1.527,
-     "otherOdds": 2.899,
+     "bestOdds": 1.316,
+     "otherOdds": 4.167,
      "bookCount": "1",
      "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:8046776516",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "ggsel vs Level UP",
+   "home": "Level UP",
+   "away": "ggsel",
+   "startsAt": "2026-12-23T18:00:00Z",
+   "pmUrl": "https://polymarket.com/event/dota2-lvlup1-ggs-2026-12-23",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "ggsel",
+     "bestOdds": 1.242,
+     "otherOdds": 5.128,
+     "bookCount": "1",
+     "favSide": "away",
      "source": "polymarket"
     }
    },
@@ -2028,8 +2046,8 @@
    "markets": {
     "h2h": {
      "outcome": "Ohio Bobcats",
-     "bestOdds": 1.391,
-     "otherOdds": 3.08,
+     "bestOdds": 1.377,
+     "otherOdds": 3.15,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2060,8 +2078,8 @@
    "markets": {
     "h2h": {
      "outcome": "Louisiana Ragin' Cajuns",
-     "bestOdds": 1.617,
-     "otherOdds": 2.36,
+     "bestOdds": 1.602,
+     "otherOdds": 2.4,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2070,7 +2088,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:2885588770",
+   "id": "esports-poly:6769595102",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "ggsel vs Yellow Submarine",
@@ -2082,8 +2100,8 @@
    "markets": {
     "h2h": {
      "outcome": "Yellow Submarine",
-     "bestOdds": 1.111,
-     "otherOdds": 10.0,
+     "bestOdds": 1.117,
+     "otherOdds": 9.524,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2157,7 +2175,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:1043261641",
+   "id": "esports-poly:9437047531",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Team Synapse vs HULIGANI",
@@ -2298,8 +2316,8 @@
    "markets": {
     "h2h": {
      "outcome": "Atlanta Hawks",
-     "bestOdds": 1.826,
-     "otherOdds": 2.02,
+     "bestOdds": 1.8,
+     "otherOdds": 2.06,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2620,7 +2638,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:4257722740",
+   "id": "esports-poly:2498820166",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Stray Club vs Rostikfacekid Club",
@@ -2921,8 +2939,8 @@
    "markets": {
     "h2h": {
      "outcome": "Dallas Mavericks",
-     "bestOdds": 1.461,
-     "otherOdds": 2.8,
+     "bestOdds": 1.446,
+     "otherOdds": 2.86,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -3049,8 +3067,8 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Texans",
-     "bestOdds": 1.267,
-     "otherOdds": 3.98,
+     "bestOdds": 1.285,
+     "otherOdds": 3.82,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -5073,8 +5091,8 @@
    "markets": {
     "h2h": {
      "outcome": "Braga",
-     "bestOdds": 1.667,
-     "otherOdds": 4.8,
+     "bestOdds": 1.625,
+     "otherOdds": 5.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -6297,8 +6315,8 @@
    "markets": {
     "h2h": {
      "outcome": "Lazio",
-     "bestOdds": 2.0,
-     "otherOdds": 3.1,
+     "bestOdds": 1.952,
+     "otherOdds": 3.2,
      "bookCount": "1",
      "favSide": "away"
     }
