@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T05:12:34.997344+00:00",
+ "generatedAt": "2026-12-23T05:43:23.384122+00:00",
  "games": [
   {
    "id": "ncaab:401921807",
@@ -842,7 +842,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:5872139067",
+   "id": "esports-poly:2750839453",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Team Synapse vs Zero Tenacity",
@@ -854,8 +854,8 @@
    "markets": {
     "h2h": {
      "outcome": "Zero Tenacity",
-     "bestOdds": 1.639,
-     "otherOdds": 2.564,
+     "bestOdds": 1.667,
+     "otherOdds": 2.5,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2766,11 +2766,11 @@
    "_cid": "401892993",
    "markets": {
     "h2h": {
-     "outcome": "Anaheim Ducks",
-     "bestOdds": 1.952,
-     "otherOdds": 5.7,
-     "bookCount": "2",
-     "favSide": "home"
+     "outcome": "Vegas Golden Knights",
+     "bestOdds": 1.87,
+     "otherOdds": 1.952,
+     "bookCount": "1",
+     "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892993/golden-knights-ducks",
@@ -2792,7 +2792,7 @@
    "homeId": "124292",
    "awayId": "18",
    "startsAt": "2026-12-23T02:40Z",
-   "state": "in",
+   "state": "post",
    "_path": "hockey/nhl",
    "_eid": "401892992",
    "_cid": "401892992",
@@ -2800,12 +2800,12 @@
     "h2h": {
      "outcome": "San Jose Sharks",
      "bestOdds": 1.82,
-     "otherOdds": 4.5,
-     "bookCount": "2",
+     "otherOdds": 2.02,
+     "bookCount": "1",
      "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401892992/sharks-kraken",
    "drawPossible": false
   },
   {
@@ -2824,7 +2824,7 @@
    "homeId": "30",
    "awayId": "2711",
    "startsAt": "2026-12-23T03:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401926775",
    "_cid": "401926775",
@@ -2837,7 +2837,7 @@
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926775/w-michigan-usc",
    "drawPossible": false
   },
   {
@@ -2856,7 +2856,7 @@
    "homeId": "331",
    "awayId": "265",
    "startsAt": "2026-12-23T03:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401920725",
    "_cid": "401920725",
@@ -2869,39 +2869,7 @@
      "favSide": "away"
     }
    },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401920127",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Cal Poly Mustangs @ UNLV Rebels",
-   "home": "UNLV Rebels",
-   "away": "Cal Poly Mustangs",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/13.png",
-   "homeAbbr": "UNLV",
-   "awayAbbr": "CP",
-   "homeLoc": "UNLV",
-   "awayLoc": "Cal Poly",
-   "homeId": "2439",
-   "awayId": "13",
-   "startsAt": "2026-12-23T03:00Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401920127",
-   "_cid": "401920127",
-   "markets": {
-    "h2h": {
-     "outcome": "UNLV Rebels",
-     "bestOdds": 1.147,
-     "otherOdds": 6.05,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920127/cal-poly-unlv",
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920725/washington-st-e-washington",
    "drawPossible": false
   },
   {
@@ -2934,6 +2902,38 @@
     }
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920303/n-dakota-st-csu-northridge",
+   "drawPossible": false
+  },
+  {
+   "id": "ncaab:401920127",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Cal Poly Mustangs @ UNLV Rebels",
+   "home": "UNLV Rebels",
+   "away": "Cal Poly Mustangs",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/13.png",
+   "homeAbbr": "UNLV",
+   "awayAbbr": "CP",
+   "homeLoc": "UNLV",
+   "awayLoc": "Cal Poly",
+   "homeId": "2439",
+   "awayId": "13",
+   "startsAt": "2026-12-23T03:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401920127",
+   "_cid": "401920127",
+   "markets": {
+    "h2h": {
+     "outcome": "UNLV Rebels",
+     "bestOdds": 1.147,
+     "otherOdds": 6.05,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920127/cal-poly-unlv",
    "drawPossible": false
   },
   {
@@ -3024,7 +3024,7 @@
     "h2h": {
      "outcome": "Dallas Mavericks",
      "bestOdds": 1.654,
-     "otherOdds": 4.04,
+     "otherOdds": 12.0,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -3055,9 +3055,9 @@
    "markets": {
     "h2h": {
      "outcome": "Hawai'i Rainbow Warriors",
-     "bestOdds": 1.017,
+     "bestOdds": 1.029,
      "otherOdds": 25.0,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "home"
     }
    },
@@ -3065,7 +3065,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:5878841641",
+   "id": "esports-poly:5810590221",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Young27 vs WW Team",
@@ -3077,8 +3077,8 @@
    "markets": {
     "h2h": {
      "outcome": "WW Team",
-     "bestOdds": 1.681,
-     "otherOdds": 2.469,
+     "bestOdds": 1.709,
+     "otherOdds": 2.41,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -3088,7 +3088,30 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:9540511347",
+   "id": "esports-poly:6097062955",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Elimai Esports vs LUNTIKI",
+   "home": "LUNTIKI",
+   "away": "Elimai Esports",
+   "startsAt": "2026-12-23T12:00:00Z",
+   "pmUrl": "https://polymarket.com/event/cs2-lun-eli3-2026-12-23",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "LUNTIKI",
+     "bestOdds": 1.156,
+     "otherOdds": 7.407,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:6143105771",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "DNK vs alienn academy",
@@ -3100,8 +3123,8 @@
    "markets": {
     "h2h": {
      "outcome": "alienn academy",
-     "bestOdds": 1.98,
-     "otherOdds": 2.02,
+     "bestOdds": 1.942,
+     "otherOdds": 2.062,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -3111,7 +3134,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:7399986684",
+   "id": "esports-poly:414315380",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Legends Gaming vs Spirit Academy",
@@ -3122,11 +3145,11 @@
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "Spirit Academy",
-     "bestOdds": 2.0,
-     "otherOdds": 2.0,
+     "outcome": "Legends Gaming",
+     "bestOdds": 1.852,
+     "otherOdds": 2.174,
      "bookCount": "1",
-     "favSide": "home",
+     "favSide": "away",
      "source": "polymarket"
     }
    },
@@ -3134,7 +3157,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:1267519614",
+   "id": "esports-poly:6949851187",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "NAVI Junior vs Fire Flux Esports",
@@ -3253,7 +3276,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:5500792691",
+   "id": "esports-poly:3045929759",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "ggsel vs Yellow Submarine",
@@ -3298,8 +3321,8 @@
    "markets": {
     "h2h": {
      "outcome": "UConn Huskies",
-     "bestOdds": 1.074,
-     "otherOdds": 10.0,
+     "bestOdds": 1.07,
+     "otherOdds": 10.3,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3340,7 +3363,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:7636760486",
+   "id": "esports-poly:7402682002",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Team Synapse vs HULIGANI",
@@ -3352,8 +3375,8 @@
    "markets": {
     "h2h": {
      "outcome": "HULIGANI",
-     "bestOdds": 1.724,
-     "otherOdds": 2.381,
+     "bestOdds": 1.626,
+     "otherOdds": 2.597,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -4273,8 +4296,8 @@
    "markets": {
     "h2h": {
      "outcome": "Chicago Bears",
-     "bestOdds": 1.549,
-     "otherOdds": 2.53,
+     "bestOdds": 1.562,
+     "otherOdds": 2.5,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -5281,8 +5304,8 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bengals",
-     "bestOdds": 1.304,
-     "otherOdds": 3.66,
+     "bestOdds": 1.309,
+     "otherOdds": 3.62,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -5666,7 +5689,7 @@
     "h2h": {
      "outcome": "Minnesota Vikings",
      "bestOdds": 1.312,
-     "otherOdds": 3.6,
+     "otherOdds": 3.59,
      "bookCount": "1",
      "favSide": "home"
     }
