@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T17:33:03.231824+00:00",
+ "generatedAt": "2026-12-23T18:03:57.467804+00:00",
  "picks": [],
  "alerts": [
   {
@@ -87,7 +87,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.69 \u2192 1.46 (+16%) \u2014 market confirming"
+    "Steam: favourite shortened 1.69 \u2192 1.44 (+18%) \u2014 market confirming"
    ]
   },
   {
@@ -108,7 +108,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.65 \u2192 1.46 (+13%) \u2014 market confirming"
+    "Steam: favourite shortened 1.65 \u2192 1.44 (+15%) \u2014 market confirming"
    ]
   },
   {
@@ -133,7 +133,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8948189063",
+   "gameId": "esports-poly:8887818065",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -154,13 +154,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:1996768016",
+   "gameId": "esports-poly:5353298849",
    "match": "MODUS vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -185,7 +186,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9177615535",
+   "gameId": "esports-poly:5023480973",
    "match": "Spirit Academy vs Team Synapse",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -300,7 +301,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8267866427",
+   "gameId": "esports-poly:9520669564",
    "match": "Stray Club vs Rostikfacekid Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -456,7 +457,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9791904861",
+   "gameId": "esports-poly:3209727028",
    "match": "LUNTIKI vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -788,6 +789,16 @@
    ]
   },
   {
+   "gameId": "nhl:401892994",
+   "match": "Tampa Bay Lightning @ Florida Panthers",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nhl:401892995",
    "match": "New York Islanders @ Boston Bruins",
    "league": "NHL",
@@ -808,6 +819,16 @@
    ]
   },
   {
+   "gameId": "nhl:401892997",
+   "match": "Toronto Maple Leafs @ Montreal Canadiens",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nhl:401892999",
    "match": "Pittsburgh Penguins @ Carolina Hurricanes",
    "league": "NHL",
@@ -816,6 +837,26 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nhl:401893000",
+   "match": "Detroit Red Wings @ Nashville Predators",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401893001",
+   "match": "Winnipeg Jets @ Minnesota Wild",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -852,6 +893,26 @@
   {
    "gameId": "nhl:401893002",
    "match": "Vancouver Canucks @ Calgary Flames",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401893003",
+   "match": "Utah Mammoth @ Los Angeles Kings",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401893004",
+   "match": "Vegas Golden Knights @ San Jose Sharks",
    "league": "NHL",
    "severity": 1,
    "signal": "integrity_watch",
