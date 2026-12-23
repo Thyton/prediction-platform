@@ -1,70 +1,6 @@
 {
- "generatedAt": "2026-12-23T12:24:08.343976+00:00",
+ "generatedAt": "2026-12-23T12:54:50.263951+00:00",
  "games": [
-  {
-   "id": "ncaab:401911831",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Mercer Bears @ Tennessee Tech Golden Eagles",
-   "home": "Tennessee Tech Golden Eagles",
-   "away": "Mercer Bears",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png",
-   "homeAbbr": "TNTC",
-   "awayAbbr": "MER",
-   "homeLoc": "Tennessee Tech",
-   "awayLoc": "Mercer",
-   "homeId": "2635",
-   "awayId": "2382",
-   "startsAt": "2026-12-23T00:30Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401911831",
-   "_cid": "401911831",
-   "markets": {
-    "h2h": {
-     "outcome": "Tennessee Tech Golden Eagles",
-     "bestOdds": 1.111,
-     "otherOdds": 7.4,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911831/mercer-tennessee-tech",
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401911478",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "UC San Diego Tritons @ San José State Spartans",
-   "home": "San José State Spartans",
-   "away": "UC San Diego Tritons",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/28.png",
-   "homeAbbr": "SJSU",
-   "awayAbbr": "UCSD",
-   "homeLoc": "San José State",
-   "awayLoc": "UC San Diego",
-   "homeId": "23",
-   "awayId": "28",
-   "startsAt": "2026-12-23T00:30Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401911478",
-   "_cid": "401911478",
-   "markets": {
-    "h2h": {
-     "outcome": "San José State Spartans",
-     "bestOdds": 1.274,
-     "otherOdds": 3.9,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911478/uc-san-diego-san-jose-st",
-   "drawPossible": false
-  },
   {
    "id": "nba:401910170",
    "sport": "nba",
@@ -1234,6 +1170,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135676",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Natus Vincere Junior vs Fire Flux",
+   "home": "Fire Flux",
+   "away": "Natus Vincere Junior",
+   "startsAt": "2026-12-23T09:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Fire Flux",
+     "bestOdds": 1.003,
+     "otherOdds": 12.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 5,
+   "mapScore": [
+    3,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "esports:136472",
    "sport": "esports",
    "league": "Esports",
@@ -1252,7 +1215,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:2297052829",
+   "id": "esports-poly:6489882745",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Spirit Academy vs Kalmychata",
@@ -1264,33 +1227,10 @@
    "markets": {
     "h2h": {
      "outcome": "Kalmychata",
-     "bestOdds": 1.439,
-     "otherOdds": 3.279,
+     "bestOdds": 1.493,
+     "otherOdds": 3.03,
      "bookCount": "1",
      "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:3470861093",
-   "sport": "esports",
-   "league": "Esports · Dota 2",
-   "match": "ggsel vs Level UP",
-   "home": "Level UP",
-   "away": "ggsel",
-   "startsAt": "2026-12-23T18:00:00Z",
-   "pmUrl": "https://polymarket.com/event/dota2-lvlup1-ggs-2026-12-23",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "ggsel",
-     "bestOdds": 1.143,
-     "otherOdds": 8.0,
-     "bookCount": "1",
-     "favSide": "away",
      "source": "polymarket"
     }
    },
@@ -1328,6 +1268,75 @@
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920874/njit-wagner",
    "drawPossible": false
+  },
+  {
+   "id": "esports-poly:671466615",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "Legends Gaming vs Team Lynx",
+   "home": "Team Lynx",
+   "away": "Legends Gaming",
+   "startsAt": "2026-12-23T18:10:00Z",
+   "pmUrl": "https://polymarket.com/event/dota2-lynx-legend1-2026-12-23",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Team Lynx",
+     "bestOdds": 1.282,
+     "otherOdds": 4.545,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:9391432801",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "WW Team vs DEPO",
+   "home": "DEPO",
+   "away": "WW Team",
+   "startsAt": "2026-12-23T18:15:00Z",
+   "pmUrl": "https://polymarket.com/event/cs2-dep-ww-2026-12-23",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "WW Team",
+     "bestOdds": 1.17,
+     "otherOdds": 6.897,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:2075073295",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Invicta vs VOIT",
+   "home": "VOIT",
+   "away": "Invicta",
+   "startsAt": "2026-12-23T18:25:00Z",
+   "pmUrl": "https://polymarket.com/event/cs2-voit-invict1-2026-12-23",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Invicta",
+     "bestOdds": 1.481,
+     "otherOdds": 3.077,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "ncaab:401928827",
@@ -1394,7 +1403,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:8068493587",
+   "id": "esports-poly:8563120403",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "ggsel vs Yellow Submarine",
@@ -1406,8 +1415,8 @@
    "markets": {
     "h2h": {
      "outcome": "Yellow Submarine",
-     "bestOdds": 1.117,
-     "otherOdds": 9.524,
+     "bestOdds": 1.124,
+     "otherOdds": 9.091,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1481,7 +1490,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:2404998886",
+   "id": "esports-poly:4791056958",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Team Synapse vs HULIGANI",
@@ -1806,8 +1815,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Antonio Spurs",
-     "bestOdds": 1.191,
-     "otherOdds": 4.98,
+     "bestOdds": 1.203,
+     "otherOdds": 4.77,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1944,7 +1953,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:5800985082",
+   "id": "esports-poly:7367274726",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Stray Club vs Rostikfacekid Club",
@@ -1956,8 +1965,8 @@
    "markets": {
     "h2h": {
      "outcome": "Rostikfacekid Club",
-     "bestOdds": 1.739,
-     "otherOdds": 2.353,
+     "bestOdds": 1.695,
+     "otherOdds": 2.439,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2661,7 +2670,7 @@
    "markets": {
     "h2h": {
      "outcome": "Aston Villa",
-     "bestOdds": 2.15,
+     "bestOdds": 2.2,
      "otherOdds": 3.25,
      "bookCount": "1",
      "favSide": "home"
@@ -2693,8 +2702,8 @@
    "markets": {
     "h2h": {
      "outcome": "Bolton Wanderers",
-     "bestOdds": 2.25,
-     "otherOdds": 2.9,
+     "bestOdds": 2.3,
+     "otherOdds": 2.95,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2725,8 +2734,8 @@
    "markets": {
     "h2h": {
      "outcome": "Middlesbrough",
-     "bestOdds": 2.15,
-     "otherOdds": 3.15,
+     "bestOdds": 2.2,
+     "otherOdds": 3.2,
      "bookCount": "1",
      "favSide": "away"
     }
