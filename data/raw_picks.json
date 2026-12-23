@@ -1,38 +1,7 @@
 {
- "generatedAt": "2026-12-23T09:50:14.285573+00:00",
+ "generatedAt": "2026-12-23T10:21:01.561827+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "esports-poly:5359626059",
-   "match": "Team Synapse vs Zero Tenacity",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401917587",
-   "match": "Portland Pilots @ Long Beach State Beach",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaaf:401874410",
-   "match": "Toledo Rockets @ Georgia Southern Eagles",
-   "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401921813",
    "match": "Louisiana Ragin' Cajuns @ LSU Tigers",
@@ -715,13 +684,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:5774361673",
-   "match": "NAVI Junior vs Fire Flux Esports",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "gameId": "esports:136583",
+   "match": "Luntiki vs Dnk",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -755,7 +725,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6537778545",
+   "gameId": "esports-poly:3254565855",
    "match": "ggsel vs Yellow Submarine",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -787,7 +757,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3095281036",
+   "gameId": "esports-poly:4455744260",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -928,6 +898,16 @@
    "gameId": "ncaaf:401915245",
    "match": "Stanford Cardinal @ Oregon State Beavers",
    "league": "NCAAF",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1343528597",
+   "match": "Stray Club vs Rostikfacekid Club",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
