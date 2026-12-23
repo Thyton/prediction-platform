@@ -1,18 +1,7 @@
 {
- "generatedAt": "2026-12-23T17:02:13.553854+00:00",
+ "generatedAt": "2026-12-23T17:33:03.231824+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "esports:136583",
-   "match": "Luntiki vs Dnk",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "esports:136577",
    "match": "Young27 vs Depo Uz",
@@ -80,6 +69,17 @@
    ]
   },
   {
+   "gameId": "esports:136585",
+   "match": "Ww vs Luntiki",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401920874",
    "match": "NJIT Highlanders @ Wagner Seahawks",
    "league": "NCAAB",
@@ -87,7 +87,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.69 \u2192 1.49 (+14%) \u2014 market confirming"
+    "Steam: favourite shortened 1.69 \u2192 1.46 (+16%) \u2014 market confirming"
    ]
   },
   {
@@ -133,35 +133,13 @@
    ]
   },
   {
-   "gameId": "esports-poly:4142712449",
-   "match": "Stariy Bog Club vs GPK Club",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:8909559479",
+   "gameId": "esports-poly:8948189063",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:4074513228",
-   "match": "Rostikfacekid Club vs Recrent Club",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -173,6 +151,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1996768016",
+   "match": "MODUS vs Zero Tenacity",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -190,6 +178,16 @@
    "gameId": "ncaab:401917589",
    "match": "Santa Clara Broncos @ Oregon State Beavers",
    "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:9177615535",
+   "match": "Spirit Academy vs Team Synapse",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -302,7 +300,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3093191632",
+   "gameId": "esports-poly:8267866427",
    "match": "Stray Club vs Rostikfacekid Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -458,7 +456,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3480552238",
+   "gameId": "esports-poly:9791904861",
    "match": "LUNTIKI vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -790,6 +788,37 @@
    ]
   },
   {
+   "gameId": "nhl:401892995",
+   "match": "New York Islanders @ Boston Bruins",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892996",
+   "match": "New Jersey Devils @ Buffalo Sabres",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401892999",
+   "match": "Pittsburgh Penguins @ Carolina Hurricanes",
+   "league": "NHL",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaaf:401874422",
    "match": "Minnesota Golden Gophers @ UCF Knights",
    "league": "NCAAF",
@@ -808,6 +837,26 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nhl:401892998",
+   "match": "Columbus Blue Jackets @ Washington Capitals",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nhl:401893002",
+   "match": "Vancouver Canucks @ Calgary Flames",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
