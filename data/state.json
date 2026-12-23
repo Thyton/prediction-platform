@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T20:07:50.193130+00:00",
+ "generatedAt": "2026-12-23T20:38:32.717027+00:00",
  "picks": [],
  "alerts": [
   {
@@ -106,8 +106,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.57 \u2192 1.42 (+11%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -132,7 +131,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7263537554",
+   "gameId": "esports-poly:70651163",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -167,16 +166,6 @@
    "gameId": "ncaab:401917589",
    "match": "Santa Clara Broncos @ Oregon State Beavers",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:2904478347",
-   "match": "Spirit Academy vs Team Synapse",
-   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -343,23 +332,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:4533704081",
-   "match": "Rostik999 Club vs Cooman Club",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:2255799763",
+   "gameId": "esports-poly:9919102458",
    "match": "Stray Club vs Rostikfacekid Club",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -456,7 +436,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9579262063",
+   "gameId": "esports-poly:6226391785",
    "match": "LUNTIKI vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
