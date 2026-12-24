@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-24T15:12:42.161887+00:00",
+ "generatedAt": "2026-12-24T15:43:36.203672+00:00",
  "picks": [],
  "alerts": [
   {
-   "gameId": "nba:401910186",
-   "match": "Golden State Warriors @ LA Clippers",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "gameId": "esports:136587",
+   "match": "Ww vs Elimai",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.59 \u2192 1.46 (+9%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports:136587",
-   "match": "Ww vs Elimai",
+   "gameId": "esports:136588",
+   "match": "Young27 vs Luntiki",
    "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -35,7 +35,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:3474117671",
+   "gameId": "esports-poly:5308713256",
+   "match": "Team Shadowkek vs Team Aunkere",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5522474603",
    "match": "Kalmychata vs Froglings",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -52,7 +62,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.77 \u2192 1.62 (+9%) \u2014 market confirming"
+    "Steam: favourite shortened 1.77 \u2192 1.60 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -77,7 +87,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7772153706",
+   "gameId": "esports-poly:271465057",
    "match": "LUNTIKI vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
