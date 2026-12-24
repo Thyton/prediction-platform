@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T00:15:51.859658+00:00",
+ "generatedAt": "2026-12-24T00:46:47.575879+00:00",
  "picks": [],
  "alerts": [
   {
@@ -76,7 +76,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3394907424",
+   "gameId": "esports-poly:7457809174",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -92,7 +92,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -114,7 +114,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -134,8 +134,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.74 \u2192 1.60 (+8%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -178,7 +177,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -218,10 +217,11 @@
    "gameId": "ncaaf:401915245",
    "match": "Stanford Cardinal @ Oregon State Beavers",
    "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.80 \u2192 2.02 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -329,7 +329,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1522899711",
+   "gameId": "esports-poly:8472631039",
    "match": "Young27 vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -339,7 +339,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4591876864",
+   "gameId": "esports-poly:9879743855",
    "match": "Cooman Club vs Koma Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -390,7 +390,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5304961518",
+   "gameId": "esports-poly:9155458624",
    "match": "LUNTIKI vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
