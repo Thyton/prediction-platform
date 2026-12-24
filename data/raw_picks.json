@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T00:46:47.575879+00:00",
+ "generatedAt": "2026-12-24T01:17:47.668788+00:00",
  "picks": [],
  "alerts": [
   {
@@ -76,7 +76,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7457809174",
+   "gameId": "esports-poly:1473169820",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -97,24 +97,24 @@
    ]
   },
   {
-   "gameId": "ncaab:401920576",
-   "match": "Marquette Golden Eagles @ Butler Bulldogs",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "ncaab:401917589",
    "match": "Santa Clara Broncos @ Oregon State Beavers",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401920576",
+   "match": "Marquette Golden Eagles @ Butler Bulldogs",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -131,10 +131,11 @@
    "gameId": "nba:401910173",
    "match": "Charlotte Hornets @ Orlando Magic",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.70 \u2192 2.06 (-18%) \u2014 money moving the other way"
    ]
   },
   {
@@ -166,7 +167,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -178,7 +179,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.18 \u2192 1.59 (-26%) \u2014 money moving the other way"
    ]
   },
   {
@@ -188,7 +189,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -199,8 +200,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.33 \u2192 1.50 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -210,7 +211,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -231,7 +232,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -241,7 +242,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -252,8 +253,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.89 \u2192 1.71 (+10%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -263,7 +263,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -274,7 +274,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -329,7 +329,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8472631039",
+   "gameId": "esports-poly:4677944571",
    "match": "Young27 vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -339,7 +339,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9879743855",
+   "gameId": "esports-poly:4815484037",
    "match": "Cooman Club vs Koma Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -390,7 +390,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9155458624",
+   "gameId": "esports-poly:8826633429",
    "match": "LUNTIKI vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
