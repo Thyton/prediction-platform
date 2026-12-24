@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T20:20:43.784823+00:00",
+ "generatedAt": "2026-12-24T20:51:33.176298+00:00",
  "picks": [],
  "alerts": [
   {
@@ -54,16 +54,6 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:4883744857",
-   "match": "Team OverDrive vs Team chopper",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -666,10 +656,11 @@
    "gameId": "nfl:401873148",
    "match": "Arizona Cardinals @ New Orleans Saints",
    "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
