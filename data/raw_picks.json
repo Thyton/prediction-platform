@@ -1,17 +1,7 @@
 {
- "generatedAt": "2026-12-24T08:30:12.609506+00:00",
+ "generatedAt": "2026-12-24T09:01:15.623752+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401929173",
-   "match": "New Mexico Lobos @ Boise State Broncos",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaaf:401874413",
    "match": "UTSA Roadrunners @ Air Force Falcons",
@@ -257,17 +247,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:9606196289",
+   "gameId": "esports-poly:7967705262",
    "match": "4Pirates vs Spirit Academy",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:1157280260",
+   "gameId": "esports-poly:3015785985",
    "match": "potn9ki vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -278,7 +269,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4203382862",
+   "gameId": "esports-poly:7299038463",
    "match": "WW Team vs Elimai Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -288,7 +279,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2673822788",
+   "gameId": "esports-poly:5766793652",
    "match": "Young27 vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -336,11 +327,11 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.75 \u2192 1.56 (+12%) \u2014 market confirming"
+    "Steam: favourite shortened 1.75 \u2192 1.58 (+11%) \u2014 market confirming"
    ]
   },
   {
-   "gameId": "esports-poly:6799557682",
+   "gameId": "esports-poly:6691537935",
    "match": "LUNTIKI vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -397,7 +388,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.61 \u2192 1.49 (+8%) \u2014 market confirming"
    ]
   },
   {
