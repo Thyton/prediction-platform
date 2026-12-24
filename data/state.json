@@ -1,18 +1,7 @@
 {
- "generatedAt": "2026-12-24T01:48:50.432343+00:00",
+ "generatedAt": "2026-12-24T02:19:37.271563+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "esports:136586",
-   "match": "Elimai vs Young27",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "esports:136585",
    "match": "Ww vs Luntiki",
@@ -76,7 +65,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7975335931",
+   "gameId": "esports-poly:7745017438",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -124,7 +113,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -135,7 +124,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.70 \u2192 2.40 (-29%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.68 \u2192 2.40 (-30%) \u2014 money moving the other way"
    ]
   },
   {
@@ -168,7 +157,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.24 \u2192 2.00 (-38%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -190,7 +179,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.30 \u2192 2.00 (-35%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.30 \u2192 2.76 (-53%) \u2014 money moving the other way"
    ]
   },
   {
@@ -201,7 +190,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.38 \u2192 1.71 (-20%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.40 \u2192 2.98 (-53%) \u2014 money moving the other way"
    ]
   },
   {
@@ -222,7 +211,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.80 \u2192 2.02 (-11%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.85 \u2192 2.02 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -286,27 +275,29 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "ncaaf:401874414",
    "match": "Liberty Flames @ New Mexico Lobos",
    "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.62 \u2192 1.94 (-17%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nba:401910184",
    "match": "Denver Nuggets @ Los Angeles Lakers",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.52 \u2192 1.68 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -330,7 +321,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:829650966",
+   "gameId": "esports-poly:450569991",
    "match": "potn9ki vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -341,7 +332,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2528813258",
+   "gameId": "esports-poly:701588925",
    "match": "Young27 vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -351,7 +342,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6391203542",
+   "gameId": "esports-poly:3889463923",
    "match": "Cooman Club vs Koma Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -402,7 +393,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2763051582",
+   "gameId": "esports-poly:7410760785",
    "match": "LUNTIKI vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
