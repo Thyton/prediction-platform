@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T04:54:04.558554+00:00",
+ "generatedAt": "2026-12-24T05:24:58.346973+00:00",
  "picks": [],
  "alerts": [
   {
@@ -262,8 +262,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.59 \u2192 2.05 (-22%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.65 \u2192 1.80 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -274,7 +274,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.54 \u2192 2.25 (-32%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.58 \u2192 2.25 (-30%) \u2014 money moving the other way"
    ]
   },
   {
@@ -295,11 +295,11 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.53 \u2192 2.80 (-45%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.57 \u2192 1.91 (-18%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "esports-poly:4333480084",
+   "gameId": "esports-poly:7543493996",
    "match": "potn9ki vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -310,7 +310,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8387470222",
+   "gameId": "esports-poly:5012812178",
    "match": "Young27 vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -320,7 +320,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8277730527",
+   "gameId": "esports-poly:5523807452",
    "match": "Cooman Club vs Koma Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -368,11 +368,11 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.75 \u2192 1.61 (+9%) \u2014 market confirming"
+    "Steam: favourite shortened 1.75 \u2192 1.62 (+8%) \u2014 market confirming"
    ]
   },
   {
-   "gameId": "esports-poly:8080378909",
+   "gameId": "esports-poly:2826612861",
    "match": "LUNTIKI vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -409,6 +409,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401909099",
+   "match": "Philadelphia 76ers @ Los Angeles Lakers",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.35 \u2192 1.60 (-16%) \u2014 money moving the other way"
    ]
   },
   {
