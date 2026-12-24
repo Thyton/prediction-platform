@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T01:17:54.790146+00:00",
+ "generatedAt": "2026-12-24T01:48:50.432343+00:00",
  "picks": [],
  "alerts": [
   {
@@ -76,7 +76,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1473169820",
+   "gameId": "esports-poly:7975335931",
    "match": "Team Synapse vs HULIGANI",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -97,16 +97,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401917589",
-   "match": "Santa Clara Broncos @ Oregon State Beavers",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaab:401920576",
    "match": "Marquette Golden Eagles @ Butler Bulldogs",
    "league": "NCAAB",
@@ -115,6 +105,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401917589",
+   "match": "Santa Clara Broncos @ Oregon State Beavers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -135,7 +135,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.70 \u2192 2.06 (-18%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.70 \u2192 2.40 (-29%) \u2014 money moving the other way"
    ]
   },
   {
@@ -156,7 +156,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -168,7 +168,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.24 \u2192 2.00 (-38%) \u2014 money moving the other way"
    ]
   },
   {
@@ -179,7 +179,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.18 \u2192 1.59 (-26%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -190,7 +190,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.30 \u2192 2.00 (-35%) \u2014 money moving the other way"
    ]
   },
   {
@@ -201,7 +201,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.33 \u2192 1.50 (-11%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.38 \u2192 1.71 (-20%) \u2014 money moving the other way"
    ]
   },
   {
@@ -253,7 +253,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Steam: favourite shortened 1.89 \u2192 1.74 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -329,7 +330,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:4677944571",
+   "gameId": "esports-poly:829650966",
+   "match": "potn9ki vs Zero Tenacity",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:2528813258",
    "match": "Young27 vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -339,7 +351,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4815484037",
+   "gameId": "esports-poly:6391203542",
    "match": "Cooman Club vs Koma Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -390,7 +402,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8826633429",
+   "gameId": "esports-poly:2763051582",
    "match": "LUNTIKI vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
