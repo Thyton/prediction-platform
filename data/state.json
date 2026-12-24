@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:19:08.922957+00:00",
+ "generatedAt": "2026-12-24T19:50:07.721114+00:00",
  "picks": [],
  "alerts": [
   {
@@ -31,7 +31,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -46,8 +46,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:6353896166",
+   "gameId": "esports-poly:516360795",
    "match": "CyberHero vs Natus Vincere",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:2543581307",
+   "match": "Stray Club vs Recrent Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -68,7 +78,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4373418180",
+   "gameId": "esports-poly:2465365127",
    "match": "Team OverDrive vs Team chopper",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -84,7 +94,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.62 \u2192 1.49 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -125,7 +136,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.35 \u2192 1.67 (-19%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.33 \u2192 1.67 (-20%) \u2014 money moving the other way"
    ]
   },
   {
@@ -135,8 +146,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.61 \u2192 1.47 (+10%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
