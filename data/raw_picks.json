@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T23:07:26.228385+00:00",
+ "generatedAt": "2026-12-25T23:38:24.018299+00:00",
  "picks": [],
  "alerts": [
   {
@@ -106,7 +106,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9154473897",
+   "gameId": "esports-poly:9800501312",
    "match": "Morningstar vs Lynn Vision",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -114,6 +114,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:2497863738",
+   "match": "Wept Xyloid Melancholy vs 5star",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -240,10 +250,11 @@
    "gameId": "eng2:401880070",
    "match": "Derby County @ Preston North End",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.40 \u2192 2.65 (-9%) \u2014 money moving the other way"
    ]
   },
   {
