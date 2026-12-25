@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T15:23:59.710754+00:00",
+ "generatedAt": "2026-12-25T15:54:47.181725+00:00",
  "picks": [],
  "alerts": [
   {
@@ -10,6 +10,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports:136442",
+   "match": "Luntiki vs Ww",
+   "league": "Esports",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -53,7 +64,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6202795363",
+   "gameId": "esports-poly:3225258963",
    "match": "Young27 vs Team Nemesis",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -64,7 +75,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7828777507",
+   "gameId": "esports-poly:8571821836",
    "match": "Natus Vincere vs Kalmychata",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -82,7 +93,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.60 \u2192 1.88 (-15%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.67 \u2192 1.91 (-12%) \u2014 money moving the other way"
    ]
   },
   {
