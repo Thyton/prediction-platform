@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T03:02:41.946303+00:00",
+ "generatedAt": "2026-12-25T03:33:39.939896+00:00",
  "picks": [],
  "alerts": [
   {
@@ -19,33 +19,21 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nfl:401873140",
    "match": "Houston Texans @ Philadelphia Eagles",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
-   "gameId": "esports-poly:1061559356",
-   "match": "DQZS vs Lynn Vision",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:8885485956",
+   "gameId": "esports-poly:492554672",
    "match": "Wept Xyloid Melancholy vs The Huns Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -55,7 +43,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9794694123",
+   "gameId": "esports-poly:7766419469",
    "match": "LEGION vs RISE",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -76,7 +64,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8558855246",
+   "gameId": "esports-poly:3494090655",
    "match": "LUNTIKI vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -106,7 +94,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7471400150",
+   "gameId": "esports-poly:3924194273",
    "match": "Young27 vs Team Nemesis",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
