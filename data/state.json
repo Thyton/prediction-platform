@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T19:31:01.715006+00:00",
+ "generatedAt": "2026-12-25T20:01:46.241077+00:00",
  "picks": [],
  "alerts": [
   {
@@ -41,7 +41,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -51,7 +51,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -61,7 +61,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -86,20 +86,19 @@
    ]
   },
   {
-   "gameId": "esports-poly:7509397078",
-   "match": "CyberHero vs Froglings",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "nba:401909100",
    "match": "Oklahoma City Thunder @ Minnesota Timberwolves",
    "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:4206429170",
+   "match": "Stariy Bog Club vs Rostikfacekid Club",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -117,7 +116,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7154694401",
+   "gameId": "esports-poly:434539083",
    "match": "Monaspa vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -654,11 +653,10 @@
    "gameId": "nfl:401873148",
    "match": "Arizona Cardinals @ New Orleans Saints",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
