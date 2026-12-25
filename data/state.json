@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T18:29:00.971217+00:00",
+ "generatedAt": "2026-12-25T18:59:55.684029+00:00",
  "picks": [],
  "alerts": [
   {
@@ -40,7 +40,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -75,17 +75,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7199602964",
-   "match": "Monaspa vs Zero Tenacity",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:3535494082",
+   "gameId": "esports-poly:9824018543",
    "match": "CyberHero vs Froglings",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -108,6 +98,16 @@
    "gameId": "nfl:401873143",
    "match": "Los Angeles Rams @ Seattle Seahawks",
    "league": "NFL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:2717940344",
+   "match": "Monaspa vs Zero Tenacity",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -642,10 +642,11 @@
    "gameId": "nfl:401873148",
    "match": "Arizona Cardinals @ New Orleans Saints",
    "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
