@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T20:01:39.570578+00:00",
+ "generatedAt": "2026-12-25T20:32:46.651653+00:00",
  "picks": [],
  "alerts": [
   {
@@ -96,29 +96,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:4206429170",
-   "match": "Stariy Bog Club vs Rostikfacekid Club",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "nfl:401873143",
    "match": "Los Angeles Rams @ Seattle Seahawks",
    "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:434539083",
-   "match": "Monaspa vs Zero Tenacity",
-   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -134,6 +114,17 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Steam: favourite shortened 1.87 \u2192 1.54 (+21%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5570276927",
+   "match": "Morningstar vs Lynn Vision",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
