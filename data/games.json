@@ -1,24 +1,6 @@
 {
- "generatedAt": "2026-12-25T16:56:24.325809+00:00",
+ "generatedAt": "2026-12-25T17:27:13.792310+00:00",
  "games": [
-  {
-   "id": "esports:135918",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Beast Gaming vs 5star Esports",
-   "home": "5star Esports",
-   "away": "Beast Gaming",
-   "startsAt": "2026-12-25T05:15:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
-   "drawPossible": false
-  },
   {
    "id": "esports:135914",
    "sport": "esports",
@@ -143,20 +125,20 @@
    "homeId": "18",
    "awayId": "24",
    "startsAt": "2026-12-25T17:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/nba",
    "_eid": "401909097",
    "_cid": "401909097",
    "markets": {
     "h2h": {
      "outcome": "San Antonio Spurs",
-     "bestOdds": 1.541,
+     "bestOdds": 1.694,
      "otherOdds": 2.55,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "away"
     }
    },
-   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -246,37 +228,14 @@
    "markets": {
     "h2h": {
      "outcome": "Buffalo Bills",
-     "bestOdds": 1.588,
-     "otherOdds": 2.43,
+     "bestOdds": 1.599,
+     "otherOdds": 2.4,
      "bookCount": "1",
      "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
    "drawPossible": false
-  },
-  {
-   "id": "esports-poly:3206896983",
-   "sport": "esports",
-   "league": "Esports · Dota 2",
-   "match": "4Pirates vs Yellow Submarine",
-   "home": "Yellow Submarine",
-   "away": "4Pirates",
-   "startsAt": "2026-12-25T22:00:00Z",
-   "pmUrl": "https://polymarket.com/event/dota2-yes-4p-2026-12-24",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Yellow Submarine",
-     "bestOdds": 1.047,
-     "otherOdds": 22.222,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
   },
   {
    "id": "nba:401909099",
@@ -300,41 +259,18 @@
    "_cid": "401909099",
    "markets": {
     "h2h": {
-     "outcome": "Philadelphia 76ers",
-     "bestOdds": 1.909,
-     "otherOdds": 1.926,
+     "outcome": "Los Angeles Lakers",
+     "bestOdds": 1.893,
+     "otherOdds": 1.952,
      "bookCount": "1",
-     "favSide": "away"
+     "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401909099/76ers-lakers",
    "drawPossible": false
   },
   {
-   "id": "esports-poly:7481609190",
-   "sport": "esports",
-   "league": "Esports · Dota 2",
-   "match": "NS Club vs Rostik999 Club",
-   "home": "Rostik999 Club",
-   "away": "NS Club",
-   "startsAt": "2026-12-25T22:10:00Z",
-   "pmUrl": "https://polymarket.com/event/dota2-rostik1-nsclub-2026-12-25",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "NS Club",
-     "bestOdds": 1.058,
-     "otherOdds": 18.182,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
-   "id": "esports-poly:3643149738",
+   "id": "esports-poly:9393351548",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Young27 vs Team Nemesis",
@@ -345,9 +281,32 @@
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "Team Nemesis",
-     "bestOdds": 1.37,
-     "otherOdds": 3.704,
+     "outcome": "Young27",
+     "bestOdds": 1.887,
+     "otherOdds": 2.128,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:2025642299",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "Monaspa vs Zero Tenacity",
+   "home": "Zero Tenacity",
+   "away": "Monaspa",
+   "startsAt": "2026-12-26T00:30:00Z",
+   "pmUrl": "https://polymarket.com/event/dota2-z10-mnsp-2026-12-25",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Zero Tenacity",
+     "bestOdds": 1.626,
+     "otherOdds": 2.597,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -571,8 +530,8 @@
    "markets": {
     "h2h": {
      "outcome": "Everton",
-     "bestOdds": 1.87,
-     "otherOdds": 4.5,
+     "bestOdds": 1.909,
+     "otherOdds": 4.3,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2299,8 +2258,8 @@
    "markets": {
     "h2h": {
      "outcome": "New Orleans Saints",
-     "bestOdds": 1.35,
-     "otherOdds": 3.34,
+     "bestOdds": 1.351,
+     "otherOdds": 3.33,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2363,7 +2322,7 @@
    "markets": {
     "h2h": {
      "outcome": "Carolina Panthers",
-     "bestOdds": 1.667,
+     "bestOdds": 1.671,
      "otherOdds": 2.26,
      "bookCount": "1",
      "favSide": "away"
@@ -5875,7 +5834,7 @@
    "markets": {
     "h2h": {
      "outcome": "AS Roma",
-     "bestOdds": 1.4,
+     "bestOdds": 1.408,
      "otherOdds": 5.25,
      "bookCount": "1",
      "favSide": "home"
