@@ -1,65 +1,6 @@
 {
- "generatedAt": "2026-12-26T04:47:06.810069+00:00",
+ "generatedAt": "2026-12-26T05:18:05.660393+00:00",
  "games": [
-  {
-   "id": "esports:136443",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Young27 vs Team Nemesis Cs",
-   "home": "Team Nemesis Cs",
-   "away": "Young27",
-   "startsAt": "2026-12-25T17:00:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Young27",
-     "bestOdds": 1.15,
-     "otherOdds": 4.8,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    0,
-    2
-   ],
-   "drawPossible": false
-  },
-  {
-   "id": "nba:401909097",
-   "sport": "nba",
-   "league": "NBA",
-   "match": "San Antonio Spurs @ New York Knicks",
-   "home": "New York Knicks",
-   "away": "San Antonio Spurs",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-   "homeAbbr": "NY",
-   "awayAbbr": "SA",
-   "homeLoc": "New York",
-   "awayLoc": "San Antonio",
-   "homeId": "18",
-   "awayId": "24",
-   "startsAt": "2026-12-25T17:00Z",
-   "state": "post",
-   "_path": "basketball/nba",
-   "_eid": "401909097",
-   "_cid": "401909097",
-   "markets": {
-    "h2h": {
-     "outcome": "San Antonio Spurs",
-     "bestOdds": 1.541,
-     "otherOdds": 2.55,
-     "bookCount": "1",
-     "favSide": "away"
-    }
-   },
-   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks",
-   "drawPossible": false
-  },
   {
    "id": "nfl:401873141",
    "sport": "nfl",
@@ -253,6 +194,33 @@
    "drawPossible": false
   },
   {
+   "id": "esports:135915",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Morningstar vs Lynn Vision",
+   "home": "Lynn Vision",
+   "away": "Morningstar",
+   "startsAt": "2026-12-26T03:00:00.000+00:00",
+   "state": "finished",
+   "markets": {
+    "h2h": {
+     "outcome": "Lynn Vision",
+     "bestOdds": 1.08,
+     "otherOdds": 6.6,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    2,
+    0
+   ],
+   "drawPossible": false
+  },
+  {
    "id": "nba:401909101",
    "sport": "nba",
    "league": "NBA",
@@ -275,7 +243,7 @@
    "markets": {
     "h2h": {
      "outcome": "Denver Nuggets",
-     "bestOdds": 2.0,
+     "bestOdds": 2.09,
      "otherOdds": 2.31,
      "bookCount": "2",
      "favSide": "away"
@@ -285,22 +253,22 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:8763057683",
+   "id": "esports-poly:1970232912",
    "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "Wept Xyloid Melancholy vs 5star",
-   "home": "5star",
-   "away": "Wept Xyloid Melancholy",
+   "league": "Esports · Dota 2",
+   "match": "Team Resilience vs Cloud Rising",
+   "home": "Cloud Rising",
+   "away": "Team Resilience",
    "startsAt": "2026-12-26T11:00:00Z",
-   "pmUrl": "https://polymarket.com/event/cs2-5s-wxm-2026-12-26",
+   "pmUrl": "https://polymarket.com/event/dota2-clo-tr7-2026-12-26",
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "5star",
-     "bestOdds": 1.835,
-     "otherOdds": 2.198,
+     "outcome": "Team Resilience",
+     "bestOdds": 1.361,
+     "otherOdds": 3.774,
      "bookCount": "1",
-     "favSide": "home",
+     "favSide": "away",
      "source": "polymarket"
     }
    },
@@ -308,7 +276,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:5727946728",
+   "id": "esports-poly:8899726891",
    "sport": "esports",
    "league": "Esports · Honor of Kings",
    "match": "Geekay Esports vs Natus Vincere",
@@ -320,10 +288,33 @@
    "markets": {
     "h2h": {
      "outcome": "Geekay Esports",
-     "bestOdds": 1.111,
-     "otherOdds": 10.0,
+     "bestOdds": 1.115,
+     "otherOdds": 9.662,
      "bookCount": "1",
      "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:9729154406",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Wept Xyloid Melancholy vs 5star",
+   "home": "5star",
+   "away": "Wept Xyloid Melancholy",
+   "startsAt": "2026-12-26T11:30:00Z",
+   "pmUrl": "https://polymarket.com/event/cs2-5s-wxm-2026-12-26",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "5star",
+     "bestOdds": 1.905,
+     "otherOdds": 2.105,
+     "bookCount": "1",
+     "favSide": "home",
      "source": "polymarket"
     }
    },
@@ -353,8 +344,8 @@
    "markets": {
     "h2h": {
      "outcome": "Aston Villa",
-     "bestOdds": 2.15,
-     "otherOdds": 3.35,
+     "bestOdds": 2.05,
+     "otherOdds": 3.6,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -427,7 +418,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:408833962",
+   "id": "esports-poly:6945899206",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Team Tidebound vs Xtreme Gaming",
@@ -439,8 +430,8 @@
    "markets": {
     "h2h": {
      "outcome": "Xtreme Gaming",
-     "bestOdds": 1.493,
-     "otherOdds": 3.03,
+     "bestOdds": 1.471,
+     "otherOdds": 3.125,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -450,7 +441,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:3747951310",
+   "id": "esports-poly:7285311974",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Eclipse vs Spirit Academy",
@@ -462,8 +453,8 @@
    "markets": {
     "h2h": {
      "outcome": "Spirit Academy",
-     "bestOdds": 1.389,
-     "otherOdds": 3.571,
+     "bestOdds": 1.527,
+     "otherOdds": 2.899,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -495,7 +486,7 @@
    "markets": {
     "h2h": {
      "outcome": "Everton",
-     "bestOdds": 1.909,
+     "bestOdds": 1.952,
      "otherOdds": 4.3,
      "bookCount": "1",
      "favSide": "home"
@@ -527,8 +518,8 @@
    "markets": {
     "h2h": {
      "outcome": "Brighton & Hove Albion",
-     "bestOdds": 1.87,
-     "otherOdds": 4.2,
+     "bestOdds": 1.833,
+     "otherOdds": 4.3,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -911,7 +902,7 @@
    "markets": {
     "h2h": {
      "outcome": "Wolverhampton Wanderers",
-     "bestOdds": 1.556,
+     "bestOdds": 1.571,
      "otherOdds": 5.5,
      "bookCount": "1",
      "favSide": "home"
@@ -975,8 +966,8 @@
    "markets": {
     "h2h": {
      "outcome": "Northwestern Wildcats",
-     "bestOdds": 1.741,
-     "otherOdds": 2.14,
+     "bestOdds": 1.704,
+     "otherOdds": 2.2,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1017,7 +1008,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:1057770504",
+   "id": "esports-poly:6249767562",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Young27 vs LUNTIKI",
@@ -1029,8 +1020,8 @@
    "markets": {
     "h2h": {
      "outcome": "LUNTIKI",
-     "bestOdds": 1.55,
-     "otherOdds": 2.817,
+     "bestOdds": 1.538,
+     "otherOdds": 2.857,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1094,8 +1085,8 @@
    "markets": {
     "h2h": {
      "outcome": "James Madison Dukes",
-     "bestOdds": 1.388,
-     "otherOdds": 3.1,
+     "bestOdds": 1.377,
+     "otherOdds": 3.15,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1222,7 +1213,7 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bengals",
-     "bestOdds": 1.233,
+     "bestOdds": 1.232,
      "otherOdds": 4.37,
      "bookCount": "1",
      "favSide": "away"
@@ -1798,8 +1789,8 @@
    "markets": {
     "h2h": {
      "outcome": "Utah Mammoth",
-     "bestOdds": 1.847,
-     "otherOdds": 1.98,
+     "bestOdds": 1.82,
+     "otherOdds": 2.02,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -2310,8 +2301,8 @@
    "markets": {
     "h2h": {
      "outcome": "New Orleans Saints",
-     "bestOdds": 1.369,
-     "otherOdds": 3.23,
+     "bestOdds": 1.366,
+     "otherOdds": 3.24,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2406,8 +2397,8 @@
    "markets": {
     "h2h": {
      "outcome": "Baltimore Ravens",
-     "bestOdds": 1.617,
-     "otherOdds": 2.36,
+     "bestOdds": 1.637,
+     "otherOdds": 2.33,
      "bookCount": "1",
      "favSide": "home"
     }
