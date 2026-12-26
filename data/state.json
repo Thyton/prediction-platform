@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T23:38:30.214261+00:00",
+ "generatedAt": "2026-12-26T00:09:51.886923+00:00",
  "picks": [],
  "alerts": [
   {
@@ -58,20 +58,22 @@
    "gameId": "nfl:401873142",
    "match": "Buffalo Bills @ Denver Broncos",
    "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.60 \u2192 1.81 (-12%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nba:401909099",
    "match": "Philadelphia 76ers @ Los Angeles Lakers",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.89 \u2192 2.11 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -106,7 +108,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9800501312",
+   "gameId": "esports-poly:4099179494",
    "match": "Morningstar vs Lynn Vision",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -117,7 +119,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2497863738",
+   "gameId": "esports-poly:1156896841",
    "match": "Wept Xyloid Melancholy vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -802,6 +804,17 @@
    ]
   },
   {
+   "gameId": "ncaaf:401874424",
+   "match": "East Carolina Pirates @ South Carolina Gamecocks",
+   "league": "NCAAF",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "epl:401879190",
    "match": "Leeds United @ Hull City",
    "league": "EPL",
@@ -835,6 +848,36 @@
    "gameId": "ligapt:401885350",
    "match": "Sporting CP @ Benfica",
    "league": "Portugal Primeira Liga",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaaf:401874425",
+   "match": "Oklahoma State Cowboys @ Clemson Tigers",
+   "league": "NCAAF",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401918093",
+   "match": "Syracuse Orange @ Florida State Seminoles",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaaf:401874426",
+   "match": "Houston Cougars @ Oregon Ducks",
+   "league": "NCAAF",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1400,6 +1443,36 @@
    "gameId": "esp2:401883076",
    "match": "Ceuta @ Eldense",
    "league": "La Liga 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "seriea:401875126",
+   "match": "Monza @ Genoa",
+   "league": "Serie A",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "seriea:401875099",
+   "match": "AS Roma @ Venezia",
+   "league": "Serie A",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "seriea:401875034",
+   "match": "Fiorentina @ AC Milan",
+   "league": "Serie A",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
