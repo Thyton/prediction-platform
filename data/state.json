@@ -1,17 +1,7 @@
 {
- "generatedAt": "2026-12-26T13:03:09.926665+00:00",
+ "generatedAt": "2026-12-26T13:34:16.399090+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nfl:401873143",
-   "match": "Los Angeles Rams @ Seattle Seahawks",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "esports:135915",
    "match": "Morningstar vs Lynn Vision",
@@ -57,10 +47,11 @@
    "gameId": "eng2:401880075",
    "match": "Burnley @ Bolton Wanderers",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.30 \u2192 2.65 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -266,7 +257,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8304742729",
+   "gameId": "esports-poly:6041557260",
    "match": "Natus Vincere vs LEGION",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -319,7 +310,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6619128988",
+   "gameId": "esports-poly:1458839587",
    "match": "Yellow Submarine vs Kalmychata",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
