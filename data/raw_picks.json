@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T23:22:51.244456+00:00",
+ "generatedAt": "2026-12-26T23:53:51.971259+00:00",
  "picks": [],
  "alerts": [
   {
@@ -250,7 +250,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8711306908",
+   "gameId": "esports-poly:6709391653",
    "match": "Stariy Bog Club vs NS Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -286,8 +286,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.31 \u2192 3.85 (-66%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -336,10 +336,11 @@
    "gameId": "nhl:401892994",
    "match": "Tampa Bay Lightning @ Florida Panthers",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.83 \u2192 2.00 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -380,7 +381,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.52 \u2192 1.68 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.52 \u2192 1.70 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -398,10 +399,11 @@
    "gameId": "nhl:401893000",
    "match": "Detroit Red Wings @ Nashville Predators",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.62 \u2192 1.80 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -507,7 +509,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:8463273865",
+   "gameId": "esports-poly:2733398034",
+   "match": "Kaleido Gaming vs Morningstar",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:7713168240",
    "match": "Beast Gaming vs Wept Xyloid Melancholy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -607,7 +619,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9877967748",
+   "gameId": "esports-poly:9064668546",
    "match": "Team Tidebound vs Xtreme Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -744,7 +756,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.35 \u2192 1.10 (+22%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "esports-poly:4052114704",
+   "match": "Troll Division vs Pandilo Brothers",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -781,6 +804,16 @@
    "gameId": "nhl:401893006",
    "match": "Edmonton Oilers @ Columbus Blue Jackets",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:2347433776",
+   "match": "V vs Legends Gaming",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
