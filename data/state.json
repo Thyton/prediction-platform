@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:16:51.847103+00:00",
+ "generatedAt": "2026-12-26T20:47:58.184873+00:00",
  "picks": [],
  "alerts": [
   {
@@ -221,11 +221,10 @@
    "gameId": "ncaaf:401874417",
    "match": "Virginia Cavaliers @ Northwestern Wildcats",
    "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.82 \u2192 2.00 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -245,8 +244,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.45 \u2192 3.41 (-58%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -261,7 +260,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6767262012",
+   "gameId": "esports-poly:1029116187",
    "match": "Stariy Bog Club vs NS Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -287,7 +286,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -297,9 +296,9 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.40 \u2192 1.29 (+8%) \u2014 market confirming"
+    "Steam: favourite shortened 1.39 \u2192 1.28 (+9%) \u2014 market confirming"
    ]
   },
   {
