@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T00:40:29.751933+00:00",
+ "generatedAt": "2026-12-26T01:11:09.327076+00:00",
  "picks": [],
  "alerts": [
   {
@@ -47,22 +47,20 @@
    "gameId": "nfl:401873142",
    "match": "Buffalo Bills @ Denver Broncos",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.58 \u2192 2.44 (-35%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nba:401909099",
    "match": "Philadelphia 76ers @ Los Angeles Lakers",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.85 \u2192 2.11 (-12%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -97,7 +95,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6679342721",
+   "gameId": "esports-poly:3243608040",
    "match": "Morningstar vs Lynn Vision",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -108,7 +106,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2958881436",
+   "gameId": "esports-poly:3026446111",
    "match": "Wept Xyloid Melancholy vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
