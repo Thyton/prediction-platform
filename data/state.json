@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T17:10:45.277857+00:00",
+ "generatedAt": "2026-12-26T17:41:44.193589+00:00",
  "picks": [],
  "alerts": [
   {
@@ -203,7 +203,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -213,27 +213,30 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "epl:401878733",
    "match": "Liverpool @ Hull City",
    "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.46 \u2192 1.61 (-9%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nba:401910187",
    "match": "Portland Trail Blazers @ Washington Wizards",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.48 \u2192 1.32 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -249,7 +252,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2004385429",
+   "gameId": "esports-poly:6741585251",
    "match": "Stariy Bog Club vs NS Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -338,6 +341,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1004711422",
+   "match": "ggsel vs MODUS",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
