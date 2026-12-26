@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:00:39.503050+00:00",
+ "generatedAt": "2026-12-26T12:31:54.377631+00:00",
  "picks": [],
  "alerts": [
   {
@@ -60,7 +60,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 2.20 \u2192 2.00 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -70,7 +71,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -80,7 +81,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -254,34 +255,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:9810692283",
-   "match": "Team Tidebound vs Team Resilience",
+   "gameId": "esports-poly:6247127579",
+   "match": "4Pirates vs Yellow Submarine",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:7420033305",
-   "match": "Invicta vs Fortress",
-   "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:2532471714",
-   "match": "Young27 vs LUNTIKI",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -292,6 +273,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:8672113196",
+   "match": "Young27 vs LUNTIKI",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -348,7 +340,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5449446888",
+   "gameId": "esports-poly:9924772385",
    "match": "Yellow Submarine vs Kalmychata",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
