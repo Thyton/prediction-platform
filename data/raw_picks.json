@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:41:55.633103+00:00",
+ "generatedAt": "2026-12-26T02:12:39.219515+00:00",
  "picks": [],
  "alerts": [
   {
@@ -67,21 +67,21 @@
    "gameId": "nba:401909100",
    "match": "Oklahoma City Thunder @ Minnesota Timberwolves",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.44 \u2192 1.58 (-8%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nfl:401873143",
    "match": "Los Angeles Rams @ Seattle Seahawks",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.47 \u2192 1.81 (-18%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -92,11 +92,11 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.87 \u2192 1.54 (+21%) \u2014 market confirming"
+    "Steam: favourite shortened 1.79 \u2192 1.62 (+11%) \u2014 market confirming"
    ]
   },
   {
-   "gameId": "esports-poly:7446644101",
+   "gameId": "esports-poly:3843906666",
    "match": "Morningstar vs Lynn Vision",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -107,7 +107,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4596483309",
+   "gameId": "esports-poly:2113346811",
    "match": "Wept Xyloid Melancholy vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -318,9 +318,19 @@
    ]
   },
   {
-   "gameId": "esports-poly:5057093524",
+   "gameId": "esports-poly:7761944367",
    "match": "Young27 vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910187",
+   "match": "Portland Trail Blazers @ Washington Wizards",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -341,6 +351,16 @@
    "gameId": "epl:401878732",
    "match": "Manchester City @ Newcastle United",
    "league": "EPL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910188",
+   "match": "Charlotte Hornets @ Atlanta Hawks",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -369,6 +389,16 @@
    ]
   },
   {
+   "gameId": "nba:401910189",
+   "match": "Indiana Pacers @ Utah Jazz",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaaf:401874420",
    "match": "Marshall Thundering Herd @ Central Michigan Chippewas",
    "league": "NCAAF",
@@ -379,9 +409,29 @@
    ]
   },
   {
+   "gameId": "nba:401910190",
+   "match": "New Orleans Pelicans @ Brooklyn Nets",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nhl:401892994",
    "match": "Tampa Bay Lightning @ Florida Panthers",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910191",
+   "match": "Toronto Raptors @ Orlando Magic",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
