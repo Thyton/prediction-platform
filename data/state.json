@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T22:51:50.948510+00:00",
+ "generatedAt": "2026-12-26T23:23:02.168671+00:00",
  "picks": [],
  "alerts": [
   {
@@ -250,7 +250,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9313704092",
+   "gameId": "esports-poly:8711306908",
    "match": "Stariy Bog Club vs NS Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -273,11 +273,10 @@
    "gameId": "nba:401910188",
    "match": "Charlotte Hornets @ Atlanta Hawks",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.45 \u2192 2.17 (-33%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -288,7 +287,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.33 \u2192 3.85 (-66%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.31 \u2192 3.85 (-66%) \u2014 money moving the other way"
    ]
   },
   {
@@ -319,7 +318,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Steam: favourite shortened 1.57 \u2192 1.40 (+12%) \u2014 market confirming"
    ]
   },
@@ -330,7 +329,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -340,7 +339,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -508,6 +507,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:8463273865",
+   "match": "Beast Gaming vs Wept Xyloid Melancholy",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ita2:401899473",
    "match": "Palermo @ Modena",
    "league": "Serie B",
@@ -598,7 +607,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6640265555",
+   "gameId": "esports-poly:9877967748",
    "match": "Team Tidebound vs Xtreme Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
