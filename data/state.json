@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:11:16.062700+00:00",
+ "generatedAt": "2026-12-26T01:42:02.169676+00:00",
  "picks": [],
  "alerts": [
   {
@@ -70,17 +70,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "nfl:401873143",
    "match": "Los Angeles Rams @ Seattle Seahawks",
    "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.47 \u2192 1.81 (-18%) \u2014 money moving the other way"
    ]
   },
   {
@@ -95,7 +96,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3243608040",
+   "gameId": "esports-poly:7446644101",
    "match": "Morningstar vs Lynn Vision",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -106,7 +107,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3026446111",
+   "gameId": "esports-poly:4596483309",
    "match": "Wept Xyloid Melancholy vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -310,6 +311,16 @@
    "gameId": "epl:401878733",
    "match": "Liverpool @ Hull City",
    "league": "EPL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5057093524",
+   "match": "Young27 vs LUNTIKI",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
