@@ -1,17 +1,7 @@
 {
- "generatedAt": "2026-12-26T12:32:00.716373+00:00",
+ "generatedAt": "2026-12-26T13:03:09.926665+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nba:401909100",
-   "match": "Oklahoma City Thunder @ Minnesota Timberwolves",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "nfl:401873143",
    "match": "Los Angeles Rams @ Seattle Seahawks",
@@ -60,8 +50,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.20 \u2192 2.00 (+10%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -78,10 +67,11 @@
    "gameId": "eng2:401879681",
    "match": "Middlesbrough @ Sheffield United",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.20 \u2192 3.40 (-35%) \u2014 money moving the other way"
    ]
   },
   {
@@ -255,17 +245,6 @@
    ]
   },
   {
-   "gameId": "esports-poly:6247127579",
-   "match": "4Pirates vs Yellow Submarine",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "nba:401910187",
    "match": "Portland Trail Blazers @ Washington Wizards",
    "league": "NBA",
@@ -273,17 +252,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:8672113196",
-   "match": "Young27 vs LUNTIKI",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -295,6 +263,17 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Steam: favourite shortened 1.50 \u2192 1.36 (+11%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "esports-poly:8304742729",
+   "match": "Natus Vincere vs LEGION",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -340,7 +319,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9924772385",
+   "gameId": "esports-poly:6619128988",
    "match": "Yellow Submarine vs Kalmychata",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,

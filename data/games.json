@@ -1,38 +1,6 @@
 {
- "generatedAt": "2026-12-26T12:31:35.869567+00:00",
+ "generatedAt": "2026-12-26T13:02:46.523499+00:00",
  "games": [
-  {
-   "id": "nba:401909100",
-   "sport": "nba",
-   "league": "NBA",
-   "match": "Oklahoma City Thunder @ Minnesota Timberwolves",
-   "home": "Minnesota Timberwolves",
-   "away": "Oklahoma City Thunder",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-   "homeAbbr": "MIN",
-   "awayAbbr": "OKC",
-   "homeLoc": "Minnesota",
-   "awayLoc": "Oklahoma City",
-   "homeId": "16",
-   "awayId": "25",
-   "startsAt": "2026-12-26T01:00Z",
-   "state": "post",
-   "_path": "basketball/nba",
-   "_eid": "401909100",
-   "_cid": "401909100",
-   "markets": {
-    "h2h": {
-     "outcome": "Minnesota Timberwolves",
-     "bestOdds": 1.578,
-     "otherOdds": 2.45,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401909100/thunder-timberwolves",
-   "drawPossible": false
-  },
   {
    "id": "nfl:401873143",
    "sport": "nfl",
@@ -228,9 +196,9 @@
    "markets": {
     "h2h": {
      "outcome": "Aston Villa",
-     "bestOdds": 2.0,
-     "otherOdds": 3.4,
-     "bookCount": "1",
+     "bestOdds": 2.05,
+     "otherOdds": 23.0,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
@@ -260,8 +228,8 @@
    "markets": {
     "h2h": {
      "outcome": "Bolton Wanderers",
-     "bestOdds": 2.25,
-     "otherOdds": 3.0,
+     "bestOdds": 2.45,
+     "otherOdds": 3.15,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -291,11 +259,11 @@
    "_cid": "401879681",
    "markets": {
     "h2h": {
-     "outcome": "Middlesbrough",
-     "bestOdds": 2.05,
-     "otherOdds": 3.4,
+     "outcome": "Sheffield United",
+     "bestOdds": 3.4,
+     "otherOdds": 4.5,
      "bookCount": "2",
-     "favSide": "away"
+     "favSide": "home"
     }
    },
    "espnUrl": null,
@@ -357,7 +325,7 @@
     "h2h": {
      "outcome": "Brighton & Hove Albion",
      "bestOdds": 1.833,
-     "otherOdds": 4.3,
+     "otherOdds": 4.4,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -846,29 +814,6 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:6247127579",
-   "sport": "esports",
-   "league": "Esports · Dota 2",
-   "match": "4Pirates vs Yellow Submarine",
-   "home": "Yellow Submarine",
-   "away": "4Pirates",
-   "startsAt": "2026-12-26T18:00:00Z",
-   "pmUrl": "https://polymarket.com/event/dota2-yes-4p-2026-12-26",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Yellow Submarine",
-     "bestOdds": 1.19,
-     "otherOdds": 6.25,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
    "id": "nba:401910187",
    "sport": "nba",
    "league": "NBA",
@@ -901,29 +846,6 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:8672113196",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "Young27 vs LUNTIKI",
-   "home": "LUNTIKI",
-   "away": "Young27",
-   "startsAt": "2026-12-26T18:10:00Z",
-   "pmUrl": "https://polymarket.com/event/cs2-lun-young2-2026-12-26",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "LUNTIKI",
-     "bestOdds": 1.163,
-     "otherOdds": 7.143,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
-  },
-  {
    "id": "ncaaf:401874418",
    "sport": "ncaaf",
    "league": "NCAAF",
@@ -954,6 +876,29 @@
    },
    "espnUrl": "https://www.espn.com/college-football/game/_/gameId/401874418/james-madison-pitt",
    "drawPossible": false
+  },
+  {
+   "id": "esports-poly:8304742729",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "Natus Vincere vs LEGION",
+   "home": "LEGION",
+   "away": "Natus Vincere",
+   "startsAt": "2026-12-26T19:40:00Z",
+   "pmUrl": "https://polymarket.com/event/dota2-legion1-navi-2026-12-26",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Natus Vincere",
+     "bestOdds": 1.333,
+     "otherOdds": 4.0,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "epl:401878732",
@@ -1074,8 +1019,8 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bengals",
-     "bestOdds": 1.229,
-     "otherOdds": 4.41,
+     "bestOdds": 1.225,
+     "otherOdds": 4.46,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1084,7 +1029,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:9924772385",
+   "id": "esports-poly:6619128988",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Yellow Submarine vs Kalmychata",
@@ -2153,7 +2098,7 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Chargers",
-     "bestOdds": 1.467,
+     "bestOdds": 1.469,
      "otherOdds": 2.78,
      "bookCount": "1",
      "favSide": "away"
