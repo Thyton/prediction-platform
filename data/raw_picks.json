@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:34:08.280830+00:00",
+ "generatedAt": "2026-12-26T14:05:09.301284+00:00",
  "picks": [],
  "alerts": [
   {
@@ -47,11 +47,10 @@
    "gameId": "eng2:401880075",
    "match": "Burnley @ Bolton Wanderers",
    "league": "Championship",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.30 \u2192 2.65 (-13%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -257,7 +256,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:6041557260",
+   "gameId": "esports-poly:2366915056",
+   "match": "Stariy Bog Club vs NS Club",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:6296776036",
    "match": "Natus Vincere vs LEGION",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -310,7 +319,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1458839587",
+   "gameId": "esports-poly:8364186995",
    "match": "Yellow Submarine vs Kalmychata",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
