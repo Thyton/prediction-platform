@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T16:08:57.880208+00:00",
+ "generatedAt": "2026-12-26T16:39:44.473429+00:00",
  "picks": [],
  "alerts": [
   {
@@ -71,8 +71,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.91 \u2192 1.71 (+11%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.87 \u2192 1.71 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -83,7 +83,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.69 \u2192 2.05 (-18%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.69 \u2192 4.10 (-59%) \u2014 money moving the other way"
    ]
   },
   {
@@ -114,7 +114,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.10 \u2192 3.50 (-40%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.05 \u2192 3.50 (-41%) \u2014 money moving the other way"
    ]
   },
   {
@@ -125,7 +125,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.91 \u2192 2.25 (-15%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.91 \u2192 3.75 (-49%) \u2014 money moving the other way"
    ]
   },
   {
@@ -136,17 +136,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.95 \u2192 2.65 (-26%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.95 \u2192 4.90 (-60%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "eng2:401880071",
    "match": "Watford @ Portsmouth",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.91 \u2192 2.10 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -157,7 +158,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.45 \u2192 2.90 (-16%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.60 \u2192 3.05 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -168,7 +169,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.69 \u2192 2.15 (-21%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.69 \u2192 4.60 (-63%) \u2014 money moving the other way"
    ]
   },
   {
@@ -190,7 +191,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.71 \u2192 1.91 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.74 \u2192 3.10 (-44%) \u2014 money moving the other way"
    ]
   },
   {
@@ -200,7 +201,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -210,17 +211,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "ncaaf:401874417",
    "match": "Virginia Cavaliers @ Northwestern Wildcats",
    "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.70 \u2192 1.89 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -256,7 +258,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3980209834",
+   "gameId": "esports-poly:3241778196",
    "match": "Stariy Bog Club vs NS Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -308,7 +310,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7757033198",
+   "gameId": "esports-poly:8542547548",
    "match": "Team Nemesis vs WW Team",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -319,9 +321,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:6849709182",
-   "match": "Trigon Titans vs Pcific Esports",
-   "league": "Esports \u00b7 Valorant",
+   "gameId": "esports-poly:8405316473",
+   "match": "GPK Club vs Daxak Club",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -339,13 +341,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:7723967703",
+   "gameId": "esports-poly:7675031981",
    "match": "Yellow Submarine vs Kalmychata",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
