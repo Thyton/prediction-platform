@@ -1,17 +1,7 @@
 {
- "generatedAt": "2026-12-27T23:08:10.195503+00:00",
+ "generatedAt": "2026-12-27T23:39:17.799939+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ita2:401899473",
-   "match": "Palermo @ Modena",
-   "league": "Serie B",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "esports:136446",
    "match": "Team Nemesis Cs vs Luntiki",
@@ -252,13 +242,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:4874107265",
+   "gameId": "esports-poly:4240555354",
    "match": "Troll Division vs Pandilo Brothers",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -269,7 +260,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.70 \u2192 1.98 (-14%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.71 \u2192 1.98 (-14%) \u2014 money moving the other way"
    ]
   },
   {
@@ -290,7 +281,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -301,7 +292,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -312,7 +303,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -323,7 +314,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -334,7 +325,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -344,18 +335,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "nba:401910201",
    "match": "Portland Trail Blazers @ Detroit Pistons",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.66 \u2192 1.83 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -462,7 +452,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:464457802",
+   "gameId": "esports-poly:3446103868",
    "match": "Morningstar vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -472,7 +462,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8091327845",
+   "gameId": "esports-poly:1266284576",
    "match": "Wept Xyloid Melancholy vs Lynn Vision",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
