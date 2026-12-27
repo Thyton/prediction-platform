@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T00:25:21.077383+00:00",
+ "generatedAt": "2026-12-27T00:56:04.153207+00:00",
  "picks": [],
  "alerts": [
   {
@@ -84,7 +84,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -94,18 +94,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.57 \u2192 1.40 (+12%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "nba:401910190",
    "match": "New Orleans Pelicans @ Brooklyn Nets",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.77 \u2192 1.99 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -116,7 +116,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.80 \u2192 2.00 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.83 \u2192 2.00 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -126,7 +126,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -136,17 +136,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "nhl:401892996",
    "match": "New Jersey Devils @ Buffalo Sabres",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.70 \u2192 2.30 (-26%) \u2014 money moving the other way"
    ]
   },
   {
@@ -156,8 +157,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.52 \u2192 1.71 (-11%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.52 \u2192 1.70 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -186,10 +187,11 @@
    "gameId": "nhl:401893001",
    "match": "Winnipeg Jets @ Minnesota Wild",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.50 \u2192 2.35 (-36%) \u2014 money moving the other way"
    ]
   },
   {
@@ -199,7 +201,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -285,7 +287,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3235131855",
+   "gameId": "esports-poly:2408482772",
    "match": "Kaleido Gaming vs Morningstar",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -295,7 +297,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4534411050",
+   "gameId": "esports-poly:172371265",
    "match": "Beast Gaming vs Wept Xyloid Melancholy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -395,7 +397,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:320880606",
+   "gameId": "esports-poly:8586767702",
    "match": "Team Tidebound vs Xtreme Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -537,7 +539,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5412431521",
+   "gameId": "esports-poly:691140568",
    "match": "Troll Division vs Pandilo Brothers",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -587,7 +589,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6052507258",
+   "gameId": "esports-poly:2005415287",
    "match": "V vs Legends Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
