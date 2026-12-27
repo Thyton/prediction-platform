@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T05:03:29.829918+00:00",
+ "generatedAt": "2026-12-27T05:34:28.907708+00:00",
  "picks": [],
  "alerts": [
   {
@@ -237,17 +237,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nhl:401893004",
    "match": "Vegas Golden Knights @ San Jose Sharks",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.60 \u2192 1.77 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -262,9 +263,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:9413896520",
-   "match": "Beast Gaming vs Wept Xyloid Melancholy",
-   "league": "Esports \u00b7 Counter-Strike",
+   "gameId": "ita2:401899473",
+   "match": "Palermo @ Modena",
+   "league": "Serie B",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -272,9 +273,9 @@
    ]
   },
   {
-   "gameId": "ita2:401899473",
-   "match": "Palermo @ Modena",
-   "league": "Serie B",
+   "gameId": "esports-poly:5432839239",
+   "match": "Beast Gaming vs Wept Xyloid Melancholy",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -362,7 +363,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5379475723",
+   "gameId": "esports-poly:4224680663",
    "match": "Team Tidebound vs Xtreme Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -402,7 +403,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4500282403",
+   "gameId": "esports-poly:3115217408",
    "match": "Eternal Fire vs FUT Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -412,7 +413,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6909817065",
+   "gameId": "esports-poly:8776392447",
    "match": "Team Nemesis vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -525,7 +526,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5990081049",
+   "gameId": "esports-poly:5907372676",
    "match": "Troll Division vs Pandilo Brothers",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -565,7 +566,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2252330624",
+   "gameId": "esports-poly:241937735",
    "match": "ggsel vs Spirit Academy",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -639,7 +640,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4551803973",
+   "gameId": "esports-poly:7166852388",
    "match": "V vs Legends Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
