@@ -1,18 +1,7 @@
 {
- "generatedAt": "2026-12-27T03:30:58.987794+00:00",
+ "generatedAt": "2026-12-27T04:01:43.292178+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "esports:136445",
-   "match": "Team Nemesis Cs vs Ww",
-   "league": "Esports",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaaf:401874417",
    "match": "Virginia Cavaliers @ Northwestern Wildcats",
@@ -196,7 +185,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -206,18 +195,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nba:401910193",
    "match": "Phoenix Suns @ Dallas Mavericks",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.69 \u2192 2.23 (-24%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -228,7 +216,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.31 \u2192 1.49 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.33 \u2192 3.82 (-65%) \u2014 money moving the other way"
    ]
   },
   {
@@ -238,7 +226,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -258,7 +246,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -278,12 +266,12 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "esports-poly:9153958196",
+   "gameId": "esports-poly:5326755039",
    "match": "Kaleido Gaming vs Morningstar",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -293,7 +281,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2084951903",
+   "gameId": "esports-poly:8791383101",
    "match": "Beast Gaming vs Wept Xyloid Melancholy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -393,7 +381,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3528541359",
+   "gameId": "esports-poly:782994874",
    "match": "Team Tidebound vs Xtreme Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -433,9 +421,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:2158758207",
-   "match": "ggsel vs Spirit Academy",
-   "league": "Esports \u00b7 Dota 2",
+   "gameId": "esports-poly:8344683545",
+   "match": "Team Nemesis vs LUNTIKI",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -542,11 +530,11 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.35 \u2192 1.11 (+21%) \u2014 market confirming"
+    "Steam: favourite shortened 1.35 \u2192 1.11 (+22%) \u2014 market confirming"
    ]
   },
   {
-   "gameId": "esports-poly:6854883043",
+   "gameId": "esports-poly:2938881735",
    "match": "Troll Division vs Pandilo Brothers",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -579,6 +567,16 @@
    "gameId": "nhl:401893007",
    "match": "New York Rangers @ St. Louis Blues",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:144673858",
+   "match": "ggsel vs Spirit Academy",
+   "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -650,7 +648,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8668296986",
+   "gameId": "esports-poly:8831198225",
    "match": "V vs Legends Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
