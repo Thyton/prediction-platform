@@ -1,18 +1,7 @@
 {
- "generatedAt": "2026-12-27T05:34:22.214617+00:00",
+ "generatedAt": "2026-12-27T06:05:19.127957+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nba:401910187",
-   "match": "Portland Trail Blazers @ Washington Wizards",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaaf:401874418",
    "match": "James Madison Dukes @ Pittsburgh Panthers",
@@ -223,11 +212,10 @@
    "gameId": "nhl:401893002",
    "match": "Vancouver Canucks @ Calgary Flames",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.56 \u2192 1.74 (-11%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -244,11 +232,10 @@
    "gameId": "nhl:401893004",
    "match": "Vegas Golden Knights @ San Jose Sharks",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.60 \u2192 1.77 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -258,7 +245,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -273,7 +260,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5432839239",
+   "gameId": "esports-poly:9744006545",
    "match": "Beast Gaming vs Wept Xyloid Melancholy",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -363,7 +350,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4224680663",
+   "gameId": "esports-poly:6282378258",
    "match": "Team Tidebound vs Xtreme Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -403,7 +390,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3115217408",
+   "gameId": "esports-poly:2731941084",
    "match": "Eternal Fire vs FUT Esports",
    "league": "Esports \u00b7 Valorant",
    "severity": 1,
@@ -413,7 +400,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8776392447",
+   "gameId": "esports-poly:5603064498",
    "match": "Team Nemesis vs LUNTIKI",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -526,7 +513,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5907372676",
+   "gameId": "esports-poly:4151354208",
    "match": "Troll Division vs Pandilo Brothers",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -566,7 +553,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:241937735",
+   "gameId": "esports-poly:6524011416",
    "match": "ggsel vs Spirit Academy",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -640,7 +627,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7166852388",
+   "gameId": "esports-poly:2767703029",
    "match": "V vs Legends Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
