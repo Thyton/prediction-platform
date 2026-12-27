@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T21:35:19.389027+00:00",
+ "generatedAt": "2026-12-27T22:06:22.274989+00:00",
  "picks": [],
  "alerts": [
   {
@@ -140,16 +140,6 @@
    ]
   },
   {
-   "gameId": "nfl:401873149",
-   "match": "Cleveland Browns @ Baltimore Ravens",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "nfl:401873146",
    "match": "Tampa Bay Buccaneers @ Atlanta Falcons",
    "league": "NFL",
@@ -193,6 +183,16 @@
   {
    "gameId": "nfl:401873144",
    "match": "Carolina Panthers @ Pittsburgh Steelers",
+   "league": "NFL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nfl:401873149",
+   "match": "Cleveland Browns @ Baltimore Ravens",
    "league": "NFL",
    "severity": 1,
    "signal": "integrity_watch",
@@ -252,14 +252,13 @@
    ]
   },
   {
-   "gameId": "esports-poly:134333850",
+   "gameId": "esports-poly:3630326319",
    "match": "Troll Division vs Pandilo Brothers",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -270,7 +269,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.66 \u2192 1.88 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.67 \u2192 1.86 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -463,7 +462,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4030524403",
+   "gameId": "esports-poly:9867751187",
    "match": "Morningstar vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -499,7 +498,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 1.83 \u2192 1.65 (+11%) \u2014 market confirming"
    ]
   },
   {
@@ -1422,6 +1422,16 @@
    ]
   },
   {
+   "gameId": "ligapt:401885353",
+   "match": "Acad\u00e9mico de Viseu @ Moreirense",
+   "league": "Portugal Primeira Liga",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ligue1:401876365",
    "match": "Strasbourg @ Lille",
    "league": "Ligue 1",
@@ -1536,6 +1546,16 @@
    "gameId": "esp2:401883072",
    "match": "Sporting Gij\u00f3n @ Mallorca",
    "league": "La Liga 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ligapt:401885349",
+   "match": "Rio Ave @ Vit\u00f3ria de Guimaraes",
+   "league": "Portugal Primeira Liga",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
