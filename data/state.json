@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:50:47.386910+00:00",
+ "generatedAt": "2026-12-27T14:21:29.854993+00:00",
  "picks": [],
  "alerts": [
   {
@@ -81,7 +81,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -91,7 +91,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -101,7 +101,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -111,7 +111,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -121,7 +121,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -131,7 +131,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Steam: favourite shortened 2.75 \u2192 2.50 (+10%) \u2014 market confirming"
    ]
   },
@@ -142,12 +142,12 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.15 \u2192 2.60 (-17%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.15 \u2192 2.90 (-26%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "esports-poly:9910676635",
+   "gameId": "esports-poly:3257527648",
    "match": "Invicta vs Esport Academy Copenhagen",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -258,40 +258,9 @@
    ]
   },
   {
-   "gameId": "esports-poly:2136196835",
-   "match": "RISE vs Yellow Submarine",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "esports-poly:9453254937",
-   "match": "NS Club vs Daxak Club",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "epl:401878735",
    "match": "Arsenal @ Crystal Palace",
    "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:3143538167",
-   "match": "Team Nemesis vs LUNTIKI",
-   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -321,7 +290,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5612985749",
+   "gameId": "esports-poly:667676359",
    "match": "Troll Division vs Pandilo Brothers",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -361,7 +330,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8351447646",
+   "gameId": "esports-poly:7033567450",
    "match": "ggsel vs Spirit Academy",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -436,7 +405,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7885846254",
+   "gameId": "esports-poly:5734245454",
    "match": "V vs Legends Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -618,6 +587,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401917946",
+   "match": "Stetson Hatters @ Central Arkansas Bears",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
