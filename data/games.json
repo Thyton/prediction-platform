@@ -1,24 +1,6 @@
 {
- "generatedAt": "2026-12-27T21:03:56.404648+00:00",
+ "generatedAt": "2026-12-27T21:34:57.662692+00:00",
  "games": [
-  {
-   "id": "esports:136480",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Invicta Dk vs Esport Academy Copenhagen",
-   "home": "Esport Academy Copenhagen",
-   "away": "Invicta Dk",
-   "startsAt": "2026-12-27T09:30:00.000+00:00",
-   "state": "defwin",
-   "markets": {},
-   "tier": "c",
-   "boType": 1,
-   "mapScore": [
-    1,
-    0
-   ],
-   "drawPossible": false
-  },
   {
    "id": "ita2:401899473",
    "sport": "ita2",
@@ -426,6 +408,38 @@
    "drawPossible": false
   },
   {
+   "id": "nfl:401873149",
+   "sport": "nfl",
+   "league": "NFL",
+   "match": "Cleveland Browns @ Baltimore Ravens",
+   "home": "Baltimore Ravens",
+   "away": "Cleveland Browns",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+   "homeAbbr": "BAL",
+   "awayAbbr": "CLE",
+   "homeLoc": "Baltimore",
+   "awayLoc": "Cleveland",
+   "homeId": "33",
+   "awayId": "5",
+   "startsAt": "2026-12-27T18:00Z",
+   "state": "post",
+   "_path": "football/nfl",
+   "_eid": "401873149",
+   "_cid": "401873149",
+   "markets": {
+    "h2h": {
+     "outcome": "Baltimore Ravens",
+     "bestOdds": 1.758,
+     "otherOdds": 2.11,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+   "drawPossible": false
+  },
+  {
    "id": "nfl:401873146",
    "sport": "nfl",
    "league": "NFL",
@@ -441,7 +455,7 @@
    "homeId": "1",
    "awayId": "27",
    "startsAt": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "football/nfl",
    "_eid": "401873146",
    "_cid": "401873146",
@@ -454,7 +468,7 @@
      "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons",
    "drawPossible": false
   },
   {
@@ -473,7 +487,7 @@
    "homeId": "15",
    "awayId": "24",
    "startsAt": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "football/nfl",
    "_eid": "401873150",
    "_cid": "401873150",
@@ -481,12 +495,12 @@
     "h2h": {
      "outcome": "Los Angeles Chargers",
      "bestOdds": 1.465,
-     "otherOdds": 3.35,
-     "bookCount": "2",
+     "otherOdds": 2.79,
+     "bookCount": "1",
      "favSide": "away"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins",
    "drawPossible": false
   },
   {
@@ -505,7 +519,7 @@
    "homeId": "18",
    "awayId": "22",
    "startsAt": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "football/nfl",
    "_eid": "401873148",
    "_cid": "401873148",
@@ -518,7 +532,7 @@
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873148/cardinals-saints",
    "drawPossible": false
   },
   {
@@ -569,7 +583,7 @@
    "homeId": "23",
    "awayId": "29",
    "startsAt": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "football/nfl",
    "_eid": "401873144",
    "_cid": "401873144",
@@ -577,44 +591,12 @@
     "h2h": {
      "outcome": "Carolina Panthers",
      "bestOdds": 1.595,
-     "otherOdds": 20.4,
-     "bookCount": "2",
+     "otherOdds": 2.41,
+     "bookCount": "1",
      "favSide": "away"
     }
    },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
-   "id": "nfl:401873149",
-   "sport": "nfl",
-   "league": "NFL",
-   "match": "Cleveland Browns @ Baltimore Ravens",
-   "home": "Baltimore Ravens",
-   "away": "Cleveland Browns",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-   "homeAbbr": "BAL",
-   "awayAbbr": "CLE",
-   "homeLoc": "Baltimore",
-   "awayLoc": "Cleveland",
-   "homeId": "33",
-   "awayId": "5",
-   "startsAt": "2026-12-27T18:00Z",
-   "state": "in",
-   "_path": "football/nfl",
-   "_eid": "401873149",
-   "_cid": "401873149",
-   "markets": {
-    "h2h": {
-     "outcome": "Baltimore Ravens",
-     "bestOdds": 1.758,
-     "otherOdds": 2.11,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers",
    "drawPossible": false
   },
   {
@@ -784,7 +766,7 @@
    "markets": {
     "h2h": {
      "outcome": "Houston Rockets",
-     "bestOdds": 1.076,
+     "bestOdds": 1.116,
      "otherOdds": 9.4,
      "bookCount": "2",
      "favSide": "home"
@@ -857,24 +839,24 @@
    "homeId": "13",
    "awayId": "10",
    "startsAt": "2026-12-27T21:05Z",
-   "state": "pre",
+   "state": "in",
    "_path": "football/nfl",
    "_eid": "401873152",
    "_cid": "401873152",
    "markets": {
     "h2h": {
      "outcome": "Las Vegas Raiders",
-     "bestOdds": 1.704,
-     "otherOdds": 2.2,
-     "bookCount": "1",
+     "bestOdds": 1.763,
+     "otherOdds": 2.5,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
-   "id": "esports-poly:6081583382",
+   "id": "esports-poly:134333850",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "Troll Division vs Pandilo Brothers",
@@ -886,8 +868,8 @@
    "markets": {
     "h2h": {
      "outcome": "Troll Division",
-     "bestOdds": 1.164,
-     "otherOdds": 7.092,
+     "bestOdds": 1.163,
+     "otherOdds": 7.143,
      "bookCount": "1",
      "favSide": "away",
      "source": "polymarket"
@@ -912,20 +894,20 @@
    "homeId": "12",
    "awayId": "25",
    "startsAt": "2026-12-27T21:25Z",
-   "state": "pre",
+   "state": "in",
    "_path": "football/nfl",
    "_eid": "401873153",
    "_cid": "401873153",
    "markets": {
     "h2h": {
      "outcome": "San Francisco 49ers",
-     "bestOdds": 1.813,
-     "otherOdds": 2.04,
-     "bookCount": "1",
+     "bestOdds": 1.877,
+     "otherOdds": 1.98,
+     "bookCount": "2",
      "favSide": "away"
     }
    },
-   "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs",
+   "espnUrl": null,
    "drawPossible": false
   },
   {
@@ -1175,8 +1157,8 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Pistons",
-     "bestOdds": 1.806,
-     "otherOdds": 2.05,
+     "bestOdds": 1.833,
+     "otherOdds": 2.01,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1207,8 +1189,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Antonio Spurs",
-     "bestOdds": 1.578,
-     "otherOdds": 2.45,
+     "bestOdds": 1.602,
+     "otherOdds": 2.4,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1463,8 +1445,8 @@
    "markets": {
     "h2h": {
      "outcome": "Philadelphia 76ers",
-     "bestOdds": 1.254,
-     "otherOdds": 4.11,
+     "bestOdds": 1.252,
+     "otherOdds": 4.13,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -1505,7 +1487,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:9049047306",
+   "id": "esports-poly:4030524403",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Morningstar vs 5star",
@@ -1517,8 +1499,8 @@
    "markets": {
     "h2h": {
      "outcome": "5star",
-     "bestOdds": 1.869,
-     "otherOdds": 2.151,
+     "bestOdds": 1.923,
+     "otherOdds": 2.083,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1654,8 +1636,8 @@
    "markets": {
     "h2h": {
      "outcome": "Gil Vicente",
-     "bestOdds": 2.05,
-     "otherOdds": 3.65,
+     "bestOdds": 2.1,
+     "otherOdds": 3.55,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1806,8 +1788,8 @@
    "markets": {
     "h2h": {
      "outcome": "Army Black Knights",
-     "bestOdds": 1.704,
-     "otherOdds": 2.2,
+     "bestOdds": 1.676,
+     "otherOdds": 2.24,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -6366,8 +6348,8 @@
    "markets": {
     "h2h": {
      "outcome": "Kentucky Wildcats",
-     "bestOdds": 1.617,
-     "otherOdds": 2.36,
+     "bestOdds": 1.588,
+     "otherOdds": 2.42,
      "bookCount": "1",
      "favSide": "home"
     }

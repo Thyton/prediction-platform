@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T21:04:09.923189+00:00",
+ "generatedAt": "2026-12-27T21:35:12.645660+00:00",
  "picks": [],
  "alerts": [
   {
@@ -140,6 +140,16 @@
    ]
   },
   {
+   "gameId": "nfl:401873149",
+   "match": "Cleveland Browns @ Baltimore Ravens",
+   "league": "NFL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nfl:401873146",
    "match": "Tampa Bay Buccaneers @ Atlanta Falcons",
    "league": "NFL",
@@ -156,7 +166,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -183,16 +193,6 @@
   {
    "gameId": "nfl:401873144",
    "match": "Carolina Panthers @ Pittsburgh Steelers",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
-   "gameId": "nfl:401873149",
-   "match": "Cleveland Browns @ Baltimore Ravens",
    "league": "NFL",
    "severity": 1,
    "signal": "integrity_watch",
@@ -248,11 +248,11 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
-   "gameId": "esports-poly:6081583382",
+   "gameId": "esports-poly:134333850",
    "match": "Troll Division vs Pandilo Brothers",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -266,10 +266,11 @@
    "gameId": "nfl:401873153",
    "match": "San Francisco 49ers @ Kansas City Chiefs",
    "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.66 \u2192 1.88 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -350,10 +351,11 @@
    "gameId": "nba:401910201",
    "match": "Portland Trail Blazers @ Detroit Pistons",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.66 \u2192 1.83 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -364,7 +366,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.41 \u2192 1.58 (-11%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.41 \u2192 1.60 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -461,7 +463,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9049047306",
+   "gameId": "esports-poly:4030524403",
    "match": "Morningstar vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
