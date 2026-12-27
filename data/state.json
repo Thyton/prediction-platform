@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T22:37:32.337066+00:00",
+ "generatedAt": "2026-12-27T23:08:18.044485+00:00",
  "picks": [],
  "alerts": [
   {
@@ -237,8 +237,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.08 \u2192 2.00 (-46%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -252,7 +252,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1627998764",
+   "gameId": "esports-poly:4874107265",
    "match": "Troll Division vs Pandilo Brothers",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -269,17 +269,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.68 \u2192 1.88 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.70 \u2192 1.98 (-14%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "nhl:401893007",
    "match": "New York Rangers @ St. Louis Blues",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.74 \u2192 2.14 (-19%) \u2014 money moving the other way"
    ]
   },
   {
@@ -361,11 +362,10 @@
    "gameId": "nba:401910202",
    "match": "Atlanta Hawks @ San Antonio Spurs",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.41 \u2192 1.60 (-12%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -462,7 +462,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:900866650",
+   "gameId": "esports-poly:464457802",
    "match": "Morningstar vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -472,7 +472,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3802232557",
+   "gameId": "esports-poly:8091327845",
    "match": "Wept Xyloid Melancholy vs Lynn Vision",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
