@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:00:02.074878+00:00",
+ "generatedAt": "2026-12-27T19:31:04.063809+00:00",
  "picks": [],
  "alerts": [
   {
@@ -131,10 +131,12 @@
    "gameId": "esports:136447",
    "match": "Luntiki vs Young27",
    "league": "Esports",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.58 \u2192 1.30 (+22%) \u2014 market confirming"
    ]
   },
   {
@@ -164,7 +166,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -215,7 +217,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -250,7 +252,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8400948756",
+   "gameId": "esports-poly:1071344699",
    "match": "Troll Division vs Pandilo Brothers",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -342,17 +344,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:6204467905",
-   "match": "V vs Legends Gaming",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -480,7 +471,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3132358639",
+   "gameId": "esports-poly:4304465730",
    "match": "Morningstar vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -533,6 +524,17 @@
    "gameId": "ligapt:401885352",
    "match": "C.D. Nacional @ FC Porto",
    "league": "Portugal Primeira Liga",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911388",
+   "match": "Charleston Southern Buccaneers @ Old Dominion Monarchs",
+   "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
@@ -595,6 +597,28 @@
   {
    "gameId": "ncaab:401917946",
    "match": "Stetson Hatters @ Central Arkansas Bears",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401906799",
+   "match": "Campbell Fighting Camels @ Mississippi State Bulldogs",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401921814",
+   "match": "Washington State Cougars @ LSU Tigers",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
