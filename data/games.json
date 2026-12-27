@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:25:22.971306+00:00",
+ "generatedAt": "2026-12-27T16:56:15.689394+00:00",
  "games": [
   {
    "id": "esports:135922",
@@ -330,7 +330,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:6527421470",
+   "id": "esports-poly:8338075107",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Invicta vs Esport Academy Copenhagen",
@@ -376,7 +376,7 @@
     "h2h": {
      "outcome": "Santa Clara",
      "bestOdds": 1.952,
-     "otherOdds": 16.0,
+     "otherOdds": 71.0,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -408,40 +408,13 @@
     "h2h": {
      "outcome": "Cesena",
      "bestOdds": 2.65,
-     "otherOdds": 2.9,
+     "otherOdds": 7.5,
      "bookCount": "2",
      "favSide": "home"
     }
    },
    "espnUrl": null,
    "drawPossible": true
-  },
-  {
-   "id": "esports:136447",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Luntiki vs Young27",
-   "home": "Young27",
-   "away": "Luntiki",
-   "startsAt": "2026-12-27T16:30:00.000+00:00",
-   "state": "current",
-   "markets": {
-    "h2h": {
-     "outcome": "Luntiki",
-     "bestOdds": 1.58,
-     "otherOdds": 2.2,
-     "bookCount": "1",
-     "favSide": "away",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    0,
-    0
-   ],
-   "drawPossible": false
   },
   {
    "id": "epl:401879195",
@@ -459,7 +432,7 @@
    "homeId": "360",
    "awayId": "393",
    "startsAt": "2026-12-27T16:30Z",
-   "state": "pre",
+   "state": "in",
    "_path": "soccer/eng.1",
    "_eid": "401879195",
    "_cid": "401879195",
@@ -467,13 +440,40 @@
     "h2h": {
      "outcome": "Manchester United",
      "bestOdds": 1.952,
-     "otherOdds": 3.7,
-     "bookCount": "1",
+     "otherOdds": 4.0,
+     "bookCount": "2",
      "favSide": "home"
     }
    },
-   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879195/nottingham-forest-manchester-united",
+   "espnUrl": null,
    "drawPossible": true
+  },
+  {
+   "id": "esports:136447",
+   "sport": "esports",
+   "league": "Esports",
+   "match": "Luntiki vs Young27",
+   "home": "Young27",
+   "away": "Luntiki",
+   "startsAt": "2026-12-27T16:50:00.000+00:00",
+   "state": "current",
+   "markets": {
+    "h2h": {
+     "outcome": "Luntiki",
+     "bestOdds": 1.68,
+     "otherOdds": 2.05,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "bo3"
+    }
+   },
+   "tier": "c",
+   "boType": 3,
+   "mapScore": [
+    0,
+    0
+   ],
+   "drawPossible": false
   },
   {
    "id": "nfl:401873146",
@@ -498,8 +498,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tampa Bay Buccaneers",
-     "bestOdds": 1.571,
-     "otherOdds": 2.47,
+     "bestOdds": 1.565,
+     "otherOdds": 2.49,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -530,8 +530,8 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Chargers",
-     "bestOdds": 1.431,
-     "otherOdds": 2.93,
+     "bestOdds": 1.441,
+     "otherOdds": 2.88,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -562,8 +562,8 @@
    "markets": {
     "h2h": {
      "outcome": "New Orleans Saints",
-     "bestOdds": 1.282,
-     "otherOdds": 3.84,
+     "bestOdds": 1.289,
+     "otherOdds": 3.78,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -594,8 +594,8 @@
    "markets": {
     "h2h": {
      "outcome": "New York Jets",
-     "bestOdds": 1.746,
-     "otherOdds": 2.13,
+     "bestOdds": 1.725,
+     "otherOdds": 2.16,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -626,8 +626,8 @@
    "markets": {
     "h2h": {
      "outcome": "Carolina Panthers",
-     "bestOdds": 1.575,
-     "otherOdds": 2.45,
+     "bestOdds": 1.565,
+     "otherOdds": 2.49,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -658,8 +658,8 @@
    "markets": {
     "h2h": {
      "outcome": "Baltimore Ravens",
-     "bestOdds": 1.625,
-     "otherOdds": 2.35,
+     "bestOdds": 1.633,
+     "otherOdds": 2.33,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -914,14 +914,37 @@
    "markets": {
     "h2h": {
      "outcome": "Las Vegas Raiders",
-     "bestOdds": 1.641,
-     "otherOdds": 2.31,
+     "bestOdds": 1.637,
+     "otherOdds": 2.33,
      "bookCount": "1",
      "favSide": "home"
     }
    },
    "espnUrl": "https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders",
    "drawPossible": false
+  },
+  {
+   "id": "esports-poly:2976090760",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "Troll Division vs Pandilo Brothers",
+   "home": "Pandilo Brothers",
+   "away": "Troll Division",
+   "startsAt": "2026-12-27T21:15:00Z",
+   "pmUrl": "https://polymarket.com/event/dota2-pandil-trolld-2026-12-27",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Troll Division",
+     "bestOdds": 1.201,
+     "otherOdds": 5.97,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
   },
   {
    "id": "nfl:401873153",
@@ -946,8 +969,8 @@
    "markets": {
     "h2h": {
      "outcome": "San Francisco 49ers",
-     "bestOdds": 1.658,
-     "otherOdds": 2.28,
+     "bestOdds": 1.667,
+     "otherOdds": 2.27,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -956,20 +979,20 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:3538378318",
+   "id": "esports-poly:6049277107",
    "sport": "esports",
    "league": "Esports · Dota 2",
-   "match": "Yellow Submarine vs LEGION",
-   "home": "LEGION",
-   "away": "Yellow Submarine",
+   "match": "Daxak Club vs GPK Club",
+   "home": "GPK Club",
+   "away": "Daxak Club",
    "startsAt": "2026-12-27T22:00:00Z",
-   "pmUrl": "https://polymarket.com/event/dota2-legion1-yes-2026-12-27",
+   "pmUrl": "https://polymarket.com/event/dota2-gpkclu-daxakc-2026-12-27",
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "LEGION",
-     "bestOdds": 1.802,
-     "otherOdds": 2.247,
+     "outcome": "GPK Club",
+     "bestOdds": 1.6,
+     "otherOdds": 2.667,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1009,29 +1032,6 @@
    },
    "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401893007/rangers-blues",
    "drawPossible": false
-  },
-  {
-   "id": "esports-poly:1829207839",
-   "sport": "esports",
-   "league": "Esports · Dota 2",
-   "match": "ggsel vs Spirit Academy",
-   "home": "Spirit Academy",
-   "away": "ggsel",
-   "startsAt": "2026-12-27T23:00:00Z",
-   "pmUrl": "https://polymarket.com/event/dota2-spirit1-ggs-2026-12-27",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "Spirit Academy",
-     "bestOdds": 1.316,
-     "otherOdds": 4.167,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
   },
   {
    "id": "nba:401910196",
@@ -1149,15 +1149,7 @@
    "_path": "basketball/nba",
    "_eid": "401910199",
    "_cid": "401910199",
-   "markets": {
-    "h2h": {
-     "outcome": "Orlando Magic",
-     "bestOdds": 1.291,
-     "otherOdds": 3.76,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
+   "markets": {},
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910199/bucks-magic",
    "drawPossible": false
   },
@@ -1226,7 +1218,30 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:2509543477",
+   "id": "esports-poly:4967092070",
+   "sport": "esports",
+   "league": "Esports · Dota 2",
+   "match": "ggsel vs Spirit Academy",
+   "home": "Spirit Academy",
+   "away": "ggsel",
+   "startsAt": "2026-12-27T23:45:00Z",
+   "pmUrl": "https://polymarket.com/event/dota2-spirit1-ggs-2026-12-27",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Spirit Academy",
+     "bestOdds": 1.274,
+     "otherOdds": 4.651,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:7475658680",
    "sport": "esports",
    "league": "Esports · Dota 2",
    "match": "V vs Legends Gaming",
@@ -1238,8 +1253,8 @@
    "markets": {
     "h2h": {
      "outcome": "Legends Gaming",
-     "bestOdds": 1.852,
-     "otherOdds": 2.174,
+     "bestOdds": 1.835,
+     "otherOdds": 2.198,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1664,7 +1679,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:6315949511",
+   "id": "esports-poly:9641408660",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Morningstar vs 5star",
@@ -1675,11 +1690,11 @@
    "state": "pre",
    "markets": {
     "h2h": {
-     "outcome": "5star",
-     "bestOdds": 1.961,
-     "otherOdds": 2.041,
+     "outcome": "Morningstar",
+     "bestOdds": 1.869,
+     "otherOdds": 2.151,
      "bookCount": "1",
-     "favSide": "home",
+     "favSide": "away",
      "source": "polymarket"
     }
    },
@@ -1965,8 +1980,8 @@
    "markets": {
     "h2h": {
      "outcome": "Army Black Knights",
-     "bestOdds": 1.82,
-     "otherOdds": 2.02,
+     "bestOdds": 1.741,
+     "otherOdds": 2.14,
      "bookCount": "1",
      "favSide": "away"
     }

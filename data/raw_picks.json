@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:25:39.527638+00:00",
+ "generatedAt": "2026-12-27T16:56:28.044515+00:00",
  "picks": [],
  "alerts": [
   {
@@ -108,7 +108,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6527421470",
+   "gameId": "esports-poly:8338075107",
    "match": "Invicta vs Esport Academy Copenhagen",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -139,19 +139,19 @@
    ]
   },
   {
-   "gameId": "esports:136447",
-   "match": "Luntiki vs Young27",
-   "league": "Esports",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "epl:401879195",
    "match": "Nottingham Forest @ Manchester United",
    "league": "EPL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
+   "gameId": "esports:136447",
+   "match": "Luntiki vs Young27",
+   "league": "Esports",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -271,6 +271,17 @@
    ]
   },
   {
+   "gameId": "esports-poly:2976090760",
+   "match": "Troll Division vs Pandilo Brothers",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "nfl:401873153",
    "match": "San Francisco 49ers @ Kansas City Chiefs",
    "league": "NFL",
@@ -281,8 +292,8 @@
    ]
   },
   {
-   "gameId": "esports-poly:3538378318",
-   "match": "Yellow Submarine vs LEGION",
+   "gameId": "esports-poly:6049277107",
+   "match": "Daxak Club vs GPK Club",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
    "signal": "integrity_watch",
@@ -298,17 +309,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:1829207839",
-   "match": "ggsel vs Spirit Academy",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -345,17 +345,6 @@
    ]
   },
   {
-   "gameId": "nba:401910199",
-   "match": "Milwaukee Bucks @ Orlando Magic",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "nba:401910200",
    "match": "Utah Jazz @ Sacramento Kings",
    "league": "NBA",
@@ -376,7 +365,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:2509543477",
+   "gameId": "esports-poly:4967092070",
+   "match": "ggsel vs Spirit Academy",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:7475658680",
    "match": "V vs Legends Gaming",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -510,7 +510,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6315949511",
+   "gameId": "esports-poly:9641408660",
    "match": "Morningstar vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
