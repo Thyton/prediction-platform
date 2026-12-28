@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T22:21:52.960605+00:00",
+ "generatedAt": "2026-12-28T22:52:42.466016+00:00",
  "games": [
   {
    "id": "ncaab:401926823",
@@ -409,7 +409,7 @@
    "homeId": "437",
    "awayId": "3472",
    "startsAt": "2026-12-28T20:45Z",
-   "state": "in",
+   "state": "post",
    "_path": "soccer/por.1",
    "_eid": "401885352",
    "_cid": "401885352",
@@ -422,7 +422,7 @@
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401885352/cd-nacional-fc-porto",
    "drawPossible": true
   },
   {
@@ -520,7 +520,7 @@
    "markets": {
     "h2h": {
      "outcome": "Old Dominion Monarchs",
-     "bestOdds": 1.149,
+     "bestOdds": 2.0,
      "otherOdds": 6.01,
      "bookCount": "2",
      "favSide": "home"
@@ -552,9 +552,9 @@
    "markets": {
     "h2h": {
      "outcome": "Arizona Wildcats",
-     "bestOdds": 1.2,
+     "bestOdds": 1.293,
      "otherOdds": 4.8,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "home"
     }
    },
@@ -752,8 +752,8 @@
    "markets": {
     "h2h": {
      "outcome": "Buffalo Sabres",
-     "bestOdds": 1.769,
-     "otherOdds": 2.1,
+     "bestOdds": 1.8,
+     "otherOdds": 2.05,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1256,7 +1256,7 @@
    "markets": {
     "h2h": {
      "outcome": "Detroit Lions",
-     "bestOdds": 1.311,
+     "bestOdds": 1.31,
      "otherOdds": 3.61,
      "bookCount": "1",
      "favSide": "home"
@@ -1466,7 +1466,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:8144380134",
+   "id": "esports-poly:8273169607",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Lynn Vision vs 5star",
@@ -1478,10 +1478,33 @@
    "markets": {
     "h2h": {
      "outcome": "Lynn Vision",
-     "bestOdds": 1.46,
-     "otherOdds": 3.175,
+     "bestOdds": 1.481,
+     "otherOdds": 3.077,
      "bookCount": "1",
      "favSide": "away",
+     "source": "polymarket"
+    }
+   },
+   "drawPossible": false,
+   "polyOnly": true
+  },
+  {
+   "id": "esports-poly:5306007236",
+   "sport": "esports",
+   "league": "Esports · Counter-Strike",
+   "match": "Wept Xyloid Melancholy vs Morningstar",
+   "home": "Morningstar",
+   "away": "Wept Xyloid Melancholy",
+   "startsAt": "2026-12-29T11:00:00Z",
+   "pmUrl": "https://polymarket.com/event/cs2-mornin-wxm-2026-12-29",
+   "state": "pre",
+   "markets": {
+    "h2h": {
+     "outcome": "Morningstar",
+     "bestOdds": 1.942,
+     "otherOdds": 2.062,
+     "bookCount": "1",
+     "favSide": "home",
      "source": "polymarket"
     }
    },
@@ -2708,7 +2731,15 @@
    "_path": "basketball/nba",
    "_eid": "401910211",
    "_cid": "401910211",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Atlanta Hawks",
+     "bestOdds": 1.526,
+     "otherOdds": 2.59,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910211/bulls-hawks",
    "drawPossible": false
   },

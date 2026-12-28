@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T22:22:09.364009+00:00",
+ "generatedAt": "2026-12-28T22:53:06.906866+00:00",
  "picks": [],
  "alerts": [
   {
@@ -62,7 +62,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.11 \u2192 2.00 (-45%) \u2014 money moving the other way"
    ]
   },
   {
@@ -72,7 +72,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -257,8 +257,18 @@
    ]
   },
   {
-   "gameId": "esports-poly:8144380134",
+   "gameId": "esports-poly:8273169607",
    "match": "Lynn Vision vs 5star",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5306007236",
+   "match": "Wept Xyloid Melancholy vs Morningstar",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
@@ -473,6 +483,16 @@
    "gameId": "ncaab:401918093",
    "match": "Syracuse Orange @ Florida State Seminoles",
    "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910211",
+   "match": "Chicago Bulls @ Atlanta Hawks",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
