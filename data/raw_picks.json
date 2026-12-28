@@ -1,15 +1,16 @@
 {
- "generatedAt": "2026-12-28T18:14:56.780273+00:00",
+ "generatedAt": "2026-12-28T18:45:41.861083+00:00",
  "picks": [],
  "alerts": [
   {
    "gameId": "ligapt:401885354",
    "match": "Braga @ Maritimo",
    "league": "Portugal Primeira Liga",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.65 \u2192 2.10 (-22%) \u2014 money moving the other way"
    ]
   },
   {
@@ -30,7 +31,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.57 \u2192 1.40 (+12%) \u2014 market confirming"
+    "Steam: favourite shortened 1.56 \u2192 1.42 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -78,13 +79,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:5168362930",
+   "gameId": "esports-poly:4475564632",
    "match": "Zero Tenacity vs Yellow Submarine",
    "league": "Esports \u00b7 Dota 2",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -132,11 +134,10 @@
    "gameId": "nba:401910207",
    "match": "New Orleans Pelicans @ Toronto Raptors",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.42 \u2192 1.60 (-11%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -269,7 +270,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5417170790",
+   "gameId": "esports-poly:9043934685",
    "match": "Lynn Vision vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -641,7 +642,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.37 \u2192 1.26 (+8%) \u2014 market confirming"
    ]
   },
   {
