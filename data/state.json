@@ -1,27 +1,7 @@
 {
- "generatedAt": "2026-12-28T13:05:04.400885+00:00",
+ "generatedAt": "2026-12-28T13:35:50.849025+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nfl:401873154",
-   "match": "Jacksonville Jaguars @ Dallas Cowboys",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nba:401910204",
-   "match": "Minnesota Timberwolves @ Golden State Warriors",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "nba:401910205",
    "match": "Philadelphia 76ers @ LA Clippers",
@@ -62,17 +42,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:5852678792",
-   "match": "Team Synapse vs Spirit Academy",
-   "league": "Esports \u00b7 Dota 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -118,7 +87,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1452294793",
+   "gameId": "esports-poly:242245124",
    "match": "LEGION vs Natus Vincere",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -152,7 +121,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7451255003",
+   "gameId": "esports-poly:9866090558",
    "match": "Zero Tenacity vs Yellow Submarine",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -256,6 +225,17 @@
    ]
   },
   {
+   "gameId": "ncaab:401922258",
+   "match": "West Florida Argonauts @ Tarleton State Texans",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "nhl:401893017",
    "match": "San Jose Sharks @ Winnipeg Jets",
    "league": "NHL",
@@ -316,6 +296,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401918095",
+   "match": "Virginia Cavaliers @ Clemson Tigers",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
