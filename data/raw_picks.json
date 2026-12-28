@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T02:45:36.184039+00:00",
+ "generatedAt": "2026-12-28T03:16:27.696409+00:00",
  "picks": [],
  "alerts": [
   {
@@ -107,7 +107,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4250701388",
+   "gameId": "esports-poly:869525412",
    "match": "Troll Division vs Pandilo Brothers",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -228,7 +228,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -245,11 +245,10 @@
    "gameId": "nhl:401893010",
    "match": "Ottawa Senators @ New York Islanders",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.62 \u2192 2.64 (-39%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -270,7 +269,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -308,14 +307,15 @@
    "gameId": "nba:401910206",
    "match": "Memphis Grizzlies @ Los Angeles Lakers",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.73 \u2192 2.05 (-16%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "esports-poly:4991670026",
+   "gameId": "esports-poly:1758801407",
    "match": "Morningstar vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -325,7 +325,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9076370253",
+   "gameId": "esports-poly:8275043431",
    "match": "Wept Xyloid Melancholy vs Lynn Vision",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -336,7 +336,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5653599960",
+   "gameId": "esports-poly:87185744",
    "match": "Monaspa vs MODUS",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -387,7 +387,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2421657651",
+   "gameId": "esports-poly:5302802242",
    "match": "LEGION vs Natus Vincere",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
