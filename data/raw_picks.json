@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T02:14:34.797485+00:00",
+ "generatedAt": "2026-12-28T02:45:36.184039+00:00",
  "picks": [],
  "alerts": [
   {
@@ -107,7 +107,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9194848721",
+   "gameId": "esports-poly:4250701388",
    "match": "Troll Division vs Pandilo Brothers",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
@@ -208,7 +208,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -235,22 +235,21 @@
    "gameId": "nhl:401893009",
    "match": "Boston Bruins @ New Jersey Devils",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.49 \u2192 2.64 (-44%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nhl:401893010",
    "match": "Ottawa Senators @ New York Islanders",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.65 \u2192 1.50 (+9%) \u2014 market confirming"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.62 \u2192 2.64 (-39%) \u2014 money moving the other way"
    ]
   },
   {
@@ -271,7 +270,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -301,9 +300,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.30 \u2192 1.20 (+8%) \u2014 market confirming"
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -313,11 +311,11 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
-   "gameId": "esports-poly:4521539849",
+   "gameId": "esports-poly:4991670026",
    "match": "Morningstar vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -327,7 +325,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4189439603",
+   "gameId": "esports-poly:9076370253",
    "match": "Wept Xyloid Melancholy vs Lynn Vision",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -335,6 +333,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5653599960",
+   "match": "Monaspa vs MODUS",
+   "league": "Esports \u00b7 Dota 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -379,7 +387,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5534452278",
+   "gameId": "esports-poly:2421657651",
    "match": "LEGION vs Natus Vincere",
    "league": "Esports \u00b7 Dota 2",
    "severity": 2,
