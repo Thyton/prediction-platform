@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T01:59:11.453703+00:00",
+ "generatedAt": "2026-12-29T02:30:37.474210+00:00",
  "picks": [],
  "alerts": [
   {
@@ -49,22 +49,20 @@
    "gameId": "nhl:401893013",
    "match": "Detroit Red Wings @ Buffalo Sabres",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.74 \u2192 2.05 (-15%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nhl:401893014",
    "match": "Nashville Predators @ Florida Panthers",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.57 \u2192 1.71 (-8%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -138,7 +136,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -150,7 +148,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.26 \u2192 1.80 (-30%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.25 \u2192 1.56 (-20%) \u2014 money moving the other way"
    ]
   },
   {
@@ -160,7 +158,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -192,7 +190,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -228,18 +226,17 @@
    ]
   },
   {
-   "gameId": "esports-poly:6148430411",
+   "gameId": "esports-poly:154788068",
    "match": "Lynn Vision vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
-   "gameId": "esports-poly:2753310035",
+   "gameId": "esports-poly:8949159266",
    "match": "Wept Xyloid Melancholy vs Morningstar",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -452,8 +449,28 @@
    ]
   },
   {
+   "gameId": "ncaab:401921092",
+   "match": "Coppin State Eagles @ UMBC Retrievers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401918093",
    "match": "Syracuse Orange @ Florida State Seminoles",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401923321",
+   "match": "Columbia Lions @ UAlbany Great Danes",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
@@ -613,6 +630,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401925082",
+   "match": "Northwestern State Demons @ Stephen F. Austin Lumberjacks",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nba:401910214",
    "match": "Miami Heat @ Dallas Mavericks",
    "league": "NBA",
@@ -719,6 +746,16 @@
    "gameId": "nhl:401893028",
    "match": "Philadelphia Flyers @ Seattle Kraken",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910217",
+   "match": "Brooklyn Nets @ Portland Trail Blazers",
+   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
