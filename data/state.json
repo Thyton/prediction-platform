@@ -1,17 +1,7 @@
 {
- "generatedAt": "2026-12-29T14:22:22.201446+00:00",
+ "generatedAt": "2026-12-29T14:53:28.079651+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nhl:401893018",
-   "match": "Los Angeles Kings @ Vancouver Canucks",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "ncaab:401924726",
    "match": "Cornell Big Red @ Washington Huskies",
@@ -84,7 +74,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.25 \u2192 2.55 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.25 \u2192 2.50 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -219,7 +209,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.25 \u2192 2.00 (+12%) \u2014 market confirming"
+    "Steam: favourite shortened 2.25 \u2192 2.05 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -247,10 +237,11 @@
    "gameId": "eng2:401879677",
    "match": "Cardiff City @ Birmingham City",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.80 \u2192 2.00 (-10%) \u2014 money moving the other way"
    ]
   },
   {
