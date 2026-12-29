@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T18:30:06.864697+00:00",
+ "generatedAt": "2026-12-29T19:00:59.277342+00:00",
  "picks": [],
  "alerts": [
   {
@@ -21,28 +21,29 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Drift against the favourite: 1.18 \u2192 1.28 (-8%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "eng2:401879666",
    "match": "Blackburn Rovers @ Wrexham",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.80 \u2192 2.20 (-18%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ligapt:401885357",
    "match": "FC Famalicao @ Casa Pia",
    "league": "Portugal Primeira Liga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.25 \u2192 2.45 (-8%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -143,10 +144,11 @@
    "gameId": "eng2:401879673",
    "match": "Bolton Wanderers @ Middlesbrough",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -258,7 +260,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.74 \u2192 1.52 (+14%) \u2014 market confirming"
+    "Steam: favourite shortened 1.70 \u2192 1.49 (+14%) \u2014 market confirming"
    ]
   },
   {
@@ -801,7 +803,7 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.42 \u2192 1.28 (+11%) \u2014 market confirming"
+    "Steam: favourite shortened 1.42 \u2192 1.27 (+12%) \u2014 market confirming"
    ]
   },
   {
@@ -907,8 +909,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.80 \u2192 1.65 (+9%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -980,8 +981,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.62 \u2192 1.49 (+9%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
