@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T05:36:28.667653+00:00",
+ "generatedAt": "2026-12-29T06:07:37.329420+00:00",
  "picks": [],
  "alerts": [
   {
@@ -223,17 +223,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.46 \u2192 3.06 (-52%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.44 \u2192 3.06 (-53%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "esports-poly:4819449717",
+   "gameId": "esports-poly:2163552750",
    "match": "Wept Xyloid Melancholy vs Morningstar",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -406,10 +407,11 @@
    "gameId": "eng2:401879668",
    "match": "Wolverhampton Wanderers @ Watford",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.48 \u2192 1.61 (-8%) \u2014 money moving the other way"
    ]
   },
   {
