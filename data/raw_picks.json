@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T03:32:49.232019+00:00",
+ "generatedAt": "2026-12-29T04:03:53.449785+00:00",
  "picks": [],
  "alerts": [
   {
@@ -125,7 +125,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -223,21 +223,11 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
-   "gameId": "esports-poly:1898270400",
-   "match": "Lynn Vision vs 5star",
-   "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:5627336579",
+   "gameId": "esports-poly:7042829800",
    "match": "Wept Xyloid Melancholy vs Morningstar",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -599,6 +589,17 @@
   {
    "gameId": "ncaab:401913534",
    "match": "Seattle U Redhawks @ Illinois Fighting Illini",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401928839",
+   "match": "Fairleigh Dickinson Knights @ Villanova Wildcats",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -1012,6 +1013,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910218",
+   "match": "Philadelphia 76ers @ Sacramento Kings",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
