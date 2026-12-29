@@ -1,48 +1,7 @@
 {
- "generatedAt": "2026-12-29T11:47:51.673392+00:00",
+ "generatedAt": "2026-12-29T12:18:37.638332+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nhl:401893013",
-   "match": "Detroit Red Wings @ Buffalo Sabres",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401893014",
-   "match": "Nashville Predators @ Florida Panthers",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401893015",
-   "match": "Edmonton Oilers @ Washington Capitals",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401893016",
-   "match": "Tampa Bay Lightning @ Carolina Hurricanes",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.54 \u2192 1.40 (+10%) \u2014 market confirming"
-   ]
-  },
   {
    "gameId": "nba:401910207",
    "match": "New Orleans Pelicans @ Toronto Raptors",
@@ -216,7 +175,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9469383633",
+   "gameId": "esports-poly:3151798550",
    "match": "Legends Gaming vs Zero Tenacity",
    "league": "Esports \u00b7 Dota 2",
    "severity": 1,
@@ -289,7 +248,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:954468205",
+   "gameId": "esports-poly:4378069801",
    "match": "Team Stallions vs S8UL Esports",
    "league": "Esports \u00b7 Honor of Kings",
    "severity": 2,
@@ -414,6 +373,17 @@
    ]
   },
   {
+   "gameId": "esports-poly:3392751093",
+   "match": "Esport Academy Copenhagen vs NEXT",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "eng2:401879677",
    "match": "Cardiff City @ Birmingham City",
    "league": "Championship",
@@ -513,8 +483,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.87 \u2192 1.73 (+8%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
