@@ -1,33 +1,6 @@
 {
- "generatedAt": "2026-12-29T16:56:51.279032+00:00",
+ "generatedAt": "2026-12-29T17:27:48.891068+00:00",
  "games": [
-  {
-   "id": "esports:135926",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Wept Xyloid Melancholy vs Morningstar",
-   "home": "Morningstar",
-   "away": "Wept Xyloid Melancholy",
-   "startsAt": "2026-12-29T05:25:00.000+00:00",
-   "state": "finished",
-   "markets": {
-    "h2h": {
-     "outcome": "Morningstar",
-     "bestOdds": 1.02,
-     "otherOdds": 8.9,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "bo3"
-    }
-   },
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
-   "drawPossible": false
-  },
   {
    "id": "esports:136735",
    "sport": "esports",
@@ -107,21 +80,53 @@
    "homeId": "228",
    "awayId": "258",
    "startsAt": "2026-12-29T17:00Z",
-   "state": "pre",
+   "state": "in",
    "_path": "basketball/mens-college-basketball",
    "_eid": "401918095",
    "_cid": "401918095",
    "markets": {
     "h2h": {
      "outcome": "Virginia Cavaliers",
-     "bestOdds": 1.172,
+     "bestOdds": 1.266,
      "otherOdds": 5.42,
-     "bookCount": "1",
+     "bookCount": "2",
      "favSide": "away"
     }
    },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918095/virginia-clemson",
+   "espnUrl": null,
    "drawPossible": false
+  },
+  {
+   "id": "eng2:401879666",
+   "sport": "eng2",
+   "league": "Championship",
+   "match": "Blackburn Rovers @ Wrexham",
+   "home": "Wrexham",
+   "away": "Blackburn Rovers",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+   "homeAbbr": "WXM",
+   "awayAbbr": "BLK",
+   "homeLoc": "Wrexham",
+   "awayLoc": "Blackburn Rovers",
+   "homeId": "352",
+   "awayId": "365",
+   "startsAt": "2026-12-29T18:00Z",
+   "state": "pre",
+   "_path": "soccer/eng.2",
+   "_eid": "401879666",
+   "_cid": "401879666",
+   "markets": {
+    "h2h": {
+     "outcome": "Wrexham",
+     "bestOdds": 1.8,
+     "otherOdds": 4.8,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879666/blackburn-rovers-wrexham",
+   "drawPossible": true
   },
   {
    "id": "ligapt:401885357",
@@ -211,7 +216,7 @@
    "home": "UNC Asheville Bulldogs",
    "away": "Spartanburg Methodist Pioneers",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2427.png",
-   "awayLogo": null,
+   "awayLogo": "https://a.espncdn.com/guid/5d8a0729-a361-3cb9-bf43-61b3c40f19e9/logos/default.png",
    "homeAbbr": "UNCA",
    "awayAbbr": "SPTB",
    "homeLoc": "UNC Asheville",
@@ -235,7 +240,7 @@
    "home": "Delaware Blue Hens",
    "away": "Georgian Court Lions",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
-   "awayLogo": null,
+   "awayLogo": "https://a.espncdn.com/guid/dcbb33d6-fed4-3503-9b01-514a18c5553b/logos/default.png",
    "homeAbbr": "DEL",
    "awayAbbr": "GCTU",
    "homeLoc": "Delaware",
@@ -330,8 +335,8 @@
    "markets": {
     "h2h": {
      "outcome": "Dartmouth Big Green",
-     "bestOdds": 1.358,
-     "otherOdds": 3.26,
+     "bestOdds": 1.342,
+     "otherOdds": 3.36,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -362,8 +367,8 @@
    "markets": {
     "h2h": {
      "outcome": "Oklahoma State Cowboys",
-     "bestOdds": 1.019,
-     "otherOdds": 23.0,
+     "bestOdds": 1.015,
+     "otherOdds": 26.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -394,8 +399,8 @@
    "markets": {
     "h2h": {
      "outcome": "South Carolina Gamecocks",
-     "bestOdds": 1.167,
-     "otherOdds": 5.4,
+     "bestOdds": 1.174,
+     "otherOdds": 5.25,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -458,13 +463,301 @@
    "markets": {
     "h2h": {
      "outcome": "Brighton & Hove Albion",
-     "bestOdds": 2.3,
-     "otherOdds": 3.15,
+     "bestOdds": 2.35,
+     "otherOdds": 3.05,
      "bookCount": "1",
      "favSide": "away"
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879186/brighton-hove-albion-tottenham-hotspur",
+   "drawPossible": true
+  },
+  {
+   "id": "eng2:401879676",
+   "sport": "eng2",
+   "league": "Championship",
+   "match": "Stoke City @ Bristol City",
+   "home": "Bristol City",
+   "away": "Stoke City",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
+   "homeAbbr": "BRC",
+   "awayAbbr": "STK",
+   "homeLoc": "Bristol City",
+   "awayLoc": "Stoke City",
+   "homeId": "333",
+   "awayId": "336",
+   "startsAt": "2026-12-29T19:45Z",
+   "state": "pre",
+   "_path": "soccer/eng.2",
+   "_eid": "401879676",
+   "_cid": "401879676",
+   "markets": {
+    "h2h": {
+     "outcome": "Stoke City",
+     "bestOdds": 2.4,
+     "otherOdds": 3.05,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879676/stoke-city-bristol-city",
+   "drawPossible": true
+  },
+  {
+   "id": "eng2:401879675",
+   "sport": "eng2",
+   "league": "Championship",
+   "match": "Lincoln City @ Burnley",
+   "home": "Burnley",
+   "away": "Lincoln City",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+   "homeAbbr": "BUR",
+   "awayAbbr": "LCN",
+   "homeLoc": "Burnley",
+   "awayLoc": "Lincoln City",
+   "homeId": "379",
+   "awayId": "314",
+   "startsAt": "2026-12-29T19:45Z",
+   "state": "pre",
+   "_path": "soccer/eng.2",
+   "_eid": "401879675",
+   "_cid": "401879675",
+   "markets": {
+    "h2h": {
+     "outcome": "Burnley",
+     "bestOdds": 2.4,
+     "otherOdds": 3.0,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879675/lincoln-city-burnley",
+   "drawPossible": true
+  },
+  {
+   "id": "eng2:401879674",
+   "sport": "eng2",
+   "league": "Championship",
+   "match": "Sheffield United @ Derby County",
+   "home": "Derby County",
+   "away": "Sheffield United",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+   "homeAbbr": "DER",
+   "awayAbbr": "SHU",
+   "homeLoc": "Derby County",
+   "awayLoc": "Sheffield United",
+   "homeId": "374",
+   "awayId": "398",
+   "startsAt": "2026-12-29T19:45Z",
+   "state": "pre",
+   "_path": "soccer/eng.2",
+   "_eid": "401879674",
+   "_cid": "401879674",
+   "markets": {
+    "h2h": {
+     "outcome": "Sheffield United",
+     "bestOdds": 2.2,
+     "otherOdds": 3.4,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879674/sheffield-united-derby-county",
+   "drawPossible": true
+  },
+  {
+   "id": "eng2:401879673",
+   "sport": "eng2",
+   "league": "Championship",
+   "match": "Bolton Wanderers @ Middlesbrough",
+   "home": "Middlesbrough",
+   "away": "Bolton Wanderers",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
+   "homeAbbr": "MID",
+   "awayAbbr": "BOL",
+   "homeLoc": "Middlesbrough",
+   "awayLoc": "Bolton Wanderers",
+   "homeId": "369",
+   "awayId": "358",
+   "startsAt": "2026-12-29T19:45Z",
+   "state": "pre",
+   "_path": "soccer/eng.2",
+   "_eid": "401879673",
+   "_cid": "401879673",
+   "markets": {
+    "h2h": {
+     "outcome": "Middlesbrough",
+     "bestOdds": 1.435,
+     "otherOdds": 6.5,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879673/bolton-wanderers-middlesbrough",
+   "drawPossible": true
+  },
+  {
+   "id": "eng2:401879672",
+   "sport": "eng2",
+   "league": "Championship",
+   "match": "Portsmouth @ Millwall",
+   "home": "Millwall",
+   "away": "Portsmouth",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
+   "homeAbbr": "MIL",
+   "awayAbbr": "POR",
+   "homeLoc": "Millwall",
+   "awayLoc": "Portsmouth",
+   "homeId": "391",
+   "awayId": "385",
+   "startsAt": "2026-12-29T19:45Z",
+   "state": "pre",
+   "_path": "soccer/eng.2",
+   "_eid": "401879672",
+   "_cid": "401879672",
+   "markets": {
+    "h2h": {
+     "outcome": "Millwall",
+     "bestOdds": 1.87,
+     "otherOdds": 4.3,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879672/portsmouth-millwall",
+   "drawPossible": true
+  },
+  {
+   "id": "eng2:401879671",
+   "sport": "eng2",
+   "league": "Championship",
+   "match": "Charlton Athletic @ Norwich City",
+   "home": "Norwich City",
+   "away": "Charlton Athletic",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+   "homeAbbr": "NOR",
+   "awayAbbr": "CHA",
+   "homeLoc": "Norwich City",
+   "awayLoc": "Charlton Athletic",
+   "homeId": "381",
+   "awayId": "372",
+   "startsAt": "2026-12-29T19:45Z",
+   "state": "pre",
+   "_path": "soccer/eng.2",
+   "_eid": "401879671",
+   "_cid": "401879671",
+   "markets": {
+    "h2h": {
+     "outcome": "Norwich City",
+     "bestOdds": 1.541,
+     "otherOdds": 5.75,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879671/charlton-athletic-norwich-city",
+   "drawPossible": true
+  },
+  {
+   "id": "eng2:401879669",
+   "sport": "eng2",
+   "league": "Championship",
+   "match": "Queens Park Rangers @ Swansea City",
+   "home": "Swansea City",
+   "away": "Queens Park Rangers",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
+   "homeAbbr": "SWA",
+   "awayAbbr": "QPR",
+   "homeLoc": "Swansea City",
+   "awayLoc": "Queens Park Rangers",
+   "homeId": "318",
+   "awayId": "334",
+   "startsAt": "2026-12-29T19:45Z",
+   "state": "pre",
+   "_path": "soccer/eng.2",
+   "_eid": "401879669",
+   "_cid": "401879669",
+   "markets": {
+    "h2h": {
+     "outcome": "Swansea City",
+     "bestOdds": 2.0,
+     "otherOdds": 3.55,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879669/queens-park-rangers-swansea-city",
+   "drawPossible": true
+  },
+  {
+   "id": "eng2:401879668",
+   "sport": "eng2",
+   "league": "Championship",
+   "match": "Wolverhampton Wanderers @ Watford",
+   "home": "Watford",
+   "away": "Wolverhampton Wanderers",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+   "homeAbbr": "WAT",
+   "awayAbbr": "WOL",
+   "homeLoc": "Watford",
+   "awayLoc": "Wolverhampton Wanderers",
+   "homeId": "395",
+   "awayId": "380",
+   "startsAt": "2026-12-29T19:45Z",
+   "state": "pre",
+   "_path": "soccer/eng.2",
+   "_eid": "401879668",
+   "_cid": "401879668",
+   "markets": {
+    "h2h": {
+     "outcome": "Wolverhampton Wanderers",
+     "bestOdds": 1.741,
+     "otherOdds": 4.6,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879668/wolverhampton-wanderers-watford",
+   "drawPossible": true
+  },
+  {
+   "id": "eng2:401879667",
+   "sport": "eng2",
+   "league": "Championship",
+   "match": "Preston North End @ West Bromwich Albion",
+   "home": "West Bromwich Albion",
+   "away": "Preston North End",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
+   "homeAbbr": "WBA",
+   "awayAbbr": "PNE",
+   "homeLoc": "West Bromwich Albion",
+   "awayLoc": "Preston North End",
+   "homeId": "383",
+   "awayId": "394",
+   "startsAt": "2026-12-29T19:45Z",
+   "state": "pre",
+   "_path": "soccer/eng.2",
+   "_eid": "401879667",
+   "_cid": "401879667",
+   "markets": {
+    "h2h": {
+     "outcome": "West Bromwich Albion",
+     "bestOdds": 1.417,
+     "otherOdds": 7.5,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879667/preston-north-end-west-bromwich-albion",
    "drawPossible": true
   },
   {
@@ -490,6 +783,38 @@
    "markets": {},
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928847/bryant-str-oh-ohio",
    "drawPossible": false
+  },
+  {
+   "id": "eng2:401879677",
+   "sport": "eng2",
+   "league": "Championship",
+   "match": "Cardiff City @ Birmingham City",
+   "home": "Birmingham City",
+   "away": "Cardiff City",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
+   "homeAbbr": "BIR",
+   "awayAbbr": "CAR",
+   "homeLoc": "Birmingham City",
+   "awayLoc": "Cardiff City",
+   "homeId": "392",
+   "awayId": "347",
+   "startsAt": "2026-12-29T20:00Z",
+   "state": "pre",
+   "_path": "soccer/eng.2",
+   "_eid": "401879677",
+   "_cid": "401879677",
+   "markets": {
+    "h2h": {
+     "outcome": "Birmingham City",
+     "bestOdds": 2.05,
+     "otherOdds": 3.2,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879677/cardiff-city-birmingham-city",
+   "drawPossible": true
   },
   {
    "id": "epl:401879192",
@@ -521,6 +846,38 @@
     }
    },
    "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton",
+   "drawPossible": true
+  },
+  {
+   "id": "eng2:401879670",
+   "sport": "eng2",
+   "league": "Championship",
+   "match": "West Ham United @ Southampton",
+   "home": "Southampton",
+   "away": "West Ham United",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+   "homeAbbr": "SOU",
+   "awayAbbr": "WHU",
+   "homeLoc": "Southampton",
+   "awayLoc": "West Ham United",
+   "homeId": "376",
+   "awayId": "371",
+   "startsAt": "2026-12-29T20:15Z",
+   "state": "pre",
+   "_path": "soccer/eng.2",
+   "_eid": "401879670",
+   "_cid": "401879670",
+   "markets": {
+    "h2h": {
+     "outcome": "Southampton",
+     "bestOdds": 2.55,
+     "otherOdds": 2.65,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/soccer/match/_/gameId/401879670/west-ham-united-southampton",
    "drawPossible": true
   },
   {
@@ -634,29 +991,6 @@
    },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921752/bethune-cincinnati",
    "drawPossible": false
-  },
-  {
-   "id": "esports-poly:3053490692",
-   "sport": "esports",
-   "league": "Esports · Counter-Strike",
-   "match": "Fortress vs KOMANDA",
-   "home": "KOMANDA",
-   "away": "Fortress",
-   "startsAt": "2026-12-29T22:30:00Z",
-   "pmUrl": "https://polymarket.com/event/cs2-komand-for10-2026-12-29",
-   "state": "pre",
-   "markets": {
-    "h2h": {
-     "outcome": "KOMANDA",
-     "bestOdds": 1.143,
-     "otherOdds": 8.0,
-     "bookCount": "1",
-     "favSide": "home",
-     "source": "polymarket"
-    }
-   },
-   "drawPossible": false,
-   "polyOnly": true
   },
   {
    "id": "ncaaf:401874425",
@@ -865,8 +1199,8 @@
    "markets": {
     "h2h": {
      "outcome": "Brown Bears",
-     "bestOdds": 1.225,
-     "otherOdds": 4.48,
+     "bestOdds": 1.21,
+     "otherOdds": 4.7,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -1210,7 +1544,7 @@
     "h2h": {
      "outcome": "Villanova Wildcats",
      "bestOdds": 1.01,
-     "otherOdds": 40.0,
+     "otherOdds": 41.0,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -3625,8 +3959,8 @@
    "markets": {
     "h2h": {
      "outcome": "Kentucky Wildcats",
-     "bestOdds": 1.444,
-     "otherOdds": 2.85,
+     "bestOdds": 1.459,
+     "otherOdds": 2.8,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -6665,8 +6999,8 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bengals",
-     "bestOdds": 1.215,
-     "otherOdds": 4.6,
+     "bestOdds": 1.211,
+     "otherOdds": 4.66,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -7809,7 +8143,7 @@
    "markets": {
     "h2h": {
      "outcome": "Cagliari",
-     "bestOdds": 2.65,
+     "bestOdds": 2.6,
      "otherOdds": 2.75,
      "bookCount": "1",
      "favSide": "home"
@@ -8673,8 +9007,8 @@
    "markets": {
     "h2h": {
      "outcome": "Lorient",
-     "bestOdds": 1.741,
-     "otherOdds": 4.8,
+     "bestOdds": 1.714,
+     "otherOdds": 4.9,
      "bookCount": "1",
      "favSide": "home"
     }
