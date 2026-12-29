@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T04:03:53.449785+00:00",
+ "generatedAt": "2026-12-29T04:34:38.094594+00:00",
  "picks": [],
  "alerts": [
   {
@@ -179,7 +179,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -190,7 +190,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -202,7 +202,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.44 \u2192 1.95 (-26%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.44 \u2192 2.35 (-39%) \u2014 money moving the other way"
    ]
   },
   {
@@ -220,14 +220,15 @@
    "gameId": "nba:401910210",
    "match": "Minnesota Timberwolves @ Denver Nuggets",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.47 \u2192 3.06 (-52%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "esports-poly:7042829800",
+   "gameId": "esports-poly:6264334382",
    "match": "Wept Xyloid Melancholy vs Morningstar",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -265,7 +266,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.25 \u2192 2.50 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.25 \u2192 2.55 (-12%) \u2014 money moving the other way"
    ]
   },
   {
