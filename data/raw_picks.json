@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T00:41:34.487320+00:00",
+ "generatedAt": "2026-12-30T01:12:32.194827+00:00",
  "picks": [],
  "alerts": [
   {
@@ -76,12 +76,12 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.52 \u2192 2.85 (-47%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.49 \u2192 2.85 (-48%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "ncaab:401926137",
-   "match": "Delaware State Hornets @ Rutgers Scarlet Knights",
+   "gameId": "ncaab:401921824",
+   "match": "South Carolina State Bulldogs @ South Carolina Gamecocks",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -91,8 +91,19 @@
    ]
   },
   {
-   "gameId": "ncaab:401921824",
-   "match": "South Carolina State Bulldogs @ South Carolina Gamecocks",
+   "gameId": "ncaab:401918093",
+   "match": "Syracuse Orange @ Florida State Seminoles",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.70 \u2192 2.05 (-17%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "ncaab:401926137",
+   "match": "Delaware State Hornets @ Rutgers Scarlet Knights",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -108,19 +119,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.44 \u2192 3.38 (-57%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "ncaab:401918093",
-   "match": "Syracuse Orange @ Florida State Seminoles",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.73 \u2192 2.05 (-16%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -164,7 +164,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.53 \u2192 1.81 (-16%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.53 \u2192 2.27 (-33%) \u2014 money moving the other way"
    ]
   },
   {
@@ -185,7 +185,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.31 \u2192 3.75 (-65%) \u2014 money moving the other way"
    ]
   },
   {
@@ -207,7 +207,8 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Drift against the favourite: 1.02 \u2192 1.12 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -229,18 +230,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.51 \u2192 1.80 (-16%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.47 \u2192 1.32 (+11%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "ncaab:401924767",
    "match": "Siena Saints @ Fairfield Stags",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.63 \u2192 2.05 (-20%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -251,7 +252,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.33 \u2192 1.58 (-16%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.33 \u2192 3.11 (-57%) \u2014 money moving the other way"
    ]
   },
   {
@@ -262,7 +263,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.48 \u2192 1.79 (-17%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.48 \u2192 1.90 (-22%) \u2014 money moving the other way"
    ]
   },
   {
@@ -273,7 +274,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 1.85 \u2192 1.71 (+8%) \u2014 market confirming"
+    "Steam: favourite shortened 1.89 \u2192 1.71 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -291,10 +292,11 @@
    "gameId": "nhl:401893019",
    "match": "Columbus Blue Jackets @ Montreal Canadiens",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.68 \u2192 2.14 (-22%) \u2014 money moving the other way"
    ]
   },
   {
@@ -304,7 +306,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -345,9 +347,8 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.41 \u2192 1.29 (+10%) \u2014 market confirming"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.37 \u2192 1.71 (-20%) \u2014 money moving the other way"
    ]
   },
   {
@@ -357,7 +358,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -431,7 +432,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -442,7 +443,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -464,7 +465,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -486,7 +487,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -746,14 +747,13 @@
    ]
   },
   {
-   "gameId": "esports-poly:643654612",
+   "gameId": "esports-poly:5886669768",
    "match": "Wept Xyloid Melancholy vs Lynn Vision",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1021,6 +1021,16 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911835",
+   "match": "East Tennessee State Buccaneers @ Mercer Bears",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
