@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:24:40.120881+00:00",
+ "generatedAt": "2026-12-30T07:55:25.429716+00:00",
  "picks": [],
  "alerts": [
   {
@@ -679,6 +679,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1401237975",
+   "match": "BALU TEAM vs TOOBISIE",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
