@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T21:20:05.564758+00:00",
+ "generatedAt": "2026-12-30T21:51:05.832715+00:00",
  "picks": [],
  "alerts": [
   {
@@ -92,7 +92,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -102,7 +102,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -129,11 +129,10 @@
    "gameId": "ncaaf:401874428",
    "match": "Penn State Nittany Lions @ Kentucky Wildcats",
    "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.80 \u2192 2.20 (-18%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -153,7 +152,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -164,7 +163,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.55 \u2192 2.85 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.55 \u2192 3.85 (-34%) \u2014 money moving the other way"
    ]
   },
   {
@@ -222,10 +221,11 @@
    "gameId": "ncaab:401924926",
    "match": "American University Eagles @ Lehigh Mountain Hawks",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.65 \u2192 2.18 (-24%) \u2014 money moving the other way"
    ]
   },
   {
@@ -650,7 +650,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.35 \u2192 1.57 (-14%) \u2014 money moving the other way"
    ]
   },
   {
