@@ -1,28 +1,7 @@
 {
- "generatedAt": "2026-12-30T12:02:31.953347+00:00",
+ "generatedAt": "2026-12-30T12:33:21.229601+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401925082",
-   "match": "Northwestern State Demons @ Stephen F. Austin Lumberjacks",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401921196",
-   "match": "Iona Gaels @ Merrimack Warriors",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "nba:401910214",
    "match": "Miami Heat @ Dallas Mavericks",
@@ -536,6 +515,16 @@
    "gameId": "epl:401879187",
    "match": "Nottingham Forest @ Newcastle United",
    "league": "EPL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:4479200516",
+   "match": "WIMOK vs South Park",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
