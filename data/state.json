@@ -1,18 +1,7 @@
 {
- "generatedAt": "2026-12-30T09:58:49.491480+00:00",
+ "generatedAt": "2026-12-30T10:29:38.015755+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401921752",
-   "match": "Bethune-Cookman Wildcats @ Cincinnati Bearcats",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaaf:401874425",
    "match": "Oklahoma State Cowboys @ Clemson Tigers",
@@ -961,6 +950,16 @@
   {
    "gameId": "ncaab:401911835",
    "match": "East Tennessee State Buccaneers @ Mercer Bears",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911067",
+   "match": "Akron Zips @ Massachusetts Minutemen",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
