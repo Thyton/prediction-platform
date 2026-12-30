@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T05:20:41.737981+00:00",
+ "generatedAt": "2026-12-30T05:51:50.336448+00:00",
  "picks": [],
  "alerts": [
   {
@@ -564,7 +564,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -615,7 +615,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -642,29 +642,18 @@
    ]
   },
   {
-   "gameId": "ncaab:401917594",
-   "match": "Pepperdine Waves @ Loyola Marymount Lions",
+   "gameId": "ncaab:401921070",
+   "match": "Yale Bulldogs @ San Francisco Dons",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
-   "gameId": "ncaab:401911344",
-   "match": "Air Force Falcons @ Utah Utes",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401921070",
-   "match": "Yale Bulldogs @ San Francisco Dons",
+   "gameId": "ncaab:401917594",
+   "match": "Pepperdine Waves @ Loyola Marymount Lions",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
@@ -695,6 +684,17 @@
    ]
   },
   {
+   "gameId": "ncaab:401911344",
+   "match": "Air Force Falcons @ Utah Utes",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.14 \u2192 2.19 (-48%) \u2014 money moving the other way"
+   ]
+  },
+  {
    "gameId": "ncaab:401906768",
    "match": "Samford Bulldogs @ Alabama Crimson Tide",
    "league": "NCAAB",
@@ -712,7 +712,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -723,11 +723,11 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.65 \u2192 1.99 (-17%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.74 \u2192 2.04 (-15%) \u2014 money moving the other way"
    ]
   },
   {
-   "gameId": "esports-poly:5658217570",
+   "gameId": "esports-poly:6975707",
    "match": "Lynn Vision vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1293,6 +1293,16 @@
    ]
   },
   {
+   "gameId": "nba:401910223",
+   "match": "Philadelphia 76ers @ Phoenix Suns",
+   "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nba:401910224",
    "match": "New York Knicks @ Utah Jazz",
    "league": "NBA",
@@ -1342,6 +1352,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "nba:401910225",
+   "match": "Houston Rockets @ Golden State Warriors",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
