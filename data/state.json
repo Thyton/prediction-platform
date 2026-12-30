@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T22:22:26.800727+00:00",
+ "generatedAt": "2026-12-30T22:53:30.020682+00:00",
  "picks": [],
  "alerts": [
   {
@@ -190,11 +190,10 @@
    "gameId": "ncaab:401920580",
    "match": "Seton Hall Pirates @ DePaul Blue Demons",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.53 \u2192 1.87 (-18%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -211,10 +210,11 @@
    "gameId": "nhl:401893030",
    "match": "Washington Capitals @ New York Islanders",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.74 \u2192 2.24 (-22%) \u2014 money moving the other way"
    ]
   },
   {
@@ -225,7 +225,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.65 \u2192 2.18 (-24%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.65 \u2192 2.14 (-23%) \u2014 money moving the other way"
    ]
   },
   {
