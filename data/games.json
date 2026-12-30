@@ -1,24 +1,6 @@
 {
- "generatedAt": "2026-12-30T04:18:22.575801+00:00",
+ "generatedAt": "2026-12-30T04:49:33.580841+00:00",
  "games": [
-  {
-   "id": "esports:136723",
-   "sport": "esports",
-   "league": "Esports",
-   "match": "Fortress vs Komanda Cs",
-   "home": "Komanda Cs",
-   "away": "Fortress",
-   "startsAt": "2026-12-29T16:30:00.000+00:00",
-   "state": "finished",
-   "markets": {},
-   "tier": "c",
-   "boType": 3,
-   "mapScore": [
-    2,
-    0
-   ],
-   "drawPossible": false
-  },
   {
    "id": "ncaab:401918095",
    "sport": "ncaab",
@@ -83,7 +65,7 @@
    "home": "UMass Lowell River Hawks",
    "away": "Emerson Lions",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2349.png",
-   "awayLogo": null,
+   "awayLogo": "https://a.espncdn.com/guid/93850230-2e6f-3868-a7f9-55b0c42f9c2a/logos/default.png",
    "homeAbbr": "UML",
    "awayAbbr": "EMRS",
    "homeLoc": "UMass Lowell",
@@ -131,7 +113,7 @@
    "home": "Delaware Blue Hens",
    "away": "Georgian Court Lions",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
-   "awayLogo": null,
+   "awayLogo": "https://a.espncdn.com/guid/dcbb33d6-fed4-3503-9b01-514a18c5553b/logos/default.png",
    "homeAbbr": "DEL",
    "awayAbbr": "GCTU",
    "homeLoc": "Delaware",
@@ -2276,70 +2258,6 @@
    "drawPossible": false
   },
   {
-   "id": "ncaab:401925019",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Lamar Cardinals @ Boise State Broncos",
-   "home": "Boise State Broncos",
-   "away": "Lamar Cardinals",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png",
-   "homeAbbr": "BOIS",
-   "awayAbbr": "LAM",
-   "homeLoc": "Boise State",
-   "awayLoc": "Lamar",
-   "homeId": "68",
-   "awayId": "2320",
-   "startsAt": "2026-12-30T02:00Z",
-   "state": "post",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401925019",
-   "_cid": "401925019",
-   "markets": {
-    "h2h": {
-     "outcome": "Boise State Broncos",
-     "bestOdds": 1.018,
-     "otherOdds": 21.0,
-     "bookCount": "1",
-     "favSide": "home"
-    }
-   },
-   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925019/lamar-boise-st",
-   "drawPossible": false
-  },
-  {
-   "id": "ncaab:401922525",
-   "sport": "ncaab",
-   "league": "NCAAB",
-   "match": "Valparaiso Beacons @ Bradley Braves",
-   "home": "Bradley Braves",
-   "away": "Valparaiso Beacons",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2674.png",
-   "homeAbbr": "BRAD",
-   "awayAbbr": "VAL",
-   "homeLoc": "Bradley",
-   "awayLoc": "Valparaiso",
-   "homeId": "71",
-   "awayId": "2674",
-   "startsAt": "2026-12-30T02:00Z",
-   "state": "in",
-   "_path": "basketball/mens-college-basketball",
-   "_eid": "401922525",
-   "_cid": "401922525",
-   "markets": {
-    "h2h": {
-     "outcome": "Valparaiso Beacons",
-     "bestOdds": 1.403,
-     "otherOdds": 3.02,
-     "bookCount": "1",
-     "favSide": "away"
-    }
-   },
-   "espnUrl": null,
-   "drawPossible": false
-  },
-  {
    "id": "ncaab:401917592",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -2452,6 +2370,70 @@
    "drawPossible": false
   },
   {
+   "id": "ncaab:401925019",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Lamar Cardinals @ Boise State Broncos",
+   "home": "Boise State Broncos",
+   "away": "Lamar Cardinals",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png",
+   "homeAbbr": "BOIS",
+   "awayAbbr": "LAM",
+   "homeLoc": "Boise State",
+   "awayLoc": "Lamar",
+   "homeId": "68",
+   "awayId": "2320",
+   "startsAt": "2026-12-30T02:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401925019",
+   "_cid": "401925019",
+   "markets": {
+    "h2h": {
+     "outcome": "Boise State Broncos",
+     "bestOdds": 1.018,
+     "otherOdds": 21.0,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925019/lamar-boise-st",
+   "drawPossible": false
+  },
+  {
+   "id": "ncaab:401922525",
+   "sport": "ncaab",
+   "league": "NCAAB",
+   "match": "Valparaiso Beacons @ Bradley Braves",
+   "home": "Bradley Braves",
+   "away": "Valparaiso Beacons",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2674.png",
+   "homeAbbr": "BRAD",
+   "awayAbbr": "VAL",
+   "homeLoc": "Bradley",
+   "awayLoc": "Valparaiso",
+   "homeId": "71",
+   "awayId": "2674",
+   "startsAt": "2026-12-30T02:00Z",
+   "state": "post",
+   "_path": "basketball/mens-college-basketball",
+   "_eid": "401922525",
+   "_cid": "401922525",
+   "markets": {
+    "h2h": {
+     "outcome": "Valparaiso Beacons",
+     "bestOdds": 1.403,
+     "otherOdds": 3.02,
+     "bookCount": "1",
+     "favSide": "away"
+    }
+   },
+   "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922525/valparaiso-bradley",
+   "drawPossible": false
+  },
+  {
    "id": "ncaab:401920958",
    "sport": "ncaab",
    "league": "NCAAB",
@@ -2507,7 +2489,7 @@
     "h2h": {
      "outcome": "Oregon Ducks",
      "bestOdds": 1.42,
-     "otherOdds": 3.92,
+     "otherOdds": 6.5,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -2531,7 +2513,7 @@
    "homeId": "17",
    "awayId": "19",
    "startsAt": "2026-12-30T02:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "hockey/nhl",
    "_eid": "401893026",
    "_cid": "401893026",
@@ -2544,7 +2526,7 @@
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401893026/blues-avalanche",
    "drawPossible": false
   },
   {
@@ -2563,20 +2545,20 @@
    "homeId": "129764",
    "awayId": "11",
    "startsAt": "2026-12-30T02:00Z",
-   "state": "in",
+   "state": "post",
    "_path": "hockey/nhl",
    "_eid": "401893027",
    "_cid": "401893027",
    "markets": {
     "h2h": {
-     "outcome": "New Jersey Devils",
-     "bestOdds": 1.98,
-     "otherOdds": 3.3,
-     "bookCount": "2",
-     "favSide": "away"
+     "outcome": "Utah Mammoth",
+     "bestOdds": 1.847,
+     "otherOdds": 1.98,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nhl/game/_/gameId/401893027/devils-mammoth",
    "drawPossible": false
   },
   {
@@ -2603,7 +2585,7 @@
     "h2h": {
      "outcome": "Seattle Kraken",
      "bestOdds": 2.14,
-     "otherOdds": 6.75,
+     "otherOdds": 7.5,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -2635,7 +2617,7 @@
     "h2h": {
      "outcome": "Portland Trail Blazers",
      "bestOdds": 1.247,
-     "otherOdds": 10.3,
+     "otherOdds": 11.2,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -2667,7 +2649,7 @@
     "h2h": {
      "outcome": "Philadelphia 76ers",
      "bestOdds": 1.21,
-     "otherOdds": 47.0,
+     "otherOdds": 101.0,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -2698,7 +2680,7 @@
    "markets": {
     "h2h": {
      "outcome": "UCLA Bruins",
-     "bestOdds": 1.24,
+     "bestOdds": 1.25,
      "otherOdds": 4.33,
      "bookCount": "2",
      "favSide": "home"
@@ -2731,7 +2713,7 @@
     "h2h": {
      "outcome": "San Francisco Dons",
      "bestOdds": 1.369,
-     "otherOdds": 5.0,
+     "otherOdds": 12.0,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -2763,7 +2745,7 @@
     "h2h": {
      "outcome": "Loyola Marymount Lions",
      "bestOdds": 2.2,
-     "otherOdds": 2.61,
+     "otherOdds": 3.21,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -2795,8 +2777,8 @@
     "h2h": {
      "outcome": "Saint Mary's Gaels",
      "bestOdds": 1.093,
-     "otherOdds": 26.0,
-     "bookCount": "2",
+     "otherOdds": 8.4,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
@@ -2828,7 +2810,7 @@
      "outcome": "Nevada Wolf Pack",
      "bestOdds": 1.045,
      "otherOdds": 14.0,
-     "bookCount": "2",
+     "bookCount": "1",
      "favSide": "home"
     }
    },
@@ -2858,7 +2840,7 @@
    "markets": {
     "h2h": {
      "outcome": "Utah Utes",
-     "bestOdds": 1.287,
+     "bestOdds": 2.32,
      "otherOdds": 6.1,
      "bookCount": "2",
      "favSide": "home"
@@ -2923,7 +2905,7 @@
     "h2h": {
      "outcome": "Toronto Maple Leafs",
      "bestOdds": 1.893,
-     "otherOdds": 2.8,
+     "otherOdds": 7.0,
      "bookCount": "2",
      "favSide": "away"
     }
@@ -2955,7 +2937,7 @@
     "h2h": {
      "outcome": "Los Angeles Lakers",
      "bestOdds": 2.04,
-     "otherOdds": 2.18,
+     "otherOdds": 2.1,
      "bookCount": "2",
      "favSide": "home"
     }
@@ -3794,8 +3776,8 @@
    "markets": {
     "h2h": {
      "outcome": "Northern Illinois Huskies",
-     "bestOdds": 1.806,
-     "otherOdds": 2.02,
+     "bestOdds": 1.855,
+     "otherOdds": 1.971,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -3826,8 +3808,8 @@
    "markets": {
     "h2h": {
      "outcome": "Tennessee Tech Golden Eagles",
-     "bestOdds": 1.204,
-     "otherOdds": 4.79,
+     "bestOdds": 1.183,
+     "otherOdds": 5.19,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -4523,7 +4505,7 @@
    "home": "Samford Bulldogs",
    "away": "Covenant Fighting Scots",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
-   "awayLogo": null,
+   "awayLogo": "https://a.espncdn.com/guid/a47efcb8-ce34-bf70-d352-9e0b05342221/logos/default.png",
    "homeAbbr": "SAM",
    "awayAbbr": "COV",
    "homeLoc": "Samford",
@@ -4810,8 +4792,8 @@
    "markets": {
     "h2h": {
      "outcome": "Wisconsin Badgers",
-     "bestOdds": 1.207,
-     "otherOdds": 4.74,
+     "bestOdds": 1.194,
+     "otherOdds": 4.97,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -6762,8 +6744,8 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bengals",
-     "bestOdds": 1.191,
-     "otherOdds": 4.99,
+     "bestOdds": 1.19,
+     "otherOdds": 5.0,
      "bookCount": "1",
      "favSide": "home"
     }

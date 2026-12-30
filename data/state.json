@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T04:18:48.579326+00:00",
+ "generatedAt": "2026-12-30T04:49:56.169285+00:00",
  "picks": [],
  "alerts": [
   {
@@ -515,27 +515,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401925019",
-   "match": "Lamar Cardinals @ Boise State Broncos",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401922525",
-   "match": "Valparaiso Beacons @ Bradley Braves",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaab:401917592",
    "match": "Pacific Tigers @ Utah State Aggies",
    "league": "NCAAB",
@@ -555,6 +534,27 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401925019",
+   "match": "Lamar Cardinals @ Boise State Broncos",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401922525",
+   "match": "Valparaiso Beacons @ Bradley Braves",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -595,7 +595,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -660,7 +660,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.77 \u2192 2.20 (-20%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.74 \u2192 2.20 (-21%) \u2014 money moving the other way"
    ]
   },
   {
@@ -670,7 +670,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -681,7 +681,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -693,8 +693,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin",
-    "Drift against the favourite: 1.13 \u2192 1.29 (-12%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.12 \u2192 2.32 (-52%) \u2014 money moving the other way"
    ]
   },
   {
@@ -726,7 +725,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.77 \u2192 2.04 (-13%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.68 \u2192 2.04 (-18%) \u2014 money moving the other way"
    ]
   },
   {
