@@ -1,18 +1,7 @@
 {
- "generatedAt": "2026-12-30T04:49:56.169285+00:00",
+ "generatedAt": "2026-12-30T05:20:41.737981+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401918095",
-   "match": "Virginia Cavaliers @ Clemson Tigers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaab:401920361",
    "match": "Harvard Crimson @ Bryant Bulldogs",
@@ -602,11 +591,21 @@
    "gameId": "nhl:401893028",
    "match": "Philadelphia Flyers @ Seattle Kraken",
    "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports:135927",
+   "match": "Wept Xyloid Melancholy vs Lynn Vision",
+   "league": "Esports",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.80 \u2192 2.14 (-16%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -627,7 +626,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -643,8 +642,8 @@
    ]
   },
   {
-   "gameId": "ncaab:401921070",
-   "match": "Yale Bulldogs @ San Francisco Dons",
+   "gameId": "ncaab:401917594",
+   "match": "Pepperdine Waves @ Loyola Marymount Lions",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
@@ -653,14 +652,24 @@
    ]
   },
   {
-   "gameId": "ncaab:401917594",
-   "match": "Pepperdine Waves @ Loyola Marymount Lions",
+   "gameId": "ncaab:401911344",
+   "match": "Air Force Falcons @ Utah Utes",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.74 \u2192 2.20 (-21%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401921070",
+   "match": "Yale Bulldogs @ San Francisco Dons",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -683,17 +692,6 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911344",
-   "match": "Air Force Falcons @ Utah Utes",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.12 \u2192 2.32 (-52%) \u2014 money moving the other way"
    ]
   },
   {
@@ -725,7 +723,17 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.68 \u2192 2.04 (-18%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.65 \u2192 1.99 (-17%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "esports-poly:5658217570",
+   "match": "Lynn Vision vs 5star",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
