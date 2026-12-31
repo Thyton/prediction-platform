@@ -1,28 +1,7 @@
 {
- "generatedAt": "2026-12-31T14:28:04.309237+00:00",
+ "generatedAt": "2026-12-31T14:59:06.914717+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401927749",
-   "match": "East Carolina Pirates @ Memphis Tigers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nhl:401893033",
-   "match": "Seattle Kraken @ Vancouver Canucks",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "nba:401910225",
    "match": "Houston Rockets @ Golden State Warriors",
@@ -123,11 +102,10 @@
    "gameId": "ncaab:401917947",
    "match": "Florida Gulf Coast Eagles @ Central Arkansas Bears",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -426,10 +404,11 @@
    "gameId": "ncaab:401905603",
    "match": "Florida International Panthers @ New Mexico State Aggies",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.58 \u2192 1.73 (-9%) \u2014 money moving the other way"
    ]
   },
   {
