@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T03:02:33.474300+00:00",
+ "generatedAt": "2026-12-31T03:33:52.931724+00:00",
  "picks": [],
  "alerts": [
   {
@@ -411,7 +411,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -421,7 +421,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -429,10 +429,53 @@
    "gameId": "ncaab:401927751",
    "match": "South Florida Bulls @ Tulsa Golden Hurricane",
    "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.57 \u2192 2.54 (-38%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "ncaab:401927335",
+   "match": "George Washington Revolutionaries @ Loyola Chicago Ramblers",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.58 \u2192 1.74 (-9%) \u2014 money moving the other way"
+   ]
+  },
+  {
+   "gameId": "ncaab:401922245",
+   "match": "Stetson Hatters @ Little Rock Trojans",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401920579",
+   "match": "Xavier Musketeers @ Georgetown Hoyas",
+   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401918099",
+   "match": "Louisville Cardinals @ Virginia Tech Hokies",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -446,57 +489,14 @@
    ]
   },
   {
-   "gameId": "ncaab:401927335",
-   "match": "George Washington Revolutionaries @ Loyola Chicago Ramblers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.58 \u2192 2.55 (-38%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "ncaab:401922245",
-   "match": "Stetson Hatters @ Little Rock Trojans",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
    "gameId": "ncaab:401920899",
    "match": "Colorado State Rams @ Wisconsin Badgers",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401920579",
-   "match": "Xavier Musketeers @ Georgetown Hoyas",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.68 \u2192 2.02 (-17%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "ncaab:401918099",
-   "match": "Louisville Cardinals @ Virginia Tech Hokies",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -537,7 +537,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -558,17 +558,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "nba:401910225",
    "match": "Houston Rockets @ Golden State Warriors",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.31 \u2192 1.49 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -649,10 +650,11 @@
    "gameId": "ncaab:401917960",
    "match": "Austin Peay Governors @ Queens University Royals",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -879,6 +881,16 @@
    "gameId": "nba:401910230",
    "match": "Denver Nuggets @ Minnesota Timberwolves",
    "league": "NBA",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401922259",
+   "match": "Eastern Kentucky Colonels @ West Florida Argonauts",
+   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
