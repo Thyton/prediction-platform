@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T21:11:24.314727+00:00",
+ "generatedAt": "2026-12-31T21:42:32.079016+00:00",
  "picks": [],
  "alerts": [
   {
@@ -67,13 +67,35 @@
    ]
   },
   {
+   "gameId": "ncaab:401917960",
+   "match": "Austin Peay Governors @ Queens University Royals",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401917947",
    "match": "Florida Gulf Coast Eagles @ Central Arkansas Bears",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911963",
+   "match": "UL Monroe Warhawks @ Old Dominion Monarchs",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -99,6 +121,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401905214",
+   "match": "North Carolina A&T Aggies @ Elon Phoenix",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401905213",
    "match": "Drexel Dragons @ William & Mary Tribe",
    "league": "NCAAB",
@@ -107,39 +139,6 @@
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401917960",
-   "match": "Austin Peay Governors @ Queens University Royals",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911963",
-   "match": "UL Monroe Warhawks @ Old Dominion Monarchs",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401905214",
-   "match": "North Carolina A&T Aggies @ Elon Phoenix",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.36 \u2192 3.08 (-56%) \u2014 money moving the other way"
    ]
   },
   {
@@ -180,7 +179,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Drift against the favourite: 1.74 \u2192 1.89 (-8%) \u2014 money moving the other way"
    ]
   },
@@ -224,7 +223,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.70 \u2192 2.01 (-15%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.68 \u2192 2.01 (-16%) \u2014 money moving the other way"
    ]
   },
   {
@@ -252,11 +251,10 @@
    "gameId": "ncaab:401911959",
    "match": "Louisiana Ragin' Cajuns @ Georgia Southern Eagles",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.78 \u2192 1.94 (-8%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -266,17 +264,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nhl:401893039",
    "match": "St. Louis Blues @ Vegas Golden Knights",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.60 \u2192 2.36 (-32%) \u2014 money moving the other way"
    ]
   },
   {
@@ -287,18 +286,19 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin",
-    "Drift against the favourite: 1.07 \u2192 1.24 (-13%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.07 \u2192 1.37 (-22%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ncaaf:401874430",
    "match": "USC Trojans @ Ole Miss Rebels",
    "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.56 \u2192 1.34 (+16%) \u2014 market confirming"
    ]
   },
   {
@@ -308,8 +308,18 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Steam: favourite shortened 1.89 \u2192 1.71 (+10%) \u2014 market confirming"
+   ]
+  },
+  {
+   "gameId": "ncaab:401917975",
+   "match": "North Florida Ospreys @ Abilene Christian Wildcats",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -339,7 +349,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Steam: favourite shortened 1.65 \u2192 1.50 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -350,7 +361,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.38 \u2192 1.57 (-12%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -361,7 +372,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.25 \u2192 1.39 (-10%) \u2014 money moving the other way"
    ]
   },
   {
@@ -372,27 +383,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.58 \u2192 1.72 (-8%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "ncaab:401922259",
-   "match": "Eastern Kentucky Colonels @ West Florida Argonauts",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401917975",
-   "match": "North Florida Ospreys @ Abilene Christian Wildcats",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
+    "Drift against the favourite: 1.61 \u2192 2.15 (-25%) \u2014 money moving the other way"
    ]
   },
   {
@@ -402,13 +393,23 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "ncaab:401911547",
    "match": "Southeast Missouri State Redhawks @ Eastern Illinois Panthers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 2 books quoting"
+   ]
+  },
+  {
+   "gameId": "ncaab:401922259",
+   "match": "Eastern Kentucky Colonels @ West Florida Argonauts",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
