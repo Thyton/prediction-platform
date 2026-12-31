@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T22:13:10.156559+00:00",
+ "generatedAt": "2026-12-31T22:43:52.437870+00:00",
  "picks": [],
  "alerts": [
   {
@@ -200,7 +200,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -211,7 +211,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -219,17 +219,6 @@
    "gameId": "nba:401910229",
    "match": "Orlando Magic @ Indiana Pacers",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.70 \u2192 2.01 (-15%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "ncaab:401917911",
-   "match": "West Georgia Wolves @ Lipscomb Bisons",
-   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -239,16 +228,6 @@
   {
    "gameId": "ncaab:401911959",
    "match": "Louisiana Ragin' Cajuns @ Georgia Southern Eagles",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911958",
-   "match": "Louisiana Tech Bulldogs @ Coastal Carolina Chanticleers",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
@@ -267,14 +246,33 @@
    ]
   },
   {
+   "gameId": "ncaab:401917911",
+   "match": "West Georgia Wolves @ Lipscomb Bisons",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911958",
+   "match": "Louisiana Tech Bulldogs @ Coastal Carolina Chanticleers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nhl:401893039",
    "match": "St. Louis Blues @ Vegas Golden Knights",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.60 \u2192 2.36 (-32%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -284,18 +282,19 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.06 \u2192 1.95 (-46%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "ncaaf:401874430",
    "match": "USC Trojans @ Ole Miss Rebels",
    "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.44 \u2192 1.73 (-16%) \u2014 money moving the other way"
    ]
   },
   {
@@ -346,7 +345,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Steam: favourite shortened 1.65 \u2192 1.50 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -375,10 +375,11 @@
    "gameId": "ncaab:401905603",
    "match": "Florida International Panthers @ New Mexico State Aggies",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.68 \u2192 2.15 (-22%) \u2014 money moving the other way"
    ]
   },
   {
@@ -446,10 +447,11 @@
    "gameId": "ncaab:401913426",
    "match": "Southern Utah Thunderbirds @ Eastern Washington Eagles",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.36 \u2192 1.57 (-14%) \u2014 money moving the other way"
    ]
   },
   {
