@@ -1,15 +1,16 @@
 {
- "generatedAt": "2026-12-31T17:02:34.605571+00:00",
+ "generatedAt": "2026-12-31T17:33:49.335231+00:00",
  "picks": [],
  "alerts": [
   {
    "gameId": "ncaaf:401874429",
    "match": "Florida Gators @ Nebraska Cornhuskers",
    "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.70 \u2192 1.89 (-10%) \u2014 money moving the other way"
    ]
   },
   {
