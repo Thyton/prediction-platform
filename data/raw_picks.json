@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T23:14:42.315364+00:00",
+ "generatedAt": "2026-12-31T23:45:52.167349+00:00",
  "picks": [],
  "alerts": [
   {
@@ -290,10 +290,11 @@
    "gameId": "ncaaf:401874430",
    "match": "USC Trojans @ Ole Miss Rebels",
    "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.37 \u2192 1.61 (-15%) \u2014 money moving the other way"
    ]
   },
   {
@@ -303,7 +304,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -328,8 +329,39 @@
    ]
   },
   {
+   "gameId": "ncaab:401917390",
+   "match": "Cal State Bakersfield Roadrunners @ Utah Valley Wolverines",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401913430",
+   "match": "Northern Arizona Lumberjacks @ Weber State Wildcats",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401913429",
    "match": "Portland State Vikings @ Montana State Bobcats",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911962",
+   "match": "South Alabama Jaguars @ Marshall Thundering Herd",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -351,37 +383,6 @@
   {
    "gameId": "ncaab:401905211",
    "match": "Northeastern Huskies @ Charleston Cougars",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401917390",
-   "match": "Cal State Bakersfield Roadrunners @ Utah Valley Wolverines",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401913430",
-   "match": "Northern Arizona Lumberjacks @ Weber State Wildcats",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911962",
-   "match": "South Alabama Jaguars @ Marshall Thundering Herd",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
@@ -428,7 +429,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.44 \u2192 2.95 (-51%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.44 \u2192 1.65 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -465,10 +466,11 @@
    "gameId": "nba:401910231",
    "match": "Brooklyn Nets @ Sacramento Kings",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 1.53 \u2192 1.69 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -499,18 +501,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "ncaab:401905605",
    "match": "Western Kentucky Hilltoppers @ Kennesaw State Owls",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.79 \u2192 2.00 (-11%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -520,7 +521,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -810,6 +811,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401920284",
+   "match": "Canisius Golden Griffins @ Marist Red Foxes",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
