@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T18:26:15.781811+00:00",
+ "generatedAt": "2027-01-01T18:57:21.728024+00:00",
  "markets": [
   {
    "id": "kalshi:KXCOLLATZ-35-28JAN01",
@@ -14,7 +14,7 @@
   {
    "id": "kalshi:KXTWINPRIME-35-28JAN01",
    "question": "Will the twin prime conjecture be resolved before 2028?",
-   "yesProb": 0.66,
+   "yesProb": 0.665,
    "volume24h": 478.37,
    "liquidity": 0.0,
    "endsAt": "2028-01-07T15:00:00Z",
@@ -30,6 +30,17 @@
    "endsAt": "2028-01-07T15:00:00Z",
    "source": "kalshi",
    "url": "https://kalshi.com/markets/kxgoldbach-35"
+  },
+  {
+   "id": "kalshi:KXMILLENNIUMALL-40-29JAN01",
+   "question": "Will all remaining Millennium Prize Problems be solved before 2029?",
+   "yesProb": 0.505,
+   "volume24h": 200.0,
+   "liquidity": 0.0,
+   "endsAt": "2029-01-07T15:00:00Z",
+   "source": "kalshi",
+   "url": "https://kalshi.com/markets/kxmillenniumall-40",
+   "tag": "science"
   },
   {
    "id": "kalshi:KXRSA2048-RSAB-28JAN01",
@@ -65,23 +76,12 @@
   {
    "id": "kalshi:KXJOHNNYDEPP-35-JOH",
    "question": "Will Johnny Depp be casted in the next Pirates of the Caribbean?",
-   "yesProb": 0.875,
+   "yesProb": 0.88,
    "volume24h": 154.33,
    "liquidity": 0.0,
    "endsAt": "2035-01-01T15:00:00Z",
    "source": "kalshi",
    "url": "https://kalshi.com/markets/kxjohnnydepp-35"
-  },
-  {
-   "id": "kalshi:KXMILLENNIUMALL-40-28JAN01",
-   "question": "Will all remaining Millennium Prize Problems be solved before 2028?",
-   "yesProb": 0.35,
-   "volume24h": 152.3,
-   "liquidity": 0.0,
-   "endsAt": "2028-01-07T15:00:00Z",
-   "source": "kalshi",
-   "url": "https://kalshi.com/markets/kxmillenniumall-40",
-   "tag": "science"
   },
   {
    "id": "kalshi:KXEARTHQUAKECALIFORNIA-35",
@@ -92,6 +92,16 @@
    "endsAt": "2035-12-31T04:59:00Z",
    "source": "kalshi",
    "url": "https://kalshi.com/markets/kxearthquakecalifornia-35"
+  },
+  {
+   "id": "kalshi:KXQUANTUM-30",
+   "question": "When will the first useful quantum computer be developed?",
+   "yesProb": 0.41,
+   "volume24h": 121.05,
+   "liquidity": 0.0,
+   "endsAt": "2030-01-01T04:59:00Z",
+   "source": "kalshi",
+   "url": "https://kalshi.com/markets/kxquantum"
   }
  ]
 }

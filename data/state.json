@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T18:26:35.775652+00:00",
+ "generatedAt": "2027-01-01T18:57:47.111251+00:00",
  "picks": [],
  "alerts": [
   {
@@ -121,17 +121,18 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.26 \u2192 1.04 (+21%) \u2014 market confirming"
+    "Steam: favourite shortened 1.25 \u2192 1.12 (+12%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "eng2:401879663",
    "match": "Sheffield United @ Burnley",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.25 \u2192 3.65 (-38%) \u2014 money moving the other way"
    ]
   },
   {
@@ -225,6 +226,16 @@
    ]
   },
   {
+   "gameId": "ncaaf:401874321",
+   "match": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "league": "NCAAF",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "nba:401910239",
    "match": "Dallas Mavericks @ Houston Rockets",
    "league": "NBA",
@@ -245,7 +256,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6359886463",
+   "gameId": "esports-poly:4285034063",
    "match": "Avengers vs Chinggis Warriors",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -265,7 +276,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6483229808",
+   "gameId": "esports-poly:6513604717",
    "match": "The Huns Esports vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -315,7 +326,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5027387989",
+   "gameId": "esports-poly:4973185067",
    "match": "S8UL Esports vs Geekay Esports",
    "league": "Esports \u00b7 Honor of Kings",
    "severity": 2,
@@ -326,7 +337,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7989036726",
+   "gameId": "esports-poly:7393326709",
    "match": "madlikewizards vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -509,7 +520,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8564114712",
+   "gameId": "esports-poly:4991454356",
    "match": "Movistar KOI vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -632,7 +643,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1125609192",
+   "gameId": "esports-poly:248037148",
    "match": "FAKEDOI vs DENDELE CS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -646,10 +657,9 @@
    "gameId": "ncaab:401922775",
    "match": "Utah Utes @ UCF Knights",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -660,7 +670,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -682,16 +692,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401902305",
-   "match": "Alabama Crimson Tide @ Mississippi State Bulldogs",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -732,7 +732,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -807,16 +807,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401922770",
-   "match": "BYU Cougars @ Arizona State Sun Devils",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
    ]
   },
   {
