@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T23:45:59.750333+00:00",
+ "generatedAt": "2027-01-01T00:17:21.960161+00:00",
  "picks": [],
  "alerts": [
   {
@@ -294,7 +294,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.37 \u2192 1.61 (-15%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -408,7 +408,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.85 \u2192 1.04 (+78%) \u2014 market confirming"
    ]
   },
   {
@@ -428,18 +429,17 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.44 \u2192 1.65 (-13%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.42 \u2192 1.61 (-12%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ncaab:401917386",
    "match": "Cal Poly Mustangs @ UC Riverside Highlanders",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Drift against the favourite: 1.84 \u2192 2.20 (-16%) \u2014 money moving the other way"
    ]
   },
   {
@@ -449,7 +449,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -459,39 +459,29 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "nba:401910231",
    "match": "Brooklyn Nets @ Sacramento Kings",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.53 \u2192 1.69 (-9%) \u2014 money moving the other way"
-   ]
-  },
-  {
-   "gameId": "ncaab:401927752",
-   "match": "Charlotte 49ers @ Florida Atlantic Owls",
-   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.55 \u2192 1.09 (+42%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "ncaab:401917388",
    "match": "UC Irvine Anteaters @ Long Beach State Beach",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.23 \u2192 1.04 (+18%) \u2014 market confirming"
    ]
   },
   {
@@ -501,7 +491,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.46 \u2192 1.30 (+12%) \u2014 market confirming"
    ]
   },
   {
@@ -511,90 +502,46 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
-   "gameId": "nhl:401891812",
-   "match": "Colorado Avalanche @ Utah Mammoth",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
+    "Steam: favourite shortened 1.86 \u2192 1.61 (+16%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "ncaab:401920583",
    "match": "UConn Huskies @ Butler Bulldogs",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaaf:401874431",
-   "match": "Baylor Bears @ Missouri Tigers",
-   "league": "NCAAF",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "nba:401910232",
    "match": "Los Angeles Lakers @ New Orleans Pelicans",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nba:401910233",
-   "match": "Miami Heat @ Oklahoma City Thunder",
-   "league": "NBA",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "ncaab:401927753",
    "match": "North Texas Mean Green @ Wichita State Shockers",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nhl:401893040",
-   "match": "Winnipeg Jets @ Calgary Flames",
-   "league": "NHL",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "nfl:401873156",
    "match": "Baltimore Ravens @ Cincinnati Bengals",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -602,10 +549,9 @@
    "gameId": "ncaab:401911711",
    "match": "Tennessee State Tigers @ Southern Indiana Screaming Eagles",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -613,41 +559,30 @@
    "gameId": "nba:401910234",
    "match": "New York Knicks @ Phoenix Suns",
    "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Drift against the favourite: 1.76 \u2192 1.96 (-10%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "ncaab:401917389",
    "match": "UC Santa Barbara Gauchos @ California Baptist Lancers",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401913427",
-   "match": "Utah Tech Trailblazers @ Idaho Vandals",
-   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "nhl:401893041",
    "match": "New York Rangers @ Dallas Stars",
    "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Drift against the favourite: 1.62 \u2192 1.77 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -766,10 +701,9 @@
    "gameId": "ncaaf:401874320",
    "match": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
    "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -784,157 +718,64 @@
    ]
   },
   {
-   "gameId": "ncaab:401924865",
-   "match": "Saint Peter's Peacocks @ Quinnipiac Bobcats",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401924849",
-   "match": "Niagara Purple Eagles @ Sacred Heart Pioneers",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401924783",
-   "match": "Merrimack Warriors @ Manhattan Jaspers",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "ncaab:401920284",
    "match": "Canisius Golden Griffins @ Marist Red Foxes",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nhl:401893042",
-   "match": "Florida Panthers @ Nashville Predators",
-   "league": "NHL",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "ncaab:401921197",
    "match": "Iona Gaels @ Siena Saints",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "nhl:401893043",
-   "match": "Boston Bruins @ Chicago Blackhawks",
-   "league": "NHL",
+   "gameId": "ncaab:401922526",
+   "match": "Drake Bulldogs @ Murray State Racers",
+   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401879182",
-   "match": "Everton @ Leeds United",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "ncaaf:401874342",
    "match": "BYU Cougars @ Georgia Bulldogs",
    "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nhl:401893044",
-   "match": "New Jersey Devils @ Anaheim Ducks",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401893045",
-   "match": "Philadelphia Flyers @ San Jose Sharks",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401922527",
-   "match": "UIC Flames @ Belmont Bruins",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nhl:401893046",
-   "match": "Minnesota Wild @ Pittsburgh Penguins",
-   "league": "NHL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "ncaab:401924768",
    "match": "Fairfield Stags @ Rider Broncs",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
-   "gameId": "ncaaf:401874321",
-   "match": "Texas Longhorns @ Wake Forest Demon Deacons",
-   "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "gameId": "nba:401910239",
+   "match": "Dallas Mavericks @ Houston Rockets",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -951,10 +792,10 @@
    "gameId": "epl:401878728",
    "match": "Manchester United @ Brighton & Hove Albion",
    "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Drift against the favourite: 1.67 \u2192 1.83 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1001,52 +842,20 @@
    "gameId": "epl:401879185",
    "match": "Ipswich Town @ Arsenal",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "epl:401879184",
-   "match": "Crystal Palace @ Brentford",
-   "league": "EPL",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "epl:401879181",
    "match": "Coventry City @ Liverpool",
    "league": "EPL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "epl:401879179",
-   "match": "Fulham @ Nottingham Forest",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401879178",
-   "match": "Hull City @ Sunderland",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1080,29 +889,9 @@
    ]
   },
   {
-   "gameId": "ncaaf:401874432",
-   "match": "Oklahoma Sooners @ Wisconsin Badgers",
-   "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "seriea:401875076",
    "match": "Frosinone @ AS Roma",
    "league": "Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401878729",
-   "match": "Aston Villa @ AFC Bournemouth",
-   "league": "EPL",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1264,10 +1053,9 @@
    "gameId": "ncaaf:401874433",
    "match": "Memphis Tigers @ Louisiana Tech Bulldogs",
    "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1286,10 +1074,9 @@
    "gameId": "nfl:401873160",
    "match": "Washington Commanders @ Jacksonville Jaguars",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1297,31 +1084,19 @@
    "gameId": "ncaaf:401923399",
    "match": "Ohio Bobcats @ North Dakota State Bison",
    "league": "NCAAF",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaaf:401874395",
-   "match": "Iowa State Cyclones @ LSU Tigers",
-   "league": "NCAAF",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "nfl:401873158",
    "match": "Kansas City Chiefs @ Los Angeles Chargers",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1350,16 +1125,6 @@
    "gameId": "esp2:401883078",
    "match": "FC Andorra @ C\u00f3rdoba",
    "league": "La Liga 2",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401879183",
-   "match": "Newcastle United @ Chelsea",
-   "league": "EPL",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1450,16 +1215,6 @@
    ]
   },
   {
-   "gameId": "epl:401879180",
-   "match": "Tottenham Hotspur @ Manchester City",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "seriea:401875020",
    "match": "Napoli @ Parma",
    "league": "Serie A",
@@ -1510,85 +1265,13 @@
    ]
   },
   {
-   "gameId": "nfl:401873164",
-   "match": "New Orleans Saints @ Atlanta Falcons",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nfl:401873162",
-   "match": "Indianapolis Colts @ Cleveland Browns",
-   "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nfl:401873165",
-   "match": "New York Giants @ Dallas Cowboys",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nfl:401873166",
-   "match": "Pittsburgh Steelers @ Tennessee Titans",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "nfl:401873161",
    "match": "Buffalo Bills @ Miami Dolphins",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nfl:401873163",
-   "match": "Minnesota Vikings @ New York Jets",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nfl:401873159",
-   "match": "Los Angeles Rams @ Tampa Bay Buccaneers",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nfl:401873167",
-   "match": "Seattle Seahawks @ Carolina Panthers",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -1642,44 +1325,13 @@
    ]
   },
   {
-   "gameId": "nfl:401873168",
-   "match": "Las Vegas Raiders @ Arizona Cardinals",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nfl:401873169",
-   "match": "Detroit Lions @ Chicago Bears",
-   "league": "NFL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "nfl:401873170",
    "match": "Philadelphia Eagles @ San Francisco 49ers",
    "league": "NFL",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nfl:401873157",
-   "match": "Denver Broncos @ New England Patriots",
-   "league": "NFL",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -1763,59 +1415,9 @@
    ]
   },
   {
-   "gameId": "epl:401879177",
-   "match": "Brentford @ Arsenal",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401879176",
-   "match": "AFC Bournemouth @ Brighton & Hove Albion",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401879174",
-   "match": "Aston Villa @ Everton",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401879169",
-   "match": "Hull City @ Nottingham Forest",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "seriea:401875034",
    "match": "Fiorentina @ AC Milan",
    "league": "Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401878727",
-   "match": "Liverpool @ Sunderland",
-   "league": "EPL",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -1863,36 +1465,6 @@
    ]
   },
   {
-   "gameId": "epl:401879175",
-   "match": "Chelsea @ Crystal Palace",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401879173",
-   "match": "Tottenham Hotspur @ Fulham",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401879172",
-   "match": "Coventry City @ Ipswich Town",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
    "gameId": "seriea:401874778",
    "match": "Internazionale @ Lazio",
    "league": "Serie A",
@@ -1900,17 +1472,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401879171",
-   "match": "Manchester City @ Leeds United",
-   "league": "EPL",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.20 \u2192 2.00 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -1927,16 +1488,6 @@
    "gameId": "seriea:401874787",
    "match": "Cagliari @ Napoli",
    "league": "Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "epl:401879170",
-   "match": "Newcastle United @ Manchester United",
-   "league": "EPL",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -2717,13 +2268,23 @@
    ]
   },
   {
-   "gameId": "feed:credits",
-   "match": "Odds credits low",
-   "league": "Engine",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "gameId": "facup:401939118",
+   "match": "Newcastle United @ Blackburn Rovers",
+   "league": "FA Cup",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Only 36 odds credits left this month \u2014 the board will fall back to ESPN single-book prices. Top up at the-odds-api.com."
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "laliga:401882738",
+   "match": "Celta Vigo @ Sevilla",
+   "league": "La Liga",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   }
  ],
