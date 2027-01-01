@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T22:03:07.556088+00:00",
+ "generatedAt": "2027-01-01T22:34:12.894374+00:00",
  "picks": [],
  "alerts": [
   {
@@ -197,6 +197,16 @@
    ]
   },
   {
+   "gameId": "nhl:401893042",
+   "match": "Florida Panthers @ Nashville Predators",
+   "league": "NHL",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401921197",
    "match": "Iona Gaels @ Siena Saints",
    "league": "NCAAB",
@@ -215,7 +225,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.75 \u2192 1.11 (+58%) \u2014 market confirming"
+    "Steam: favourite shortened 1.77 \u2192 1.16 (+53%) \u2014 market confirming"
    ]
   },
   {
@@ -236,7 +246,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.79 \u2192 1.31 (+37%) \u2014 market confirming"
+    "Steam: favourite shortened 1.79 \u2192 1.09 (+64%) \u2014 market confirming"
    ]
   },
   {
@@ -246,18 +256,30 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Drift against the favourite: 1.05 \u2192 1.15 (-9%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
    "gameId": "ncaaf:401874342",
    "match": "BYU Cougars @ Georgia Bulldogs",
    "league": "NCAAF",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "nhl:401893044",
+   "match": "New Jersey Devils @ Anaheim Ducks",
+   "league": "NHL",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.71 \u2192 1.34 (+28%) \u2014 market confirming"
    ]
   },
   {
@@ -267,7 +289,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.89 \u2192 1.50 (+26%) \u2014 market confirming"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.89 \u2192 1.10 (+72%) \u2014 market confirming"
    ]
   },
   {
@@ -278,6 +301,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401922527",
+   "match": "UIC Flames @ Belmont Bruins",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 1.90 \u2192 1.50 (+27%) \u2014 market confirming"
    ]
   },
   {
@@ -331,7 +364,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5768342940",
+   "gameId": "esports-poly:328400241",
    "match": "Avengers vs Chinggis Warriors",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -351,7 +384,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5765302892",
+   "gameId": "esports-poly:3333639986",
    "match": "The Huns Esports vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -401,7 +434,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5082601137",
+   "gameId": "esports-poly:4082290466",
    "match": "S8UL Esports vs Geekay Esports",
    "league": "Esports \u00b7 Honor of Kings",
    "severity": 2,
@@ -412,7 +445,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4572129111",
+   "gameId": "esports-poly:9389015050",
    "match": "madlikewizards vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -463,7 +496,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3644562590",
+   "gameId": "esports-poly:2631451545",
    "match": "1113 vs BIG",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -547,10 +580,9 @@
    "gameId": "ncaab:401927217",
    "match": "Duquesne Dukes @ VCU Rams",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -591,6 +623,27 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911967",
+   "match": "Louisiana Ragin' Cajuns @ Georgia State Panthers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401911839",
+   "match": "Chattanooga Mocs @ The Citadel Bulldogs",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -666,7 +719,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2403053679",
+   "gameId": "esports-poly:9751859328",
    "match": "Movistar KOI vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -703,16 +756,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "ncaab:401927216",
-   "match": "Dayton Flyers @ Davidson Wildcats",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -808,7 +851,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6334816002",
+   "gameId": "esports-poly:902191588",
    "match": "FAKEDOI vs DENDELE CS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -879,7 +922,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6550373025",
+   "gameId": "esports-poly:6821029648",
    "match": "tao toma vs ShindeN",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
