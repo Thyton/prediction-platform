@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T17:24:51.378599+00:00",
+ "generatedAt": "2027-01-01T17:55:39.976824+00:00",
  "picks": [],
  "alerts": [
   {
@@ -120,7 +120,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.25 \u2192 1.05 (+19%) \u2014 market confirming"
    ]
   },
   {
@@ -130,17 +131,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401924849",
-   "match": "Niagara Purple Eagles @ Sacred Heart Pioneers",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Steam: favourite shortened 1.54 \u2192 1.40 (+10%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -254,7 +245,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7171465569",
+   "gameId": "esports-poly:1190496351",
    "match": "Avengers vs Chinggis Warriors",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -267,6 +258,16 @@
    "gameId": "seriea:401875057",
    "match": "Genoa @ Cagliari",
    "league": "Serie A",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1513690964",
+   "match": "The Huns Esports vs 5star",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -314,7 +315,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9168077907",
+   "gameId": "esports-poly:8927454525",
    "match": "S8UL Esports vs Geekay Esports",
    "league": "Esports \u00b7 Honor of Kings",
    "severity": 2,
@@ -325,7 +326,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:431467810",
+   "gameId": "esports-poly:3359262702",
    "match": "madlikewizards vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -383,6 +384,17 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401922772",
+   "match": "Kansas State Wildcats @ Baylor Bears",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -507,13 +519,24 @@
    ]
   },
   {
-   "gameId": "esports-poly:4169946704",
+   "gameId": "esports-poly:6866504399",
    "match": "Movistar KOI vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401918100",
+   "match": "California Golden Bears @ Duke Blue Devils",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -619,7 +642,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9472524514",
+   "gameId": "esports-poly:1040527323",
    "match": "FAKEDOI vs DENDELE CS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -637,6 +660,17 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401902303",
+   "match": "Missouri Tigers @ Arkansas Razorbacks",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -719,6 +753,17 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401922771",
+   "match": "Colorado Buffaloes @ Oklahoma State Cowboys",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
