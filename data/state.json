@@ -1,18 +1,7 @@
 {
- "generatedAt": "2027-01-01T11:42:34.625917+00:00",
+ "generatedAt": "2027-01-01T12:13:43.816397+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaab:401920583",
-   "match": "UConn Huskies @ Butler Bulldogs",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "ncaaf:401874431",
    "match": "Baylor Bears @ Missouri Tigers",
@@ -133,11 +122,10 @@
    "gameId": "eng2:401879660",
    "match": "Wolverhampton Wanderers @ Millwall",
    "league": "Championship",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.00 \u2192 2.30 (-13%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -235,10 +223,11 @@
    "gameId": "eng2:401880564",
    "match": "Bolton Wanderers @ Wrexham",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 1.91 \u2192 2.10 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -262,7 +251,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6476526363",
+   "gameId": "esports-poly:181655524",
    "match": "Natus Vincere vs Dominator Esports",
    "league": "Esports \u00b7 Honor of Kings",
    "severity": 1,
@@ -392,6 +381,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:7198478993",
+   "match": "Avengers vs Chinggis Warriors",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "seriea:401875057",
    "match": "Genoa @ Cagliari",
    "league": "Serie A",
@@ -442,7 +441,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1677419929",
+   "gameId": "esports-poly:5700781835",
    "match": "madlikewizards vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
