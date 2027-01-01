@@ -1,18 +1,7 @@
 {
- "generatedAt": "2027-01-01T12:13:43.816397+00:00",
+ "generatedAt": "2027-01-01T12:44:55.486649+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaaf:401874431",
-   "match": "Baylor Bears @ Missouri Tigers",
-   "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 1.78 \u2192 1.60 (+11%) \u2014 market confirming"
-   ]
-  },
   {
    "gameId": "nba:401910232",
    "match": "Los Angeles Lakers @ New Orleans Pelicans",
@@ -122,10 +111,11 @@
    "gameId": "eng2:401879660",
    "match": "Wolverhampton Wanderers @ Millwall",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.00 \u2192 2.20 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -244,16 +234,6 @@
    "gameId": "eng2:401879663",
    "match": "Sheffield United @ Burnley",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "esports-poly:181655524",
-   "match": "Natus Vincere vs Dominator Esports",
-   "league": "Esports \u00b7 Honor of Kings",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -381,7 +361,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7198478993",
+   "gameId": "esports-poly:552937314",
    "match": "Avengers vs Chinggis Warriors",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -441,7 +421,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5700781835",
+   "gameId": "esports-poly:5203987006",
    "match": "madlikewizards vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -585,6 +565,16 @@
    "gameId": "fra2:401876656",
    "match": "Red Star FC 93 @ Rodez Aveyron",
    "league": "Ligue 2",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:1128025117",
+   "match": "Movistar KOI vs Inner Circle Esports",
+   "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
