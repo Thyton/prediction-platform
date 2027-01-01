@@ -1,17 +1,7 @@
 {
- "generatedAt": "2027-01-01T04:57:59.834512+00:00",
+ "generatedAt": "2027-01-01T05:29:25.138280+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "ncaaf:401874429",
-   "match": "Florida Gators @ Nebraska Cornhuskers",
-   "league": "NCAAF",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
   {
    "gameId": "nba:401910226",
    "match": "San Antonio Spurs @ Charlotte Hornets",
@@ -644,12 +634,10 @@
    "gameId": "nhl:401893041",
    "match": "New York Rangers @ Dallas Stars",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.74 \u2192 1.02 (+71%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
