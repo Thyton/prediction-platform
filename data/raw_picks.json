@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T01:19:43.857962+00:00",
+ "generatedAt": "2027-01-01T01:51:00.890845+00:00",
  "picks": [],
  "alerts": [
   {
@@ -476,12 +476,10 @@
    "gameId": "ncaab:401927752",
    "match": "Charlotte 49ers @ Florida Atlantic Owls",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.74 \u2192 1.04 (+67%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -523,18 +521,18 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.77 \u2192 1.29 (+37%) \u2014 market confirming"
+    "Steam: favourite shortened 1.74 \u2192 1.14 (+53%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "ncaab:401920583",
    "match": "UConn Huskies @ Butler Bulldogs",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.26 \u2192 1.03 (+23%) \u2014 market confirming"
+    "Thin market: only 2 books quoting",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -545,7 +543,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.65 \u2192 1.30 (+26%) \u2014 market confirming"
+    "Steam: favourite shortened 1.68 \u2192 1.05 (+60%) \u2014 market confirming"
    ]
   },
   {
@@ -559,13 +557,24 @@
    ]
   },
   {
+   "gameId": "nba:401910233",
+   "match": "Miami Heat @ Oklahoma City Thunder",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.73 \u2192 1.97 (-12%) \u2014 money moving the other way"
+   ]
+  },
+  {
    "gameId": "ncaab:401927753",
    "match": "North Texas Mean Green @ Wichita State Shockers",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.22 \u2192 1.10 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -583,10 +592,11 @@
    "gameId": "nhl:401893040",
    "match": "Winnipeg Jets @ Calgary Flames",
    "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Drift against the favourite: 1.70 \u2192 2.23 (-24%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.70 \u2192 1.25 (+36%) \u2014 market confirming"
    ]
   },
   {
@@ -617,16 +627,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
-   ]
-  },
-  {
-   "gameId": "nhl:401893041",
-   "match": "New York Rangers @ Dallas Stars",
-   "league": "NHL",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 1.62 \u2192 1.77 (-9%) \u2014 money moving the other way"
    ]
   },
   {
