@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T16:54:07.291982+00:00",
+ "generatedAt": "2027-01-01T17:24:51.378599+00:00",
  "picks": [],
  "alerts": [
   {
@@ -19,7 +19,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -36,12 +36,10 @@
    "gameId": "eng2:401879662",
    "match": "Blackburn Rovers @ Derby County",
    "league": "Championship",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Big underdog priced: market implies low confidence",
-    "Drift against the favourite: 2.30 \u2192 9.50 (-76%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -92,8 +90,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Steam: favourite shortened 2.40 \u2192 2.20 (+9%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -110,11 +107,10 @@
    "gameId": "eng2:401880564",
    "match": "Bolton Wanderers @ Wrexham",
    "league": "Championship",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.05 \u2192 3.45 (-41%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -144,7 +140,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.56 \u2192 1.40 (+11%) \u2014 market confirming"
+    "Steam: favourite shortened 1.54 \u2192 1.40 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -208,16 +204,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401924031",
-   "match": "Charleston Southern Buccaneers @ Longwood Lancers",
-   "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Drift against the favourite: 1.45 \u2192 1.61 (-10%) \u2014 money moving the other way"
-   ]
-  },
-  {
    "gameId": "ncaab:401924768",
    "match": "Fairfield Stags @ Rider Broncs",
    "league": "NCAAB",
@@ -268,7 +254,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4496272526",
+   "gameId": "esports-poly:7171465569",
    "match": "Avengers vs Chinggis Warriors",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -328,7 +314,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9219353044",
+   "gameId": "esports-poly:9168077907",
    "match": "S8UL Esports vs Geekay Esports",
    "league": "Esports \u00b7 Honor of Kings",
    "severity": 2,
@@ -339,7 +325,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4933665456",
+   "gameId": "esports-poly:431467810",
    "match": "madlikewizards vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -457,7 +443,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 2.20 \u2192 2.55 (-14%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.20 \u2192 2.50 (-12%) \u2014 money moving the other way"
    ]
   },
   {
@@ -521,7 +507,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4387100062",
+   "gameId": "esports-poly:4169946704",
    "match": "Movistar KOI vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -633,7 +619,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3379727253",
+   "gameId": "esports-poly:9472524514",
    "match": "FAKEDOI vs DENDELE CS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -737,16 +723,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401902309",
-   "match": "Vanderbilt Commodores @ Tennessee Volunteers",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
    "gameId": "nfl:401873158",
    "match": "Kansas City Chiefs @ Los Angeles Chargers",
    "league": "NFL",
@@ -774,7 +750,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -794,7 +770,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
