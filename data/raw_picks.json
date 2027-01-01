@@ -1,16 +1,15 @@
 {
- "generatedAt": "2027-01-01T14:18:31.520282+00:00",
+ "generatedAt": "2027-01-01T14:49:45.060057+00:00",
  "picks": [],
  "alerts": [
   {
    "gameId": "eng2:401879660",
    "match": "Wolverhampton Wanderers @ Millwall",
    "league": "Championship",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.10 \u2192 3.50 (-40%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -70,7 +69,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Steam: favourite shortened 2.00 \u2192 1.83 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -91,17 +91,18 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Steam: favourite shortened 2.40 \u2192 2.15 (+12%) \u2014 market confirming"
+    "Steam: favourite shortened 2.40 \u2192 2.20 (+9%) \u2014 market confirming"
    ]
   },
   {
    "gameId": "eng2:401880563",
    "match": "Stoke City @ West Bromwich Albion",
    "league": "Championship",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Drift against the favourite: 2.05 \u2192 2.25 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -112,7 +113,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.91 \u2192 2.25 (-15%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.91 \u2192 2.20 (-13%) \u2014 money moving the other way"
    ]
   },
   {
@@ -202,7 +203,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.45 \u2192 1.62 (-10%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.45 \u2192 1.60 (-9%) \u2014 money moving the other way"
    ]
   },
   {
@@ -256,7 +257,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:152938711",
+   "gameId": "esports-poly:1853360766",
    "match": "Avengers vs Chinggis Warriors",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -316,7 +317,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4709511599",
+   "gameId": "esports-poly:8691833665",
    "match": "madlikewizards vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -370,6 +371,16 @@
    "gameId": "ligue1:401876367",
    "match": "Marseille @ Brest",
    "league": "Ligue 1",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "ncaab:401922769",
+   "match": "Arizona Wildcats @ Iowa State Cyclones",
+   "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
@@ -467,7 +478,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3848349191",
+   "gameId": "esports-poly:6637113310",
    "match": "Movistar KOI vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -589,8 +600,8 @@
    ]
   },
   {
-   "gameId": "ncaab:401902310",
-   "match": "Florida Gators @ Texas Longhorns",
+   "gameId": "ncaab:401902309",
+   "match": "Vanderbilt Commodores @ Tennessee Volunteers",
    "league": "NCAAB",
    "severity": 1,
    "signal": "integrity_watch",
