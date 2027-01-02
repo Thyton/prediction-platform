@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T01:09:59.428590+00:00",
+ "generatedAt": "2027-01-02T01:40:49.620068+00:00",
  "picks": [],
  "alerts": [
   {
@@ -196,19 +196,19 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.45 \u2192 1.14 (+27%) \u2014 market confirming"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
    "gameId": "ncaab:401924768",
    "match": "Fairfield Stags @ Rider Broncs",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
+    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.24 \u2192 1.14 (+9%) \u2014 market confirming"
+    "Steam: favourite shortened 1.25 \u2192 1.05 (+19%) \u2014 market confirming"
    ]
   },
   {
@@ -219,7 +219,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.42 \u2192 1.18 (+20%) \u2014 market confirming"
+    "Steam: favourite shortened 1.41 \u2192 1.12 (+26%) \u2014 market confirming"
    ]
   },
   {
@@ -230,7 +230,7 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.27 \u2192 1.16 (+10%) \u2014 market confirming"
+    "Steam: favourite shortened 1.27 \u2192 1.09 (+16%) \u2014 market confirming"
    ]
   },
   {
@@ -240,7 +240,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.19 \u2192 1.10 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -264,7 +265,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9493447577",
+   "gameId": "esports-poly:4073486781",
    "match": "Avengers vs Chinggis Warriors",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -284,7 +285,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8131322852",
+   "gameId": "esports-poly:7234779472",
    "match": "The Huns Esports vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -334,7 +335,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6369067729",
+   "gameId": "esports-poly:2834278061",
    "match": "S8UL Esports vs Geekay Esports",
    "league": "Esports \u00b7 Honor of Kings",
    "severity": 2,
@@ -345,7 +346,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1924151013",
+   "gameId": "esports-poly:2862974658",
    "match": "madlikewizards vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -396,7 +397,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4317813674",
+   "gameId": "esports-poly:5083761683",
    "match": "1113 vs BIG",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -423,7 +424,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.83 \u2192 1.62 (+13%) \u2014 market confirming"
+    "Steam: favourite shortened 1.83 \u2192 1.67 (+10%) \u2014 market confirming"
    ]
   },
   {
@@ -628,7 +629,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3619536729",
+   "gameId": "esports-poly:7576968516",
    "match": "Movistar KOI vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -820,7 +821,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9567915543",
+   "gameId": "esports-poly:8616992487",
    "match": "FAKEDOI vs DENDELE CS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -859,6 +860,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401917397",
+   "match": "Cal State Northridge Matadors @ Utah Valley Wolverines",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.57 \u2192 1.71 (-8%) \u2014 money moving the other way"
    ]
   },
   {
@@ -952,6 +963,16 @@
    ]
   },
   {
+   "gameId": "esports-poly:1904113814",
+   "match": "Johnny Speeds vs fnatic",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401922529",
    "match": "Indiana State Sycamores @ Illinois State Redbirds",
    "league": "NCAAB",
@@ -972,13 +993,23 @@
    ]
   },
   {
+   "gameId": "ncaab:401911422",
+   "match": "Hawai'i Rainbow Warriors @ San Jos\u00e9 State Spartans",
+   "league": "NCAAB",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Drift against the favourite: 1.60 \u2192 1.75 (-9%) \u2014 money moving the other way"
+   ]
+  },
+  {
    "gameId": "ncaab:401902310",
    "match": "Florida Gators @ Texas Longhorns",
    "league": "NCAAB",
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.67 \u2192 1.82 (-8%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.67 \u2192 1.88 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -1022,7 +1053,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:7934201710",
+   "gameId": "esports-poly:1029416636",
    "match": "tao toma vs ShindeN",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1165,10 +1196,9 @@
    "gameId": "nba:401910248",
    "match": "Brooklyn Nets @ Golden State Warriors",
    "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1183,7 +1213,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8837244535",
+   "gameId": "esports-poly:1996226846",
    "match": "DKR vs Imperial",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
