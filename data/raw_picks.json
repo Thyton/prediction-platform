@@ -1,28 +1,7 @@
 {
- "generatedAt": "2027-01-02T12:02:48.128989+00:00",
+ "generatedAt": "2027-01-02T12:34:10.603753+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nba:401910236",
-   "match": "Orlando Magic @ Detroit Pistons",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "nba:401910237",
-   "match": "LA Clippers @ Toronto Raptors",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "nba:401910238",
    "match": "Philadelphia 76ers @ Milwaukee Bucks",
@@ -97,7 +76,7 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 2.65 \u2192 2.90 (-9%) \u2014 money moving the other way"
+    "Drift against the favourite: 2.65 \u2192 3.15 (-16%) \u2014 money moving the other way"
    ]
   },
   {
@@ -238,7 +217,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.25 \u2192 1.46 (-14%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.25 \u2192 1.48 (-16%) \u2014 money moving the other way"
    ]
   },
   {
@@ -292,7 +271,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2536852788",
+   "gameId": "esports-poly:8167651069",
    "match": "Morningstar vs NEXVOID",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -422,13 +401,24 @@
    ]
   },
   {
-   "gameId": "esports-poly:730187103",
-   "match": "Movistar KOI vs Inner Circle Esports",
-   "league": "Esports \u00b7 Counter-Strike",
+   "gameId": "esports-poly:3731348770",
+   "match": "Glory Driven Group vs WLT Esports Club",
+   "league": "Esports \u00b7 Honor of Kings",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
+   "gameId": "esports-poly:7682452085",
+   "match": "Movistar KOI vs Inner Circle Esports",
+   "league": "Esports \u00b7 Counter-Strike",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -716,7 +706,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2379032031",
+   "gameId": "esports-poly:270120515",
    "match": "FAKEDOI vs DENDELE CS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -920,7 +910,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:8443330780",
+   "gameId": "esports-poly:2992440495",
    "match": "Johnny Speeds vs fnatic",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1060,7 +1050,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5760712545",
+   "gameId": "esports-poly:2058073490",
    "match": "tao toma vs ShindeN",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1111,7 +1101,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1371712920",
+   "gameId": "esports-poly:5455092662",
    "match": "LUNTIKI vs Virtus.pro",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1262,7 +1252,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1431236901",
+   "gameId": "esports-poly:2391064338",
    "match": "DKR vs Imperial",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1366,7 +1356,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5836004094",
+   "gameId": "esports-poly:2132305728",
    "match": "S8UL Esports vs Geekay Esports",
    "league": "Esports \u00b7 Honor of Kings",
    "severity": 2,
