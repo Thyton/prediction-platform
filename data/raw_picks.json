@@ -1,18 +1,7 @@
 {
- "generatedAt": "2027-01-02T14:06:59.291456+00:00",
+ "generatedAt": "2027-01-02T14:37:55.137491+00:00",
  "picks": [],
  "alerts": [
-  {
-   "gameId": "nba:401910240",
-   "match": "Boston Celtics @ Utah Jazz",
-   "league": "NBA",
-   "severity": 2,
-   "signal": "high_risk_alert",
-   "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
-   ]
-  },
   {
    "gameId": "esports:136659",
    "match": "Avengers Cn vs Chinggis Warriors",
@@ -85,19 +74,17 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Steam: favourite shortened 1.83 \u2192 1.20 (+52%) \u2014 market confirming"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
    "gameId": "laliga:401882750",
    "match": "Atl\u00e9tico Madrid @ Rayo Vallecano",
    "league": "La Liga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.69 \u2192 1.87 (-10%) \u2014 money moving the other way"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -108,17 +95,18 @@
    "signal": "high_risk_alert",
    "flags": [
     "Thin market: only 2 books quoting",
-    "Drift against the favourite: 1.67 \u2192 2.00 (-17%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.65 \u2192 2.80 (-41%) \u2014 money moving the other way"
    ]
   },
   {
    "gameId": "seriea:401875014",
    "match": "Lazio @ Fiorentina",
    "league": "Serie A",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 2 books quoting"
+    "Thin market: only 2 books quoting",
+    "Drift against the favourite: 2.00 \u2192 3.30 (-39%) \u2014 money moving the other way"
    ]
   },
   {
@@ -128,7 +116,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -165,11 +153,10 @@
    "gameId": "esp2:401883075",
    "match": "CD Sabadell @ Girona",
    "league": "La Liga 2",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Drift against the favourite: 1.87 \u2192 2.05 (-9%) \u2014 money moving the other way"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
@@ -229,7 +216,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.25 \u2192 1.48 (-16%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.27 \u2192 1.42 (-11%) \u2014 money moving the other way"
    ]
   },
   {
@@ -497,11 +484,10 @@
    "gameId": "ncaab:401913272",
    "match": "Vermont Catamounts @ Binghamton Bearcats",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin",
-    "Drift against the favourite: 1.20 \u2192 1.31 (-8%) \u2014 money moving the other way"
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -647,13 +633,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:2880478181",
+   "gameId": "esports-poly:8695831826",
    "match": "Johnny Speeds vs fnatic",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -697,7 +684,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:143916398",
+   "gameId": "esports-poly:3599269956",
    "match": "FAKEDOI vs DENDELE CS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -825,7 +812,7 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Steam: favourite shortened 1.62 \u2192 1.45 (+12%) \u2014 market confirming"
+    "Steam: favourite shortened 1.60 \u2192 1.48 (+8%) \u2014 market confirming"
    ]
   },
   {
@@ -1031,7 +1018,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9534779336",
+   "gameId": "esports-poly:619886953",
    "match": "tao toma vs ShindeN",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1082,7 +1069,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3980675257",
+   "gameId": "esports-poly:5270686067",
    "match": "LUNTIKI vs Virtus.pro",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1233,7 +1220,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6389985112",
+   "gameId": "esports-poly:1598408027",
    "match": "DKR vs Imperial",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1275,7 +1262,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4030322683",
+   "gameId": "esports-poly:8818725106",
    "match": "Telas vs paiN",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1347,7 +1334,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9655988153",
+   "gameId": "esports-poly:6240297292",
    "match": "S8UL Esports vs Geekay Esports",
    "league": "Esports \u00b7 Honor of Kings",
    "severity": 2,
