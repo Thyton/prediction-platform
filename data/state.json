@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T00:08:02.719319+00:00",
+ "generatedAt": "2027-01-02T00:39:17.639364+00:00",
  "picks": [],
  "alerts": [
   {
@@ -170,6 +170,16 @@
    ]
   },
   {
+   "gameId": "ncaab:401924031",
+   "match": "Charleston Southern Buccaneers @ Longwood Lancers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+   ]
+  },
+  {
    "gameId": "ncaab:401922527",
    "match": "UIC Flames @ Belmont Bruins",
    "league": "NCAAB",
@@ -186,7 +196,7 @@
    "severity": 2,
    "signal": "high_risk_alert",
    "flags": [
-    "Drift against the favourite: 1.45 \u2192 1.85 (-22%) \u2014 money moving the other way"
+    "Drift against the favourite: 1.45 \u2192 2.10 (-31%) \u2014 money moving the other way"
    ]
   },
   {
@@ -196,7 +206,8 @@
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Heavy favourite: a short price leaves little margin",
+    "Steam: favourite shortened 1.26 \u2192 1.05 (+20%) \u2014 market confirming"
    ]
   },
   {
@@ -240,7 +251,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3957232169",
+   "gameId": "esports-poly:3397570309",
    "match": "Avengers vs Chinggis Warriors",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -260,7 +271,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:928567209",
+   "gameId": "esports-poly:4427395209",
    "match": "The Huns Esports vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -310,7 +321,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9093807845",
+   "gameId": "esports-poly:9753868760",
    "match": "S8UL Esports vs Geekay Esports",
    "league": "Esports \u00b7 Honor of Kings",
    "severity": 2,
@@ -321,7 +332,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4054465614",
+   "gameId": "esports-poly:789366556",
    "match": "madlikewizards vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -372,7 +383,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:9365954967",
+   "gameId": "esports-poly:7118332625",
    "match": "1113 vs BIG",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -604,23 +615,13 @@
    ]
   },
   {
-   "gameId": "esports-poly:741251291",
+   "gameId": "esports-poly:916210539",
    "match": "Movistar KOI vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401921782",
-   "match": "USC Trojans @ Indiana Hoosiers",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -647,10 +648,9 @@
    "gameId": "ncaab:401911968",
    "match": "Troy Trojans @ James Madison Dukes",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -722,16 +722,6 @@
    "signal": "integrity_watch",
    "flags": [
     "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
-   ]
-  },
-  {
-   "gameId": "ncaab:401911074",
-   "match": "Toledo Rockets @ Central Michigan Chippewas",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
    ]
   },
   {
@@ -817,7 +807,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5924550470",
+   "gameId": "esports-poly:171136413",
    "match": "FAKEDOI vs DENDELE CS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -831,10 +821,9 @@
    "gameId": "ncaab:401927222",
    "match": "St. Bonaventure Bonnies @ Saint Louis Billikens",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -873,10 +862,9 @@
    "gameId": "ncaab:401905611",
    "match": "Missouri State Bears @ New Mexico State Aggies",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -972,16 +960,6 @@
    ]
   },
   {
-   "gameId": "nba:401910242",
-   "match": "New York Knicks @ Denver Nuggets",
-   "league": "NBA",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
    "gameId": "ncaab:401922529",
    "match": "Indiana State Sycamores @ Illinois State Redbirds",
    "league": "NCAAB",
@@ -1045,7 +1023,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5934555869",
+   "gameId": "esports-poly:7282239620",
    "match": "tao toma vs ShindeN",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1137,16 +1115,6 @@
    ]
   },
   {
-   "gameId": "ncaab:401917598",
-   "match": "Pepperdine Waves @ Portland Pilots",
-   "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
-   "flags": [
-    "Thin market: only 2 books quoting"
-   ]
-  },
-  {
    "gameId": "ncaab:401917393",
    "match": "Cal Poly Mustangs @ California Baptist Lancers",
    "league": "NCAAB",
@@ -1209,6 +1177,17 @@
    ]
   },
   {
+   "gameId": "nba:401910249",
+   "match": "Sacramento Kings @ Phoenix Suns",
+   "league": "NBA",
+   "severity": 2,
+   "signal": "high_risk_alert",
+   "flags": [
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
    "gameId": "ncaab:401917396",
    "match": "UC San Diego Tritons @ Long Beach State Beach",
    "league": "NCAAB",
@@ -1219,7 +1198,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:5013455731",
+   "gameId": "esports-poly:5951778683",
    "match": "DKR vs Imperial",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
