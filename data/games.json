@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T02:42:25.847231+00:00",
+ "generatedAt": "2027-01-02T03:13:37.970278+00:00",
  "games": [
   {
    "id": "ncaaf:401874320",
@@ -666,58 +666,6 @@
    "drawPossible": false
   },
   {
-   "id": "atp:189009",
-   "sport": "atp",
-   "league": "Brisbane International presented by ANZ",
-   "match": "Max Purcell vs Marco Trungelliti",
-   "home": "Marco Trungelliti",
-   "away": "Max Purcell",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeLoc": null,
-   "awayLoc": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2027-01-02T00:00Z",
-   "state": "pre",
-   "_path": "tennis/atp",
-   "_eid": "189009",
-   "_cid": "189009",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Brisbane International presented by ANZ",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:189009",
-   "sport": "wta",
-   "league": "Brisbane International presented by ANZ",
-   "match": "Max Purcell vs Marco Trungelliti",
-   "home": "Marco Trungelliti",
-   "away": "Max Purcell",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeLoc": null,
-   "awayLoc": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2027-01-02T00:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "189009",
-   "_cid": "189009",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Brisbane International presented by ANZ",
-   "noMarketOk": true
-  },
-  {
    "id": "nba:401910236",
    "sport": "nba",
    "league": "NBA",
@@ -733,21 +681,20 @@
    "homeId": "8",
    "awayId": "19",
    "startsAt": "2027-01-02T00:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/nba",
    "_eid": "401910236",
    "_cid": "401910236",
    "markets": {
     "h2h": {
      "outcome": "Detroit Pistons",
-     "bestOdds": 1.06,
-     "otherOdds": 15.5,
-     "bookCount": "5",
-     "favSide": "home",
-     "source": "oddsapi"
+     "bestOdds": 1.386,
+     "otherOdds": 3.12,
+     "bookCount": "1",
+     "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910236/magic-pistons",
    "drawPossible": false
   },
   {
@@ -766,7 +713,7 @@
    "homeId": "28",
    "awayId": "12",
    "startsAt": "2027-01-02T00:30Z",
-   "state": "in",
+   "state": "post",
    "_path": "basketball/nba",
    "_eid": "401910237",
    "_cid": "401910237",
@@ -774,12 +721,12 @@
     "h2h": {
      "outcome": "Toronto Raptors",
      "bestOdds": 1.255,
-     "otherOdds": 101.0,
-     "bookCount": "2",
+     "otherOdds": 4.1,
+     "bookCount": "1",
      "favSide": "home"
     }
    },
-   "espnUrl": null,
+   "espnUrl": "https://www.espn.com/nba/game/_/gameId/401910237/clippers-raptors",
    "drawPossible": false
   },
   {
@@ -805,8 +752,8 @@
    "markets": {
     "h2h": {
      "outcome": "Philadelphia 76ers",
-     "bestOdds": 1.15,
-     "otherOdds": 6.25,
+     "bestOdds": 1.29,
+     "otherOdds": 7.5,
      "bookCount": "6",
      "favSide": "away",
      "source": "oddsapi"
@@ -814,58 +761,6 @@
    },
    "espnUrl": null,
    "drawPossible": false
-  },
-  {
-   "id": "atp:188992",
-   "sport": "atp",
-   "league": "ASB Classic",
-   "match": "Ayla Aksu Kahraman vs Caroline Dolehide",
-   "home": "Caroline Dolehide",
-   "away": "Ayla Aksu Kahraman",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeLoc": null,
-   "awayLoc": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2027-01-02T01:10Z",
-   "state": "in",
-   "_path": "tennis/atp",
-   "_eid": "188992",
-   "_cid": "188992",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "ASB Classic",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:188992",
-   "sport": "wta",
-   "league": "ASB Classic",
-   "match": "Ayla Aksu Kahraman vs Caroline Dolehide",
-   "home": "Caroline Dolehide",
-   "away": "Ayla Aksu Kahraman",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeLoc": null,
-   "awayLoc": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2027-01-02T01:10Z",
-   "state": "in",
-   "_path": "tennis/wta",
-   "_eid": "188992",
-   "_cid": "188992",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "ASB Classic",
-   "noMarketOk": true
   },
   {
    "id": "nba:401910239",
@@ -890,8 +785,8 @@
    "markets": {
     "h2h": {
      "outcome": "Dallas Mavericks",
-     "bestOdds": 1.85,
-     "otherOdds": 2.8,
+     "bestOdds": 1.38,
+     "otherOdds": 3.75,
      "bookCount": "6",
      "favSide": "away",
      "source": "oddsapi"
@@ -1287,9 +1182,9 @@
    "markets": {
     "h2h": {
      "outcome": "Boston Celtics",
-     "bestOdds": 1.29,
-     "otherOdds": 4.1,
-     "bookCount": "9",
+     "bestOdds": 1.21,
+     "otherOdds": 5.3,
+     "bookCount": "6",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -1312,37 +1207,11 @@
    "awayLoc": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2027-01-02T02:50Z",
-   "state": "pre",
+   "startsAt": "2027-01-02T02:55Z",
+   "state": "in",
    "_path": "tennis/atp",
    "_eid": "188982",
    "_cid": "188982",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "ASB Classic",
-   "noMarketOk": true
-  },
-  {
-   "id": "atp:188987",
-   "sport": "atp",
-   "league": "ASB Classic",
-   "match": "Emiliana Arango vs Justina Mikulskyte",
-   "home": "Justina Mikulskyte",
-   "away": "Emiliana Arango",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeLoc": null,
-   "awayLoc": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2027-01-02T02:50Z",
-   "state": "pre",
-   "_path": "tennis/atp",
-   "_eid": "188987",
-   "_cid": "188987",
    "markets": {},
    "espnUrl": null,
    "drawPossible": false,
@@ -1364,8 +1233,8 @@
    "awayLoc": null,
    "homeId": null,
    "awayId": null,
-   "startsAt": "2027-01-02T02:50Z",
-   "state": "pre",
+   "startsAt": "2027-01-02T02:55Z",
+   "state": "in",
    "_path": "tennis/wta",
    "_eid": "188982",
    "_cid": "188982",
@@ -1373,84 +1242,6 @@
    "espnUrl": null,
    "drawPossible": false,
    "tournament": "ASB Classic",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:188987",
-   "sport": "wta",
-   "league": "ASB Classic",
-   "match": "Emiliana Arango vs Justina Mikulskyte",
-   "home": "Justina Mikulskyte",
-   "away": "Emiliana Arango",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeLoc": null,
-   "awayLoc": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2027-01-02T02:50Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "188987",
-   "_cid": "188987",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "ASB Classic",
-   "noMarketOk": true
-  },
-  {
-   "id": "atp:188962",
-   "sport": "atp",
-   "league": "Brisbane International presented by ANZ",
-   "match": "Jil Teichmann vs Maria Timofeeva",
-   "home": "Maria Timofeeva",
-   "away": "Jil Teichmann",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeLoc": null,
-   "awayLoc": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2027-01-02T03:00Z",
-   "state": "pre",
-   "_path": "tennis/atp",
-   "_eid": "188962",
-   "_cid": "188962",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Brisbane International presented by ANZ",
-   "noMarketOk": true
-  },
-  {
-   "id": "atp:188963",
-   "sport": "atp",
-   "league": "Brisbane International presented by ANZ",
-   "match": "Elizara Yaneva vs Zhang Shuai",
-   "home": "Zhang Shuai",
-   "away": "Elizara Yaneva",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeLoc": null,
-   "awayLoc": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2027-01-02T03:00Z",
-   "state": "pre",
-   "_path": "tennis/atp",
-   "_eid": "188963",
-   "_cid": "188963",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Brisbane International presented by ANZ",
    "noMarketOk": true
   },
   {
@@ -1499,58 +1290,6 @@
    "_path": "tennis/atp",
    "_eid": "189011",
    "_cid": "189011",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Brisbane International presented by ANZ",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:188962",
-   "sport": "wta",
-   "league": "Brisbane International presented by ANZ",
-   "match": "Jil Teichmann vs Maria Timofeeva",
-   "home": "Maria Timofeeva",
-   "away": "Jil Teichmann",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeLoc": null,
-   "awayLoc": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2027-01-02T03:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "188962",
-   "_cid": "188962",
-   "markets": {},
-   "espnUrl": null,
-   "drawPossible": false,
-   "tournament": "Brisbane International presented by ANZ",
-   "noMarketOk": true
-  },
-  {
-   "id": "wta:188963",
-   "sport": "wta",
-   "league": "Brisbane International presented by ANZ",
-   "match": "Elizara Yaneva vs Zhang Shuai",
-   "home": "Zhang Shuai",
-   "away": "Elizara Yaneva",
-   "homeLogo": null,
-   "awayLogo": null,
-   "homeAbbr": null,
-   "awayAbbr": null,
-   "homeLoc": null,
-   "awayLoc": null,
-   "homeId": null,
-   "awayId": null,
-   "startsAt": "2027-01-02T03:00Z",
-   "state": "pre",
-   "_path": "tennis/wta",
-   "_eid": "188963",
-   "_cid": "188963",
    "markets": {},
    "espnUrl": null,
    "drawPossible": false,
@@ -1607,6 +1346,162 @@
    "espnUrl": null,
    "drawPossible": false,
    "tournament": "Brisbane International presented by ANZ",
+   "noMarketOk": true
+  },
+  {
+   "id": "atp:188962",
+   "sport": "atp",
+   "league": "Brisbane International presented by ANZ",
+   "match": "Jil Teichmann vs Maria Timofeeva",
+   "home": "Maria Timofeeva",
+   "away": "Jil Teichmann",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeLoc": null,
+   "awayLoc": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2027-01-02T03:20Z",
+   "state": "pre",
+   "_path": "tennis/atp",
+   "_eid": "188962",
+   "_cid": "188962",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Brisbane International presented by ANZ",
+   "noMarketOk": true
+  },
+  {
+   "id": "atp:188963",
+   "sport": "atp",
+   "league": "Brisbane International presented by ANZ",
+   "match": "Elizara Yaneva vs Zhang Shuai",
+   "home": "Zhang Shuai",
+   "away": "Elizara Yaneva",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeLoc": null,
+   "awayLoc": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2027-01-02T03:20Z",
+   "state": "pre",
+   "_path": "tennis/atp",
+   "_eid": "188963",
+   "_cid": "188963",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Brisbane International presented by ANZ",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:188962",
+   "sport": "wta",
+   "league": "Brisbane International presented by ANZ",
+   "match": "Jil Teichmann vs Maria Timofeeva",
+   "home": "Maria Timofeeva",
+   "away": "Jil Teichmann",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeLoc": null,
+   "awayLoc": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2027-01-02T03:20Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "188962",
+   "_cid": "188962",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Brisbane International presented by ANZ",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:188963",
+   "sport": "wta",
+   "league": "Brisbane International presented by ANZ",
+   "match": "Elizara Yaneva vs Zhang Shuai",
+   "home": "Zhang Shuai",
+   "away": "Elizara Yaneva",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeLoc": null,
+   "awayLoc": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2027-01-02T03:20Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "188963",
+   "_cid": "188963",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "Brisbane International presented by ANZ",
+   "noMarketOk": true
+  },
+  {
+   "id": "atp:188987",
+   "sport": "atp",
+   "league": "ASB Classic",
+   "match": "Emiliana Arango vs Justina Mikulskyte",
+   "home": "Justina Mikulskyte",
+   "away": "Emiliana Arango",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeLoc": null,
+   "awayLoc": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2027-01-02T03:30Z",
+   "state": "pre",
+   "_path": "tennis/atp",
+   "_eid": "188987",
+   "_cid": "188987",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "ASB Classic",
+   "noMarketOk": true
+  },
+  {
+   "id": "wta:188987",
+   "sport": "wta",
+   "league": "ASB Classic",
+   "match": "Emiliana Arango vs Justina Mikulskyte",
+   "home": "Justina Mikulskyte",
+   "away": "Emiliana Arango",
+   "homeLogo": null,
+   "awayLogo": null,
+   "homeAbbr": null,
+   "awayAbbr": null,
+   "homeLoc": null,
+   "awayLoc": null,
+   "homeId": null,
+   "awayId": null,
+   "startsAt": "2027-01-02T03:30Z",
+   "state": "pre",
+   "_path": "tennis/wta",
+   "_eid": "188987",
+   "_cid": "188987",
+   "markets": {},
+   "espnUrl": null,
+   "drawPossible": false,
+   "tournament": "ASB Classic",
    "noMarketOk": true
   },
   {
@@ -1818,7 +1713,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:2641688238",
+   "id": "esports-poly:3071817297",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Avengers vs Chinggis Warriors",
@@ -1830,8 +1725,8 @@
    "markets": {
     "h2h": {
      "outcome": "Chinggis Warriors",
-     "bestOdds": 1.942,
-     "otherOdds": 2.062,
+     "bestOdds": 1.961,
+     "otherOdds": 2.041,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1896,7 +1791,7 @@
     "h2h": {
      "outcome": "Brighton & Hove Albion",
      "bestOdds": 1.8,
-     "otherOdds": 4.17,
+     "otherOdds": 4.14,
      "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
@@ -1906,7 +1801,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:823569933",
+   "id": "esports-poly:5074912689",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "The Huns Esports vs 5star",
@@ -1918,8 +1813,8 @@
    "markets": {
     "h2h": {
      "outcome": "5star",
-     "bestOdds": 1.681,
-     "otherOdds": 2.469,
+     "bestOdds": 1.653,
+     "otherOdds": 2.532,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -1983,8 +1878,8 @@
    "markets": {
     "h2h": {
      "outcome": "Eibar",
-     "bestOdds": 1.667,
-     "otherOdds": 4.7,
+     "bestOdds": 1.645,
+     "otherOdds": 4.8,
      "bookCount": "1",
      "favSide": "home"
     }
@@ -2057,7 +1952,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:7014017727",
+   "id": "esports-poly:5423023032",
    "sport": "esports",
    "league": "Esports · Honor of Kings",
    "match": "S8UL Esports vs Geekay Esports",
@@ -2069,8 +1964,8 @@
    "markets": {
     "h2h": {
      "outcome": "Geekay Esports",
-     "bestOdds": 1.19,
-     "otherOdds": 6.25,
+     "bestOdds": 1.198,
+     "otherOdds": 6.061,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2080,7 +1975,7 @@
    "polyOnly": true
   },
   {
-   "id": "esports-poly:9701649163",
+   "id": "esports-poly:6197567122",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "madlikewizards vs TYLOO",
@@ -2092,8 +1987,8 @@
    "markets": {
     "h2h": {
      "outcome": "TYLOO",
-     "bestOdds": 1.136,
-     "otherOdds": 8.333,
+     "bestOdds": 1.149,
+     "otherOdds": 7.692,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -2332,7 +2227,7 @@
    "drawPossible": true
   },
   {
-   "id": "esports-poly:9278896799",
+   "id": "esports-poly:2121298899",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "1113 vs BIG",
@@ -2409,7 +2304,7 @@
    "markets": {
     "h2h": {
      "outcome": "Iowa State Cyclones",
-     "bestOdds": 1.69,
+     "bestOdds": 1.67,
      "otherOdds": 2.4,
      "bookCount": "7",
      "favSide": "home",
@@ -2442,7 +2337,7 @@
    "markets": {
     "h2h": {
      "outcome": "Cincinnati Bearcats",
-     "bestOdds": 1.87,
+     "bestOdds": 1.83,
      "otherOdds": 2.06,
      "bookCount": "7",
      "favSide": "home",
@@ -2893,8 +2788,8 @@
     "h2h": {
      "outcome": "Cleveland Cavaliers",
      "bestOdds": 1.75,
-     "otherOdds": 2.25,
-     "bookCount": "5",
+     "otherOdds": 2.32,
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -2926,7 +2821,7 @@
     "h2h": {
      "outcome": "Ole Miss Rebels",
      "bestOdds": 1.25,
-     "otherOdds": 4.35,
+     "otherOdds": 4.9,
      "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
@@ -3030,8 +2925,8 @@
    "markets": {
     "h2h": {
      "outcome": "NC State Wolfpack",
-     "bestOdds": 1.31,
-     "otherOdds": 3.78,
+     "bestOdds": 1.29,
+     "otherOdds": 3.85,
      "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
@@ -3218,8 +3113,8 @@
    "markets": {
     "h2h": {
      "outcome": "Chattanooga Mocs",
-     "bestOdds": 1.38,
-     "otherOdds": 3.65,
+     "bestOdds": 1.35,
+     "otherOdds": 3.7,
      "bookCount": "7",
      "favSide": "away",
      "source": "oddsapi"
@@ -3251,7 +3146,7 @@
    "markets": {
     "h2h": {
      "outcome": "Florida Panthers",
-     "bestOdds": 1.79,
+     "bestOdds": 1.78,
      "otherOdds": 2.16,
      "bookCount": "9",
      "favSide": "home",
@@ -3487,7 +3382,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:2609971454",
+   "id": "esports-poly:8205938806",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Movistar KOI vs Inner Circle Esports",
@@ -3499,8 +3394,8 @@
    "markets": {
     "h2h": {
      "outcome": "Inner Circle Esports",
-     "bestOdds": 2.0,
-     "otherOdds": 2.0,
+     "bestOdds": 1.942,
+     "otherOdds": 2.062,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -3532,7 +3427,7 @@
    "markets": {
     "h2h": {
      "outcome": "Indiana Hoosiers",
-     "bestOdds": 1.36,
+     "bestOdds": 1.34,
      "otherOdds": 3.4,
      "bookCount": "7",
      "favSide": "home",
@@ -3712,8 +3607,8 @@
    "markets": {
     "h2h": {
      "outcome": "Northern Iowa Panthers",
-     "bestOdds": 1.43,
-     "otherOdds": 3.01,
+     "bestOdds": 1.5,
+     "otherOdds": 3.0,
      "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
@@ -3746,8 +3641,8 @@
     "h2h": {
      "outcome": "Stetson Hatters",
      "bestOdds": 1.8,
-     "otherOdds": 2.03,
-     "bookCount": "1",
+     "otherOdds": 2.05,
+     "bookCount": "2",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3892,9 +3787,9 @@
    "markets": {
     "h2h": {
      "outcome": "Navy Midshipmen",
-     "bestOdds": 1.86,
-     "otherOdds": 1.96,
-     "bookCount": "1",
+     "bestOdds": 1.83,
+     "otherOdds": 2.01,
+     "bookCount": "2",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3959,8 +3854,8 @@
     "h2h": {
      "outcome": "Stonehill Skyhawks",
      "bestOdds": 1.81,
-     "otherOdds": 2.03,
-     "bookCount": "1",
+     "otherOdds": 2.05,
+     "bookCount": "2",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -3988,7 +3883,15 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401919596",
    "_cid": "401919596",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Chicago State Cougars",
+     "bestOdds": 1.901,
+     "otherOdds": 1.917,
+     "bookCount": "1",
+     "favSide": "home"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919596/c-connecticut-chicago-st",
    "drawPossible": false
   },
@@ -4060,7 +3963,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401913272",
    "_cid": "401913272",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "Vermont Catamounts",
+     "bestOdds": 1.2,
+     "otherOdds": 4.6,
+     "bookCount": "1",
+     "favSide": "away",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913272/vermont-binghamton",
    "drawPossible": false
   },
@@ -4319,8 +4231,8 @@
     "h2h": {
      "outcome": "Massachusetts Minutemen",
      "bestOdds": 1.25,
-     "otherOdds": 4.3,
-     "bookCount": "6",
+     "otherOdds": 4.35,
+     "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -4728,8 +4640,8 @@
    "markets": {
     "h2h": {
      "outcome": "Barcelona",
-     "bestOdds": 1.154,
-     "otherOdds": 15.0,
+     "bestOdds": 1.174,
+     "otherOdds": 14.0,
      "bookCount": "1",
      "favSide": "away"
     }
@@ -5142,7 +5054,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:2343482538",
+   "id": "esports-poly:7319717579",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "FAKEDOI vs DENDELE CS",
@@ -5423,7 +5335,7 @@
    "markets": {
     "h2h": {
      "outcome": "Boston College Eagles",
-     "bestOdds": 1.95,
+     "bestOdds": 1.93,
      "otherOdds": 1.95,
      "bookCount": "5",
      "favSide": "home",
@@ -5456,8 +5368,8 @@
    "markets": {
     "h2h": {
      "outcome": "Utah Valley Wolverines",
-     "bestOdds": 1.71,
-     "otherOdds": 2.25,
+     "bestOdds": 1.69,
+     "otherOdds": 2.26,
      "bookCount": "6",
      "favSide": "home",
      "source": "oddsapi"
@@ -5491,7 +5403,7 @@
      "outcome": "UC Santa Barbara Gauchos",
      "bestOdds": 1.33,
      "otherOdds": 3.55,
-     "bookCount": "6",
+     "bookCount": "5",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -5645,9 +5557,9 @@
    "markets": {
     "h2h": {
      "outcome": "New Mexico State Aggies",
-     "bestOdds": 1.2,
+     "bestOdds": 1.22,
      "otherOdds": 5.1,
-     "bookCount": "6",
+     "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -5778,7 +5690,7 @@
     "h2h": {
      "outcome": "Memphis Tigers",
      "bestOdds": 1.22,
-     "otherOdds": 5.0,
+     "otherOdds": 5.3,
      "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
@@ -6103,7 +6015,7 @@
     "h2h": {
      "outcome": "North Dakota State Bison",
      "bestOdds": 1.26,
-     "otherOdds": 4.35,
+     "otherOdds": 4.4,
      "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
@@ -6113,7 +6025,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:5221903982",
+   "id": "esports-poly:5634602047",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "Johnny Speeds vs fnatic",
@@ -6158,9 +6070,9 @@
    "markets": {
     "h2h": {
      "outcome": "Denver Nuggets",
-     "bestOdds": 1.54,
+     "bestOdds": 1.55,
      "otherOdds": 2.72,
-     "bookCount": "5",
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6467,9 +6379,9 @@
    "markets": {
     "h2h": {
      "outcome": "San José State Spartans",
-     "bestOdds": 1.75,
+     "bestOdds": 1.83,
      "otherOdds": 2.2,
-     "bookCount": "6",
+     "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -6918,7 +6830,7 @@
    "drawPossible": false
   },
   {
-   "id": "esports-poly:7886394060",
+   "id": "esports-poly:9733432788",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "tao toma vs ShindeN",
@@ -6964,8 +6876,8 @@
     "h2h": {
      "outcome": "Minnesota Timberwolves",
      "bestOdds": 1.76,
-     "otherOdds": 2.3,
-     "bookCount": "5",
+     "otherOdds": 2.25,
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -6997,8 +6909,8 @@
     "h2h": {
      "outcome": "Miami Heat",
      "bestOdds": 1.44,
-     "otherOdds": 2.94,
-     "bookCount": "5",
+     "otherOdds": 2.95,
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -7054,8 +6966,8 @@
     "h2h": {
      "outcome": "San Francisco Dons",
      "bestOdds": 1.22,
-     "otherOdds": 4.75,
-     "bookCount": "6",
+     "otherOdds": 5.4,
+     "bookCount": "7",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -7119,8 +7031,8 @@
    "markets": {
     "h2h": {
      "outcome": "UC Irvine Anteaters",
-     "bestOdds": 1.72,
-     "otherOdds": 2.4,
+     "bestOdds": 1.74,
+     "otherOdds": 2.26,
      "bookCount": "7",
      "favSide": "away",
      "source": "oddsapi"
@@ -7473,9 +7385,9 @@
    "markets": {
     "h2h": {
      "outcome": "Los Angeles Lakers",
-     "bestOdds": 1.36,
+     "bestOdds": 1.37,
      "otherOdds": 3.55,
-     "bookCount": "5",
+     "bookCount": "8",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -7596,8 +7508,8 @@
    "markets": {
     "h2h": {
      "outcome": "Vanderbilt Commodores",
-     "bestOdds": 1.69,
-     "otherOdds": 2.26,
+     "bestOdds": 1.68,
+     "otherOdds": 2.3,
      "bookCount": "6",
      "favSide": "away",
      "source": "oddsapi"
@@ -7650,7 +7562,16 @@
    "_path": "basketball/mens-college-basketball",
    "_eid": "401925020",
    "_cid": "401925020",
-   "markets": {},
+   "markets": {
+    "h2h": {
+     "outcome": "McNeese Cowboys",
+     "bestOdds": 1.17,
+     "otherOdds": 5.0,
+     "bookCount": "1",
+     "favSide": "home",
+     "source": "oddsapi"
+    }
+   },
    "espnUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925020/lamar-mcneese",
    "drawPossible": false
   },
@@ -7834,7 +7755,7 @@
     "h2h": {
      "outcome": "Montana State Bobcats",
      "bestOdds": 1.12,
-     "otherOdds": 7.24,
+     "otherOdds": 8.2,
      "bookCount": "6",
      "favSide": "home",
      "source": "oddsapi"
@@ -7998,7 +7919,7 @@
     "h2h": {
      "outcome": "Nevada Wolf Pack",
      "bestOdds": 1.91,
-     "otherOdds": 1.93,
+     "otherOdds": 1.95,
      "bookCount": "5",
      "favSide": "away",
      "source": "oddsapi"
@@ -8031,8 +7952,8 @@
     "h2h": {
      "outcome": "Golden State Warriors",
      "bestOdds": 1.31,
-     "otherOdds": 3.95,
-     "bookCount": "5",
+     "otherOdds": 3.8,
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -8097,8 +8018,8 @@
     "h2h": {
      "outcome": "Phoenix Suns",
      "bestOdds": 1.15,
-     "otherOdds": 6.3,
-     "bookCount": "5",
+     "otherOdds": 6.2,
+     "bookCount": "8",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -8131,7 +8052,7 @@
      "outcome": "UC San Diego Tritons",
      "bestOdds": 1.85,
      "otherOdds": 2.08,
-     "bookCount": "6",
+     "bookCount": "7",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -8225,7 +8146,7 @@
    "noMarketOk": true
   },
   {
-   "id": "esports-poly:9659359526",
+   "id": "esports-poly:9967278223",
    "sport": "esports",
    "league": "Esports · Counter-Strike",
    "match": "DKR vs Imperial",
@@ -8237,8 +8158,8 @@
    "markets": {
     "h2h": {
      "outcome": "Imperial",
-     "bestOdds": 1.054,
-     "otherOdds": 19.608,
+     "bestOdds": 1.059,
+     "otherOdds": 18.018,
      "bookCount": "1",
      "favSide": "home",
      "source": "polymarket"
@@ -8294,9 +8215,9 @@
    "markets": {
     "h2h": {
      "outcome": "BYU Cougars",
-     "bestOdds": 1.9,
+     "bestOdds": 1.91,
      "otherOdds": 2.05,
-     "bookCount": "6",
+     "bookCount": "7",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -8360,8 +8281,8 @@
     "h2h": {
      "outcome": "Saint Mary's Gaels",
      "bestOdds": 1.14,
-     "otherOdds": 6.25,
-     "bookCount": "5",
+     "otherOdds": 7.5,
+     "bookCount": "6",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -8393,8 +8314,8 @@
     "h2h": {
      "outcome": "Sacramento State Hornets",
      "bestOdds": 1.78,
-     "otherOdds": 2.14,
-     "bookCount": "5",
+     "otherOdds": 2.15,
+     "bookCount": "6",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -8427,7 +8348,7 @@
      "outcome": "Utah Mammoth",
      "bestOdds": 1.33,
      "otherOdds": 3.9,
-     "bookCount": "8",
+     "bookCount": "9",
      "favSide": "home",
      "source": "oddsapi"
     }
@@ -8460,7 +8381,7 @@
      "outcome": "Colorado Avalanche",
      "bestOdds": 1.83,
      "otherOdds": 2.18,
-     "bookCount": "8",
+     "bookCount": "9",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -8491,9 +8412,9 @@
    "markets": {
     "h2h": {
      "outcome": "New York Islanders",
-     "bestOdds": 1.77,
+     "bestOdds": 1.78,
      "otherOdds": 2.15,
-     "bookCount": "8",
+     "bookCount": "9",
      "favSide": "away",
      "source": "oddsapi"
     }
@@ -8921,9 +8842,9 @@
    "id": "atp:188995",
    "sport": "atp",
    "league": "ASB Classic",
-   "match": "TBD vs TBD",
-   "home": "TBD",
-   "away": "TBD",
+   "match": "Caroline Dolehide vs Oksana Selekhmeteva",
+   "home": "Oksana Selekhmeteva",
+   "away": "Caroline Dolehide",
    "homeLogo": null,
    "awayLogo": null,
    "homeAbbr": null,
@@ -9415,9 +9336,9 @@
    "id": "wta:188995",
    "sport": "wta",
    "league": "ASB Classic",
-   "match": "TBD vs TBD",
-   "home": "TBD",
-   "away": "TBD",
+   "match": "Caroline Dolehide vs Oksana Selekhmeteva",
+   "home": "Oksana Selekhmeteva",
+   "away": "Caroline Dolehide",
    "homeLogo": null,
    "awayLogo": null,
    "homeAbbr": null,
