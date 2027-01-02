@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T07:22:43.191790+00:00",
+ "generatedAt": "2027-01-02T07:53:59.380911+00:00",
  "picks": [],
  "alerts": [
   {
@@ -223,13 +223,14 @@
    ]
   },
   {
-   "gameId": "esports-poly:3177709910",
+   "gameId": "esports-poly:4244282020",
    "match": "The Huns Esports vs 5star",
    "league": "Esports \u00b7 Counter-Strike",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
+    "Heavy favourite: a short price leaves little margin"
    ]
   },
   {
@@ -253,7 +254,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:2197689261",
+   "gameId": "esports-poly:1122740592",
    "match": "madlikewizards vs TYLOO",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -304,7 +305,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:4968790051",
+   "gameId": "esports-poly:7409888628",
    "match": "1113 vs BIG",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -368,10 +369,10 @@
    "gameId": "ncaab:401913273",
    "match": "New Hampshire Wildcats @ UMass Lowell River Hawks",
    "league": "NCAAB",
-   "severity": 1,
-   "signal": "integrity_watch",
+   "severity": 2,
+   "signal": "high_risk_alert",
    "flags": [
-    "Heavy favourite: a short price leaves little margin"
+    "Drift against the favourite: 1.25 \u2192 1.45 (-14%) \u2014 money moving the other way"
    ]
   },
   {
@@ -556,7 +557,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:941624285",
+   "gameId": "esports-poly:4682194127",
    "match": "Movistar KOI vs Inner Circle Esports",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -831,15 +832,14 @@
    "gameId": "ligapt:401885340",
    "match": "Santa Clara @ Sporting CP",
    "league": "Portugal Primeira Liga",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 1 book quoting (low liquidity, less scrutiny)",
-    "Heavy favourite: a short price leaves little margin"
+    "Thin market: only 1 book quoting (low liquidity, less scrutiny)"
    ]
   },
   {
-   "gameId": "esports-poly:6035550043",
+   "gameId": "esports-poly:8481479351",
    "match": "FAKEDOI vs DENDELE CS",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1043,7 +1043,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3208244785",
+   "gameId": "esports-poly:7150306908",
    "match": "Johnny Speeds vs fnatic",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1183,7 +1183,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:6640054670",
+   "gameId": "esports-poly:5382517964",
    "match": "tao toma vs ShindeN",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1200,6 +1200,16 @@
    "signal": "integrity_watch",
    "flags": [
     "Heavy favourite: a short price leaves little margin"
+   ]
+  },
+  {
+   "gameId": "ncaab:401917597",
+   "match": "Santa Clara Broncos @ Pacific Tigers",
+   "league": "NCAAB",
+   "severity": 1,
+   "signal": "integrity_watch",
+   "flags": [
+    "Steam: favourite shortened 1.48 \u2192 1.36 (+9%) \u2014 market confirming"
    ]
   },
   {
@@ -1223,7 +1233,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3684176035",
+   "gameId": "esports-poly:9867135173",
    "match": "LUNTIKI vs Virtus.pro",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 1,
@@ -1266,10 +1276,9 @@
    "gameId": "ncaab:401925020",
    "match": "Lamar Cardinals @ McNeese Cowboys",
    "league": "NCAAB",
-   "severity": 2,
-   "signal": "high_risk_alert",
+   "severity": 1,
+   "signal": "integrity_watch",
    "flags": [
-    "Thin market: only 2 books quoting",
     "Heavy favourite: a short price leaves little margin"
    ]
   },
@@ -1375,7 +1384,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:1772900351",
+   "gameId": "esports-poly:516163894",
    "match": "DKR vs Imperial",
    "league": "Esports \u00b7 Counter-Strike",
    "severity": 2,
@@ -1479,7 +1488,7 @@
    ]
   },
   {
-   "gameId": "esports-poly:3697793675",
+   "gameId": "esports-poly:5695191076",
    "match": "S8UL Esports vs Geekay Esports",
    "league": "Esports \u00b7 Honor of Kings",
    "severity": 2,
